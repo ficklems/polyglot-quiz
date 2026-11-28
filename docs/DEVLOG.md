@@ -4,6 +4,35 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-11-29 · Owner feedback: confirm before leaving, explanations (branch `feat/quit-confirm-explanations`)
+
+### Done
+
+- **Leaving a round asks first:** the back button opens a modal `<dialog>` ("Leave this round?
+  … its points will be lost") with "Keep playing" (focused, also Escape) and "Leave the round".
+  Closing or reloading the tab mid-round triggers the browser's own `beforeunload` prompt.
+- **Explanation after each answer:** `POST /api/rounds/:id/answers` now returns `explanation`
+  (the question's explanation in the round language, or null) only with the result, never
+  before. 2,909 questions have one; the quiz shows it as "Why: …" under the feedback.
+- Plan revised with the owner (phases 7a–7c, film quotes dropped, test restructuring in 8).
+- BUG-002 (web deployed before the API, `/overall` 404 for a few minutes) resolved itself once
+  the API deploy finished; noted for phase 8's bug reports.
+
+### Verified
+
+- Vitest: explanation in the round language after a wrong answer, null without one, never in
+  the round payload (fixture "general" questions got per-language explanations).
+- Playwright API: every answer of a Polish round carries the oracle's explanation or null.
+  E2E: dialog leave/keep/Escape, explanation shown and absent (answer response mocked, since
+  which questions have explanations depends on the dataset). `--repeat-each=5`, Chromium,
+  Pixel and API: 205 + 40 passed.
+
+### Next
+
+Phase 5: question formats.
+
+---
+
 ## 2026-11-28 · Owner feedback: "All boards" ranks players (branch `feat/overall-leaderboard`)
 
 ### Done
