@@ -193,3 +193,10 @@ export function smallSubcategory(lang: Language): {
   const [topicId, subId] = found[0].split('/') as [string, string];
   return { topicId, subId, ids: found[1] };
 }
+
+/** A question's explanation in a language, or null when it has none. */
+export function explanationOf(questionId: string, lang: Language): string | null {
+  const record = content.questions.find((q) => q.record.id === questionId)?.record;
+  if (!record) throw new Error(`Unknown question ${questionId}`);
+  return record.localizations[lang].explanation?.trim() || null;
+}

@@ -54,6 +54,29 @@ export class QuizPage {
     );
   }
 
+  /** "Why: …" under the feedback, when the question has an explanation. */
+  get explanation(): Locator {
+    return this.page.getByText(text(this.lang, 'quiz.explanation'), { exact: true }).locator('..');
+  }
+
+  get quitDialog(): Locator {
+    return this.page.getByRole('dialog', { name: text(this.lang, 'quiz.quitTitle') });
+  }
+
+  get keepPlayingButton(): Locator {
+    return this.quitDialog.getByRole('button', { name: text(this.lang, 'quiz.quitStay') });
+  }
+
+  get leaveRoundButton(): Locator {
+    return this.quitDialog.getByRole('button', { name: text(this.lang, 'quiz.quitLeave') });
+  }
+
+  /** Leaves the round, confirming in the dialog. */
+  async quit(): Promise<void> {
+    await this.quitButton.click();
+    await this.leaveRoundButton.click();
+  }
+
   get quitButton(): Locator {
     return this.page.getByRole('button', { name: text(this.lang, 'quiz.quit') });
   }

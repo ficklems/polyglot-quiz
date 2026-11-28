@@ -104,15 +104,78 @@ test.describe('Quiz round', () => {
     await expect(quizPage.score(0)).toBeVisible();
   });
 
-  test('Back to topics leaves the round', async ({ homePage, quizPage }) => {
+  test('leaving the round asks first, then goes home', async ({ homePage, quizPage }) => {
     await homePage.goto();
     await homePage.startRound(TOPIC);
     await expect(quizPage.question).toBeVisible();
 
     await quizPage.quitButton.click();
+    await expect(quizPage.quitDialog).toBeVisible();
+    await expect(quizPage.quitDialog).toContainText(text('en', 'quiz.quitText'));
+    await quizPage.leaveRoundButton.click();
 
     await expect(homePage.heading).toHaveText(text('en', 'home.title'));
     await expect(homePage.categoryRows.first()).toBeVisible();
+  });
+
+  test('"Keep playing" and Escape close the question without losing the round', async ({
+    homePage,
+    quizPage,
+    page,
+  }) => {
+    await homePage.goto();
+    await homePage.startRound(TOPIC);
+    const question = await quizPage.questionText();
+
+    await quizPage.quitButton.click();
+    await quizPage.keepPlayingButton.click();
+    await expect(quizPage.quitDialog).toBeHidden();
+
+    await quizPage.quitButton.click();
+    await page.keyboard.press('Escape');
+    await expect(quizPage.quitDialog).toBeHidden();
+
+    await expect(quizPage.question).toHaveText(question);
+    await expect(quizPage.progress).toHaveAttribute('aria-valuenow', '1');
+    await expect(quizPage.answers.first()).toBeEnabled();
+  });
+
+  test('shows the explanation after an answer when there is one', async ({
+    homePage,
+    quizPage,
+    page,
+  }) => {
+    // Which questions have explanations depends on the dataset: give this answer one.
+    await page.route('**/api/rounds/*/answers', async (route) => {
+      const response = await route.fetch();
+      const json = await response.json();
+      await route.fulfill({ response, json: { ...json, explanation: 'Because of a test.' } });
+    });
+    await homePage.goto();
+    await homePage.startRound(TOPIC);
+
+    await quizPage.pick(await quizPage.correctAnswer());
+
+    await expect(quizPage.explanation).toContainText('Because of a test.');
+  });
+
+  test('shows no explanation block when the question has none', async ({
+    homePage,
+    quizPage,
+    page,
+  }) => {
+    await page.route('**/api/rounds/*/answers', async (route) => {
+      const response = await route.fetch();
+      const json = await response.json();
+      await route.fulfill({ response, json: { ...json, explanation: null } });
+    });
+    await homePage.goto();
+    await homePage.startRound(TOPIC);
+
+    await quizPage.pick(await quizPage.correctAnswer());
+
+    await expect(quizPage.feedback).toBeVisible();
+    await expect(quizPage.explanation).toBeHidden();
   });
 });
 

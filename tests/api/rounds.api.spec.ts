@@ -9,7 +9,7 @@ import {
   roundSummarySchema,
   type Round,
 } from '@pq/shared';
-import { correctOptionId } from '../data/questions';
+import { correctOptionId, explanationOf } from '../data/questions';
 
 async function createRound(
   request: APIRequestContext,
@@ -89,6 +89,21 @@ test.describe('Playing a round over the API', () => {
       correctCount: QUESTIONS_PER_ROUND,
       score: QUESTIONS_PER_ROUND * POINTS_PER_CORRECT,
     });
+  });
+
+  test('every answer comes with the question explanation in the round language, or null', async ({
+    request,
+  }) => {
+    const round = await createRound(request, { lang: 'pl' });
+
+    for (const [i, q] of round.questions.entries()) {
+      if (i > 0) await request.post(`/api/rounds/${round.roundId}/next`);
+      const res = await request.post(`/api/rounds/${round.roundId}/answers`, {
+        data: { questionId: q.id, optionId: correctOptionId(q.id) },
+      });
+      const result = answerResultSchema.parse(await res.json());
+      expect(result.explanation, q.id).toBe(explanationOf(q.id, 'pl'));
+    }
   });
 
   test('a time-out (null option) gives no points', async ({ request }) => {
