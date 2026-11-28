@@ -104,6 +104,8 @@ export const answerResultSchema = z.strictObject({
   correct: z.boolean(),
   timedOut: z.boolean(),
   correctOptionId: optionIdSchema,
+  /** Why the answer is right, in the round's language; null when the question has none. */
+  explanation: z.string().nullable(),
   pointsAwarded: z.number().int().min(0),
   score: z.number().int().min(0),
   answeredCount: z.number().int().min(1),

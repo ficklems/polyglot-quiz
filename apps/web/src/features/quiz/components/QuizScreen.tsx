@@ -1,10 +1,11 @@
 import type { AnswerResult, OptionId, Round } from '@pq/shared';
-import { useCallback, useState, type CSSProperties } from 'react';
+import { useCallback, useEffect, useState, type CSSProperties } from 'react';
 import { useTranslation } from 'react-i18next';
 import { startNextQuestion, submitAnswer } from '../api/rounds-api';
 import { optionState, optionText } from '../quiz.utils';
 import { AnswerOption } from './AnswerOption';
 import { QuestionTimer } from './QuestionTimer';
+import { QuitDialog } from './QuitDialog';
 
 type Props = {
   round: Round;
@@ -26,6 +27,7 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
   const [result, setResult] = useState<AnswerResult | null>(null);
   const [score, setScore] = useState(0);
   const [correctCount, setCorrectCount] = useState(0);
+  const [confirmingQuit, setConfirmingQuit] = useState(false);
 
   const question = round.questions[index];
   const total = round.questions.length;
@@ -70,6 +72,15 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
     setPhase('answering');
   };
 
+  // Closing the tab or reloading mid-round loses it too: let the browser ask.
+  const roundOver = isLast && phase === 'feedback';
+  useEffect(() => {
+    if (roundOver) return;
+    const warn = (event: BeforeUnloadEvent) => event.preventDefault();
+    window.addEventListener('beforeunload', warn);
+    return () => window.removeEventListener('beforeunload', warn);
+  }, [roundOver]);
+
   if (!question) return null;
 
   const correctText = result ? optionText(question, result.correctOptionId) : '';
@@ -84,7 +95,12 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
   return (
     <div className="quiz">
       <div className="quiz-top">
-        <button type="button" className="icon-button" aria-label={t('quiz.quit')} onClick={onQuit}>
+        <button
+          type="button"
+          className="icon-button"
+          aria-label={t('quiz.quit')}
+          onClick={() => setConfirmingQuit(true)}
+        >
           <svg
             aria-hidden="true"
             width="20"
@@ -167,6 +183,11 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
             {feedback}
           </p>
         )}
+        {result?.explanation && (
+          <p className="explanation">
+            <span className="explanation-label">{t('quiz.explanation')}</span> {result.explanation}
+          </p>
+        )}
         {phase === 'error' && (
           <p className="status status--error" role="alert">
             {t('quiz.answerError')}
@@ -178,6 +199,8 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
           </button>
         )}
       </div>
+
+      <QuitDialog open={confirmingQuit} onStay={() => setConfirmingQuit(false)} onLeave={onQuit} />
     </div>
   );
 }

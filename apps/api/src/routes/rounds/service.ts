@@ -417,7 +417,10 @@ export function answerQuestion(
   const elapsedSeconds = (answeredAt - round.current_started_at) / 1000;
   const timedOut =
     answer.optionId === null || elapsedSeconds > TIME_LIMIT_SECONDS + TIME_GRACE_SECONDS;
-  const correctOptionId = correctOptionOf(JSON.parse(target.payload) as Payload);
+  const payload = JSON.parse(target.payload) as Payload;
+  const correctOptionId = correctOptionOf(payload);
+  // Sent only now, with the result: before the answer it would give the answer away.
+  const explanation = payload.localizations[round.lang]?.explanation?.trim() || null;
   const correct = !timedOut && answer.optionId === correctOptionId;
   const pointsAwarded = correct ? POINTS_PER_CORRECT : 0;
   const answeredCount = questions.filter((q) => q.is_correct !== null).length + 1;
@@ -445,6 +448,7 @@ export function answerQuestion(
     correct,
     timedOut,
     correctOptionId,
+    explanation,
     pointsAwarded,
     score,
     answeredCount,

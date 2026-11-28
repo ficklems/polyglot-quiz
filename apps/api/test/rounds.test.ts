@@ -113,6 +113,41 @@ describe('POST /api/rounds/:roundId/answers', () => {
     });
   });
 
+  it('explains the answer in the round language, also after a wrong answer', async () => {
+    app = await buildTestApp();
+    const round = await startRound(app, { topicId: 'general', lang: 'pl' });
+    const q = round.questions[0]!;
+
+    const res = await answer(app, round.roundId, {
+      questionId: q.id,
+      optionId: wrongOptionOf(q.id),
+    });
+
+    // Fixture: every "general" question has "Dlaczego: <id> (pl)" as its Polish explanation.
+    expect(answerResultSchema.parse(res.json()).explanation).toBe(`Dlaczego: ${q.id} (pl)`);
+  });
+
+  it('sends no explanation when the question has none', async () => {
+    app = await buildTestApp();
+    const round = await startRound(app, { topicId: 'music' });
+    const q = round.questions[0]!;
+
+    const res = await answer(app, round.roundId, {
+      questionId: q.id,
+      optionId: correctOptionOf(q.id),
+    });
+
+    expect(answerResultSchema.parse(res.json()).explanation).toBeNull();
+  });
+
+  it('never sends the explanation before the answer', async () => {
+    app = await buildTestApp();
+
+    const round = await startRound(app, { topicId: 'general' });
+
+    expect(JSON.stringify(round)).not.toContain('Why:');
+  });
+
   it('gives no points for a wrong answer', async () => {
     app = await buildTestApp();
     const round = await startRound(app);
