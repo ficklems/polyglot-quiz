@@ -77,7 +77,12 @@
     "answerError": "Couldn't send your answer. Check your connection.",
     "customMix": "Your mix",
     "repeated_one": "{{count}} question from recent rounds is repeated: there weren’t enough new ones.",
-    "repeated_other": "{{count}} questions from recent rounds are repeated: there weren’t enough new ones."
+    "repeated_other": "{{count}} questions from recent rounds are repeated: there weren’t enough new ones.",
+    "explanation": "Why:",
+    "quitTitle": "Leave this round?",
+    "quitText": "The round can’t be continued later, and its points will be lost.",
+    "quitStay": "Keep playing",
+    "quitLeave": "Leave the round"
   },
   "result": {
     "title": "Round complete",

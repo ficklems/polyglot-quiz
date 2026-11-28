@@ -93,7 +93,12 @@
     "repeated_one": "Powtarza się {{count}} pytanie z niedawnych rund: zabrakło nowych.",
     "repeated_few": "Powtarzają się {{count}} pytania z niedawnych rund: zabrakło nowych.",
     "repeated_many": "Powtarza się {{count}} pytań z niedawnych rund: zabrakło nowych.",
-    "repeated_other": "Powtarza się {{count}} pytania z niedawnych rund: zabrakło nowych."
+    "repeated_other": "Powtarza się {{count}} pytania z niedawnych rund: zabrakło nowych.",
+    "explanation": "Dlaczego:",
+    "quitTitle": "Opuścić tę rundę?",
+    "quitText": "Rundy nie da się dokończyć później, a jej punkty przepadną.",
+    "quitStay": "Graj dalej",
+    "quitLeave": "Opuść rundę"
   },
   "result": {
     "title": "Runda zakończona",
