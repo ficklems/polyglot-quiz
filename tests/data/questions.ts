@@ -285,3 +285,26 @@ export function topicWithFormat(format: string, lang: Language, min = 10): strin
   if (!found) throw new Error(`No topic with ${min} ${format} questions in ${lang}`);
   return found.id;
 }
+
+/** The right pin of the map question with this prompt (map prompts are unique). */
+export function correctMapOptionId(prompt: string, lang: Language): string {
+  const matches = served(lang).filter(
+    ({ record }) =>
+      record.type === 'guess_location' &&
+      normalize(record.localizations[lang].prompt) === normalize(prompt),
+  );
+  const record = matches[0]?.record;
+  if (matches.length !== 1 || !record || !('correctOptionId' in record.answer)) {
+    throw new Error(`Expected one map question "${prompt}" in ${lang}, found ${matches.length}`);
+  }
+  return record.answer.correctOptionId;
+}
+
+export function mapQuestionMeta(prompt: string, lang: Language) {
+  const record = served(lang).find(
+    ({ record: r }) =>
+      r.type === 'guess_location' && normalize(r.localizations[lang].prompt) === normalize(prompt),
+  )?.record;
+  if (!record) throw new Error(`No map question "${prompt}" in ${lang}`);
+  return { category: record.category, subcategory: record.subcategory, tags: record.tags };
+}

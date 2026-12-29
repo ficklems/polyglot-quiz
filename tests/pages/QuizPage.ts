@@ -2,8 +2,10 @@ import type { Locator, Page } from '@playwright/test';
 import type { Language } from '@pq/shared';
 import {
   correctAnswerText,
+  correctMapOptionId,
   correctOrderTexts,
   correctPairTexts,
+  mapQuestionMeta,
   questionMeta,
   wrongAnswerText,
 } from '../data/questions';
@@ -62,20 +64,55 @@ export class QuizPage {
     return this.page.getByRole('button', { name: text(this.lang, 'quiz.checkPairs') });
   }
 
-  /** Whatever the question is answered with: option buttons, the order list or the selects. */
+  // ---------- map ----------
+
+  /** The map image, found by its label ("Map with 4 pins") whatever the pin count. */
+  get map(): Locator {
+    const prefix = text(this.lang, 'quiz.mapLabel_other').split('{{count}}')[0]!;
+    return this.page.getByRole('img', {
+      name: new RegExp(`^${prefix.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`),
+    });
+  }
+
+  get pinsGroup(): Locator {
+    return this.page.getByRole('group', { name: text(this.lang, 'quiz.pinsLabel') });
+  }
+
+  get pinButtons(): Locator {
+    return this.pinsGroup.getByRole('button');
+  }
+
+  /** The button for one pin. Pins have no visible name (it would give the answer away), so the
+   * option id from the API is the only handle: a test id, by the project's locator rules. */
+  pinButton(optionId: string): Locator {
+    return this.pinsGroup.getByTestId(`pin-${optionId}`);
+  }
+
+  /** Whatever the question is answered with: option buttons, pins, the order list or selects. */
   get answerArea(): Locator {
     return this.page
       .getByRole('group', { name: text(this.lang, 'quiz.answersLabel') })
+      .or(this.pinsGroup)
       .or(this.orderList)
       .or(this.matchingGroup);
   }
 
   /** How the question on screen is answered (waits until it can be answered). */
-  async kind(): Promise<'choice' | 'order' | 'matching'> {
+  async kind(): Promise<'choice' | 'map' | 'order' | 'matching'> {
     await this.questionText();
+    if (await this.pinsGroup.isVisible()) return 'map';
     if (await this.orderList.isVisible()) return 'order';
     if (await this.matchingGroup.isVisible()) return 'matching';
     return 'choice';
+  }
+
+  /** Option ids of the pins, in the order shown (A, B, …). */
+  async pinIds(): Promise<string[]> {
+    await this.pinButtons.first().waitFor();
+    const ids = await this.pinButtons.evaluateAll((buttons) =>
+      buttons.map((b) => b.getAttribute('data-testid') ?? ''),
+    );
+    return ids.map((id) => id.replace(/^pin-/, ''));
   }
 
   /** Texts of the order items in their current order. */
@@ -212,6 +249,7 @@ export class QuizPage {
     await this.answers
       .and(enabled)
       .first()
+      .or(this.pinButtons.and(enabled).first())
       .or(this.checkOrderButton.and(enabled))
       .or(this.matchingGroup.getByRole('combobox').and(enabled).first())
       .waitFor();
@@ -237,6 +275,11 @@ export class QuizPage {
     return step('Answer correctly', async () => {
       const kind = await this.kind();
       const prompt = await this.questionText();
+      if (kind === 'map') {
+        const id = correctMapOptionId(prompt, this.lang);
+        await this.pinButton(id).click();
+        return `pin ${id}`;
+      }
       if (kind === 'order') {
         const target = correctOrderTexts(prompt, await this.orderTexts(), this.lang);
         await this.putInOrder(target);
@@ -260,6 +303,12 @@ export class QuizPage {
     return step('Answer wrongly', async () => {
       const kind = await this.kind();
       const prompt = await this.questionText();
+      if (kind === 'map') {
+        const correct = correctMapOptionId(prompt, this.lang);
+        const wrong = (await this.pinIds()).find((id) => id !== correct)!;
+        await this.pinButton(wrong).click();
+        return `pin ${wrong}`;
+      }
       if (kind === 'order') {
         await this.checkOrderButton.click();
         return (await this.orderTexts()).join(' → ');
@@ -288,6 +337,7 @@ export class QuizPage {
   async questionMeta() {
     const kind = await this.kind();
     const prompt = await this.questionText();
+    if (kind === 'map') return mapQuestionMeta(prompt, this.lang);
     const texts =
       kind === 'order'
         ? await this.orderTexts()

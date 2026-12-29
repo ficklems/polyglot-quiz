@@ -1,6 +1,6 @@
 import { roundSchema, TIME_LIMIT_BY_KIND } from '@pq/shared';
 import { text } from '../data/i18n';
-import { subcategoryName } from '../data/questions';
+import { correctMapOptionId, subcategoryName } from '../data/questions';
 import { expect, test } from '../fixtures';
 import type { HomePage } from '../pages/HomePage';
 
@@ -128,5 +128,46 @@ test.describe('Order questions', () => {
     await page.keyboard.press('Enter');
 
     expect((await quizPage.orderTexts())[1]).toBe(first);
+  });
+});
+
+test.describe('Map questions', () => {
+  // "On the map" holds the "Where is it?" questions with pins.
+  test.beforeEach(async ({ homePage }) => {
+    await selectGeography(homePage, 'map_locations');
+    await homePage.startButton.click();
+  });
+
+  test('show a map with lettered pins and no place names on the buttons', async ({ quizPage }) => {
+    expect(await quizPage.kind()).toBe('map');
+    await expect(quizPage.map).toBeVisible();
+    await expect(quizPage.formatBadge('guess_location')).toBeVisible();
+    const pins = await quizPage.pinIds();
+    expect(pins.length).toBeGreaterThanOrEqual(2);
+    await expect(quizPage.pinButtons.first()).toHaveAccessibleName(
+      text('en', 'quiz.pin', { letter: 'A' }),
+    );
+  });
+
+  test('the right pin scores @smoke', async ({ quizPage }) => {
+    await quizPage.answerCorrectly();
+
+    await expect(quizPage.feedback).toHaveText(
+      text('en', 'quiz.feedbackCorrect', { points: '100' }),
+    );
+    await expect(quizPage.score(100)).toBeVisible();
+  });
+
+  test('a wrong pin says the right place is marked on the map', async ({ quizPage, page }) => {
+    const prompt = await quizPage.questionText();
+    await quizPage.answerWrongly();
+
+    await expect(quizPage.feedback).toHaveText(text('en', 'quiz.feedbackWrongMap'));
+    await expect(
+      quizPage
+        .pinButton(correctMapOptionId(prompt, 'en'))
+        .getByText(text('en', 'quiz.correctMark')),
+    ).toBeAttached();
+    await expect(page.getByText(text('en', 'quiz.wrongMark'))).toBeAttached();
   });
 });
