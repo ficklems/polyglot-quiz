@@ -48,7 +48,7 @@ type Props = {
 
 export function HomePage({ lang, settings, onSettingsChange, onStart, onOpenLeaderboard }: Props) {
   const { t } = useTranslation();
-  const { state, retry } = useCatalog(lang, settings.region, settings.difficulty);
+  const { state, retry } = useCatalog(lang, settings.region, settings.difficulty, settings.formats);
   const [selection, setSelection] = useState<PickerSelection>(EMPTY_SELECTION);
   const [starting, setStarting] = useState(false);
   const [startFailed, setStartFailed] = useState(false);

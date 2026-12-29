@@ -2,7 +2,7 @@ import type { AnswerResult, OptionId, Round } from '@pq/shared';
 import { useCallback, useEffect, useState, type CSSProperties } from 'react';
 import { useTranslation } from 'react-i18next';
 import { startNextQuestion, submitAnswer, type AnswerBody } from '../api/rounds-api';
-import { optionState, optionText } from '../quiz.utils';
+import { answersLayout, optionState, optionText, splitEmoji } from '../quiz.utils';
 import { AnswerOption } from './AnswerOption';
 import { MatchingAnswer } from './MatchingAnswer';
 import { OrderAnswer } from './OrderAnswer';
@@ -164,11 +164,26 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
       </div>
 
       <section className="question-card" aria-live="polite">
-        <h1 className="question-text">{question.text}</h1>
+        <span className="format-badge">{t(`formats.${question.format}`)}</span>
+        <h1 className="question-text">
+          {splitEmoji(question.text).map((part, i) =>
+            part.emoji ? (
+              <span key={i} className="emoji-clue">
+                {part.text}
+              </span>
+            ) : (
+              part.text
+            ),
+          )}
+        </h1>
       </section>
 
       {question.kind === 'choice' && (
-        <div className="answers" role="group" aria-label={t('quiz.answersLabel')}>
+        <div
+          className={`answers answers--${answersLayout(question.format)}`}
+          role="group"
+          aria-label={t('quiz.answersLabel')}
+        >
           {question.options.map((option, i) => (
             <AnswerOption
               key={option.id}

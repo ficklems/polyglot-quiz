@@ -20,7 +20,7 @@
     "selectionTooSmall_many": "Wybrano tylko {{count}} pytań, runda potrzebuje {{needed}}. Dodaj więcej.",
     "selectionTooSmall_other": "Wybrano tylko {{count}} pytania, runda potrzebuje {{needed}}. Dodaj więcej.",
     "summaryLabel": "Twój wybór",
-    "notStandard": "Do tabeli trafiają tylko rundy z 10 pytań na mieszanym poziomie.",
+    "notStandard": "Do tabeli trafiają tylko rundy z 10 pytań, na mieszanym poziomie i we wszystkich formatach.",
     "widenRegion": "Użyj pytań ze wszystkich regionów"
   },
   "topics": {
@@ -198,6 +198,22 @@
     "countSummary_one": "{{count}} pytanie",
     "countSummary_few": "{{count}} pytania",
     "countSummary_many": "{{count}} pytań",
-    "countSummary_other": "{{count}} pytania"
+    "countSummary_other": "{{count}} pytania",
+    "formats": "Formaty pytań",
+    "allFormats": "Wszystkie formaty",
+    "formatsSummary_one": "{{count}} format",
+    "formatsSummary_few": "{{count}} formaty",
+    "formatsSummary_many": "{{count}} formatów",
+    "formatsSummary_other": "{{count}} formatu"
+  },
+  "formats": {
+    "multiple_choice": "Wybór odpowiedzi",
+    "true_false": "Prawda czy fałsz",
+    "guess_year": "Zgadnij rok",
+    "emoji": "Zagadka emoji",
+    "higher_lower": "Co było pierwsze",
+    "guess_location": "Gdzie to jest?",
+    "order": "Ułóż w kolejności",
+    "matching": "Dopasuj pary"
   }
 }

@@ -20,15 +20,17 @@ export function useCatalog(
   lang: Language,
   region: CatalogQuery['region'] = DEFAULT_REGION,
   difficulty: CatalogQuery['difficulty'] = DEFAULT_DIFFICULTY,
+  formats: readonly string[] = [],
 ) {
+  const formatsKey = formats.join(',');
   const [attempt, setAttempt] = useState(0);
   const [result, setResult] = useState<Result | null>(null);
-  const key = `${lang}:${region}:${difficulty}:${attempt}`;
+  const key = `${lang}:${region}:${difficulty}:${formatsKey}:${attempt}`;
 
   useEffect(() => {
     const controller = new AbortController();
 
-    fetchCatalog({ lang, region, difficulty }, controller.signal)
+    fetchCatalog({ lang, region, difficulty, formats: formatsKey }, controller.signal)
       .then((catalog) => setResult({ key, status: 'success', catalog }))
       .catch((error: unknown) => {
         if (controller.signal.aborted) return;
@@ -37,7 +39,7 @@ export function useCatalog(
       });
 
     return () => controller.abort();
-  }, [lang, region, difficulty, key]);
+  }, [lang, region, difficulty, formatsKey, key]);
 
   // A result for an older request (previous language or attempt) means we are loading again.
   const state: State =

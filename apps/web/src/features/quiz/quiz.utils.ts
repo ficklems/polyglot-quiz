@@ -52,3 +52,34 @@ export function pairsFrom(
   if (!leftIds.every((id) => chosen[id])) return null;
   return leftIds.map((leftId) => ({ leftId, rightId: chosen[leftId]! }));
 }
+
+/**
+ * Splits a prompt into text and runs of emoji, so the clue of an emoji puzzle can be shown
+ * large. Joiners and variation selectors stay inside a run, keeping combined emoji whole.
+ */
+export function splitEmoji(text: string): { text: string; emoji: boolean }[] {
+  const parts: { text: string; emoji: boolean }[] = [];
+  for (const match of text.matchAll(
+    /((?:\p{Extended_Pictographic}|\u200d|\ufe0f)+)|([^]+?)(?=\p{Extended_Pictographic}|$)/gu,
+  )) {
+    const [whole, emoji] = match;
+    if (!whole) continue;
+    const last = parts.at(-1);
+    const prev = parts.at(-2);
+    // "❄️ 👭 ⛄": the spaces between emoji belong to the clue, not to the text around it.
+    if (emoji !== undefined && last && !last.emoji && /^\s+$/.test(last.text) && prev?.emoji) {
+      parts.pop();
+      prev.text += last.text + whole;
+    } else {
+      parts.push({ text: whole, emoji: emoji !== undefined });
+    }
+  }
+  return parts;
+}
+
+/** Answer layout by content format: pairs side by side, years in a grid, the rest stacked. */
+export function answersLayout(format: string): 'pair' | 'grid' | 'stack' {
+  if (format === 'true_false' || format === 'higher_lower') return 'pair';
+  if (format === 'guess_year') return 'grid';
+  return 'stack';
+}

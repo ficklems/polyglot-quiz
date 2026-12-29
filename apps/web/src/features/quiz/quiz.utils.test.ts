@@ -1,12 +1,14 @@
 import type { AnswerResult } from '@pq/shared';
 import { describe, expect, it } from 'vitest';
 import {
+  answersLayout,
   moveItem,
   optionState,
   optionText,
   orderMarks,
   pairsFrom,
   secondsLeft,
+  splitEmoji,
 } from './quiz.utils';
 
 describe('secondsLeft', () => {
@@ -100,5 +102,37 @@ describe('pairsFrom', () => {
       { leftId: 'l2', rightId: 'r2' },
       { leftId: 'l1', rightId: 'r1' },
     ]);
+  });
+});
+
+describe('splitEmoji', () => {
+  it('separates the emoji clue from the text', () => {
+    expect(splitEmoji('Which film is represented by 🚢🧊💔?')).toEqual([
+      { text: 'Which film is represented by ', emoji: false },
+      { text: '🚢🧊💔', emoji: true },
+      { text: '?', emoji: false },
+    ]);
+  });
+
+  it('keeps a spaced clue in one piece', () => {
+    expect(splitEmoji('Which film: ❄️ 👭 ⛄?')).toEqual([
+      { text: 'Which film: ', emoji: false },
+      { text: '❄️ 👭 ⛄', emoji: true },
+      { text: '?', emoji: false },
+    ]);
+  });
+
+  it('keeps joined emoji together and leaves plain text alone', () => {
+    expect(splitEmoji('👩‍🚀 in space')[0]).toEqual({ text: '👩‍🚀', emoji: true });
+    expect(splitEmoji('No emoji here')).toEqual([{ text: 'No emoji here', emoji: false }]);
+  });
+});
+
+describe('answersLayout', () => {
+  it('puts two-option formats side by side and years in a grid', () => {
+    expect(answersLayout('true_false')).toBe('pair');
+    expect(answersLayout('higher_lower')).toBe('pair');
+    expect(answersLayout('guess_year')).toBe('grid');
+    expect(answersLayout('multiple_choice')).toBe('stack');
   });
 });
