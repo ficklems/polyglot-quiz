@@ -1,5 +1,10 @@
 import type { FastifyInstance } from 'fastify';
-import { catalogResponseSchema, roundSchema, type CatalogResponse } from '@pq/shared';
+import {
+  catalogResponseSchema,
+  PLAYABLE_TYPES,
+  roundSchema,
+  type CatalogResponse,
+} from '@pq/shared';
 import { afterEach, describe, expect, it } from 'vitest';
 import { buildTestApp, FIXTURE, playRound, submitScore } from './helpers';
 
@@ -200,5 +205,54 @@ describe('recently played questions', () => {
 
     expect(round.repeatedCount).toBe(0);
     expect(round.questions.map((q) => q.id)).not.toContain('general-01');
+  });
+});
+
+describe('format filter', () => {
+  it('plays only the chosen formats and does not rank the round', async () => {
+    app = await buildTestApp();
+
+    const round = await created({
+      selection: { categories: ['general', 'memes'] },
+      region: 'all',
+      formats: ['multiple_choice'],
+    });
+
+    expect(round.questions.every((q) => q.format === 'multiple_choice')).toBe(true);
+    expect(round.ranked).toBe(false);
+  });
+
+  it('treats every format selected as no filter (ranked)', async () => {
+    app = await buildTestApp();
+
+    const round = await created({
+      topicId: 'general',
+      region: 'all',
+      formats: [...PLAYABLE_TYPES],
+    });
+
+    expect(round.ranked).toBe(true);
+  });
+
+  it('counts the catalog by format and names the formats when the pool is too small', async () => {
+    app = await buildTestApp();
+
+    const tf = await catalog('lang=en&region=all&formats=true_false');
+    const res = await create({ topicId: 'memes', region: 'all', formats: ['true_false'] });
+
+    expect(tf.formats).toEqual(['true_false']);
+    expect(tf.categories.find((c) => c.id === 'general')!.questionCount).toBe(0);
+    expect(tf.categories.find((c) => c.id === 'memes')!.questionCount).toBe(1);
+    expect(res.statusCode).toBe(422);
+    expect(res.json().message).toMatch(/formats true_false\), a round needs 10/);
+  });
+
+  it('rejects an unknown format with 400, in rounds and in the catalog', async () => {
+    app = await buildTestApp();
+
+    const round = await create({ topicId: 'general', formats: ['crossword'] });
+    const list = await app.inject({ method: 'GET', url: '/api/catalog?lang=en&formats=crossword' });
+
+    expect([round.statusCode, list.statusCode]).toEqual([400, 400]);
   });
 });
