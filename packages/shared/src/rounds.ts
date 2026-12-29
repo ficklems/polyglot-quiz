@@ -3,7 +3,9 @@ import { languageSchema } from './languages';
 import { collectionIdSchema, selectionSchema } from './catalog';
 import {
   difficultySettingSchema,
+  formatFilterSchema,
   MAX_AVOID_IDS,
+  normalizeFormats,
   questionCountSchema,
   regionPreferenceSchema,
 } from './settings';
@@ -39,6 +41,8 @@ export const createRoundRequestSchema = z
     difficulty: difficultySettingSchema.default('mixed'),
     /** Ignored by themed quizzes with a fixed length (Millionaire Challenge). */
     questionCount: questionCountSchema.default(10),
+    /** Only these formats; empty = all (then the round can be ranked). */
+    formats: formatFilterSchema.default([]).transform(normalizeFormats),
     /** Recently played ids: the server prefers other questions and reports any repeats. */
     avoidIds: z.array(z.string().max(64)).max(MAX_AVOID_IDS).default([]),
     /** Fixes question and option order. Meant for tests and for replaying a round. */

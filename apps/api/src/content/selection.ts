@@ -252,6 +252,8 @@ export type SettingsFilter = {
   strictRegion?: boolean;
   /** The quiz brings its own difficulty sequence; the setting doesn't filter. */
   ownDifficulty?: boolean;
+  /** Only these question types; empty or missing = all. */
+  formats?: readonly string[];
 };
 
 /**
@@ -278,6 +280,7 @@ export function matchesSettings(q: QuestionMeta, f: SettingsFilter): boolean {
   if (!f.ownDifficulty && f.difficulty !== 'mixed' && q.difficulty !== f.difficulty) {
     return false;
   }
+  if (f.formats && f.formats.length > 0 && !f.formats.includes(q.type)) return false;
   return true;
 }
 

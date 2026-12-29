@@ -101,7 +101,7 @@ type Source = {
  * (players could otherwise cherry-pick easy corners).
  */
 function resolveSource(db: Database, pool: QuestionPool, request: CreateRoundRequest): Source {
-  const { lang, region, difficulty, questionCount } = request;
+  const { lang, region, difficulty, questionCount, formats } = request;
   const all = pool.questions(lang);
   if (request.selection) assertSelectionExists(db, request.selection);
   const topicId =
@@ -111,7 +111,7 @@ function resolveSource(db: Database, pool: QuestionPool, request: CreateRoundReq
     request.selection.subcategories.length === 0
       ? request.selection.categories[0]
       : undefined);
-  const standard: SettingsFilter = { region: resolveRegion(region, lang), difficulty };
+  const standard: SettingsFilter = { region: resolveRegion(region, lang), difficulty, formats };
   const basePlan = (filter: SettingsFilter): PickPlan => ({
     count: questionCount,
     balanceBy: 'category',
@@ -141,6 +141,7 @@ function resolveSource(db: Database, pool: QuestionPool, request: CreateRoundReq
     const filter: SettingsFilter = {
       region: effectiveRegion(region, lang, own.strictRegion),
       difficulty,
+      formats,
       ...own,
     };
     const plan = { ...collectionPlan(collection, questionCount), ...settingsShares(filter) };
@@ -205,7 +206,8 @@ function chooseQuestions(
   // (Millionaire's own length and difficulty) don't count against it.
   const standardSettings =
     (source.filter.ownDifficulty === true || request.difficulty === DEFAULT_DIFFICULTY) &&
-    (source.fixedLength || request.questionCount === DEFAULT_QUESTION_COUNT);
+    (source.fixedLength || request.questionCount === DEFAULT_QUESTION_COUNT) &&
+    request.formats.length === 0;
 
   return {
     topicId: source.topicId,
@@ -221,11 +223,11 @@ function requireEnough(
   available: number,
   needed: number,
   what: string,
-  { lang, region, difficulty }: CreateRoundRequest,
+  { lang, region, difficulty, formats }: CreateRoundRequest,
 ): void {
   if (available < needed) {
     throw unprocessable(
-      `${what} has ${available} questions in "${lang}" (region ${region}, difficulty ${difficulty}), a round needs ${needed}`,
+      `${what} has ${available} questions in "${lang}" (region ${region}, difficulty ${difficulty}${formats.length ? `, formats ${formats.join('/')}` : ''}), a round needs ${needed}`,
     );
   }
 }

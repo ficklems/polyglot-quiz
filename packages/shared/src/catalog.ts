@@ -1,6 +1,11 @@
 import { z } from 'zod';
 import { languageSchema } from './languages';
-import { difficultySettingSchema, regionPreferenceSchema } from './settings';
+import {
+  difficultySettingSchema,
+  formatFilterSchema,
+  normalizeFormats,
+  regionPreferenceSchema,
+} from './settings';
 import { topicIdSchema } from './topics';
 
 export const collectionIdSchema = z
@@ -30,8 +35,17 @@ export const catalogQuerySchema = z.object({
   lang: languageSchema,
   region: regionPreferenceSchema.default('auto'),
   difficulty: difficultySettingSchema.default('mixed'),
+  /** Comma-separated formats; empty or missing = all. */
+  formats: z
+    .string()
+    .default('')
+    .transform((v) => v.split(',').filter(Boolean))
+    .pipe(formatFilterSchema)
+    .transform(normalizeFormats),
 });
 export type CatalogQuery = z.infer<typeof catalogQuerySchema>;
+/** What a client sends: formats as one comma-separated string. */
+export type CatalogQueryInput = z.input<typeof catalogQuerySchema>;
 
 export const catalogSubcategorySchema = z.strictObject({
   /** "<categoryId>/<subcategoryId>" */
@@ -71,6 +85,7 @@ export const catalogResponseSchema = z.strictObject({
   lang: languageSchema,
   region: regionPreferenceSchema,
   difficulty: difficultySettingSchema,
+  formats: formatFilterSchema,
   categories: z.array(catalogCategorySchema),
   collections: z.array(catalogCollectionSchema),
 });
