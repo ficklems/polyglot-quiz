@@ -4,6 +4,53 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-30 · Phase 5, part 3: map questions (branch `feat/map-questions`)
+
+### Done
+
+- **"Where is it?" on a map.** The 84 questions of Geography → "On the map" are a new
+  question kind, `map`: the API sends only the pins (option id + latitude/longitude), never
+  the place names, and the player picks pin A–D. With names on the buttons the question would
+  answer itself ("Find Paris": Paris, Berlin, Rome, Madrid). The 3 "location clues" questions
+  have no coordinates and stay ordinary choice questions.
+- Map: Natural Earth country shapes (public domain, `world-atlas` 50m) drawn as SVG with
+  `d3-geo` (Mercator fitted to the pins, at least ~12° wide, padded so the right pin is
+  never at the edge). No tile server, no API key. The map component is a lazy chunk (27 kB)
+  and the shapes are a fingerprinted JSON asset (243 kB gzip), fetched only when a map
+  question appears; if they fail to load, the pins still show and the question is playable.
+- Accessible: lettered buttons under the map ("Pin A" …) in a "Pins on the map" group are
+  the real controls (keyboard, screen readers); a click on a pin is a shortcut. After the
+  answer the right pin turns green and a wrong pick red, on the map and on the buttons, with
+  text marks; feedback says "the right place is marked green on the map".
+- Tests pick pins by `data-testid="pin-<optionId>"` (the pins have no visible name by design);
+  the oracle finds the right option id by the prompt (map prompts are unique).
+
+### Decisions
+
+- Pins without names rather than a free click on the map: the dataset has 4 candidate points
+  per question, not polygons or distances, so "nearest pin" grading would be guesswork.
+- 50m shapes (not 110m): 110m drops small countries (Malta, Luxembourg), which some pins sit in.
+
+### Verified
+
+- Vitest: map questions carry pins and no names, grade by option id, time-out reveals the
+  pin; web units for the map bounds and projection (every pin inside the box).
+- Playwright: map layout (badge, map image, lettered pins), right pin scores, wrong pin
+  marks the right one; API spec checks map questions have no `options`. Chromium, Pixel and
+  API full run 128 passed; map tests `--repeat-each=5` on Chromium + Pixel (30 passed).
+- Screenshots (phone, light and dark): Europe for Paris, the Americas for Washington.
+
+### Found
+
+- Some prompts end with a doubled full stop ("Washington D.C.."): the template adds "." after
+  a name that already ends with one. Content issue, for the phase 8 bug reports.
+
+### Next
+
+- Phase 5 is done. Next: phase 6a (Learning mode, Random Mix, Review Mistakes).
+
+---
+
 ## 2026-12-30 · Phase 5, part 2: format presentation and filter (branch `feat/format-presentation`)
 
 ### Done
