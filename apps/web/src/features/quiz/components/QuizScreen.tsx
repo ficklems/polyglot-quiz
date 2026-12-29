@@ -1,9 +1,11 @@
 import type { AnswerResult, OptionId, Round } from '@pq/shared';
 import { useCallback, useEffect, useState, type CSSProperties } from 'react';
 import { useTranslation } from 'react-i18next';
-import { startNextQuestion, submitAnswer } from '../api/rounds-api';
+import { startNextQuestion, submitAnswer, type AnswerBody } from '../api/rounds-api';
 import { optionState, optionText } from '../quiz.utils';
 import { AnswerOption } from './AnswerOption';
+import { MatchingAnswer } from './MatchingAnswer';
+import { OrderAnswer } from './OrderAnswer';
 import { QuestionTimer } from './QuestionTimer';
 import { QuitDialog } from './QuitDialog';
 
@@ -34,12 +36,12 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
   const isLast = index === total - 1;
 
   const send = useCallback(
-    async (optionId: OptionId | null) => {
+    async (body: AnswerBody) => {
       if (!question || phase !== 'answering') return;
-      setPicked(optionId);
+      setPicked('optionId' in body ? body.optionId : null);
       setPhase('submitting');
       try {
-        const res = await submitAnswer(round.roundId, question.id, optionId);
+        const res = await submitAnswer(round.roundId, question.id, body);
         setResult(res);
         setScore(res.score);
         if (res.correct) setCorrectCount((n) => n + 1);
@@ -52,7 +54,7 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
     [question, phase, round.roundId],
   );
 
-  const onTimeUp = useCallback(() => void send(null), [send]);
+  const onTimeUp = useCallback(() => void send({ optionId: null }), [send]);
 
   const goNext = async () => {
     if (isLast) {
@@ -83,14 +85,19 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
 
   if (!question) return null;
 
-  const correctText = result ? optionText(question, result.correctOptionId) : '';
+  const correctText =
+    result?.correctOptionId != null ? optionText(question, result.correctOptionId) : '';
+  // Order and matching show the right answer in place, so the message only points to it.
+  const shownInPlace = question.kind !== 'choice';
   const feedback = !result
     ? null
     : result.correct
       ? t('quiz.feedbackCorrect', { points: result.pointsAwarded })
-      : result.timedOut
-        ? t('quiz.feedbackTimeout', { answer: correctText })
-        : t('quiz.feedbackWrong', { answer: correctText });
+      : shownInPlace
+        ? t(result.timedOut ? 'quiz.feedbackTimeoutBelow' : 'quiz.feedbackWrongBelow')
+        : result.timedOut
+          ? t('quiz.feedbackTimeout', { answer: correctText })
+          : t('quiz.feedbackWrong', { answer: correctText });
 
   return (
     <div className="quiz">
@@ -151,7 +158,7 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
         <QuestionTimer
           key={question.id}
           running={phase === 'answering'}
-          limitSeconds={round.timeLimitSeconds}
+          limitSeconds={question.timeLimitSeconds}
           onExpire={onTimeUp}
         />
       </div>
@@ -160,19 +167,40 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
         <h1 className="question-text">{question.text}</h1>
       </section>
 
-      <div className="answers" role="group" aria-label={t('quiz.answersLabel')}>
-        {question.options.map((option, i) => (
-          <AnswerOption
-            key={option.id}
-            letter={LETTERS[i] ?? ''}
-            optionId={option.id}
-            text={option.text}
-            state={optionState(option.id, picked, result)}
-            disabled={phase !== 'answering'}
-            onPick={(id) => void send(id)}
-          />
-        ))}
-      </div>
+      {question.kind === 'choice' && (
+        <div className="answers" role="group" aria-label={t('quiz.answersLabel')}>
+          {question.options.map((option, i) => (
+            <AnswerOption
+              key={option.id}
+              letter={LETTERS[i] ?? ''}
+              optionId={option.id}
+              text={option.text}
+              state={optionState(option.id, picked, result)}
+              disabled={phase !== 'answering'}
+              onPick={(id) => void send({ optionId: id })}
+            />
+          ))}
+        </div>
+      )}
+      {question.kind === 'order' && (
+        <OrderAnswer
+          key={question.id}
+          options={question.options}
+          disabled={phase !== 'answering'}
+          result={result}
+          onSubmit={(order) => void send({ order })}
+        />
+      )}
+      {question.kind === 'matching' && (
+        <MatchingAnswer
+          key={question.id}
+          left={question.left}
+          right={question.right}
+          disabled={phase !== 'answering'}
+          result={result}
+          onSubmit={(pairs) => void send({ pairs })}
+        />
+      )}
 
       <div className="quiz-bottom">
         {feedback && (

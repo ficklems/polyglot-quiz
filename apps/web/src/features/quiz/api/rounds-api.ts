@@ -4,6 +4,7 @@ import {
   type AnswerResult,
   type CreateRoundInput,
   type Language,
+  type MatchPair,
   type OptionId,
   type Round,
   type Selection,
@@ -29,13 +30,17 @@ export async function createRound(
   return roundSchema.parse(await postJson('/api/rounds', body));
 }
 
+/** One shape per kind; `{ optionId: null }` is a time-out for every kind. */
+export type AnswerBody =
+  { optionId: OptionId | null } | { order: OptionId[] } | { pairs: MatchPair[] };
+
 export async function submitAnswer(
   roundId: string,
   questionId: string,
-  optionId: OptionId | null,
+  body: AnswerBody,
 ): Promise<AnswerResult> {
   return answerResultSchema.parse(
-    await postJson(`/api/rounds/${roundId}/answers`, { questionId, optionId }),
+    await postJson(`/api/rounds/${roundId}/answers`, { questionId, ...body }),
   );
 }
 
