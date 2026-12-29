@@ -119,6 +119,11 @@ export class QuizPage {
     });
   }
 
+  /** The small label above the question naming its format ("True or false"…). */
+  formatBadge(format: string): Locator {
+    return this.page.getByText(text(this.lang, `formats.${format}`), { exact: true });
+  }
+
   get timer(): Locator {
     return this.page.getByRole('timer');
   }

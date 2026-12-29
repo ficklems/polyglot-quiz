@@ -16,7 +16,7 @@
     "selectionTooSmall_one": "Only {{count}} question selected, a round needs {{needed}}. Add more.",
     "selectionTooSmall_other": "Only {{count}} questions selected, a round needs {{needed}}. Add more.",
     "summaryLabel": "Your selection",
-    "notStandard": "Only rounds of 10 questions at mixed difficulty go on the leaderboard.",
+    "notStandard": "Only rounds of 10 questions, mixed difficulty and all formats go on the leaderboard.",
     "widenRegion": "Use questions from all regions"
   },
   "topics": {
@@ -178,6 +178,20 @@
     },
     "questionCount": "Questions per round",
     "countSummary_one": "{{count}} question",
-    "countSummary_other": "{{count}} questions"
+    "countSummary_other": "{{count}} questions",
+    "formats": "Question formats",
+    "allFormats": "All formats",
+    "formatsSummary_one": "{{count}} format",
+    "formatsSummary_other": "{{count}} formats"
+  },
+  "formats": {
+    "multiple_choice": "Multiple choice",
+    "true_false": "True or false",
+    "guess_year": "Guess the year",
+    "emoji": "Emoji puzzle",
+    "higher_lower": "Which came first",
+    "guess_location": "Where is it?",
+    "order": "Put in order",
+    "matching": "Match pairs"
   }
 }

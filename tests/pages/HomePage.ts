@@ -64,6 +64,19 @@ export class HomePage {
       .getByRole('button', { name: String(count), exact: true });
   }
 
+  formatButton(format: string): Locator {
+    return this.settingsRegion
+      .getByRole('group', { name: text(this.lang, 'roundSettings.formats') })
+      .getByRole('button', { name: text(this.lang, `formats.${format}`), exact: true });
+  }
+
+  get allFormatsButton(): Locator {
+    return this.settingsRegion.getByRole('button', {
+      name: text(this.lang, 'roundSettings.allFormats'),
+      exact: true,
+    });
+  }
+
   // ---------- categories ----------
 
   get categoriesRegion(): Locator {

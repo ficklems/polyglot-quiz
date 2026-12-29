@@ -1,6 +1,13 @@
 import { z } from 'zod';
 import type { Language } from './languages';
-import type { Difficulty, Region } from './content';
+import {
+  PLAYABLE_TYPES,
+  QUESTION_TYPES,
+  questionTypeSchema,
+  type Difficulty,
+  type QuestionType,
+  type Region,
+} from './content';
 
 /**
  * Region controls subject matter, language controls presentation (spec §3). "auto" follows
@@ -44,3 +51,17 @@ export const DEFAULT_QUESTION_COUNT: QuestionCount = 10;
 
 /** How many recently played question ids a client may ask the server to avoid. */
 export const MAX_AVOID_IDS = 500;
+
+/**
+ * Optional format filter (spec §4): an empty list means every format. Rounds limited to some
+ * formats aren't ranked: picking only true/false would make the leaderboard meaningless.
+ */
+export const formatFilterSchema = z.array(questionTypeSchema).max(QUESTION_TYPES.length);
+export type FormatFilter = z.infer<typeof formatFilterSchema>;
+
+/** Sorted, without duplicates, and empty when every playable format is selected. */
+export function normalizeFormats(formats: readonly QuestionType[]): QuestionType[] {
+  const unique = [...new Set(formats)].filter((f) => PLAYABLE_TYPES.includes(f));
+  if (PLAYABLE_TYPES.every((f) => unique.includes(f))) return [];
+  return unique.sort();
+}

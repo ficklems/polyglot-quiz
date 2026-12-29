@@ -79,13 +79,13 @@ export class QuestionPool {
    * Categories with their non-empty subcategories, and the themed quizzes, with counts under
    * the player's language, region and difficulty settings.
    */
-  catalog({ lang, region, difficulty }: CatalogQuery): CatalogResponse {
-    const key = `${lang}|${region}|${difficulty}`;
+  catalog({ lang, region, difficulty, formats }: CatalogQuery): CatalogResponse {
+    const key = `${lang}|${region}|${difficulty}|${formats.join(',')}`;
     const cached = this.catalogs.get(key);
     if (cached) return cached;
 
     const all = this.questions(lang);
-    const filter: SettingsFilter = { region: resolveRegion(region, lang), difficulty };
+    const filter: SettingsFilter = { region: resolveRegion(region, lang), difficulty, formats };
     const pool = all.filter((q) => matchesSettings(q, filter));
     const perCategory = new Map<string, number>();
     const perSubcategory = new Map<string, number>();
@@ -129,6 +129,7 @@ export class QuestionPool {
       const collectionFilter: SettingsFilter = {
         region: effectiveRegion(region, lang, own.strictRegion),
         difficulty,
+        formats,
         ...own,
       };
       const questionCount = all.filter(
@@ -146,7 +147,14 @@ export class QuestionPool {
       };
     });
 
-    const catalog: CatalogResponse = { lang, region, difficulty, categories, collections };
+    const catalog: CatalogResponse = {
+      lang,
+      region,
+      difficulty,
+      formats,
+      categories,
+      collections,
+    };
     this.catalogs.set(key, catalog);
     return catalog;
   }
@@ -154,7 +162,7 @@ export class QuestionPool {
   /** Builds the default catalogs up front, so the first player doesn't wait for them. */
   warmUp(): void {
     for (const lang of LANGUAGES) {
-      this.catalog({ lang, region: DEFAULT_REGION, difficulty: DEFAULT_DIFFICULTY });
+      this.catalog({ lang, region: DEFAULT_REGION, difficulty: DEFAULT_DIFFICULTY, formats: [] });
     }
   }
 }

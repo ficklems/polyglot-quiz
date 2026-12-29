@@ -1,5 +1,6 @@
 import {
   DIFFICULTY_SETTINGS,
+  PLAYABLE_TYPES,
   QUESTION_COUNTS,
   REGION_PREFERENCES,
   resolveRegion,
@@ -7,7 +8,7 @@ import {
 } from '@pq/shared';
 import { useId, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import type { RoundSettings } from '../round-settings';
+import { toggleFormat, type RoundSettings } from '../round-settings';
 
 type Props = {
   lang: Language;
@@ -65,6 +66,11 @@ export function RoundSettingsPanel({ lang, settings, onChange }: Props) {
             : t(`roundSettings.regions.${settings.region}`),
           t(`roundSettings.difficulties.${settings.difficulty}`),
           t('roundSettings.countSummary', { count: settings.questionCount }),
+          settings.formats.length === 0
+            ? t('roundSettings.allFormats')
+            : settings.formats.length === 1
+              ? t(`formats.${settings.formats[0]}`)
+              : t('roundSettings.formatsSummary', { count: settings.formats.length }),
         ].join(' · ')}
       </p>
 
@@ -130,6 +136,33 @@ export function RoundSettingsPanel({ lang, settings, onChange }: Props) {
                 onClick={() => onChange({ questionCount: count })}
               >
                 {count}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="setting">
+          <span className="field-label" id="formats-label">
+            {t('roundSettings.formats')}
+          </span>
+          <div className="segmented" role="group" aria-labelledby="formats-label">
+            <button
+              type="button"
+              className="filter-chip"
+              aria-pressed={settings.formats.length === 0}
+              onClick={() => onChange({ formats: [] })}
+            >
+              {t('roundSettings.allFormats')}
+            </button>
+            {PLAYABLE_TYPES.map((format) => (
+              <button
+                key={format}
+                type="button"
+                className="filter-chip"
+                aria-pressed={settings.formats.includes(format)}
+                onClick={() => onChange({ formats: toggleFormat(settings.formats, format) })}
+              >
+                {t(`formats.${format}`)}
               </button>
             ))}
           </div>

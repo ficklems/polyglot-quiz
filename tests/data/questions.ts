@@ -265,3 +265,23 @@ export function explanationOf(questionId: string, lang: Language): string | null
   if (!record) throw new Error(`Unknown question ${questionId}`);
   return record.localizations[lang].explanation?.trim() || null;
 }
+
+/** Playable questions of one format in a topic (what the catalog counts with that filter). */
+export function formatCount(
+  topicId: string,
+  lang: Language,
+  format: string,
+  region: RegionPreference = 'auto',
+): number {
+  return playable(lang).filter(
+    (q) =>
+      q.record.category === topicId && q.record.type === format && inRegion(q.record, lang, region),
+  ).length;
+}
+
+/** The first topic (catalog order) with at least `min` questions of a format under "auto". */
+export function topicWithFormat(format: string, lang: Language, min = 10): string {
+  const found = content.categories.find((c) => formatCount(c.id, lang, format) >= min);
+  if (!found) throw new Error(`No topic with ${min} ${format} questions in ${lang}`);
+  return found.id;
+}

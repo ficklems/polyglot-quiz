@@ -1,11 +1,13 @@
 import { QUESTIONS_PER_ROUND } from '@pq/shared';
 import { text } from '../data/i18n';
 import {
+  formatCount,
   narrowUnder,
   questionCount,
   smallSubcategory,
   subcategoryName,
   topicName,
+  topicWithFormat,
 } from '../data/questions';
 import { expect, test } from '../fixtures';
 
@@ -103,6 +105,70 @@ test.describe('Round settings', () => {
 
     await expect(homePage.regionSelect).toHaveValue('all');
     await expect(homePage.startButton).toBeEnabled();
+  });
+});
+
+test.describe('Format filter', () => {
+  test('only true/false questions: every question is labelled so and the round is not ranked', async ({
+    homePage,
+    quizPage,
+  }) => {
+    const topic = topicName(topicWithFormat('true_false', 'en'), 'en');
+    await homePage.goto();
+    await homePage.openSettings();
+    await homePage.formatButton('true_false').click();
+
+    await expect(homePage.formatButton('true_false')).toHaveAttribute('aria-pressed', 'true');
+    await expect(homePage.allFormatsButton).toHaveAttribute('aria-pressed', 'false');
+    await homePage.selectCategory(topic);
+    await expect(homePage.summary).toContainText(text('en', 'home.notStandard'));
+    await homePage.startButton.click();
+
+    for (let i = 0; i < 3; i++) {
+      await expect(quizPage.formatBadge('true_false')).toBeVisible();
+      await expect(quizPage.answers).toHaveCount(2);
+      await quizPage.answerCorrectly();
+      await quizPage.continue();
+    }
+  });
+
+  test('the category count follows the chosen formats, and "All formats" resets it', async ({
+    homePage,
+  }) => {
+    const topicId = topicWithFormat('guess_year', 'en');
+    const topic = topicName(topicId, 'en');
+    await homePage.goto();
+    await homePage.openSettings();
+    await homePage.formatButton('guess_year').click();
+    await homePage.search(topic);
+
+    await expect(homePage.categoryRow(topic)).toContainText(
+      text('en', 'topics.questions_other', {
+        count: String(formatCount(topicId, 'en', 'guess_year')),
+      }),
+    );
+
+    await homePage.allFormatsButton.click();
+
+    await expect(homePage.categoryRow(topic)).toContainText(
+      text('en', 'topics.questions_other', { count: String(questionCount(topicId, 'en')) }),
+    );
+  });
+
+  test('chosen formats are remembered after a reload', async ({ homePage, page }) => {
+    await homePage.goto();
+    await homePage.openSettings();
+    await homePage.formatButton('order').click();
+    await homePage.formatButton('matching').click();
+
+    await page.reload();
+    await homePage.openSettings();
+
+    await expect(homePage.formatButton('order')).toHaveAttribute('aria-pressed', 'true');
+    await expect(homePage.formatButton('matching')).toHaveAttribute('aria-pressed', 'true');
+    await expect(homePage.settingsRegion).toContainText(
+      text('en', 'roundSettings.formatsSummary_other', { count: '2' }),
+    );
   });
 });
 

@@ -27,7 +27,9 @@ period can take up to a minute while the server wakes up)
 2. Round settings (kept between visits): **region** (by language, worldwide, international
    only, Ukraine, Poland, Central Europe, English-speaking countries: a region means about a
    third of the questions are about it, the rest international), **difficulty** (Mixed,
-   Easy, Medium, Hard) and **10/20/30/50 questions**. Questions played recently are avoided.
+   Easy, Medium, Hard), **10/20/30/50 questions** and optionally which **question formats** to
+   play (multiple choice, true/false, guess the year, emoji puzzle, which came first, where is
+   it, put in order, match pairs). Questions played recently are avoided.
 3. A round has up to **4 options** per question and **20 seconds** each (Millionaire
    Challenge: always 15 questions, easy to hard). A mix of categories gives every
    selected category an equal share, however big it is.

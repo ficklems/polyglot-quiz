@@ -4,6 +4,31 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-30 · Phase 5, part 2: format presentation and filter (branch `feat/format-presentation`)
+
+### Done
+
+- Every question shows its format as a badge ("True or false", "Guess the year", "Emoji
+  puzzle", …). Two-option formats (true/false, "which came first") sit side by side; years
+  are a 2×2 grid in the display font; an emoji clue is shown large, kept in one piece.
+- **Format filter** in round settings (multi-select chips, "All formats" resets; a click from
+  "all" narrows to one format). Sent as `formats` to `POST /api/rounds` and
+  `GET /api/catalog?formats=a,b` (counts follow it). Normalized: selecting every format means
+  no filter. A filtered round is not ranked.
+
+### Verified
+
+- Vitest: format filter over the API (only those formats, unranked, all formats = ranked,
+  catalog counts, 422 message names the formats, unknown format 400); web units for the
+  emoji splitter, layouts and stored/toggled formats.
+- Playwright: true/false-only round shows the badge and 2 options on every question; counts
+  follow the filter; formats survive a reload; catalog API counts per format match the oracle.
+  Chromium, Pixel and API: 195 passed; settings spec `--repeat-each=5` (100 passed).
+- Screenshots (PL, phone): true/false pair, year grid, emoji clue. The first version put the
+  "?" after the emoji on its own line; fixed.
+
+---
+
 ## 2026-12-29 · Phase 5, part 1: order and matching questions (branch `feat/order-matching`)
 
 ### Done

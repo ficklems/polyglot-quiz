@@ -20,7 +20,7 @@
     "selectionTooSmall_many": "Обрано лише {{count}} питань, а раунд потребує {{needed}}. Додай ще.",
     "selectionTooSmall_other": "Обрано лише {{count}} питання, а раунд потребує {{needed}}. Додай ще.",
     "summaryLabel": "Твій вибір",
-    "notStandard": "У таблицю лідерів потрапляють лише раунди з 10 питань змішаної складності.",
+    "notStandard": "У таблицю лідерів потрапляють лише раунди з 10 питань змішаної складності й усіх форматів.",
     "widenRegion": "Брати питання з усіх регіонів"
   },
   "topics": {
@@ -198,6 +198,22 @@
     "countSummary_one": "{{count}} питання",
     "countSummary_few": "{{count}} питання",
     "countSummary_many": "{{count}} питань",
-    "countSummary_other": "{{count}} питання"
+    "countSummary_other": "{{count}} питання",
+    "formats": "Формати питань",
+    "allFormats": "Усі формати",
+    "formatsSummary_one": "{{count}} формат",
+    "formatsSummary_few": "{{count}} формати",
+    "formatsSummary_many": "{{count}} форматів",
+    "formatsSummary_other": "{{count}} формату"
+  },
+  "formats": {
+    "multiple_choice": "Вибір відповіді",
+    "true_false": "Правда чи ні",
+    "guess_year": "Вгадай рік",
+    "emoji": "Емодзі-загадка",
+    "higher_lower": "Що було раніше",
+    "guess_location": "Де це?",
+    "order": "Упорядкуй",
+    "matching": "Знайди пари"
   }
 }

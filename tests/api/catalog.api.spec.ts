@@ -3,6 +3,7 @@ import { apiErrorSchema, catalogResponseSchema, LANGUAGES, roundSchema } from '@
 import {
   COLLECTION_COUNT,
   collectionName,
+  formatCount,
   questionCount,
   subcategoryCount,
   TOPIC_COUNT,
@@ -56,6 +57,26 @@ test.describe('GET /api/catalog', () => {
       const all = mixed.categories.find((c) => c.id === category.id)!;
       expect(category.questionCount, category.id).toBeLessThanOrEqual(all.questionCount);
     }
+  });
+
+  test('counts only the chosen formats', async ({ request }) => {
+    const res = await request.get('/api/catalog', {
+      params: { lang: 'en', formats: 'guess_year,true_false' },
+    });
+
+    const body = catalogResponseSchema.parse(await res.json());
+    expect(body.formats).toEqual(['guess_year', 'true_false']);
+    for (const category of body.categories) {
+      expect(category.questionCount, category.id).toBe(
+        formatCount(category.id, 'en', 'guess_year') + formatCount(category.id, 'en', 'true_false'),
+      );
+    }
+  });
+
+  test('rejects an unknown format with 400', async ({ request }) => {
+    const res = await request.get('/api/catalog', { params: { lang: 'en', formats: 'crossword' } });
+
+    expect(res.status()).toBe(400);
   });
 
   test('rejects an unsupported language with 400', async ({ request }) => {
