@@ -114,7 +114,16 @@
     "pairRight": "✓ Dobrze",
     "pairWrong": "✗ Poprawnie: {{answer}}",
     "feedbackWrongBelow": "Źle. Poprawna odpowiedź jest poniżej.",
-    "feedbackTimeoutBelow": "Czas minął! Poprawna odpowiedź jest poniżej."
+    "feedbackTimeoutBelow": "Czas minął! Poprawna odpowiedź jest poniżej.",
+    "mapLabel_one": "Mapa z {{count}} pinezką",
+    "mapLabel_few": "Mapa z {{count}} pinezkami",
+    "mapLabel_many": "Mapa z {{count}} pinezkami",
+    "mapLabel_other": "Mapa z {{count}} pinezki",
+    "pinsLabel": "Pinezki na mapie",
+    "pin": "Pinezka {{letter}}",
+    "mapLoading": "Wczytywanie mapy…",
+    "feedbackWrongMap": "Źle. Właściwe miejsce jest zaznaczone na mapie na zielono.",
+    "feedbackTimeoutMap": "Czas minął! Właściwe miejsce jest zaznaczone na mapie na zielono."
   },
   "result": {
     "title": "Runda zakończona",

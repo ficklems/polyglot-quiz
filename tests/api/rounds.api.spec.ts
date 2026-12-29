@@ -148,3 +148,19 @@ test.describe('Playing a round over the API', () => {
     expect(apiErrorSchema.parse(await res.json()).error).toBe('Not Found');
   });
 });
+
+test.describe('Map questions over the API', () => {
+  test('come with pins (coordinates) and without the place names', async ({ request }) => {
+    const round = await createRound(request, {
+      topicId: undefined,
+      selection: { subcategories: ['geography/map_locations'] },
+    });
+
+    const maps = round.questions.filter((q) => q.kind === 'map');
+    expect(maps.length).toBeGreaterThan(0);
+    for (const q of maps) {
+      expect(q).toMatchObject({ format: 'guess_location', timeLimitSeconds: 20 });
+      expect(q).not.toHaveProperty('options');
+    }
+  });
+});

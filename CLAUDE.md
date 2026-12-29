@@ -157,6 +157,8 @@ Playwright rules (from the official best practices):
 - Vitest API tests use the small fixture in `apps/api/test/fixtures/content/` (fast, one DB per
   test); `content-full.test.ts` checks the real dataset once.
 - Never assume a fixed number of options (true/false has 2) or a fixed set of topics.
+- Map pins have no visible names (by design): pick them with `quizPage.pinButton(optionId)`
+  (`data-testid="pin-<id>"`), the id from the oracle (`correctMapOptionId`).
 - Region matters for counts: the UI defaults to "by language" (`auto`), so oracle counts take a
   region (`questionCount(topic, lang, 'auto')`); Vitest helpers start rounds with `region: 'all'`.
 - The home list is collapsed: reach a category with `homePage.selectCategory(name)` (search), not

@@ -1,5 +1,5 @@
 import type { AnswerResult, OptionId, Round } from '@pq/shared';
-import { useCallback, useEffect, useState, type CSSProperties } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useState, type CSSProperties } from 'react';
 import { useTranslation } from 'react-i18next';
 import { startNextQuestion, submitAnswer, type AnswerBody } from '../api/rounds-api';
 import { answersLayout, optionState, optionText, splitEmoji } from '../quiz.utils';
@@ -8,6 +8,9 @@ import { MatchingAnswer } from './MatchingAnswer';
 import { OrderAnswer } from './OrderAnswer';
 import { QuestionTimer } from './QuestionTimer';
 import { QuitDialog } from './QuitDialog';
+
+// The map and its country shapes load only when a map question appears.
+const MapAnswer = lazy(() => import('./MapAnswer').then((m) => ({ default: m.MapAnswer })));
 
 type Props = {
   round: Round;
@@ -93,11 +96,13 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
     ? null
     : result.correct
       ? t('quiz.feedbackCorrect', { points: result.pointsAwarded })
-      : shownInPlace
-        ? t(result.timedOut ? 'quiz.feedbackTimeoutBelow' : 'quiz.feedbackWrongBelow')
-        : result.timedOut
-          ? t('quiz.feedbackTimeout', { answer: correctText })
-          : t('quiz.feedbackWrong', { answer: correctText });
+      : question.kind === 'map'
+        ? t(result.timedOut ? 'quiz.feedbackTimeoutMap' : 'quiz.feedbackWrongMap')
+        : shownInPlace
+          ? t(result.timedOut ? 'quiz.feedbackTimeoutBelow' : 'quiz.feedbackWrongBelow')
+          : result.timedOut
+            ? t('quiz.feedbackTimeout', { answer: correctText })
+            : t('quiz.feedbackWrong', { answer: correctText });
 
   return (
     <div className="quiz">
@@ -196,6 +201,18 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
             />
           ))}
         </div>
+      )}
+      {question.kind === 'map' && (
+        <Suspense fallback={<p className="status">{t('quiz.mapLoading')}</p>}>
+          <MapAnswer
+            key={question.id}
+            pins={question.pins}
+            picked={picked}
+            result={result}
+            disabled={phase !== 'answering'}
+            onPick={(id) => void send({ optionId: id })}
+          />
+        </Suspense>
       )}
       {question.kind === 'order' && (
         <OrderAnswer

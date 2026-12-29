@@ -378,7 +378,8 @@ export function answerQuestion(
   const answeredAt = now();
   const elapsedSeconds = (answeredAt - round.current_started_at) / 1000;
   const timedOut =
-    answer.optionId === null || elapsedSeconds > timeLimitOf(target.type) + TIME_GRACE_SECONDS;
+    answer.optionId === null ||
+    elapsedSeconds > timeLimitOf(target.type, payload) + TIME_GRACE_SECONDS;
   // Sent only now, with the result: before the answer it would give the answer away.
   const explanation = payload.localizations[round.lang]?.explanation?.trim() || null;
   const correct = !timedOut && graded.correct;

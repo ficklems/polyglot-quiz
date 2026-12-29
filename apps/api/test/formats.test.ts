@@ -199,3 +199,80 @@ describe('answer shape must fit the kind', () => {
     expect(g.correctPairs).toHaveLength(2);
   });
 });
+
+describe('map questions', () => {
+  const geoQ: Payload = {
+    localizations: {
+      uk: {
+        prompt: 'Знайди: Париж',
+        options: [
+          { id: 'o1', text: 'Париж' },
+          { id: 'o2', text: 'Рим' },
+        ],
+      },
+      en: {
+        prompt: 'Find: Paris',
+        options: [
+          { id: 'o1', text: 'Paris' },
+          { id: 'o2', text: 'Rome' },
+        ],
+      },
+      pl: {
+        prompt: 'Znajdź: Paryż',
+        options: [
+          { id: 'o1', text: 'Paryż' },
+          { id: 'o2', text: 'Rzym' },
+        ],
+      },
+    },
+    answer: { correctOptionId: 'o1' },
+    geo: {
+      mode: 'map_pins',
+      points: [
+        { optionId: 'o1', lat: 48.8566, lon: 2.3522 },
+        { optionId: 'o2', lat: 41.9028, lon: 12.4964 },
+      ],
+    },
+  };
+
+  it('serves pins with coordinates and no place names', () => {
+    const q = playerQuestion('Q-M', 'guess_location', geoQ, 'en', ['o2', 'o1']);
+
+    expect(q).toEqual({
+      id: 'Q-M',
+      format: 'guess_location',
+      kind: 'map',
+      text: 'Find: Paris',
+      timeLimitSeconds: 20,
+      pins: [
+        { id: 'o2', lat: 41.9028, lon: 12.4964 },
+        { id: 'o1', lat: 48.8566, lon: 2.3522 },
+      ],
+    });
+    expect(JSON.stringify(q)).not.toContain('Rome');
+    expect(JSON.stringify(q)).not.toContain('"text":"Paris"');
+  });
+
+  it('stays a text choice when pins are missing or incomplete', () => {
+    const textClues = { ...geoQ, geo: { mode: 'text_clues' } };
+    const partial = {
+      ...geoQ,
+      geo: { mode: 'map_pins', points: [{ optionId: 'o1', lat: 1, lon: 2 }] },
+    };
+
+    expect(kindOf('guess_location', textClues)).toBe('choice');
+    expect(kindOf('guess_location', partial)).toBe('choice');
+    expect(kindOf('guess_location', geoQ)).toBe('map');
+  });
+
+  it('is graded by the picked pin id', () => {
+    const shown = ['o2', 'o1'];
+
+    expect(grade('guess_location', geoQ, shown, { questionId: 'Q', optionId: 'o1' }).correct).toBe(
+      true,
+    );
+    expect(grade('guess_location', geoQ, shown, { questionId: 'Q', optionId: 'o2' }).correct).toBe(
+      false,
+    );
+  });
+});

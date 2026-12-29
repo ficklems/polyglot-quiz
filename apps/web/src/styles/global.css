@@ -662,6 +662,72 @@ h3 {
   font-size: 20px;
 }
 
+.map-answer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.map {
+  width: 100%;
+  height: auto;
+  border: 2px solid var(--color-card-border);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+}
+
+.map-sea {
+  fill: var(--color-bg);
+}
+
+.map-land {
+  fill: var(--color-track);
+}
+
+.map-borders {
+  fill: none;
+  stroke: var(--color-surface);
+  stroke-width: 0.8;
+}
+
+.map-pin {
+  cursor: pointer;
+}
+
+.map-pin circle {
+  fill: var(--color-accent);
+  stroke: var(--color-surface);
+  stroke-width: 3;
+}
+
+.map-pin text {
+  fill: var(--color-on-accent);
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.map-pin--correct circle {
+  fill: var(--color-ok-border);
+}
+
+.map-pin--wrong circle {
+  fill: var(--color-error-text);
+}
+
+.map-pin--dimmed {
+  opacity: 0.45;
+}
+
+.answers.answers--pins {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.pin-button {
+  justify-content: center;
+}
+
 /* ---------- Status ---------- */
 
 .status {

@@ -24,7 +24,7 @@ export function optionState(
 }
 
 export function optionText(question: RoundQuestion, optionId: OptionId): string {
-  if (question.kind === 'matching') return '';
+  if (question.kind === 'matching' || question.kind === 'map') return '';
   return question.options.find((o) => o.id === optionId)?.text ?? '';
 }
 

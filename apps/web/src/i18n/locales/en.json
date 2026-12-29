@@ -98,7 +98,14 @@
     "pairRight": "✓ Right",
     "pairWrong": "✗ Right answer: {{answer}}",
     "feedbackWrongBelow": "Wrong. The right answer is shown below.",
-    "feedbackTimeoutBelow": "Time’s up! The right answer is shown below."
+    "feedbackTimeoutBelow": "Time’s up! The right answer is shown below.",
+    "mapLabel_one": "Map with {{count}} pin",
+    "mapLabel_other": "Map with {{count}} pins",
+    "pinsLabel": "Pins on the map",
+    "pin": "Pin {{letter}}",
+    "mapLoading": "Loading the map…",
+    "feedbackWrongMap": "Wrong. The right place is marked green on the map.",
+    "feedbackTimeoutMap": "Time’s up! The right place is marked green on the map."
   },
   "result": {
     "title": "Round complete",

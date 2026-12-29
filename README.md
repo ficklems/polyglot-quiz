@@ -30,8 +30,9 @@ period can take up to a minute while the server wakes up)
    Easy, Medium, Hard), **10/20/30/50 questions** and optionally which **question formats** to
    play (multiple choice, true/false, guess the year, emoji puzzle, which came first, where is
    it, put in order, match pairs). Questions played recently are avoided.
-3. A round has up to **4 options** per question and **20 seconds** each (Millionaire
-   Challenge: always 15 questions, easy to hard). A mix of categories gives every
+3. A round has up to **4 options** per question and **20 seconds** each (40 s to put items
+   in order or match pairs; "Where is it?" is a map with lettered pins and no place names)
+   (Millionaire Challenge: always 15 questions, easy to hard). A mix of categories gives every
    selected category an equal share, however big it is.
 4. The server checks every answer: 100 points for a correct one, 0 for wrong or late.
 5. The result screen shows points, correct answers and a verdict.
@@ -41,7 +42,7 @@ period can take up to a minute while the server wakes up)
    The score is taken from the finished round on the server, so it can't be faked by the client.
 
 The browser never receives the correct answers in advance: they come back only after the
-player answers. The time limit is enforced on the server too (20 s + 2 s grace).
+player answers. The time limit is enforced on the server too (the question's limit + 2 s grace).
 
 ## What's tested and how
 
@@ -179,3 +180,6 @@ npx playwright show-report tests/playwright-report
 Fonts: [Nunito](https://fonts.google.com/specimen/Nunito) and
 [Unbounded](https://fonts.google.com/specimen/Unbounded) (SIL Open Font License), via Google Fonts.
 Icons are hand-drawn inline SVG. Questions are written for this project.
+Map: country shapes from [Natural Earth](https://www.naturalearthdata.com/) (public domain) via
+[world-atlas](https://github.com/topojson/world-atlas) (ISC), drawn with
+[d3-geo](https://github.com/d3/d3-geo) and [topojson-client](https://github.com/topojson/topojson-client) (ISC).

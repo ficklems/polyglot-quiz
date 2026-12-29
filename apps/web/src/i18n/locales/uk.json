@@ -114,7 +114,16 @@
     "pairRight": "✓ Правильно",
     "pairWrong": "✗ Правильно: {{answer}}",
     "feedbackWrongBelow": "Неправильно. Правильна відповідь нижче.",
-    "feedbackTimeoutBelow": "Час вийшов! Правильна відповідь нижче."
+    "feedbackTimeoutBelow": "Час вийшов! Правильна відповідь нижче.",
+    "mapLabel_one": "Карта з {{count}} позначкою",
+    "mapLabel_few": "Карта з {{count}} позначками",
+    "mapLabel_many": "Карта з {{count}} позначками",
+    "mapLabel_other": "Карта з {{count}} позначки",
+    "pinsLabel": "Позначки на карті",
+    "pin": "Позначка {{letter}}",
+    "mapLoading": "Завантаження карти…",
+    "feedbackWrongMap": "Неправильно. Правильне місце позначене на карті зеленим.",
+    "feedbackTimeoutMap": "Час вийшов! Правильне місце позначене на карті зеленим."
   },
   "result": {
     "title": "Раунд завершено",

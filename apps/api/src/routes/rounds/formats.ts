@@ -20,19 +20,39 @@ import { shuffle, type Rng } from '../../lib/random';
 export type Payload = {
   localizations: Record<Language, Localization>;
   answer: AnswerKey;
+  geo?: unknown;
 };
+
+type Point = { optionId: string; lat: number; lon: number };
+
+/** Pin coordinates by option id, when the question has a pin for every option. */
+export function mapPoints(payload: Payload): Map<string, { lat: number; lon: number }> | null {
+  const geo = payload.geo as { mode?: string; points?: Point[] } | undefined;
+  if (geo?.mode !== 'map_pins' || !Array.isArray(geo.points)) return null;
+  const points = new Map(geo.points.map((p) => [p.optionId, { lat: p.lat, lon: p.lon }]));
+  const options = payload.localizations.en.options ?? [];
+  const complete =
+    options.length >= 2 &&
+    options.every((o) => {
+      const p = points.get(o.id);
+      return p !== undefined && Number.isFinite(p.lat) && Number.isFinite(p.lon);
+    });
+  return complete ? points : null;
+}
 
 /** What the player was shown, stored with the round: option ids, or both matching columns. */
 export type Shown = string[] | { left: string[]; right: string[] };
 
-export function kindOf(type: string): QuestionKind {
+/** How a question is answered. "Where is it?" with pins becomes a map; text clues stay a choice. */
+export function kindOf(type: string, payload?: Payload): QuestionKind {
   if (type === 'order') return 'order';
   if (type === 'matching') return 'matching';
+  if (type === 'guess_location' && payload && mapPoints(payload)) return 'map';
   return 'choice';
 }
 
-export function timeLimitOf(type: string): number {
-  return TIME_LIMIT_BY_KIND[kindOf(type)];
+export function timeLimitOf(type: string, payload?: Payload): number {
+  return TIME_LIMIT_BY_KIND[kindOf(type, payload)];
 }
 
 const sameOrder = (a: readonly string[], b: readonly string[]) =>
@@ -86,7 +106,7 @@ export function playerQuestion(
     id: questionId,
     format: type as QuestionType,
     text: loc.prompt,
-    timeLimitSeconds: timeLimitOf(type),
+    timeLimitSeconds: timeLimitOf(type, payload),
   };
   if (!Array.isArray(shown)) {
     const left = new Map((loc.leftItems ?? []).map((i) => [i.id, i.text]));
@@ -96,6 +116,14 @@ export function playerQuestion(
       kind: 'matching',
       left: shown.left.map((id) => ({ id, text: left.get(id) ?? '' })),
       right: shown.right.map((id) => ({ id, text: right.get(id) ?? '' })),
+    };
+  }
+  const points = kindOf(type, payload) === 'map' ? mapPoints(payload) : null;
+  if (points) {
+    return {
+      ...base,
+      kind: 'map',
+      pins: shown.map((id) => ({ id, lat: points.get(id)!.lat, lon: points.get(id)!.lon })),
     };
   }
   const textById = new Map((loc.options ?? []).map((o) => [o.id, o.text]));
@@ -119,6 +147,7 @@ export type Grade = {
  * is a time-out: always valid, never correct.
  */
 export function grade(type: string, payload: Payload, shown: Shown, answer: AnswerRequest): Grade {
+  // Without the payload a map question counts as a choice: both are answered with one id.
   const kind = kindOf(type);
   const key = payload.answer;
   const reveal = {
