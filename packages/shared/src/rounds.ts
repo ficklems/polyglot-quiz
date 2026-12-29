@@ -64,7 +64,12 @@ export type CreateRoundRequest = z.infer<typeof createRoundRequestSchema>;
 export type CreateRoundInput = z.input<typeof createRoundRequestSchema>;
 
 /** How long a player has for a question of each kind (sorting and matching take longer). */
-export const TIME_LIMIT_BY_KIND = { choice: TIME_LIMIT_SECONDS, order: 40, matching: 40 } as const;
+export const TIME_LIMIT_BY_KIND = {
+  choice: TIME_LIMIT_SECONDS,
+  map: TIME_LIMIT_SECONDS,
+  order: 40,
+  matching: 40,
+} as const;
 export type QuestionKind = keyof typeof TIME_LIMIT_BY_KIND;
 
 export const matchItemIdSchema = z.string().regex(/^[lr][1-9]$/, 'Unknown item id');
@@ -87,6 +92,24 @@ export const roundQuestionSchema = z.discriminatedUnion('kind', [
     ...questionBase,
     kind: z.literal('choice'),
     options: z.array(itemSchema).min(2).max(4),
+  }),
+  /**
+   * Pick the right pin on a map. Pins carry only coordinates: the place names would give the
+   * answer away, so they are not sent.
+   */
+  z.strictObject({
+    ...questionBase,
+    kind: z.literal('map'),
+    pins: z
+      .array(
+        z.strictObject({
+          id: optionIdSchema,
+          lat: z.number().min(-90).max(90),
+          lon: z.number().min(-180).max(180),
+        }),
+      )
+      .min(2)
+      .max(4),
   }),
   /** Put `options` in the right order (shown shuffled, never already in order). */
   z.strictObject({
