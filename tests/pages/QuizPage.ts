@@ -1,6 +1,12 @@
 import type { Locator, Page } from '@playwright/test';
 import type { Language } from '@pq/shared';
-import { correctAnswerText, questionMeta, wrongAnswerText } from '../data/questions';
+import {
+  correctAnswerText,
+  correctOrderTexts,
+  correctPairTexts,
+  questionMeta,
+  wrongAnswerText,
+} from '../data/questions';
 import { text } from '../data/i18n';
 import { step } from './step';
 
@@ -19,6 +25,98 @@ export class QuizPage {
     return this.page
       .getByRole('group', { name: text(this.lang, 'quiz.answersLabel') })
       .getByRole('button');
+  }
+
+  // ---------- order and matching ----------
+
+  get orderList(): Locator {
+    return this.page.getByRole('list', { name: text(this.lang, 'quiz.orderLabel') });
+  }
+
+  get orderItems(): Locator {
+    return this.orderList.getByRole('listitem');
+  }
+
+  get checkOrderButton(): Locator {
+    return this.page.getByRole('button', { name: text(this.lang, 'quiz.checkOrder') });
+  }
+
+  moveUpButton(item: string): Locator {
+    return this.page.getByRole('button', { name: text(this.lang, 'quiz.moveUp', { item }) });
+  }
+
+  moveDownButton(item: string): Locator {
+    return this.page.getByRole('button', { name: text(this.lang, 'quiz.moveDown', { item }) });
+  }
+
+  get matchingGroup(): Locator {
+    return this.page.getByRole('group', { name: text(this.lang, 'quiz.matchingLabel') });
+  }
+
+  /** The select for one left item, found by its label. */
+  matchSelect(leftText: string): Locator {
+    return this.matchingGroup.getByLabel(leftText, { exact: true });
+  }
+
+  get checkPairsButton(): Locator {
+    return this.page.getByRole('button', { name: text(this.lang, 'quiz.checkPairs') });
+  }
+
+  /** Whatever the question is answered with: option buttons, the order list or the selects. */
+  get answerArea(): Locator {
+    return this.page
+      .getByRole('group', { name: text(this.lang, 'quiz.answersLabel') })
+      .or(this.orderList)
+      .or(this.matchingGroup);
+  }
+
+  /** How the question on screen is answered (waits until it can be answered). */
+  async kind(): Promise<'choice' | 'order' | 'matching'> {
+    await this.questionText();
+    if (await this.orderList.isVisible()) return 'order';
+    if (await this.matchingGroup.isVisible()) return 'matching';
+    return 'choice';
+  }
+
+  /** Texts of the order items in their current order. */
+  async orderTexts(): Promise<string[]> {
+    // allTextContents() doesn't wait: make sure the question is on screen first.
+    await this.orderItems.first().waitFor();
+    return this.orderList.locator('.order-text').allTextContents();
+  }
+
+  /** Left labels and right choices of a matching question. */
+  async matchingTexts(): Promise<{ left: string[]; right: string[] }> {
+    await this.matchingGroup.getByRole('combobox').first().waitFor();
+    const left = await this.matchingGroup.locator('label').allTextContents();
+    const right = await this.matchingGroup
+      .getByRole('combobox')
+      .first()
+      .locator('option:not([value=""])')
+      .allTextContents();
+    return { left, right };
+  }
+
+  async putInOrder(target: string[]): Promise<void> {
+    return step(`Put ${target.length} items in order`, async () => {
+      for (const [i, item] of target.entries()) {
+        let at = (await this.orderTexts()).indexOf(item);
+        while (at > i) {
+          await this.moveUpButton(item).click();
+          at -= 1;
+        }
+      }
+      await this.checkOrderButton.click();
+    });
+  }
+
+  async matchPairs(pairs: Map<string, string>): Promise<void> {
+    return step(`Match ${pairs.size} pairs`, async () => {
+      for (const [left, right] of pairs) {
+        await this.matchSelect(left).selectOption({ label: right });
+      }
+      await this.checkPairsButton.click();
+    });
   }
 
   get timer(): Locator {
@@ -105,7 +203,13 @@ export class QuizPage {
    * so without this it could read the home heading or the previous question mid-transition.
    */
   async questionText(): Promise<string> {
-    await this.answers.and(this.page.locator(':enabled')).first().waitFor();
+    const enabled = this.page.locator(':enabled');
+    await this.answers
+      .and(enabled)
+      .first()
+      .or(this.checkOrderButton.and(enabled))
+      .or(this.matchingGroup.getByRole('combobox').and(enabled).first())
+      .waitFor();
     return (await this.question.textContent()) ?? '';
   }
 
@@ -120,23 +224,51 @@ export class QuizPage {
     return this.answers.locator('.answer-text').allTextContents();
   }
 
-  /** Answers the question on screen correctly; returns the answer it picked. */
+  /**
+   * Answers the question on screen correctly, whatever its kind; returns what was picked
+   * (the option text for a choice, a short description otherwise).
+   */
   async answerCorrectly(): Promise<string> {
     return step('Answer correctly', async () => {
+      const kind = await this.kind();
+      const prompt = await this.questionText();
+      if (kind === 'order') {
+        const target = correctOrderTexts(prompt, await this.orderTexts(), this.lang);
+        await this.putInOrder(target);
+        return target.join(' → ');
+      }
+      if (kind === 'matching') {
+        const { left, right } = await this.matchingTexts();
+        const pairs = correctPairTexts(prompt, [...left, ...right], this.lang);
+        await this.matchPairs(pairs);
+        return [...pairs].map(([l, r]) => `${l}=${r}`).join(', ');
+      }
       const answerText = await this.correctAnswer();
       await this.pick(answerText);
       return answerText;
     });
   }
 
-  /** Answers the question on screen with a wrong option; returns the answer it picked. */
+  /** Answers wrongly, whatever its kind. An order question is never shown solved, so checking
+   * the shown order is always wrong; matching pairs every left item with the next one's match. */
   async answerWrongly(): Promise<string> {
     return step('Answer wrongly', async () => {
-      const answerText = wrongAnswerText(
-        await this.questionText(),
-        await this.optionTexts(),
-        this.lang,
-      );
+      const kind = await this.kind();
+      const prompt = await this.questionText();
+      if (kind === 'order') {
+        await this.checkOrderButton.click();
+        return (await this.orderTexts()).join(' → ');
+      }
+      if (kind === 'matching') {
+        const { left, right } = await this.matchingTexts();
+        const correct = [...correctPairTexts(prompt, [...left, ...right], this.lang)];
+        const shifted = new Map(
+          correct.map(([l], i) => [l, correct[(i + 1) % correct.length]![1]]),
+        );
+        await this.matchPairs(shifted);
+        return [...shifted].map(([l, r]) => `${l}=${r}`).join(', ');
+      }
+      const answerText = wrongAnswerText(prompt, await this.optionTexts(), this.lang);
       await this.pick(answerText);
       return answerText;
     });
@@ -149,7 +281,15 @@ export class QuizPage {
 
   /** Category, subcategory and tags of the question on screen, from the test oracle. */
   async questionMeta() {
-    return questionMeta(await this.questionText(), await this.optionTexts(), this.lang);
+    const kind = await this.kind();
+    const prompt = await this.questionText();
+    const texts =
+      kind === 'order'
+        ? await this.orderTexts()
+        : kind === 'matching'
+          ? Object.values(await this.matchingTexts()).flat()
+          : await this.optionTexts();
+    return questionMeta(prompt, texts, this.lang);
   }
 
   /** Plays all remaining questions, every answer right or every answer wrong. */

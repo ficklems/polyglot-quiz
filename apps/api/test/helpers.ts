@@ -76,8 +76,8 @@ export async function playRound(
   const round = await startRound(app, body);
   for (const [i, q] of round.questions.entries()) {
     if (i > 0) await next(app, round.roundId);
-    const optionId = i < correctAnswers ? correctOptionOf(q.id) : wrongOptionOf(q.id);
-    await answer(app, round.roundId, { questionId: q.id, optionId });
+    const body = i < correctAnswers ? correctAnswerOf(q.id) : wrongAnswerOf(q.id);
+    await answer(app, round.roundId, { questionId: q.id, ...body });
   }
   return round.roundId;
 }
@@ -96,4 +96,36 @@ export function correctOptionOf(questionId: string): string {
 
 export function wrongOptionOf(questionId: string): string {
   return correctOptionOf(questionId) === 'o1' ? 'o2' : 'o1';
+}
+
+type AnswerBody = Omit<AnswerRequest, 'questionId'>;
+
+function keyOf(questionId: string) {
+  const q = FIXTURE.questions.find((x) => x.record.id === questionId);
+  if (!q) throw new Error(`Unknown question ${questionId}`);
+  return q.record.answer;
+}
+
+/** The right answer in the shape its kind needs: optionId, order or pairs. */
+export function correctAnswerOf(questionId: string): AnswerBody {
+  const key = keyOf(questionId);
+  if ('orderedOptionIds' in key) return { order: key.orderedOptionIds };
+  if ('pairs' in key) return { pairs: key.pairs };
+  return { optionId: key.correctOptionId };
+}
+
+/** A wrong answer of the right shape: another option, the reversed order, shifted pairs. */
+export function wrongAnswerOf(questionId: string): AnswerBody {
+  const key = keyOf(questionId);
+  if ('orderedOptionIds' in key) return { order: [...key.orderedOptionIds].reverse() };
+  if ('pairs' in key) {
+    const rights = key.pairs.map((p) => p.rightId);
+    return {
+      pairs: key.pairs.map((p, i) => ({
+        leftId: p.leftId,
+        rightId: rights[(i + 1) % rights.length]!,
+      })),
+    };
+  }
+  return { optionId: wrongOptionOf(questionId) };
 }

@@ -4,6 +4,40 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-29 · Phase 5, part 1: order and matching questions (branch `feat/order-matching`)
+
+### Done
+
+- **225 more questions playable** (122 order, 103 matching), so far withheld for lack of UI.
+- Contract: a round question is a discriminated union by `kind` (`choice`, `order`,
+  `matching`) with `format` (content type) and its own `timeLimitSeconds` (20 s, 40 s for
+  order and matching). Answers: `optionId`, `order` or `pairs` (exactly one; `optionId: null`
+  is a time-out for every kind). Results reveal `correctOptionId`, `correctOrder` or
+  `correctPairs`.
+- API: format logic in a pure module (`routes/rounds/formats.ts`): presentation (order never
+  shown solved, matching columns shuffled separately), player question, grading with 400 for
+  answers that don't fit what was shown.
+- Web: `OrderAnswer` (up/down buttons, marks per position, correct order shown) and
+  `MatchingAnswer` (a select per item, verdict per row); the timer uses the question's limit.
+
+### Testing notes
+
+- Playwright: the page object answers any kind (oracle gives the right order/pairs); a new
+  `formats.spec.ts`. "Countries and capitals" holds only matching questions; for order, a
+  route asks the real API with seeds until a round starts with an order question.
+- `quiz.spec.ts` asserts choice-question details on General Knowledge, which has no order or
+  matching questions: a `beforeAll` guard fails loudly if that ever changes.
+- Vitest: 14 unit tests for the format module, 6 API tests (shapes, grading, 40 s limit, wrong
+  shape rejected); a matching question added to the fixture.
+- Chromium, Pixel and API: 187 passed; changed specs `--repeat-each=5` (310 passed).
+
+### Found
+
+- Content: in Ukrainian "Countries and capitals", many capitals are left in English
+  ("Kinshasa", "San José") next to translated ones ("Загреб"). Goes to phase 7b.
+
+---
+
 ## 2026-12-29 · Allure report on GitHub Pages (branch `feat/allure-report`)
 
 Moved ahead of phase 5 at the owner's request (recruiters ask about Allure integration).

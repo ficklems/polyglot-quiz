@@ -1,6 +1,13 @@
 import type { AnswerResult } from '@pq/shared';
 import { describe, expect, it } from 'vitest';
-import { optionState, optionText, secondsLeft } from './quiz.utils';
+import {
+  moveItem,
+  optionState,
+  optionText,
+  orderMarks,
+  pairsFrom,
+  secondsLeft,
+} from './quiz.utils';
 
 describe('secondsLeft', () => {
   const start = 1_000_000;
@@ -51,6 +58,9 @@ describe('optionText', () => {
   it('finds an option by id', () => {
     const question = {
       id: 'general-01',
+      kind: 'choice' as const,
+      format: 'multiple_choice' as const,
+      timeLimitSeconds: 20,
       text: 'Q',
       options: [
         { id: 'b' as const, text: 'Bee' },
@@ -59,5 +69,36 @@ describe('optionText', () => {
     };
 
     expect(optionText(question as never, 'a')).toBe('Ay');
+  });
+});
+
+describe('moveItem', () => {
+  it('moves an item up or down by one', () => {
+    expect(moveItem(['a', 'b', 'c'], 2, -1)).toEqual(['a', 'c', 'b']);
+    expect(moveItem(['a', 'b', 'c'], 0, 1)).toEqual(['b', 'a', 'c']);
+  });
+
+  it('leaves the list unchanged at the edges', () => {
+    expect(moveItem(['a', 'b'], 0, -1)).toEqual(['a', 'b']);
+    expect(moveItem(['a', 'b'], 1, 1)).toEqual(['a', 'b']);
+  });
+});
+
+describe('orderMarks', () => {
+  it('marks which positions are right', () => {
+    expect(orderMarks(['b', 'a', 'c'], ['a', 'b', 'c'])).toEqual([false, false, true]);
+  });
+});
+
+describe('pairsFrom', () => {
+  it('is null until every left item has a choice', () => {
+    expect(pairsFrom(['l1', 'l2'], { l1: 'r2' })).toBeNull();
+  });
+
+  it('lists the pairs in left-column order', () => {
+    expect(pairsFrom(['l2', 'l1'], { l1: 'r1', l2: 'r2' })).toEqual([
+      { leftId: 'l2', rightId: 'r2' },
+      { leftId: 'l1', rightId: 'r1' },
+    ]);
   });
 });

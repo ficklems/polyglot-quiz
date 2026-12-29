@@ -10,7 +10,7 @@ import {
   roundSummarySchema,
   type Round,
 } from '@pq/shared';
-import { correctOptionId, explanationOf } from '../data/questions';
+import { correctAnswerBody, correctOptionId, explanationOf } from '../data/questions';
 
 async function createRound(
   request: APIRequestContext,
@@ -76,7 +76,7 @@ test.describe('Playing a round over the API', () => {
         expect((await request.post(`/api/rounds/${round.roundId}/next`)).status()).toBe(204);
       }
       const res = await request.post(`/api/rounds/${round.roundId}/answers`, {
-        data: { questionId: q.id, optionId: correctOptionId(q.id) },
+        data: { questionId: q.id, ...correctAnswerBody(q.id) },
       });
       const result = answerResultSchema.parse(await res.json());
       expect(result.correct).toBe(true);
@@ -100,7 +100,7 @@ test.describe('Playing a round over the API', () => {
     for (const [i, q] of round.questions.entries()) {
       if (i > 0) await request.post(`/api/rounds/${round.roundId}/next`);
       const res = await request.post(`/api/rounds/${round.roundId}/answers`, {
-        data: { questionId: q.id, optionId: correctOptionId(q.id) },
+        data: { questionId: q.id, ...correctAnswerBody(q.id) },
       });
       const result = answerResultSchema.parse(await res.json());
       expect(result.explanation, q.id).toBe(explanationOf(q.id, 'pl'));

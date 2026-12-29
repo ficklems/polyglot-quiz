@@ -1,4 +1,4 @@
-import { SINGLE_ANSWER_TYPES, type Language, type Topic } from '@pq/shared';
+import { PLAYABLE_TYPES, type Language, type Topic } from '@pq/shared';
 import type { Database } from '../../db/database';
 
 /** SQL column telling whether a question is served in a language. */
@@ -8,8 +8,8 @@ export const SERVE_COLUMN: Record<Language, string> = {
   pl: 'serve_pl',
 };
 
-/** Question types a round can contain right now (one correct option). */
-export const PLAYABLE_TYPES_SQL = SINGLE_ANSWER_TYPES.map((t) => `'${t}'`).join(', ');
+/** Question types a round can contain. */
+export const PLAYABLE_TYPES_SQL = PLAYABLE_TYPES.map((t) => `'${t}'`).join(', ');
 
 /** Topics are the content categories, with the number of questions playable in `lang`. */
 export function listTopics(db: Database, lang: Language): Topic[] {

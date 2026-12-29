@@ -7,6 +7,7 @@ import {
   questionCountSchema,
   regionPreferenceSchema,
 } from './settings';
+import { questionTypeSchema } from './content';
 import { topicIdSchema } from './topics';
 
 export const QUESTIONS_PER_ROUND = 10;
@@ -58,15 +59,45 @@ export type CreateRoundRequest = z.infer<typeof createRoundRequestSchema>;
 /** What a client sends (defaults not applied yet, e.g. `subcategories` may be left out). */
 export type CreateRoundInput = z.input<typeof createRoundRequestSchema>;
 
-/** A question as the player sees it: no correct answer, options already shuffled. */
-export const roundQuestionSchema = z.strictObject({
+/** How long a player has for a question of each kind (sorting and matching take longer). */
+export const TIME_LIMIT_BY_KIND = { choice: TIME_LIMIT_SECONDS, order: 40, matching: 40 } as const;
+export type QuestionKind = keyof typeof TIME_LIMIT_BY_KIND;
+
+export const matchItemIdSchema = z.string().regex(/^[lr][1-9]$/, 'Unknown item id');
+const itemSchema = z.strictObject({ id: optionIdSchema, text: z.string().min(1) });
+const matchItemSchema = z.strictObject({ id: matchItemIdSchema, text: z.string().min(1) });
+
+/*
+ * A question as the player sees it: no correct answer, items already shuffled. `kind` says how
+ * it is answered; `format` (the content type, e.g. guess_year) only changes the presentation.
+ */
+const questionBase = {
   id: questionIdSchema,
+  format: questionTypeSchema,
   text: z.string().min(1),
-  options: z
-    .array(z.strictObject({ id: optionIdSchema, text: z.string().min(1) }))
-    .min(2)
-    .max(4),
-});
+  timeLimitSeconds: z.number().int().positive(),
+};
+
+export const roundQuestionSchema = z.discriminatedUnion('kind', [
+  z.strictObject({
+    ...questionBase,
+    kind: z.literal('choice'),
+    options: z.array(itemSchema).min(2).max(4),
+  }),
+  /** Put `options` in the right order (shown shuffled, never already in order). */
+  z.strictObject({
+    ...questionBase,
+    kind: z.literal('order'),
+    options: z.array(itemSchema).min(2).max(9),
+  }),
+  /** Pair every left item with a right item (both columns shuffled). */
+  z.strictObject({
+    ...questionBase,
+    kind: z.literal('matching'),
+    left: z.array(matchItemSchema).min(2).max(9),
+    right: z.array(matchItemSchema).min(2).max(9),
+  }),
+]);
 export type RoundQuestion = z.infer<typeof roundQuestionSchema>;
 
 export const roundSchema = z.strictObject({
@@ -92,18 +123,40 @@ export type Round = z.infer<typeof roundSchema>;
 
 export const roundParamsSchema = z.object({ roundId: z.uuid() });
 
-export const answerRequestSchema = z.object({
-  questionId: questionIdSchema,
-  /** null = the timer ran out before the player picked an option. */
-  optionId: optionIdSchema.nullable(),
+export const matchPairSchema = z.strictObject({
+  leftId: matchItemIdSchema,
+  rightId: matchItemIdSchema,
 });
+export type MatchPair = z.infer<typeof matchPairSchema>;
+
+/**
+ * One answer shape per kind: `optionId` for a choice, `order` for sorting, `pairs` for matching.
+ * `optionId: null` means the timer ran out, whatever the kind.
+ */
+export const answerRequestSchema = z
+  .object({
+    questionId: questionIdSchema,
+    optionId: optionIdSchema.nullable().optional(),
+    order: z.array(optionIdSchema).min(2).max(9).optional(),
+    pairs: z.array(matchPairSchema).min(2).max(9).optional(),
+  })
+  .refine(
+    (a) =>
+      [a.optionId !== undefined, a.order !== undefined, a.pairs !== undefined].filter(Boolean)
+        .length === 1,
+    { message: 'Send exactly one of optionId, order or pairs' },
+  );
 export type AnswerRequest = z.infer<typeof answerRequestSchema>;
+export type AnswerInput = z.input<typeof answerRequestSchema>;
 
 export const answerResultSchema = z.strictObject({
   questionId: questionIdSchema,
   correct: z.boolean(),
   timedOut: z.boolean(),
-  correctOptionId: optionIdSchema,
+  /** The correct answer, revealed with the result: one of these is set, by kind. */
+  correctOptionId: optionIdSchema.nullable(),
+  correctOrder: z.array(optionIdSchema).nullable(),
+  correctPairs: z.array(matchPairSchema).nullable(),
   /** Why the answer is right, in the round's language; null when the question has none. */
   explanation: z.string().nullable(),
   pointsAwarded: z.number().int().min(0),

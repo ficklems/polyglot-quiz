@@ -29,6 +29,13 @@ export const SINGLE_ANSWER_TYPES: readonly QuestionType[] = [
   'guess_location',
 ];
 
+/** Every type a round can contain. Order and matching have their own answer shapes. */
+export const PLAYABLE_TYPES: readonly QuestionType[] = [
+  ...SINGLE_ANSWER_TYPES,
+  'order',
+  'matching',
+];
+
 export const DIFFICULTIES = ['easy', 'medium', 'hard'] as const;
 export const difficultySchema = z.enum(DIFFICULTIES);
 export type Difficulty = z.infer<typeof difficultySchema>;

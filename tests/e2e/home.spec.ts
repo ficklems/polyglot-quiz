@@ -87,8 +87,8 @@ test.describe('Home screen', () => {
     await homePage.startRound('Music');
 
     await expect(quizPage.progress).toHaveAttribute('aria-valuenow', '1');
-    await expect(quizPage.answers.first()).toBeEnabled();
-    expect([2, 4]).toContain(await quizPage.answers.count());
+    // Music has choice, order and matching questions: any of them may come first.
+    await expect(quizPage.answerArea).toBeVisible();
     expect((await quizPage.questionMeta()).category).toBe('music');
   });
 });

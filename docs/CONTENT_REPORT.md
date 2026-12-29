@@ -47,32 +47,32 @@ Questions with one correct option (the formats rounds support today), served in 
 
 | Category                                |      UK |    EN |    PL | All records |
 | --------------------------------------- | ------: | ----: | ----: | ----------: |
-| Music (`music`)                         |     235 | 3,635 | 3,635 |       4,005 |
-| History & Events (`history`)            |     104 | 2,523 | 2,523 |       2,539 |
-| Movies & TV (`film_tv`)                 |     122 | 2,673 | 2,673 |       2,686 |
-| Geography (`geography`)                 |     587 | 1,915 | 1,915 |       2,005 |
-| Science (`science`)                     |     246 | 1,300 | 1,300 |       1,332 |
+| Music (`music`)                         |     274 | 3,674 | 3,674 |       4,005 |
+| History & Events (`history`)            |     114 | 2,533 | 2,533 |       2,539 |
+| Movies & TV (`film_tv`)                 |     135 | 2,686 | 2,686 |       2,686 |
+| Geography (`geography`)                 |     676 | 2,004 | 2,004 |       2,005 |
+| Science (`science`)                     |     276 | 1,330 | 1,330 |       1,332 |
 | Sports (`sports`)                       |      59 | 1,339 | 1,339 |       1,339 |
 | Pop Culture (`pop_culture`)             | **4** ⚠ | 1,344 | 1,344 |       1,344 |
 | Animals & Nature (`nature`)             |      19 | 1,067 | 1,067 |       1,068 |
 | Food & Drink (`food`)                   |      34 |   779 |   779 |         779 |
-| Technology & IT (`technology`)          |     224 |   341 |   341 |         345 |
-| Space (`space`)                         |      86 |   383 |   383 |         388 |
-| Human Body (`human_body`)               |      14 |   402 |   402 |         403 |
-| Literature (`literature`)               |      68 |   670 |   670 |         678 |
-| Art & Architecture (`art`)              |      17 |   219 |   219 |         220 |
-| Video Games (`video_games`)             |      65 |   616 |   616 |         626 |
-| Animation (`animation`)                 |      92 |   589 |   589 |         601 |
+| Technology & IT (`technology`)          |     228 |   345 |   345 |         345 |
+| Space (`space`)                         |      89 |   386 |   386 |         388 |
+| Human Body (`human_body`)               |      15 |   403 |   403 |         403 |
+| Literature (`literature`)               |      76 |   678 |   678 |         678 |
+| Art & Architecture (`art`)              |      18 |   220 |   220 |         220 |
+| Video Games (`video_games`)             |      75 |   626 |   626 |         626 |
+| Animation (`animation`)                 |     104 |   601 |   601 |         601 |
 | Fashion & Beauty (`fashion`)            |      21 |   161 |   161 |         161 |
 | Travel (`travel`)                       |      16 |   135 |   135 |         135 |
-| Business & Economics (`business`)       |     189 |   446 |   446 |         447 |
+| Business & Economics (`business`)       |     190 |   447 |   447 |         447 |
 | Mythology & Legends (`mythology`)       |      11 |   232 |   232 |         232 |
-| Languages & Words (`languages`)         |     188 |   622 |   622 |         623 |
+| Languages & Words (`languages`)         |     189 |   623 |   623 |         623 |
 | Psychology (`psychology`)               |      18 |   153 |   153 |         153 |
-| Inventions & Discoveries (`inventions`) |      16 |   225 |   225 |         226 |
-| Transport (`transport`)                 |      16 |   278 |   278 |         279 |
+| Inventions & Discoveries (`inventions`) |      17 |   226 |   226 |         226 |
+| Transport (`transport`)                 |      17 |   279 |   279 |         279 |
 | Holidays & Traditions (`traditions`)    | **6** ⚠ |   501 |   501 |         501 |
-| Historical Mysteries (`mysteries`)      |      18 |    40 |    40 |          41 |
+| Historical Mysteries (`mysteries`)      |      19 |    41 |    41 |          41 |
 | World Records (`records`)               | **5** ⚠ |    88 |    88 |          88 |
 | Nostalgia & Childhood (`nostalgia`)     |      76 |   110 |   110 |         110 |
 | Logic & Puzzles (`logic`)               |      47 |   234 |   234 |         234 |
@@ -81,13 +81,13 @@ Questions with one correct option (the formats rounds support today), served in 
 
 ## Question formats
 
-| Format          | All records | Served in EN | Playable today        |
-| --------------- | ----------: | -----------: | --------------------- |
-| multiple_choice |      19,330 |       18,994 | yes                   |
-| emoji           |          37 |           37 | yes                   |
-| guess_year      |       1,086 |        1,082 | yes                   |
-| order           |         122 |          122 | no (needs its own UI) |
-| higher_lower    |         482 |          482 | yes                   |
-| true_false      |       3,054 |        3,044 | yes                   |
-| guess_location  |          87 |           87 | yes                   |
-| matching        |         103 |          103 | no (needs its own UI) |
+| Format          | All records | Served in EN | Playable today |
+| --------------- | ----------: | -----------: | -------------- |
+| multiple_choice |      19,330 |       18,994 | yes            |
+| emoji           |          37 |           37 | yes            |
+| guess_year      |       1,086 |        1,082 | yes            |
+| order           |         122 |          122 | yes            |
+| higher_lower    |         482 |          482 | yes            |
+| true_false      |       3,054 |        3,044 | yes            |
+| guess_location  |          87 |           87 | yes            |
+| matching        |         103 |          103 | yes            |
