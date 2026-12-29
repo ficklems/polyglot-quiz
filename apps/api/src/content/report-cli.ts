@@ -4,7 +4,7 @@
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { LANGUAGES, SINGLE_ANSWER_TYPES, type Language } from '@pq/shared';
+import { LANGUAGES, PLAYABLE_TYPES, type Language } from '@pq/shared';
 import { DEFAULT_CONTENT_DIR, loadContent } from './load-content';
 
 const content = loadContent();
@@ -73,7 +73,7 @@ lines.push(`| --- | ${LANGUAGES.map(() => '---:').join(' | ')} | ---: |`);
 for (const c of categories) {
   const cells = LANGUAGES.map((lang) => {
     const count = servedIn(lang).filter(
-      (q) => q.record.category === c.id && SINGLE_ANSWER_TYPES.includes(q.record.type),
+      (q) => q.record.category === c.id && PLAYABLE_TYPES.includes(q.record.type),
     ).length;
     return count < 10 ? `**${count}** ⚠` : n(count);
   });
@@ -92,7 +92,7 @@ for (const type of types) {
   const all = questions.filter((q) => q.record.type === type).length;
   const en = servedIn('en').filter((q) => q.record.type === type).length;
   lines.push(
-    `| ${type} | ${n(all)} | ${n(en)} | ${SINGLE_ANSWER_TYPES.includes(type) ? 'yes' : 'no (needs its own UI)'} |`,
+    `| ${type} | ${n(all)} | ${n(en)} | ${PLAYABLE_TYPES.includes(type) ? 'yes' : 'no'} |`,
   );
 }
 lines.push('');

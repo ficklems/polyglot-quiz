@@ -8,12 +8,8 @@ import {
   type AnswerRequest,
   type AnswerResult,
   type CreateRoundRequest,
-  type AnswerKey,
   type Language,
-  type Localization,
-  type OptionId,
   type Round,
-  type RoundQuestion,
   type RoundSummary,
   type Selection,
 } from '@pq/shared';
@@ -34,7 +30,15 @@ import {
 } from '../../content/selection';
 import type { Database } from '../../db/database';
 import { badRequest, conflict, notFound, unprocessable } from '../../lib/http-errors';
-import { createRng, shuffle, type Rng } from '../../lib/random';
+import { createRng, type Rng } from '../../lib/random';
+import {
+  grade,
+  playerQuestion,
+  presentation,
+  timeLimitOf,
+  type Payload,
+  type Shown,
+} from './formats';
 import { topicExists } from '../topics/service';
 
 /**
@@ -57,23 +61,12 @@ type RoundRow = {
 type RoundQuestionRow = {
   position: number;
   question_id: string;
+  type: string;
   answered_option: string | null;
   is_correct: number | null;
   option_order: string;
   payload: string;
 };
-
-type Payload = {
-  localizations: Record<Language, Localization>;
-  answer: AnswerKey;
-};
-
-function correctOptionOf(payload: Payload): OptionId {
-  if (!('correctOptionId' in payload.answer)) {
-    throw new Error('Question has no single correct option');
-  }
-  return payload.answer.correctOptionId;
-}
 
 export type Clock = () => number;
 
@@ -276,7 +269,7 @@ export function createRound(
     type: q.type,
     payload: JSON.parse((payloadOf.get(q.id) as { payload: string }).payload) as Payload,
   }));
-  const orders = picked.map((q) => optionOrder(q.type, q.payload, rng));
+  const orders = picked.map((q) => presentation(q.type, q.payload, rng));
 
   const roundId = randomUUID();
   const startedAt = now();
@@ -318,41 +311,7 @@ export function createRound(
     lang,
     repeatedCount: source.repeatedCount,
     timeLimitSeconds: TIME_LIMIT_SECONDS,
-    questions: picked.map((q, i) => playerQuestion(q.id, q.payload, lang, orders[i] ?? [])),
-  };
-}
-
-/**
- * The order the options are shown in. Shuffled, because in the content the correct answer
- * is usually option o1. True/false keeps a fixed True-then-False order, which is easier to
- * read and gives nothing away since both options are always shown.
- */
-function optionOrder(type: string, payload: Payload, rng: () => number): OptionId[] {
-  const options = payload.localizations.en.options ?? [];
-  if (type === 'true_false') {
-    return [...options]
-      .sort((a, b) => (a.text === 'True' ? -1 : b.text === 'True' ? 1 : 0))
-      .map((o) => o.id);
-  }
-  return shuffle(
-    options.map((o) => o.id),
-    rng,
-  );
-}
-
-/** Builds the player-facing question. The answer key is deliberately left out. */
-function playerQuestion(
-  questionId: string,
-  payload: Payload,
-  lang: Language,
-  order: readonly OptionId[],
-): RoundQuestion {
-  const localization = payload.localizations[lang];
-  const textById = new Map((localization.options ?? []).map((o) => [o.id, o.text]));
-  return {
-    id: questionId,
-    text: localization.prompt,
-    options: order.map((id) => ({ id, text: textById.get(id) ?? '' })),
+    questions: picked.map((q, i) => playerQuestion(q.id, q.type, q.payload, lang, orders[i] ?? [])),
   };
 }
 
@@ -370,7 +329,8 @@ function getRoundRow(db: Database, roundId: string): RoundRow {
 function getRoundQuestions(db: Database, roundId: string): RoundQuestionRow[] {
   return db
     .prepare(
-      `SELECT rq.position, rq.question_id, rq.answered_option, rq.is_correct, rq.option_order, q.payload
+      `SELECT rq.position, rq.question_id, q.type, rq.answered_option, rq.is_correct, rq.option_order,
+              q.payload
          FROM round_questions rq
          JOIN questions q ON q.id = rq.question_id
         WHERE rq.round_id = ?
@@ -399,11 +359,6 @@ export function answerQuestion(
     throw conflict(`Question "${answer.questionId}" is already answered`);
   }
 
-  const shown = JSON.parse(target.option_order) as string[];
-  if (answer.optionId !== null && !shown.includes(answer.optionId)) {
-    throw badRequest(`Option "${answer.optionId}" is not an option of this question`);
-  }
-
   const current = questions.find((q) => q.is_correct === null);
   if (current && current.question_id !== target.question_id) {
     throw conflict('Questions must be answered in order');
@@ -413,15 +368,18 @@ export function answerQuestion(
     throw conflict('Start the next question before answering it');
   }
 
+  const payload = JSON.parse(target.payload) as Payload;
+  const shown = JSON.parse(target.option_order) as Shown;
+  // Throws 400 for an answer that doesn't fit what was shown, before anything is saved.
+  const graded = grade(target.type, payload, shown, answer);
+
   const answeredAt = now();
   const elapsedSeconds = (answeredAt - round.current_started_at) / 1000;
   const timedOut =
-    answer.optionId === null || elapsedSeconds > TIME_LIMIT_SECONDS + TIME_GRACE_SECONDS;
-  const payload = JSON.parse(target.payload) as Payload;
-  const correctOptionId = correctOptionOf(payload);
+    answer.optionId === null || elapsedSeconds > timeLimitOf(target.type) + TIME_GRACE_SECONDS;
   // Sent only now, with the result: before the answer it would give the answer away.
   const explanation = payload.localizations[round.lang]?.explanation?.trim() || null;
-  const correct = !timedOut && answer.optionId === correctOptionId;
+  const correct = !timedOut && graded.correct;
   const pointsAwarded = correct ? POINTS_PER_CORRECT : 0;
   const answeredCount = questions.filter((q) => q.is_correct !== null).length + 1;
   const finished = answeredCount === questions.length;
@@ -433,7 +391,7 @@ export function answerQuestion(
       `UPDATE round_questions
           SET answered_option = ?, timed_out = ?, is_correct = ?, answered_at = ?
         WHERE round_id = ? AND position = ?`,
-    ).run(answer.optionId, timedOut ? 1 : 0, correct ? 1 : 0, answeredAt, roundId, target.position);
+    ).run(graded.stored, timedOut ? 1 : 0, correct ? 1 : 0, answeredAt, roundId, target.position);
     db.prepare(
       `UPDATE rounds SET score = ?, current_started_at = ?, finished_at = ? WHERE id = ?`,
     ).run(score, null, finished ? answeredAt : null, roundId);
@@ -447,7 +405,9 @@ export function answerQuestion(
     questionId: target.question_id,
     correct,
     timedOut,
-    correctOptionId,
+    correctOptionId: graded.correctOptionId,
+    correctOrder: graded.correctOrder,
+    correctPairs: graded.correctPairs,
     explanation,
     pointsAwarded,
     score,
