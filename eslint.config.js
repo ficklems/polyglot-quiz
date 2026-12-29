@@ -11,6 +11,8 @@ export default tseslint.config(
       'apps/api/data/**',
       'tests/playwright-report/**',
       'tests/test-results/**',
+      'tests/allure-results/**',
+      'tests/allure-report/**',
     ],
   },
   js.configs.recommended,

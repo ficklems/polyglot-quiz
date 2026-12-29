@@ -12,3 +12,5 @@ tests/playwright-report/
 tests/test-results/
 tests/blob-report/
 tests/.cache/
+tests/allure-results/
+tests/allure-report/

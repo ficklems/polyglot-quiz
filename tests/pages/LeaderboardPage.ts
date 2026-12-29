@@ -1,6 +1,7 @@
 import type { Locator, Page } from '@playwright/test';
 import type { Language } from '@pq/shared';
 import { text } from '../data/i18n';
+import { step } from './step';
 
 /**
  * Leaderboard table (on the result screen and on its own screen) plus the save form.
@@ -35,7 +36,9 @@ export class LeaderboardPage {
   }
 
   async chooseBoard(name: string): Promise<void> {
-    await this.boardSelect.selectOption({ label: name });
+    return step(`Choose leaderboard "${name}"`, async () => {
+      await this.boardSelect.selectOption({ label: name });
+    });
   }
 
   /** "Play: <board>" on a topic or themed-quiz board. */
@@ -101,7 +104,9 @@ export class LeaderboardPage {
   }
 
   async saveAs(nickname: string): Promise<void> {
-    await this.nicknameInput.fill(nickname);
-    await this.saveButton.click();
+    return step(`Save the score as "${nickname}"`, async () => {
+      await this.nicknameInput.fill(nickname);
+      await this.saveButton.click();
+    });
   }
 }

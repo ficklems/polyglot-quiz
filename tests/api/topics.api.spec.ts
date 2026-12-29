@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test } from '../fixtures';
 import { questionCount, TOPIC_COUNT } from '../data/questions';
 import { apiErrorSchema, healthResponseSchema, LANGUAGES, topicsResponseSchema } from '@pq/shared';
 

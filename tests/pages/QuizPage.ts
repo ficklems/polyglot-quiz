@@ -2,6 +2,7 @@ import type { Locator, Page } from '@playwright/test';
 import type { Language } from '@pq/shared';
 import { correctAnswerText, questionMeta, wrongAnswerText } from '../data/questions';
 import { text } from '../data/i18n';
+import { step } from './step';
 
 /** Locators and actions for the question screen. Assertions stay in the specs. */
 export class QuizPage {
@@ -73,8 +74,10 @@ export class QuizPage {
 
   /** Leaves the round, confirming in the dialog. */
   async quit(): Promise<void> {
-    await this.quitButton.click();
-    await this.leaveRoundButton.click();
+    return step('Leave the round (confirmed)', async () => {
+      await this.quitButton.click();
+      await this.leaveRoundButton.click();
+    });
   }
 
   get quitButton(): Locator {
@@ -107,7 +110,9 @@ export class QuizPage {
   }
 
   async pick(answerText: string): Promise<void> {
-    await this.answer(answerText).click();
+    return step(`Pick answer "${answerText}"`, async () => {
+      await this.answer(answerText).click();
+    });
   }
 
   /** Texts of the options as shown, without the letter badge. */
@@ -117,20 +122,24 @@ export class QuizPage {
 
   /** Answers the question on screen correctly; returns the answer it picked. */
   async answerCorrectly(): Promise<string> {
-    const answerText = await this.correctAnswer();
-    await this.pick(answerText);
-    return answerText;
+    return step('Answer correctly', async () => {
+      const answerText = await this.correctAnswer();
+      await this.pick(answerText);
+      return answerText;
+    });
   }
 
   /** Answers the question on screen with a wrong option; returns the answer it picked. */
   async answerWrongly(): Promise<string> {
-    const answerText = wrongAnswerText(
-      await this.questionText(),
-      await this.optionTexts(),
-      this.lang,
-    );
-    await this.pick(answerText);
-    return answerText;
+    return step('Answer wrongly', async () => {
+      const answerText = wrongAnswerText(
+        await this.questionText(),
+        await this.optionTexts(),
+        this.lang,
+      );
+      await this.pick(answerText);
+      return answerText;
+    });
   }
 
   /** The correct answer to the question on screen, from the test oracle. */
@@ -145,15 +154,19 @@ export class QuizPage {
 
   /** Plays all remaining questions, every answer right or every answer wrong. */
   async playToTheEnd(answers: 'correct' | 'wrong', questions: number): Promise<void> {
-    for (let i = 0; i < questions; i++) {
-      if (answers === 'correct') await this.answerCorrectly();
-      else await this.answerWrongly();
-      await this.continue();
-    }
+    return step(`Play ${questions} questions, every answer ${answers}`, async () => {
+      for (let i = 0; i < questions; i++) {
+        if (answers === 'correct') await this.answerCorrectly();
+        else await this.answerWrongly();
+        await this.continue();
+      }
+    });
   }
 
   /** Moves on after feedback: "Next", or "See result" after the last question. */
   async continue(): Promise<void> {
-    await this.nextButton.or(this.finishButton).click();
+    return step('Go to the next question / result', async () => {
+      await this.nextButton.or(this.finishButton).click();
+    });
   }
 }

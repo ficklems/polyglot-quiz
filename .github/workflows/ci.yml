@@ -5,6 +5,9 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
@@ -65,3 +68,65 @@ jobs:
           name: playwright-report
           path: tests/playwright-report/
           retention-days: 14
+
+      # ---------- Allure ----------
+      # History (trend charts, flaky and "new failure" marks) lives in the published report:
+      # copy its history/ folder into the new results before generating.
+      - name: Fetch Allure history from the published report
+        if: ${{ !cancelled() }}
+        working-directory: tests
+        run: |
+          mkdir -p allure-results/history
+          for f in history.json history-trend.json duration-trend.json categories-trend.json retry-trend.json; do
+            curl -sfL "$ALLURE_SITE/history/$f" -o "allure-results/history/$f" || rm -f "allure-results/history/$f"
+          done
+          ls allure-results/history
+        env:
+          ALLURE_SITE: https://ficklems.github.io/polyglot-quiz
+      - name: Describe this run for Allure
+        if: ${{ !cancelled() }}
+        working-directory: tests
+        run: |
+          cat > allure-results/executor.json <<JSON
+          {
+            "name": "GitHub Actions",
+            "type": "github",
+            "buildName": "#${{ github.run_number }} ${{ github.event_name }} ${{ github.ref_name }}",
+            "buildOrder": ${{ github.run_number }},
+            "buildUrl": "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}",
+            "reportUrl": "https://ficklems.github.io/polyglot-quiz/"
+          }
+          JSON
+      - name: Generate Allure report
+        if: ${{ !cancelled() }}
+        working-directory: tests
+        run: npm run allure:generate
+      - name: Upload Allure report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-report
+          path: tests/allure-report/
+          retention-days: 14
+      # Only main is published, so the public report and its history follow main.
+      - name: Package Allure report for GitHub Pages
+        if: ${{ !cancelled() && github.event_name == 'push' && github.ref == 'refs/heads/main' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: tests/allure-report/
+
+  allure-pages:
+    name: Publish Allure report
+    needs: e2e
+    # Publish failing runs too: a red report is exactly what someone needs to see.
+    if: ${{ !cancelled() && github.event_name == 'push' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

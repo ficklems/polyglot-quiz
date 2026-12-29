@@ -1,6 +1,7 @@
 import type { Locator, Page } from '@playwright/test';
 import type { Language } from '@pq/shared';
 import { text } from '../data/i18n';
+import { step } from './step';
 
 /**
  * Locators and actions for the home screen, in the language the UI is shown in.
@@ -38,9 +39,11 @@ export class HomePage {
 
   /** The panel starts collapsed; opening it twice would close it again. */
   async openSettings(): Promise<void> {
-    if ((await this.settingsToggle.getAttribute('aria-expanded')) !== 'true') {
-      await this.settingsToggle.click();
-    }
+    return step('Open round settings', async () => {
+      if ((await this.settingsToggle.getAttribute('aria-expanded')) !== 'true') {
+        await this.settingsToggle.click();
+      }
+    });
   }
 
   get regionSelect(): Locator {
@@ -164,7 +167,9 @@ export class HomePage {
   }
 
   async goto(): Promise<void> {
-    await this.page.goto('/');
+    return step('Open the home screen', async () => {
+      await this.page.goto('/');
+    });
   }
 
   /** Language buttons are labelled with the language's name in the current UI language. */
@@ -173,27 +178,37 @@ export class HomePage {
   }
 
   async switchLanguage(target: Language): Promise<void> {
-    await this.languageButton(target).click();
-    this.lang = target;
+    return step(`Switch language to ${target}`, async () => {
+      await this.languageButton(target).click();
+      this.lang = target;
+    });
   }
 
   async search(query: string): Promise<void> {
-    await this.searchBox.fill(query);
+    return step(`Search categories for "${query}"`, async () => {
+      await this.searchBox.fill(query);
+    });
   }
 
   /** Finds a category through the search (the list is collapsed) and toggles it. */
   async selectCategory(name: string): Promise<void> {
-    await this.search(name);
-    await this.category(name).click();
+    return step(`Select category "${name}"`, async () => {
+      await this.search(name);
+      await this.category(name).click();
+    });
   }
 
   /** Selects one whole category and starts its (ranked) round. */
   async startRound(categoryName: string): Promise<void> {
-    await this.selectCategory(categoryName);
-    await this.startButton.click();
+    return step(`Start a round of "${categoryName}"`, async () => {
+      await this.selectCategory(categoryName);
+      await this.startButton.click();
+    });
   }
 
   async startCollection(name: string): Promise<void> {
-    await this.collection(name).click();
+    return step(`Start themed quiz "${name}"`, async () => {
+      await this.collection(name).click();
+    });
   }
 }
