@@ -147,7 +147,10 @@ Playwright rules (from the official best practices):
 - API tests use the built-in `request` fixture with `baseURL` from config.
 - Timer tests use Playwright's clock (`page.clock`), never real waiting.
 - Projects in config: Chromium, Firefox, WebKit + mobile viewports (Pixel, iPhone).
-- Traces `on-first-retry` in CI; HTML report uploaded as a CI artifact.
+- Traces `on-first-retry` in CI; HTML report uploaded as a CI artifact; Allure report published
+  from `main` to GitHub Pages (`docs/ALLURE.md`). Page-object actions use `step()` from
+  `tests/pages/step.ts`; Allure labels come from the auto fixture, so specs import `test` from
+  `tests/fixtures` (API specs too).
 - The test oracle for answers is `tests/data/questions.ts`: it loads `content/` with the same
   loader as the API and identifies a question by prompt **and** shown options (generic
   prompts like "Which came first?" repeat).
@@ -178,6 +181,7 @@ Playwright rules (from the official best practices):
 | `npm test`                                                 | Vitest: unit tests (web) + API integration tests via `app.inject()` |
 | `npm run test:e2e`                                         | All Playwright projects (starts servers itself)                     |
 | `npm run test:api`                                         | Playwright API project only                                         |
+| `npm run test:report`                                      | Generate and open the Allure report from the last runs (needs Java) |
 | `npm run content:report`                                   | Validate `content/` and write `docs/CONTENT_REPORT.md`              |
 | `TEST_DATABASE_URL=postgres://… npm test`                  | Also run the Postgres leaderboard-store tests (CI does)             |
 | `PW_CHANNEL=chrome npm run test:e2e -- --project=chromium` | Use an installed Chrome instead of downloading browsers             |

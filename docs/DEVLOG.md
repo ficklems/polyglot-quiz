@@ -4,6 +4,31 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-29 · Allure report on GitHub Pages (branch `feat/allure-report`)
+
+Moved ahead of phase 5 at the owner's request (recruiters ask about Allure integration).
+
+### Done
+
+- `allure-playwright` reporter next to the HTML report; environment info and four failure
+  categories (product defect, test defect, broken, flaky).
+- Auto fixture `allureLabels`: epic (UI/API), feature (spec file), story (describe), severity
+  `critical` for `@smoke`, owner, project. API specs now import `test` from `tests/fixtures`.
+- Page-object actions wrapped in boxed `test.step`s (`tests/pages/step.ts`), so reports show
+  readable steps and failures point at the calling test line.
+- CI: history downloaded from the published report before generating, `executor.json` with the
+  run link, report uploaded as an artifact on every run and published from `main` by a new
+  `allure-pages` job (`deploy-pages`). The owner set Pages → Source: GitHub Actions.
+- `npm run test:report` locally; `docs/ALLURE.md`; README badge and link.
+
+### Verified
+
+- Chromium, Pixel and API locally: 171 passed, report generated with Behaviors (UI/API →
+  features → stories), steps per test, environment. A deliberately failing test landed in
+  "Product defects" with a screenshot and error context attached (test removed afterwards).
+
+---
+
 ## 2026-11-29 · Owner feedback: confirm before leaving, explanations (branch `feat/quit-confirm-explanations`)
 
 ### Done

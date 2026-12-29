@@ -17,12 +17,13 @@ listed in the order they are done.
 | 4   | Languages and regions as independent settings, difficulty incl. Mixed, sampling policy                                                 | **done**                                             |
 | 4½  | Deployment: Render + Neon, live link in the README                                                                                     | **done**: live at https://polyglot-quiz.onrender.com |
 | –   | Owner feedback: play from the leaderboard, players ranked by total, confirm before leaving a round, explanation after each answer      | **done** (PRs #10, #11 and "quit and explanations")  |
+| A   | Allure report: reporter, labels, page-object steps, failure categories, history; published on GitHub Pages                             | **done**: https://ficklems.github.io/polyglot-quiz/  |
 | 5   | Question formats: order and matching first, then the rest, the map (guess location) last                                               | next                                                 |
 | 6a  | Game modes without Multiplayer: Learning (uses the explanations), Random Mix, Review Mistakes (stored in the browser, no accounts)     | planned                                              |
 | 7a  | Official Ukrainian and Polish titles of films and books and names of authors, from Wikidata (not literal translations)                 | planned                                              |
 | 7b  | Ukrainian translation of the general (not country-specific) questions, using the titles from 7a; owner decides how they are reviewed   | planned                                              |
 | 7c  | New content: Taylor Swift themed quiz (facts only, no lyrics), "guess the film from its plot", more topics, explanations where missing | planned                                              |
-| 8   | QA showcase: Allure on GitHub Pages, axe accessibility checks, visual regression, bug reports, test strategy; test-suite restructuring | planned                                              |
+| 8   | QA showcase: axe accessibility checks, visual regression, bug reports, test strategy; test-suite restructuring                         | planned                                              |
 | 9   | README, sources and licenses (final version)                                                                                           | started in phase 2, kept up to date                  |
 | 10  | Demo video preparation                                                                                                                 | planned                                              |
 | 6b  | Multiplayer rooms (WebSocket, synced timers), if time allows                                                                           | optional, last                                       |

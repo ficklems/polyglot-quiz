@@ -4,6 +4,7 @@ A quiz game in **Ukrainian, English and Polish**, built as a QA portfolio projec
 The game is the system under test; **the test suite is the main deliverable**.
 
 ![CI](https://github.com/ficklems/polyglot-quiz/actions/workflows/ci.yml/badge.svg)
+[![Allure report](https://img.shields.io/badge/Allure-test%20report-orange)](https://ficklems.github.io/polyglot-quiz/)
 
 **▶ Play: <https://polyglot-quiz.onrender.com>** (free hosting: the first visit after a quiet
 period can take up to a minute while the server wakes up)
@@ -41,6 +42,9 @@ The browser never receives the correct answers in advance: they come back only a
 player answers. The time limit is enforced on the server too (20 s + 2 s grace).
 
 ## What's tested and how
+
+**Test report:** [Allure, published from every run on `main`](https://ficklems.github.io/polyglot-quiz/)
+(trends, steps, screenshots on failure, failure categories). Setup: [docs/ALLURE.md](docs/ALLURE.md).
 
 | Level           | Tool                      | Examples                                                                                                       |
 | --------------- | ------------------------- | -------------------------------------------------------------------------------------------------------------- |
