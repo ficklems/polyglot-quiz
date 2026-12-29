@@ -112,9 +112,9 @@ describe('difficulty setting', () => {
       difficulty: 'easy',
     });
 
-    // 1 music + 2 history + the playable easy memes (some memes are withheld or not playable).
+    // 1 music + 2 history + the playable easy memes (incl. the order question; some withheld).
     expect(res.statusCode).toBe(422);
-    expect(res.json().message).toMatch(/has 7 questions .*difficulty easy\), a round needs 10/);
+    expect(res.json().message).toMatch(/has 8 questions .*difficulty easy\), a round needs 10/);
   });
 
   it('Millionaire Challenge keeps its own sequence whatever the level', async () => {

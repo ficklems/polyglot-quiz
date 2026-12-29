@@ -8,7 +8,7 @@ import {
   type OverallResponse,
   type Round,
 } from '@pq/shared';
-import { correctOptionId } from '../data/questions';
+import { correctAnswerBody, wrongAnswerBody } from '../data/questions';
 
 /** Thin API client for tests: sets up state over HTTP instead of clicking through the UI. */
 export class QuizApi {
@@ -32,10 +32,9 @@ export class QuizApi {
     const round = await this.createRound(body);
     for (const [i, q] of round.questions.entries()) {
       if (i > 0) await this.request.post(`/api/rounds/${round.roundId}/next`);
-      const correct = correctOptionId(q.id);
-      const optionId = i < correctAnswers ? correct : correct === 'o1' ? 'o2' : 'o1';
+      const answer = i < correctAnswers ? correctAnswerBody(q.id) : wrongAnswerBody(q.id);
       const res = await this.request.post(`/api/rounds/${round.roundId}/answers`, {
-        data: { questionId: q.id, optionId },
+        data: { questionId: q.id, ...answer },
       });
       expect(res.status()).toBe(200);
     }

@@ -1,8 +1,15 @@
 import { POINTS_PER_CORRECT, QUESTIONS_PER_ROUND, TIME_LIMIT_SECONDS } from '@pq/shared';
 import { text } from '../data/i18n';
+import { nonChoiceCount } from '../data/questions';
 import { expect, test } from '../fixtures';
 
 const TOPIC = 'General Knowledge';
+
+// These tests are about choice questions (option buttons, marks): the topic must have no
+// order or matching questions, or a test could meet one by chance.
+test.beforeAll(() => {
+  expect(nonChoiceCount('general', 'en') + nonChoiceCount('general', 'pl')).toBe(0);
+});
 
 test.describe('Quiz round', () => {
   test('a perfect round ends with the maximum score @smoke', async ({

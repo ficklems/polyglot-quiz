@@ -1,5 +1,5 @@
 import { beforeAll, describe, expect, it } from 'vitest';
-import { LANGUAGES, QUESTIONS_PER_ROUND, SINGLE_ANSWER_TYPES } from '@pq/shared';
+import { LANGUAGES, QUESTIONS_PER_ROUND, PLAYABLE_TYPES } from '@pq/shared';
 import { loadContent, type ContentBundle } from '../src/content/load-content';
 import { collectionPlan, matchesCollection } from '../src/content/selection';
 
@@ -46,7 +46,7 @@ describe('content dataset', () => {
     (lang) => {
       for (const category of content.categories) {
         const playable = served(lang).filter(
-          (q) => q.record.category === category.id && SINGLE_ANSWER_TYPES.includes(q.record.type),
+          (q) => q.record.category === category.id && PLAYABLE_TYPES.includes(q.record.type),
         );
         expect(playable.length, category.id).toBeGreaterThanOrEqual(QUESTIONS_PER_ROUND);
       }
@@ -96,7 +96,7 @@ describe('content dataset', () => {
   it('every themed quiz has enough questions for a round in English and Polish', () => {
     const playable = (lang: (typeof LANGUAGES)[number]) =>
       served(lang)
-        .filter((q) => (SINGLE_ANSWER_TYPES as readonly string[]).includes(q.record.type))
+        .filter((q) => (PLAYABLE_TYPES as readonly string[]).includes(q.record.type))
         .map((q) => q.record);
     for (const lang of ['en', 'pl'] as const) {
       const pool = playable(lang);

@@ -249,7 +249,7 @@ describe('POST /api/rounds/:roundId/answers', () => {
     const round = await startRound(app, { seed: 11 });
 
     const firstIsCorrect = round.questions.filter(
-      (q) => q.options[0]?.id === correctOptionOf(q.id),
+      (q) => q.kind === 'choice' && q.options[0]?.id === correctOptionOf(q.id),
     );
     expect(firstIsCorrect.length).toBeLessThan(round.questions.length);
   });

@@ -1,6 +1,6 @@
 import {
   resolveRegion,
-  SINGLE_ANSWER_TYPES,
+  PLAYABLE_TYPES,
   type Language,
   type QuestionRecord,
   type RegionPreference,
@@ -16,7 +16,7 @@ const content = loadContent();
 const served = (lang: Language) => content.questions.filter((q) => q.exclusions[lang].length === 0);
 
 const playable = (lang: Language) =>
-  served(lang).filter((q) => SINGLE_ANSWER_TYPES.includes(q.record.type));
+  served(lang).filter((q) => PLAYABLE_TYPES.includes(q.record.type));
 
 const normalize = (s: string) => s.replace(/\s+/g, ' ').trim();
 
@@ -29,8 +29,10 @@ function findOnScreen(prompt: string, optionTexts: string[], lang: Language): Qu
   const match = served(lang).find(({ record }) => {
     const loc = record.localizations[lang];
     if (normalize(loc.prompt) !== normalize(prompt)) return false;
+    // Choice and order show `options`; matching shows both columns.
+    const items = [...(loc.options ?? []), ...(loc.leftItems ?? []), ...(loc.rightItems ?? [])];
     return (
-      (loc.options ?? [])
+      items
         .map((o) => normalize(o.text))
         .sort()
         .join('|') === shown
@@ -56,6 +58,69 @@ export function correctAnswerText(prompt: string, optionTexts: string[], lang: L
 
 export function wrongAnswerText(prompt: string, optionTexts: string[], lang: Language): string {
   return optionText(findOnScreen(prompt, optionTexts, lang), lang, 'wrong');
+}
+
+/** The texts of an order question's items in the right order. */
+export function correctOrderTexts(prompt: string, itemTexts: string[], lang: Language): string[] {
+  const record = findOnScreen(prompt, itemTexts, lang);
+  if (!('orderedOptionIds' in record.answer))
+    throw new Error(`${record.id} is not an order question`);
+  const text = new Map((record.localizations[lang].options ?? []).map((o) => [o.id, o.text]));
+  return record.answer.orderedOptionIds.map((id) => text.get(id)!);
+}
+
+/** Left text → right text of a matching question's correct pairs. */
+export function correctPairTexts(
+  prompt: string,
+  shownTexts: string[],
+  lang: Language,
+): Map<string, string> {
+  const record = findOnScreen(prompt, shownTexts, lang);
+  if (!('pairs' in record.answer)) throw new Error(`${record.id} is not a matching question`);
+  const loc = record.localizations[lang];
+  const left = new Map((loc.leftItems ?? []).map((i) => [i.id, i.text]));
+  const right = new Map((loc.rightItems ?? []).map((i) => [i.id, i.text]));
+  return new Map(record.answer.pairs.map((p) => [left.get(p.leftId)!, right.get(p.rightId)!]));
+}
+
+type AnswerBody =
+  { optionId: string } | { order: string[] } | { pairs: { leftId: string; rightId: string }[] };
+
+function keyOf(questionId: string) {
+  const q = content.questions.find((x) => x.record.id === questionId);
+  if (!q) throw new Error(`Unknown question ${questionId}`);
+  return q.record.answer;
+}
+
+/** The right answer over the API, in the shape its kind needs. */
+export function correctAnswerBody(questionId: string): AnswerBody {
+  const key = keyOf(questionId);
+  if ('orderedOptionIds' in key) return { order: key.orderedOptionIds };
+  if ('pairs' in key) return { pairs: key.pairs };
+  return { optionId: key.correctOptionId };
+}
+
+/** A wrong answer of the right shape: another option, the reversed order, shifted pairs. */
+export function wrongAnswerBody(questionId: string): AnswerBody {
+  const key = keyOf(questionId);
+  if ('orderedOptionIds' in key) return { order: [...key.orderedOptionIds].reverse() };
+  if ('pairs' in key) {
+    const rights = key.pairs.map((p) => p.rightId);
+    return {
+      pairs: key.pairs.map((p, i) => ({
+        leftId: p.leftId,
+        rightId: rights[(i + 1) % rights.length]!,
+      })),
+    };
+  }
+  return { optionId: key.correctOptionId === 'o1' ? 'o2' : 'o1' };
+}
+
+/** Order and matching questions of a topic: tests about choice-question UI need none. */
+export function nonChoiceCount(topicId: string, lang: Language): number {
+  return playable(lang).filter(
+    (q) => q.record.category === topicId && ['order', 'matching'].includes(q.record.type),
+  ).length;
 }
 
 export function correctOptionId(questionId: string): string {

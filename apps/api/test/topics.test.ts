@@ -39,9 +39,9 @@ describe('GET /api/topics', () => {
 
     expect(count(en, 'music')).toBe(15);
     // memes fixture: true/false, flagged-in-uk, machine-translated-uk, one of two exact
-    // duplicates. Not counted: profanity, the second duplicate, an "order" question.
-    expect(count(en, 'memes')).toBe(4);
-    expect(count(uk, 'memes')).toBe(2);
+    // duplicates, an order and a matching question. Not counted: profanity, the second duplicate.
+    expect(count(en, 'memes')).toBe(6);
+    expect(count(uk, 'memes')).toBe(4);
   });
 
   it('rejects an unsupported language with 400 and a detail for "lang"', async () => {
