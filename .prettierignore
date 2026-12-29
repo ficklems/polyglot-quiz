@@ -4,3 +4,5 @@ apps/api/data
 package-lock.json
 tests/playwright-report
 tests/test-results
+tests/allure-results
+tests/allure-report

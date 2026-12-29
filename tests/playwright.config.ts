@@ -1,3 +1,4 @@
+import { join } from 'node:path';
 import { defineConfig, devices } from '@playwright/test';
 
 const isCI = !!process.env.CI;
@@ -12,9 +13,42 @@ export default defineConfig({
   forbidOnly: isCI,
   retries: isCI ? 2 : 0,
   workers: isCI ? 2 : undefined,
-  reporter: isCI
-    ? [['html', { open: 'never' }], ['github']]
-    : [['html', { open: 'never' }], ['list']],
+  reporter: [
+    ['html', { open: 'never' }],
+    isCI ? ['github'] : ['list'],
+    // Allure: results in allure-results/, turned into a report by `npm run allure:generate`;
+    // CI publishes it with history on GitHub Pages (docs/ALLURE.md).
+    [
+      'allure-playwright',
+      {
+        // Absolute, so results land in tests/ whether Playwright runs from here or the root.
+        resultsDir: join(import.meta.dirname, 'allure-results'),
+        // Only our own steps (test.step in page objects), not every locator call.
+        detail: false,
+        environmentInfo: {
+          'App under test': 'Polyglot Quiz (web + API)',
+          'Node.js': process.version,
+          Browsers: 'Chromium, Firefox, WebKit, Pixel 7, iPhone 15',
+          CI: isCI ? 'GitHub Actions' : 'local',
+          Commit: process.env.GITHUB_SHA?.slice(0, 7) ?? 'local',
+        },
+        categories: [
+          {
+            name: 'Product defects (assertion failed)',
+            messageRegex: '.*expect\\(.*\\).*(failed|to(Be|Have|Equal|Contain)).*',
+            matchedStatuses: ['failed'],
+          },
+          {
+            name: 'Test defects (timeout, locator, setup)',
+            messageRegex: '.*(Timeout|timed out|strict mode violation|waiting for).*',
+            matchedStatuses: ['failed', 'broken'],
+          },
+          { name: 'Broken tests (errors outside assertions)', matchedStatuses: ['broken'] },
+          { name: 'Flaky (passed on retry)', matchedStatuses: ['passed'], flaky: true },
+        ],
+      },
+    ],
+  ],
   use: {
     baseURL,
     trace: 'on-first-retry',

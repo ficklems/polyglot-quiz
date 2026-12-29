@@ -4,6 +4,7 @@ import { HomePage } from '../pages/HomePage';
 import { LeaderboardPage } from '../pages/LeaderboardPage';
 import { QuizPage } from '../pages/QuizPage';
 import { ResultPage } from '../pages/ResultPage';
+import { applyAllureLabels } from './allure-labels';
 import { QuizApi } from './quiz-api';
 
 type Options = {
@@ -14,6 +15,8 @@ type Options = {
 };
 
 type Fixtures = {
+  /** Runs for every test: Allure labels (epic, feature, story, severity, owner). */
+  allureLabels: void;
   homePage: HomePage;
   quizPage: QuizPage;
   resultPage: ResultPage;
@@ -41,6 +44,15 @@ export const test = base.extend<Options & Fixtures>({
     );
     await use(page);
   },
+
+  allureLabels: [
+    // eslint-disable-next-line no-empty-pattern
+    async ({}, use, testInfo) => {
+      await applyAllureLabels(testInfo);
+      await use();
+    },
+    { auto: true },
+  ],
 
   homePage: async ({ page, uiLang }, use) => {
     await use(new HomePage(page, uiLang));

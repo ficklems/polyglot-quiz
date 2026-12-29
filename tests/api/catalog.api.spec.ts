@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test } from '../fixtures';
 import { apiErrorSchema, catalogResponseSchema, LANGUAGES, roundSchema } from '@pq/shared';
 import {
   COLLECTION_COUNT,
