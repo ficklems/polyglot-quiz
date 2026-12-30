@@ -1,6 +1,7 @@
 import type { QuestionRecord } from '@pq/shared';
 import { describe, expect, it } from 'vitest';
 import {
+  approveTitles,
   chooseMatch,
   parseResults,
   titleCandidates,
@@ -187,11 +188,27 @@ describe('chooseMatch', () => {
     expect(entry.status).toBe('not_found');
   });
 
-  it('marks near-equal works as ambiguous for the owner', () => {
-    const entry = chooseMatch(candidate(), [film({ links: 50 }), film({ item: 'Q3', links: 40 })]);
+  it('marks near-equal works with other titles as ambiguous for the owner', () => {
+    const entry = chooseMatch(candidate(), [
+      film({ links: 50, uk: 'Титанік' }),
+      film({ item: 'Q3', year: 1953, links: 40, uk: 'Титанік 1953' }),
+    ]);
 
     expect(entry.status).toBe('ambiguous');
     expect(entry.notes[0]).toMatch(/Several works/);
+    expect(entry.alternatives).toEqual([
+      { wikidata: 'Q3', year: 1953, links: 40, uk: 'Титанік 1953' },
+    ]);
+  });
+
+  it('does not ask which work when the namesakes share their titles', () => {
+    const entry = chooseMatch(candidate({ kinds: [] }), [
+      film({ links: 50, uk: 'Грона гніву', pl: 'Grona gniewu' }),
+      film({ item: 'Q3', class: 'Q8261', links: 45, uk: 'Грона гніву', pl: 'Grona gniewu' }),
+    ]);
+
+    expect(entry.status).toBe('found');
+    expect(entry.notes).toEqual([]);
   });
 
   it('notes a missing title and a label that differs from the article', () => {
@@ -199,25 +216,82 @@ describe('chooseMatch', () => {
 
     expect(entry.uk!.title).toBe('Титанік 2');
     expect(entry.notes).toEqual([
-      'UA label and Wikipedia article differ',
+      'UA label «Титанік» and Wikipedia article «Титанік 2» differ',
       'No PL title on Wikidata: keep the original or find the release title',
     ]);
+  });
+
+  it('notes a Ukrainian title written in Latin letters', () => {
+    const entry = chooseMatch(candidate(), [film({ uk: 'Titanic', pl: 'Titanic' })]);
+    expect(entry.notes).toEqual(['UA title is in Latin letters: check the release title']);
+  });
+
+  it('accepts a Ukrainian title made of digits', () => {
+    const entry = chooseMatch(candidate({ title: '1984', kinds: ['book'] }), [
+      film({ label: '1984', class: 'Q8261', uk: '1984', pl: 'Rok 1984' }),
+    ]);
+    expect(entry.notes).toEqual([]);
+  });
+});
+
+describe('approveTitles', () => {
+  const entries = [
+    candidate({ title: 'A' }),
+    candidate({ title: 'B' }),
+    candidate({ title: 'C' }),
+  ].map((c) => chooseMatch(c, []));
+
+  it('approves every title except the numbers given', () => {
+    const result = approveTitles(entries, [2]);
+
+    expect(result.entries.map((e) => e.review)).toEqual(['approved', 'draft', 'approved']);
+    expect(result).toMatchObject({ approved: 2, drafts: 1, unknownNumbers: [] });
+  });
+
+  it('reports numbers that are not in the sheet', () => {
+    expect(approveTitles(entries, [0, 4]).unknownNumbers).toEqual([0, 4]);
   });
 });
 
 describe('titlesSheet', () => {
-  it('lists the titles to check first, then the consistent ones and the ones not found', () => {
+  it('groups the titles by what the owner has to do, numbered by their place in the file', () => {
     const consistent = chooseMatch(candidate(), [film({ uk: 'Титанік', pl: 'Titanic' })]);
-    const toCheck = chooseMatch(candidate({ title: 'Up' }), [
+    const partial = chooseMatch(candidate({ title: 'Up' }), [
       film({ label: 'Up', uk: 'Вперед і вгору' }),
+    ]);
+    const which = chooseMatch(candidate({ title: 'Scarface', questionIds: ['Q9'] }), [
+      film({ label: 'Scarface', links: 50, uk: 'Обличчя зі шрамом' }),
+      film({ label: 'Scarface', item: 'Q5', year: 1932, links: 40 }),
     ]);
     const missing = chooseMatch(candidate({ title: 'Obscure' }), []);
 
-    const sheet = titlesSheet([consistent, toCheck, missing], 'Titles');
+    const sheet = titlesSheet(
+      [consistent, partial, which, missing],
+      'Titles',
+      new Map([['Q9', 'Who directed the 1983 film "Scarface"?']]),
+    );
 
-    expect(sheet).toContain('3 titles from the questions: 1 consistent, 1 to check, 1 not found.');
-    expect(sheet.indexOf('## To check')).toBeLessThan(sheet.indexOf('## Consistent'));
-    expect(sheet).toContain('| Up | — | Вперед і вгору | — |');
-    expect(sheet).toContain('- Obscure (1)');
+    expect(sheet).toContain('4 titles from the questions: 0 approved, 4 awaiting review.');
+    const order = [
+      '## 1. Which work',
+      '## 2. Titles to compare',
+      '## 3. UA or PL',
+      '## 4. Consistent',
+      '## 5. Not found',
+    ];
+    expect(order.map((h) => sheet.indexOf(h))).toEqual(
+      order.map((h) => sheet.indexOf(h)).sort((a, b) => a - b),
+    );
+    expect(sheet).toContain('| 2 | Up | — | Вперед і вгору | — |');
+    expect(sheet).toContain('Also: [Q5](https://www.wikidata.org/wiki/Q5) 1932 — / —');
+    expect(sheet).toContain('Q: Who directed the 1983 film "Scarface"?');
+    expect(sheet).toContain('- #4 Obscure (1)');
+  });
+
+  it('leaves approved titles out', () => {
+    const { entries } = approveTitles([chooseMatch(candidate(), [])], []);
+    expect(titlesSheet(entries, 'Titles')).toContain(
+      '1 titles from the questions: 1 approved, 0 awaiting review.',
+    );
   });
 });

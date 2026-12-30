@@ -12,6 +12,7 @@ import {
 } from '@pq/shared';
 import { DEFAULT_CONTENT_DIR, loadContent, type ContentBundle } from '../src/content/load-content';
 import { collectionPlan, matchesCollection } from '../src/content/selection';
+import { titleCandidates, type TitleCandidate, type TitleEntry } from '../src/content/titles';
 
 // The real content in content/: 24k records, loaded once (about a second).
 let content: ContentBundle;
@@ -331,6 +332,47 @@ describe('Ukrainian translations (content/translations/uk)', () => {
 });
 
 /** The rows of content/translations/uk/*.jsonl. */
+describe('film, series and book titles (content/titles)', () => {
+  const read = <T>(file: string) =>
+    JSON.parse(readFileSync(join(DEFAULT_CONTENT_DIR, 'titles', file), 'utf8')) as T;
+  const candidates = read<TitleCandidate[]>('candidates.json');
+  const entries = read<TitleEntry[]>('titles.json');
+
+  it('list every title the questions mention (rerun content:titles-extract after content changes)', () => {
+    expect(candidates).toEqual(titleCandidates(content.questions.map((q) => q.record)));
+  });
+
+  it('have a Wikidata lookup for every title, with the same questions', () => {
+    expect(entries.map((e) => [e.title, e.questionIds])).toEqual(
+      candidates.map((c) => [c.title, c.questionIds]),
+    );
+  });
+
+  it('name a work exactly when one was found', () => {
+    for (const e of entries) {
+      expect(e.wikidata === undefined, e.title).toBe(e.status === 'not_found');
+    }
+  });
+
+  it('give a reason for every title that needs a check', () => {
+    for (const e of entries.filter((e) => e.status !== 'found')) {
+      expect(e.notes.length, e.title).toBeGreaterThan(0);
+    }
+  });
+
+  it('write Ukrainian titles in Cyrillic (or digits), or flag them for the owner', () => {
+    const latin = entries.filter(
+      (e) =>
+        e.review === 'draft' &&
+        e.uk?.title &&
+        /\p{Script=Latin}/u.test(e.uk.title) &&
+        !/\p{Script=Cyrillic}/u.test(e.uk.title) &&
+        !e.notes.some((n) => n.includes('Latin letters')),
+    );
+    expect(latin.map((e) => e.title)).toEqual([]);
+  });
+});
+
 function translationRows(): TranslationOverride[] {
   const dir = join(DEFAULT_CONTENT_DIR, 'translations', 'uk');
   return readdirSync(dir)
