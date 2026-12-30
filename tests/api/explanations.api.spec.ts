@@ -43,14 +43,20 @@ test.describe('Explanations over the API', () => {
     ['music/polish_music', 'pl'],
     ['music/ukrainian_music', 'uk'],
     ['food/national_dishes', 'en'],
+    ['film_tv/emoji', 'uk'],
+    ['history/forensics', 'pl'],
   ] as const) {
-    test(`an answer never comes with a text that only repeats it (${subcategory}, ${lang})`, async ({
+    test(`every archive question is explained, never with a text that only repeats the answer (${subcategory}, ${lang})`, async ({
       request,
     }) => {
       const found = await explanationsOf(request, subcategory, lang);
 
       for (const [id, explanation] of found) {
         expect(explanation ?? '', id).not.toMatch(ANSWER_ONLY);
+        // Imported OpenTriviaQA questions (OPEN-*) came without explanations.
+        if (id.startsWith('OPEN-')) continue;
+        expect(explanation, id).toBe(explanationOf(id, lang));
+        expect(explanation?.length ?? 0, id).toBeGreaterThan(20);
       }
     });
   }

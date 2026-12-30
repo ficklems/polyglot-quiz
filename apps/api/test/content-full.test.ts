@@ -1,6 +1,14 @@
+import { readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';
-import { LANGUAGES, QUESTIONS_PER_ROUND, PLAYABLE_TYPES, type Language } from '@pq/shared';
-import { loadContent, type ContentBundle } from '../src/content/load-content';
+import {
+  LANGUAGES,
+  QUESTIONS_PER_ROUND,
+  PLAYABLE_TYPES,
+  type Language,
+  type QuestionRecord,
+} from '@pq/shared';
+import { DEFAULT_CONTENT_DIR, loadContent, type ContentBundle } from '../src/content/load-content';
 import { collectionPlan, matchesCollection } from '../src/content/selection';
 
 // The real content in content/: 24k records, loaded once (about a second).
@@ -189,8 +197,28 @@ describe('explanations (content/explanations)', () => {
   it('apply every written row: no unknown ids, no invalid rows', () => {
     expect(content.report.explanations.unknownIds).toEqual([]);
     expect(content.report.explanations.invalidRows).toEqual([]);
-    expect(content.report.explanations.written).toBeGreaterThanOrEqual(100);
+    expect(content.report.explanations.written).toBeGreaterThanOrEqual(515);
   });
+
+  it('leave no answer-only explanation to hide', () => {
+    expect(content.report.explanations.hiddenAnswerOnly).toEqual({ uk: 0, en: 0, pl: 0 });
+  });
+
+  // Imported OpenTriviaQA records (OPEN-*) came without explanations; everything else has one.
+  it.each(LANGUAGES)('give every served question outside the imported trivia one in %s', (lang) => {
+    const missing = served(lang).filter(
+      (q) => !q.record.id.startsWith('OPEN-') && !q.record.localizations[lang].explanation?.trim(),
+    );
+    expect(missing.map((q) => q.record.id)).toEqual([]);
+  });
+
+  it.each(LANGUAGES)(
+    'never name the answer of another question of the same subcategory in %s',
+    (lang) => {
+      const leaks = giveaways(content, lang, writtenIds());
+      expect(leaks).toEqual([]);
+    },
+  );
 
   it.each(LANGUAGES)('never serve a text that only repeats the answer in %s', (lang) => {
     const answerOnly = served(lang).filter((q) =>
@@ -232,3 +260,70 @@ describe('explanations (content/explanations)', () => {
     }
   });
 });
+
+/** Ids of the rows in content/explanations/*.jsonl (the explanations written for the project). */
+function writtenIds(): Set<string> {
+  const dir = join(DEFAULT_CONTENT_DIR, 'explanations');
+  const ids = readdirSync(dir)
+    .filter((f) => f.endsWith('.jsonl'))
+    .flatMap((f) => readFileSync(join(dir, f), 'utf8').split('\n'))
+    .filter((line) => line.trim() !== '')
+    .map((line) => (JSON.parse(line) as { id: string }).id);
+  return new Set(ids);
+}
+
+function correctText(record: QuestionRecord, lang: Language): string | undefined {
+  const answer = record.answer as { correctOptionId?: string };
+  if (record.type === 'true_false' || !answer.correctOptionId) return undefined;
+  return record.localizations[lang].options?.find((o) => o.id === answer.correctOptionId)?.text;
+}
+
+/** Everything the player already sees with the question: its prompt, options and items. */
+function shownText(record: QuestionRecord, lang: Language): string {
+  const loc = record.localizations[lang];
+  return [
+    loc.prompt,
+    ...(loc.options ?? []).map((o) => o.text),
+    ...(loc.leftItems ?? []).map((i) => i.text),
+    ...(loc.rightItems ?? []).map((i) => i.text),
+  ]
+    .join(' ')
+    .toLowerCase();
+}
+
+const escapeRegExp = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/**
+ * Written explanations that contain the correct answer of another served question of the same
+ * subcategory: both can appear in one round, so the explanation would give the other one away.
+ * Short answers (under 4 characters) and numbers below 1000 are too common to check, and so are
+ * the answers of the imported trivia (OPEN-*: “June”, “France”, “piano”); those collisions were
+ * reviewed by hand.
+ */
+function giveaways(bundle: ContentBundle, lang: Language, written: Set<string>): string[] {
+  const groups = new Map<string, QuestionRecord[]>();
+  for (const q of bundle.questions) {
+    if (q.exclusions[lang].length > 0) continue;
+    const key = `${q.record.category}/${q.record.subcategory}`;
+    groups.set(key, [...(groups.get(key) ?? []), q.record]);
+  }
+  const leaks: string[] = [];
+  for (const records of groups.values()) {
+    for (const record of records.filter((r) => written.has(r.id))) {
+      const explanation = record.localizations[lang].explanation ?? '';
+      const shown = shownText(record, lang);
+      for (const other of records) {
+        if (other.id === record.id || other.id.startsWith('OPEN-')) continue;
+        const answer = correctText(other, lang)?.trim().toLowerCase();
+        if (!answer || answer.length < 4 || /^\d{1,3}$/.test(answer) || shown.includes(answer))
+          continue;
+        const pattern = new RegExp(
+          `(?<![\\p{L}\\p{N}])${escapeRegExp(answer)}(?![\\p{L}\\p{N}])`,
+          'iu',
+        );
+        if (pattern.test(explanation)) leaks.push(`${record.id} names “${answer}” (${other.id})`);
+      }
+    }
+  }
+  return leaks;
+}
