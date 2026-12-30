@@ -1,4 +1,4 @@
-import { isLanguage, type Language, type Round } from '@pq/shared';
+import { isLanguage, type GameMode, type Language, type Round } from '@pq/shared';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { LeaderboardScreen } from '../features/leaderboard/components/LeaderboardScreen';
@@ -22,8 +22,9 @@ type View =
       roundId: string;
       source: RoundSource;
       title: string;
-      /** null for a custom mix, which isn't ranked. */
+      /** null for an unranked round (custom mix, learning, random mix, other settings). */
       board: Board | null;
+      mode: GameMode;
       score: number;
       correctCount: number;
       total: number;
@@ -90,6 +91,7 @@ export function App() {
                 source: view.source,
                 title: view.title,
                 board: boardOfRound(view.round),
+                mode: view.round.mode,
                 ...r,
               })
             }
@@ -100,6 +102,7 @@ export function App() {
             key={view.roundId}
             roundId={view.roundId}
             board={view.board}
+            mode={view.mode}
             title={view.title}
             score={view.score}
             correctCount={view.correctCount}

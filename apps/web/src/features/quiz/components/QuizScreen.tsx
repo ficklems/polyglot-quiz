@@ -36,6 +36,8 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
 
   const question = round.questions[index];
   const total = round.questions.length;
+  // Learning mode: no timer; "show the answer" stands in for running out of time.
+  const timed = round.timed;
   const isLast = index === total - 1;
 
   const send = useCallback(
@@ -92,17 +94,16 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
     result?.correctOptionId != null ? optionText(question, result.correctOptionId) : '';
   // Order and matching show the right answer in place, so the message only points to it.
   const shownInPlace = question.kind !== 'choice';
+  const missed = !result?.timedOut ? 'Wrong' : timed ? 'Timeout' : 'Skipped';
   const feedback = !result
     ? null
     : result.correct
       ? t('quiz.feedbackCorrect', { points: result.pointsAwarded })
       : question.kind === 'map'
-        ? t(result.timedOut ? 'quiz.feedbackTimeoutMap' : 'quiz.feedbackWrongMap')
+        ? t(`quiz.feedback${missed}Map`)
         : shownInPlace
-          ? t(result.timedOut ? 'quiz.feedbackTimeoutBelow' : 'quiz.feedbackWrongBelow')
-          : result.timedOut
-            ? t('quiz.feedbackTimeout', { answer: correctText })
-            : t('quiz.feedbackWrong', { answer: correctText });
+          ? t(`quiz.feedback${missed}Below`)
+          : t(`quiz.feedback${missed}`, { answer: correctText });
 
   return (
     <div className="quiz">
@@ -160,12 +161,23 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
             ))}
           </div>
         </div>
-        <QuestionTimer
-          key={question.id}
-          running={phase === 'answering'}
-          limitSeconds={question.timeLimitSeconds}
-          onExpire={onTimeUp}
-        />
+        {timed ? (
+          <QuestionTimer
+            key={question.id}
+            running={phase === 'answering'}
+            limitSeconds={question.timeLimitSeconds}
+            onExpire={onTimeUp}
+          />
+        ) : (
+          <div className="timer timer--off" role="img" aria-label={t('modes.noTimerLabel')}>
+            <span className="timer-value" aria-hidden="true">
+              ∞
+            </span>
+            <span className="timer-unit" aria-hidden="true">
+              {t('modes.noTimer')}
+            </span>
+          </div>
+        )}
       </div>
 
       <section className="question-card" aria-live="polite">
@@ -237,7 +249,7 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
       <div className="quiz-bottom">
         {feedback && (
           <p
-            className={`feedback ${result?.correct ? 'feedback--ok' : 'feedback--bad'}`}
+            className={`feedback feedback--${result?.correct ? 'ok' : missed === 'Skipped' ? 'neutral' : 'bad'}`}
             role="status"
           >
             {feedback}
@@ -247,6 +259,11 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
           <p className="explanation">
             <span className="explanation-label">{t('quiz.explanation')}</span> {result.explanation}
           </p>
+        )}
+        {!timed && phase === 'answering' && (
+          <button type="button" className="secondary-button" onClick={() => void onTimeUp()}>
+            {t('quiz.showAnswer')}
+          </button>
         )}
         {phase === 'error' && (
           <p className="status status--error" role="alert">

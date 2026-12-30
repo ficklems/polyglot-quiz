@@ -5,7 +5,7 @@
   "home": {
     "eyebrow": "Quiz w trzech językach",
     "title": "Ułóż swój quiz",
-    "subtitle": "Wybierz kategorie albo quiz tematyczny. 20 sekund na pytanie.",
+    "subtitle": "Wybierz, jak grać, a potem kategorie albo quiz tematyczny.",
     "start": "Zacznij",
     "startError": "Nie udało się rozpocząć rundy. Spróbuj ponownie.",
     "selectNothing": "Wybierz co najmniej jedną kategorię lub podkategorię.",
@@ -21,7 +21,8 @@
     "selectionTooSmall_other": "Wybrano tylko {{count}} pytania, runda potrzebuje {{needed}}. Dodaj więcej.",
     "summaryLabel": "Twój wybór",
     "notStandard": "Do tabeli trafiają tylko rundy z 10 pytań, na mieszanym poziomie i we wszystkich formatach.",
-    "widenRegion": "Użyj pytań ze wszystkich regionów"
+    "widenRegion": "Użyj pytań ze wszystkich regionów",
+    "learningNotRanked": "Rundy nauki służą do ćwiczeń: nie trafiają do rankingu."
   },
   "topics": {
     "heading": "Tematy",
@@ -123,7 +124,11 @@
     "pin": "Pinezka {{letter}}",
     "mapLoading": "Wczytywanie mapy…",
     "feedbackWrongMap": "Źle. Właściwe miejsce jest zaznaczone na mapie na zielono.",
-    "feedbackTimeoutMap": "Czas minął! Właściwe miejsce jest zaznaczone na mapie na zielono."
+    "feedbackTimeoutMap": "Czas minął! Właściwe miejsce jest zaznaczone na mapie na zielono.",
+    "showAnswer": "Pokaż odpowiedź",
+    "feedbackSkipped": "Poprawna odpowiedź: {{answer}}",
+    "feedbackSkippedBelow": "Poprawna odpowiedź jest poniżej.",
+    "feedbackSkippedMap": "Właściwe miejsce jest zaznaczone na mapie na zielono."
   },
   "result": {
     "title": "Runda zakończona",
@@ -140,7 +145,9 @@
     },
     "playAgain": "Zagraj jeszcze raz",
     "home": "Wróć do wyboru tematu",
-    "notRanked": "Własne miksy nie trafiają do tabeli, więc nie ma czego zapisać. Zagraj w jedną kategorię lub quiz tematyczny, by trafić do tabeli."
+    "notRanked": "Własne miksy nie trafiają do tabeli, więc nie ma czego zapisać. Zagraj w jedną kategorię lub quiz tematyczny, by trafić do tabeli.",
+    "notRankedLearning": "Rundy nauki nie trafiają do rankingu, więc nie ma czego zapisać. Aby trafić do rankingu, graj w trybie klasycznym.",
+    "notRankedRandom": "Losowy miks nie trafia do rankingu, więc nie ma czego zapisać. Aby trafić do rankingu, zagraj jedną kategorię albo quiz tematyczny w trybie klasycznym."
   },
   "leaderboard": {
     "open": "Tabela wyników",
@@ -224,5 +231,34 @@
     "guess_location": "Gdzie to jest?",
     "order": "Ułóż w kolejności",
     "matching": "Dopasuj pary"
+  },
+  "modes": {
+    "heading": "Jak chcesz grać?",
+    "classic": {
+      "name": "Klasyczny",
+      "hint": "Pytania na czas i punkty. Standardowe rundy trafiają do rankingu."
+    },
+    "learning": {
+      "name": "Nauka",
+      "hint": "Bez zegara i bez pośpiechu: po każdym pytaniu widzisz poprawną odpowiedź i wyjaśnienie. Bez rankingu."
+    },
+    "random_mix": {
+      "name": "Losowy miks",
+      "hint": "Pytania ze wszystkich kategorii po równo. Start jednym kliknięciem."
+    },
+    "noTimer": "bez zegara",
+    "noTimerLabel": "Bez limitu czasu"
+  },
+  "randomMix": {
+    "available_one": "{{count}} pytanie · kategorie: {{categories}}",
+    "available_few": "{{count}} pytania · kategorie: {{categories}}",
+    "available_many": "{{count}} pytań · kategorie: {{categories}}",
+    "available_other": "{{count}} pytania · kategorie: {{categories}}",
+    "tooFew_one": "Twoim ustawieniom odpowiada tylko {{count}} pytanie, a runda potrzebuje {{needed}}.",
+    "tooFew_few": "Twoim ustawieniom odpowiadają tylko {{count}} pytania, a runda potrzebuje {{needed}}.",
+    "tooFew_many": "Twoim ustawieniom odpowiada tylko {{count}} pytań, a runda potrzebuje {{needed}}.",
+    "tooFew_other": "Twoim ustawieniom odpowiada tylko {{count}} pytania, a runda potrzebuje {{needed}}.",
+    "notRanked": "Dla zabawy: losowy miks nie trafia do rankingu.",
+    "start": "Zacznij losowy miks"
   }
 }

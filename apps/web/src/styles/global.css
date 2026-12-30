@@ -372,6 +372,21 @@ h3 {
   font-size: 13px;
 }
 
+/* One card with its own start button: nothing to scroll past, so it needn't stick. */
+.selection-summary.random-mix {
+  position: static;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.random-mix .section-hint {
+  order: 0;
+}
+
+.random-mix .primary-button {
+  width: 100%;
+}
+
 .collection-list {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
@@ -728,6 +743,43 @@ h3 {
   justify-content: center;
 }
 
+/* ---------- Game modes ---------- */
+
+.mode-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.mode-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  min-height: 76px;
+  padding: var(--space-2);
+  border: 2px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.mode-card[aria-pressed='true'] {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-on-accent);
+  box-shadow: 4px 4px 0 var(--color-accent-2);
+}
+
+.mode-hint {
+  margin-top: var(--space-2);
+}
+
 /* ---------- Status ---------- */
 
 .status {
@@ -901,6 +953,19 @@ h3 {
   text-transform: uppercase;
 }
 
+.timer--off {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 2px solid var(--color-card-border);
+  text-align: center;
+}
+
+.timer--off .timer-unit {
+  font-size: 10px;
+  line-height: 1.1;
+  padding: 0 var(--space-1);
+}
+
 .timer--urgent {
   background: var(--color-error-bg);
   color: var(--color-error-text);
@@ -1015,6 +1080,11 @@ h3 {
 
 .feedback--bad {
   color: var(--color-error-text);
+}
+
+/* Learning mode: asking for the answer isn't a mistake, so it isn't shown in red. */
+.feedback--neutral {
+  color: var(--color-text);
 }
 
 [data-theme='dark'] .feedback--ok {

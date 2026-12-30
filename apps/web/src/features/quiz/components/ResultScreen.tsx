@@ -1,4 +1,4 @@
-import type { LeaderboardEntry } from '@pq/shared';
+import type { GameMode, LeaderboardEntry } from '@pq/shared';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { LeaderboardTable } from '../../leaderboard/components/LeaderboardTable';
@@ -6,10 +6,18 @@ import { SaveScoreForm } from '../../leaderboard/components/SaveScoreForm';
 import { useLeaderboard } from '../../leaderboard/hooks/use-leaderboard';
 import type { Board } from '../../leaderboard/leaderboard.utils';
 
+/** Why there is no save form: learning and the random mix are never ranked. */
+const NOT_RANKED = {
+  classic: 'result.notRanked',
+  learning: 'result.notRankedLearning',
+  random_mix: 'result.notRankedRandom',
+} as const satisfies Record<GameMode, string>;
+
 type Props = {
   roundId: string;
-  /** null for a custom mix: nothing to save. */
+  /** null for an unranked round: nothing to save. */
   board: Board | null;
+  mode: GameMode;
   title: string;
   score: number;
   correctCount: number;
@@ -21,6 +29,7 @@ type Props = {
 export function ResultScreen({
   roundId,
   board,
+  mode,
   title,
   score,
   correctCount,
@@ -45,7 +54,7 @@ export function ResultScreen({
       </section>
 
       {board === null ? (
-        <p className="status status--info">{t('result.notRanked')}</p>
+        <p className="status status--info">{t(NOT_RANKED[mode])}</p>
       ) : saved ? (
         <SavedBoard board={board} title={title} entry={saved} />
       ) : (
