@@ -180,20 +180,21 @@ Playwright rules (from the official best practices):
 
 ## 6. Commands
 
-| Command                                                    | What it does                                                         |
-| ---------------------------------------------------------- | -------------------------------------------------------------------- |
-| `npm install`                                              | Install all workspaces                                               |
-| `npm run dev`                                              | API on :3000 + web on :5173 (proxy `/api`)                           |
-| `npm run lint` / `npm run format`                          | ESLint / Prettier                                                    |
-| `npm run typecheck`                                        | `tsc --noEmit` in every workspace                                    |
-| `npm test`                                                 | Vitest: unit tests (web) + API integration tests via `app.inject()`  |
-| `npm run test:e2e`                                         | All Playwright projects (starts servers itself)                      |
-| `npm run test:api`                                         | Playwright API project only                                          |
-| `npm run test:report`                                      | Generate and open the Allure report from the last runs (needs Java)  |
-| `npm run content:report`                                   | Validate `content/` and write `docs/CONTENT_REPORT.md`               |
-| `npm run content:review-sheet -- <in.jsonl> <out.md> [t]`  | Side-by-side review sheet (3 languages, answers, sources, checklist) |
-| `TEST_DATABASE_URL=postgres://… npm test`                  | Also run the Postgres leaderboard-store tests (CI does)              |
-| `PW_CHANNEL=chrome npm run test:e2e -- --project=chromium` | Use an installed Chrome instead of downloading browsers              |
+| Command                                                         | What it does                                                         |
+| --------------------------------------------------------------- | -------------------------------------------------------------------- |
+| `npm install`                                                   | Install all workspaces                                               |
+| `npm run dev`                                                   | API on :3000 + web on :5173 (proxy `/api`)                           |
+| `npm run lint` / `npm run format`                               | ESLint / Prettier                                                    |
+| `npm run typecheck`                                             | `tsc --noEmit` in every workspace                                    |
+| `npm test`                                                      | Vitest: unit tests (web) + API integration tests via `app.inject()`  |
+| `npm run test:e2e`                                              | All Playwright projects (starts servers itself)                      |
+| `npm run test:api`                                              | Playwright API project only                                          |
+| `npm run test:report`                                           | Generate and open the Allure report from the last runs (needs Java)  |
+| `npm run content:report`                                        | Validate `content/` and write `docs/CONTENT_REPORT.md`               |
+| `npm run content:review-sheet -- <in.jsonl> <out.md> [t]`       | Side-by-side review sheet (3 languages, answers, sources, checklist) |
+| `npm run content:approve-translations -- <file> [--except ids]` | Mark a reviewed translations file approved, except the listed ids    |
+| `TEST_DATABASE_URL=postgres://… npm test`                       | Also run the Postgres leaderboard-store tests (CI does)              |
+| `PW_CHANNEL=chrome npm run test:e2e -- --project=chromium`      | Use an installed Chrome instead of downloading browsers              |
 
 ## 7. Git and CI
 
@@ -232,6 +233,14 @@ draft`, sources per record, a real explanation (not "Correct answer: …") in al
   (`explanationOverrideSchema`: id, uk/en/pl text, sources), never edits of the gzip archive.
   Texts that only repeat the answer ("Correct answer: …") are dropped by the loader; don't
   write new ones. `content:review-sheet` takes these files too.
+- Ukrainian translations of imported records (`OPEN-*`, machine-translated Ukrainian):
+  `content/translations/uk/*.jsonl` rows (`translationOverrideSchema`: id, prompt, options by id,
+  status). Every row starts as `draft` and is served in Ukrainian only after the owner approves
+  it (owner's decision): she reviews the file's sheet, and
+  `npm run content:approve-translations -- <file> --except <ids>` approves the rest. Names of
+  bands, songs, albums and artists stay as in the original; questions with film, series or book
+  titles wait for phase 7a (official titles). Translations by Claude are machine translations
+  too: never mark them reviewed yourself.
 - No question may give away another one through its explanation when both can appear in one
   round (e.g. don't name an album's lead single in the explanation of a different question).
   `content-full.test.ts` checks the same subcategory automatically; across a category check by hand:

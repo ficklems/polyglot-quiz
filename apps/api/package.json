@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "test": "vitest run",
     "content:report": "tsx src/content/report-cli.ts",
-    "content:review-sheet": "tsx src/content/review-sheet-cli.ts"
+    "content:review-sheet": "tsx src/content/review-sheet-cli.ts",
+    "content:approve-translations": "tsx src/content/approve-translations-cli.ts"
   },
   "dependencies": {
     "@fastify/cors": "^11.4.3",

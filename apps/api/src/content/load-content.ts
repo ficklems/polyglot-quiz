@@ -8,6 +8,8 @@ import {
   collectionSchema,
   EXCLUSION_REASONS,
   explanationOverrideSchema,
+  translationOverrideSchema,
+  type TranslationOverride,
   LANGUAGES,
   questionRecordSchema,
   subcategoryNamesSchema,
@@ -21,6 +23,7 @@ import {
 } from '@pq/shared';
 import { computeExclusions, emptyFlags, type ReviewFlags } from './exclusions';
 import { withExplanations } from './explanations';
+import { withTranslation } from './translations';
 import { exactDuplicateKey, structuralProblems } from './validate';
 
 export const DEFAULT_CONTENT_DIR = resolve(
@@ -52,6 +55,16 @@ export type ContentReport = {
     /** Rows for ids that are not in the content (typo, or the record was removed). */
     unknownIds: string[];
     invalidRows: { file: string; line: number; problem: string }[];
+  };
+  translations: {
+    /** Rows in content/translations/uk that replaced a record's machine-translated Ukrainian. */
+    written: number;
+    /** Of those, approved by the owner and served in Ukrainian. */
+    approved: number;
+    /** Rows for ids that are not in the content. */
+    unknownIds: string[];
+    /** Rows that failed validation or did not match their record (then not applied). */
+    invalidRows: { file: string; line?: number; problem: string }[];
   };
 };
 
@@ -121,6 +134,37 @@ function loadExplanationOverrides(
     });
   }
   return overrides;
+}
+
+function loadTranslationOverrides(
+  dir: string,
+  hash: ReturnType<typeof createHash>,
+  report: ContentReport,
+): Map<string, TranslationOverride> {
+  const rows = new Map<string, TranslationOverride>();
+  const folder = join(dir, 'translations', 'uk');
+  if (!existsSync(folder)) return rows;
+  for (const name of readdirSync(folder).sort()) {
+    if (!/\.jsonl$/.test(name)) continue;
+    readJsonl(join(folder, name), hash).forEach((raw, index) => {
+      const parsed = translationOverrideSchema.safeParse(raw);
+      const where = { file: `translations/uk/${name}`, line: index + 1 };
+      if (!parsed.success) {
+        report.translations.invalidRows.push({
+          ...where,
+          problem: parsed.error.issues[0]?.message ?? 'invalid',
+        });
+      } else if (rows.has(parsed.data.id)) {
+        report.translations.invalidRows.push({
+          ...where,
+          problem: `repeated id ${parsed.data.id}`,
+        });
+      } else {
+        rows.set(parsed.data.id, parsed.data);
+      }
+    });
+  }
+  return rows;
 }
 
 function idsOf(rows: unknown[], pick: (row: Record<string, unknown>) => unknown = (r) => r.id) {
@@ -219,8 +263,10 @@ export function loadContent(dir = DEFAULT_CONTENT_DIR): ContentBundle {
       unknownIds: [],
       invalidRows: [],
     },
+    translations: { written: 0, approved: 0, unknownIds: [], invalidRows: [] },
   };
   const overrides = loadExplanationOverrides(dir, hash, report);
+  const translations = loadTranslationOverrides(dir, hash, report);
 
   const sources: { path: string; origin: PreparedQuestion['origin'] }[] = [];
   const questionDir = join(dir, 'questions');
@@ -253,7 +299,14 @@ export function loadContent(dir = DEFAULT_CONTENT_DIR): ContentBundle {
         return;
       }
       const explained = withExplanations(parsed.data, overrides.get(parsed.data.id)?.explanation);
-      const record = explained.record;
+      const translationRow = translations.get(parsed.data.id);
+      const translated = withTranslation(explained.record, translationRow);
+      if (translated.problem)
+        report.translations.invalidRows.push({
+          file: 'translations/uk',
+          problem: translated.problem,
+        });
+      const record = translated.record;
       if (explained.written) report.explanations.written++;
       for (const lang of explained.hidden) report.explanations.hiddenAnswerOnly[lang]++;
       if (seenIds.has(record.id)) {
@@ -269,6 +322,13 @@ export function loadContent(dir = DEFAULT_CONTENT_DIR): ContentBundle {
       }
 
       const exclusions = computeExclusions(record, flags);
+      if (translationRow && !translated.problem) {
+        report.translations.written++;
+        // A written translation replaces the machine one; only the owner's approval serves it.
+        exclusions.uk = exclusions.uk.filter((r) => r !== 'machine_translation_unreviewed');
+        if (translationRow.status === 'approved') report.translations.approved++;
+        else exclusions.uk.push('translation_awaiting_review');
+      }
       if (origin === 'legacy') {
         report.legacyMerge.legacyRecords++;
         if (flags.duplicates.has(record.id)) report.legacyMerge.retiredByMap++;
@@ -291,6 +351,7 @@ export function loadContent(dir = DEFAULT_CONTENT_DIR): ContentBundle {
   }
 
   report.explanations.unknownIds = [...overrides.keys()].filter((id) => !seenIds.has(id));
+  report.translations.unknownIds = [...translations.keys()].filter((id) => !seenIds.has(id));
 
   for (const q of questions) {
     for (const lang of LANGUAGES) {
