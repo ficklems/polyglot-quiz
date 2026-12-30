@@ -1,0 +1,2609 @@
+{
+ "file": "content/translations/uk/music-001.jsonl",
+ "reviewer": "Independent Claude agents (fresh context, did not see the translation work), three parts of 170 rows",
+ "checklist": "docs/content-review/TRANSLATION_REVIEW_CHECKLIST.md",
+ "reviewedAt": "2026-12-31",
+ "rows": [
+  {
+   "id": "OPEN-00057ee4368e5456b5b6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-00089ca1377be15d95f6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-00101566f0fcdd9aefb3",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-001de45a2ce49e2fc881",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-001fa9f196bc6dc4a93b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0029afe0afd895d01ffe",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0030b9813c7faabfbfb2",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0054e753cc68dad8b56b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-005a7830f2df22b5520e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-007b51eb86871736c99e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-008bd6246b5dfc61e63b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-008d0800146b13be5fba",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o1 'Jimmie Rogers' should be 'Jimmie Rodgers' (Polish has it right)."
+   ]
+  },
+  {
+   "id": "OPEN-00923eab88c38f3d7427",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0096985502a7495544aa",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'семплує' is slang/anglicism; 'ранній трек' means 'early track', not 'earlier track'."
+   ]
+  },
+  {
+   "id": "OPEN-00a6c98e374d079b59e7",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-00a6e6a37f4ec7d397d6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-00c04e3dec664fc6c02b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-00c72f4765f9d61ee24a",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-00d4120903a96b4d6d62",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-00d7b3337c24bea3e8d4",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-00d80a77572be18df0bf",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'Хто з них зайвий?' points back to the singers he did record duets with, which makes no sense; the question should ask about the listed singers."
+   ]
+  },
+  {
+   "id": "OPEN-00dc4fcaaf7542923640",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-00e61a94c9bf5959987f",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "City names Liverpool, Cardiff and Manchester are left in Latin script while London is translated (Лондон). Place names are not protected names and must be in Ukrainian."
+   ]
+  },
+  {
+   "id": "OPEN-0109e4cef660b0176c2e",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: the '&' is missing in the o3 and o4 band names (Polish: 'Bo Donaldson & The Heywoods', 'Joe Lagalante & Stinkfinger')."
+   ]
+  },
+  {
+   "id": "OPEN-011ffdc197aeea8bedf6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-01319860873cbd54941a",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-01481fcc115095d7e78f",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-015c4394d2935068c162",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-01600e45e4edbfa54e67",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-016f3776584d91ffce40",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-01a1f369f1d60e383f2b",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'народжений як' is a calque of English 'born (as)'."
+   ]
+  },
+  {
+   "id": "OPEN-01b1b7042e1d4b7b55d1",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: apostrophes missing in o2 'W.C. Handys' and o3 'Buddy Boldens' (Polish has them)."
+   ]
+  },
+  {
+   "id": "OPEN-01cac920513df3c2d475",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-021842b84b1b050067bc",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'народжений як' is a calque of English 'born (as)'."
+   ]
+  },
+  {
+   "id": "OPEN-0239c5148a405e0c1670",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-02429f27b82bf30e23b1",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-025e9d4b2a2c4ce661e1",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-02747d77a1775f4d4442",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-02b563082002cd4604b0",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o3 'Mind, Body Soul' is missing the '&' (album: 'Mind, Body & Soul', as in Polish)."
+   ]
+  },
+  {
+   "id": "OPEN-02d40b68afc9a7d822e0",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-02ed2c8da3671df56656",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-02f55c10b85379044cdb",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o4 'Creedance' should be 'Creedence Clearwater Revival'."
+   ]
+  },
+  {
+   "id": "OPEN-0303a30b0b2403acf889",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: stray space before the hyphen in o3 'Suzana Hernandez -Ramirez' (Polish fixed it)."
+   ]
+  },
+  {
+   "id": "OPEN-0305e118d6794ddb08ac",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-032c96a189f099495964",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-033be21a936ec177fb92",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-033fbf12713a068ebbd0",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o2 is missing the '&' ('Gladys Knight & The Pips', as in Polish)."
+   ]
+  },
+  {
+   "id": "OPEN-0345b66a6096fc6b43f0",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'вийшов як цифрове завантаження' is a calque of 'digital download'."
+   ]
+  },
+  {
+   "id": "OPEN-0348d94a28ef2bbf9a57",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'сюрприз-подарунок': the usual Ukrainian order is 'подарунок-сюрприз'."
+   ]
+  },
+  {
+   "id": "OPEN-03576c0994edcd788f5f",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-035f1fb8a5d0eaed234d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-036a49e1efce3e82acec",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-038243a15f5405718650",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-038f0a6bc845a3fc4c72",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Generic names of a martial art and dances (Capoeira, Bachata, Merengue) are left in Latin script while o2 is translated (Сарабанда). These are generic words and must be in Ukrainian; the mixed scripts also look broken."
+   ]
+  },
+  {
+   "id": "OPEN-03b6f0d6f9cf45db1bb7",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-03c3a9e2cb03f9bdc46c",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "English word order with the question phrase at the end; more natural to start with it."
+   ]
+  },
+  {
+   "id": "OPEN-03c53fa083db9808c51f",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-03d27cb197ea1dd8a29c",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-03d5e7d0f42869653457",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o1 'Right Were You Want Me' should be 'Right Where You Want Me'; o4 'Shes No You' is missing the apostrophe (Polish has both right)."
+   ]
+  },
+  {
+   "id": "OPEN-03dcff80dad1f7fafc27",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-03e3bade54be0fe5d91c",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-03ef63a82313f5c6364c",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0405fc23de8010b245e4",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0419107a5bd39da34d8a",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0448271d2323cbdd2af6",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o1 'Alvins Christmas Carol' is missing the apostrophe."
+   ]
+  },
+  {
+   "id": "OPEN-04539c80e6fd4712ea2b",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o1 'The Statesman' should be 'The Statesmen' (the Statesmen Quartet)."
+   ]
+  },
+  {
+   "id": "OPEN-047f5201510eb322184c",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-04afe71c8c2e973ac44f",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o2 'When Youre Gone' is missing the apostrophe."
+   ]
+  },
+  {
+   "id": "OPEN-04b624e90f7c1642294f",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "The mascot's name Eddie is transliterated as 'Едді'; original names stay in Latin script (Polish keeps 'Eddie')."
+   ]
+  },
+  {
+   "id": "OPEN-04ba406fee03172978a6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-04c29c8d8aa0a23e1815",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "'full-length' is mistranslated as 'повністю нових' (completely new), and 'only' is dropped. In a true/false statement this changes the claim being judged."
+   ]
+  },
+  {
+   "id": "OPEN-04d778faa235c1b9d1b9",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o1 'Charlei Christian' should be 'Charlie Christian' (Polish has it right).",
+    "'за три роки з Benny Goodman' is clipped; 'за три роки співпраці з Benny Goodman' reads naturally."
+   ]
+  },
+  {
+   "id": "OPEN-04e4336b755e31324f55",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-04ee0bc8ebfa5f71cceb",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-04f3dc70821c970f5340",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-04f79ee1bc2b4f2d6782",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0518d2098417a49f4391",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0543aa22f54c2f1c3a6c",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0563b7d3b7bcf7510559",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-057b478664bba618d236",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-057c46e8e445ae7f93b7",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'З ким із них' points back to the artists who did collaborate, which makes no sense; refer to the listed artists instead.",
+    "Band name with a plural verb ('Linkin Park ... співпрацювали'); 'гурт Linkin Park ... не співпрацював' is more standard."
+   ]
+  },
+  {
+   "id": "OPEN-05847d81dcdd55a7256d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0589d69d407acdf899ef",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-05b5895bfd0ef06fc435",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-05bd5707dfc4ec3f63d8",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-05da04d036b7e7a6c7db",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-05ef8926c490f621768a",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0607d406cfdea09f0c36",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "The nickname 'Velvet Fog' is translated («Оксамитовий туман»); nicknames and stage names stay in the original (Polish keeps «Velvet Fog»)."
+   ]
+  },
+  {
+   "id": "OPEN-060bc4231900fd471c82",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-062725cad8ba4c36c096",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-062b9566d72f05be5dc5",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0633492be100a91d28bf",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0633f89af7ffa0f2c6e5",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o2 'Tom Johnes' should be 'Tom Jones' (Polish has it right)."
+   ]
+  },
+  {
+   "id": "OPEN-06359e9f7f54e674bbd7",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o1 is missing the '&' and o3 'The OJays' is missing the apostrophe (Polish has both right)."
+   ]
+  },
+  {
+   "id": "OPEN-065b497915fddd7649cd",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'The Blue Danube' is an English translation of the German title, not an original name to keep; Ukrainian has an established title «На прекрасному блакитному Дунаї» (Polish also uses its own title)."
+   ]
+  },
+  {
+   "id": "OPEN-0666dbef4e19eb83d660",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o3 is missing the '&' ('England Dan & John Ford Coley', as in Polish)."
+   ]
+  },
+  {
+   "id": "OPEN-067da4a36e6df2f759a2",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0680147fe6a0031cb06c",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-06823048b4fbdf748b76",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-068f054076278a805234",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-06ad41db39e254268dae",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-06ad7a5f027b26313961",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Artist's name transliterated: 'Оззі', while 'Ozzy Osbourne' is in Latin script in the same sentence. Names stay in Latin script."
+   ],
+   "note": "Fixed with different wording than suggested."
+  },
+  {
+   "id": "OPEN-06d32caff3778df9e313",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-06d46e46b00978e2e1cc",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o1 'Johnnie Preston' should be 'Johnny Preston' (singer of 'Running Bear')."
+   ]
+  },
+  {
+   "id": "OPEN-06e4f38b9919687ea9e8",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "All options are Grammy category names left untranslated in English. They are descriptive category names, not protected names; Ukrainian sources translate Grammy categories, and a player who does not read English cannot answer."
+   ]
+  },
+  {
+   "id": "OPEN-07092adff2412791176f",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-070c6f5ebde5f0448662",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-073ab6d1989c529554fc",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o2 'e.e. cumings' should be 'e.e. cummings', o3 'Herman Hesse' should be 'Hermann Hesse', o4 'Edmund Spencer' should be 'Edmund Spenser' (Polish has all three right)."
+   ]
+  },
+  {
+   "id": "OPEN-0746bd223d0737113eaa",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-07475facba1b340e12cd",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-07658c7085ed9e1c644e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0779b39fe7cd7e3d3806",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o4 'Hayden' should be 'Haydn'.",
+    "The prompt uses the Ukrainian form 'Бетховен', but the options keep historical figures in Latin script (Napoleon, Wellington); Ukrainian forms are more natural and consistent."
+   ]
+  },
+  {
+   "id": "OPEN-078b6463d654962fbfe9",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-078cb580f5d69a1d6056",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-07b8397a5c9110e77b72",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'засновану на' is a calque of 'based on'."
+   ]
+  },
+  {
+   "id": "OPEN-07c16e4cda83e6d01f13",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'Що незвичне ... відбувається': idiomatic Ukrainian uses the genitive 'Що незвичного'.",
+    "o3 'грає на басу': 'грає на бас-гітарі' is the standard wording."
+   ]
+  },
+  {
+   "id": "OPEN-07c45445c4ef9c9de78d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-07e3f3163130c4426955",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-07eda9e84149a29f80d3",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o1 is missing the leading 'The' (title: 'The Long and Winding Road', as in Polish)."
+   ]
+  },
+  {
+   "id": "OPEN-07f1123560560d863659",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-08410f0a931a0e6d7252",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-085d86f527d65e1c0f91",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o1 'George McRae' should be 'George McCrae' (singer of 'Rock Your Baby')."
+   ]
+  },
+  {
+   "id": "OPEN-088255ca57b28f0a7487",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-088515ec8cb00a7eb5ed",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-08a4c8e52b7533161e9c",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o2 'Anastasia' should be 'Anastacia', o3 'Whitney Huston' should be 'Whitney Houston', o4 'Jeniffer Aniston' should be 'Jennifer Aniston' (Polish has all three right)."
+   ]
+  },
+  {
+   "id": "OPEN-08c38f6a9d701aea79d6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0939c27c81bc3509e8e5",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Artist's name transliterated: 'Леннона', while 'John Lennon' is in Latin script in the same sentence. Names stay in Latin script.",
+    "Source typo copied from English: o3 'Rock n Roll' should be 'Rock 'n' Roll' (as in Polish)."
+   ],
+   "note": "Fixed with different wording than suggested."
+  },
+  {
+   "id": "OPEN-094582e92f224a6d26c6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-095a384c5e4cdff3db6f",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0967d2efc6f0add19cc7",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-097fa1d57b4107918a54",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-098260e03453704f3da7",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0983400d9e6dd9e6b4eb",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-09ae05febdc02c9c1c48",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o1 'Motley Crue' is copied from the English without the umlauts; the band's official name is 'Mötley Crüe' (as in Polish)."
+   ]
+  },
+  {
+   "id": "OPEN-09b83c7f57eb86721af4",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-09ce67816e92fd18333e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0a09058b43c51e5a76a9",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o3 'John Phillip Sousa' should be 'John Philip Sousa'."
+   ]
+  },
+  {
+   "id": "OPEN-0a12c75b76fdccfad03b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0a14611954795919c423",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0a2b7bf019fbd0cfac6c",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o4 'The OJays' is missing the apostrophe."
+   ]
+  },
+  {
+   "id": "OPEN-0a351454f2daad6aa73f",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0a45f5174310c97de258",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0a6823f2176c40efbd69",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo copied from English: o3 'Dont Let Me Be Misunderstood' is missing the apostrophe."
+   ]
+  },
+  {
+   "id": "OPEN-0a98f6f3f8c333e18429",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0a9d49fc210bd9c9a698",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'particularly fun' is rendered as 'особливо цікавим' (particularly interesting)."
+   ]
+  },
+  {
+   "id": "OPEN-0abe7589a70d35a487c9",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0add5deed2b5c760ec96",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0ade3c4ed706b29335a1",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "The options are generic English phrases ('Black cat', 'Black raven' …) left untranslated; the question asks for the animal, so Ukrainian options are clearer for a Ukrainian player."
+   ]
+  },
+  {
+   "id": "OPEN-0af62611b07074459ac6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0afa0b392284d77d153d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0b1d8ac448c3f3e47ffa",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0b320c95d3e7c2f96e43",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0b3254377336dd5523a3",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0b3a284f06fd2b1f2116",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0b7393aff25592036462",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0b79de88e241c62a0a91",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0b7d41ba9c57b345769d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0b9796cfcdf87045c0d1",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'одним із найбільших хітів Bruce Springsteen 1984 року' reads as 'one of his biggest hits of 1984'; the English says one of his biggest hits, released in 1984."
+   ]
+  },
+  {
+   "id": "OPEN-0bac63426392ec2def72",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0bb55e25a6f4814c59de",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0bb6774b234dd667d848",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0bb9a44fc282d45b496f",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'Ким за спорідненістю були' is clumsy."
+   ]
+  },
+  {
+   "id": "OPEN-0bc18f7ac1d1a7d71ae4",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'Який із цих був першим?' is missing the noun."
+   ]
+  },
+  {
+   "id": "OPEN-0bcaf5358b854bbc7274",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0c01c75a5d17a8a58265",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0c1fdc7736c2c49c8be1",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0c33681894e44fc18ad8",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0c690adf2bfb0fc5a298",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0c6de324022a30af63da",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0c96119102bf0f2175e5",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0cb9f2ad939a7c8a7303",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0cc8e0a4e3b1f78c024c",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0cc909870ce5d907c366",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0ccbf1a593102be74eee",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0cf94437bfb543b67c3e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0d2347fb1c4335a13dc8",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0d4dfc8086c2f934cd58",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0d5e5de64584d84b4480",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0d71d08ffa4e87dffc34",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0d740f8fb2768c2ecf8b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0d92f6be3ee8a815ea89",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0d94b9afcdb1cec0693f",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0d9e7e3c5824226e9cbc",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'U.S.' from the English is dropped. Pilot was actually a Scottish band, so the omission avoids a false fact, but then the English/Polish source states it wrongly and should be corrected too; owner to confirm.",
+    "'had a hit song' became just 'мав пісню', losing 'hit'."
+   ]
+  },
+  {
+   "id": "OPEN-0dcd8246909a9d52c929",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0dd4c6ec9f3e8c5efdf3",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Giveaway: 'Яка співачка' (feminine) rules out the male option Peter Noone; the English 'Which singer' is gender-neutral."
+   ]
+  },
+  {
+   "id": "OPEN-0dd770a3d703e5fbb384",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'справжнє ім’я' can be read as 'real first name', and his first name Bret is real (born Bret Michael Sychak); Polish says 'imię i nazwisko'. 'Вокаліст Poison' reads better with 'гурту'."
+   ]
+  },
+  {
+   "id": "OPEN-0dea6c83b2bd85691447",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0e02d5cf29b987205f15",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0e067c5bc04f8c3c6182",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0e35105c09240666bb76",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0e4c3d72223f92431ff1",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0e52236906c91db60c3a",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Band names in o1–o3 lost the '&' (defect copied from the English source); real names: Lisa Lisa & Cult Jam with Full Force, Wendy & The Dope MCs, Samantha Fox & the Foxettes (Polish has them right)."
+   ]
+  },
+  {
+   "id": "OPEN-0e62454494f2429abb8d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0e6e7ee6688f88b76eb7",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0e751dac7ad1d094aca0",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0ea7be1e6f079982668a",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0ebe5ff972e8783f39f3",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0ec890bb329d40e3141b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0ed6c46aa9aa28ce7413",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0ee0626022d3b24986ba",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0f1b70dbb6bb8d23b4d4",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0f37827420d6018725c5",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0f3aeac1366bdf545210",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Awkward structure: the prompt is split and the elliptical second sentence 'Якого сіетлського гурту?' is clumsy."
+   ]
+  },
+  {
+   "id": "OPEN-0f661bfaeeea3888ca40",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Unnatural word order: 'були великими хітами 1980-х якого музиканта?' puts the question word at the very end."
+   ]
+  },
+  {
+   "id": "OPEN-0f743352d1c7a242eeaf",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o2 'The Lovin Spoonful' lacks the apostrophe (defect copied from the English source); the band is The Lovin’ Spoonful (Polish has it)."
+   ]
+  },
+  {
+   "id": "OPEN-0f7d56138be3b8fbc0b6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0f82ececec8e2e8c72de",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0f9c527c0f3b5c0335c2",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o3 'Guns N Roses' lacks the apostrophe (defect in the English and Polish source); the band is Guns N’ Roses, as spelled in another question of this file."
+   ]
+  },
+  {
+   "id": "OPEN-0fe4d0727bcbc6c9226d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0fef0b9029ec0b201b41",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-0ff56125b94f2943c56e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1028a859efb46cfa4a3c",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-107720c2fd6a429ff017",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-10b1d9781953d1d77d88",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-10d2bdfa77493b0f121e",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Grammar: 'її надихав музикант, зіркою такого ж масштабу вона хотіла стати' joins two clauses with no relative word or conjunction.",
+    "Possible giveaway: masculine 'надихав музикант' points away from the female options Madonna and Cher, while 'which musician' is neutral; a 'Ким…?' question avoids it."
+   ]
+  },
+  {
+   "id": "OPEN-10f255ea5c5d62c3dbac",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-10ff985da4ad11a54d96",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-11026685d5581eb97b73",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-11258a741b9942a11a1b",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'піднявся на третє місце в чарті з «I Like Dreamin’»' calques English 'with'; add 'з піснею'."
+   ]
+  },
+  {
+   "id": "OPEN-1141461914c8b938b1bd",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-114ef6f63c09218bdace",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'shot' became 'поранили' (wounded), losing the shooting detail that the English gives as a clue; 'якого … якого' repeats."
+   ]
+  },
+  {
+   "id": "OPEN-11654ce1754aabd1c1c6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-11692233ae0712272d19",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-11bac61dc1cc3b60bfee",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o4 'Укладка' is a russism (Ukrainian 'укладання'), and '60s updo' means a pinned-up hairstyle, not styling in general."
+   ]
+  },
+  {
+   "id": "OPEN-11bb95e2425ac8cabc9b",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Giveaway: feminine 'виконавиця' rules out options that are not a woman (e.g. the band Poco); 'one-hit wonder' is neutral. 'зірка' stays neutral, like Polish 'gwiazda'.",
+    "'очолила чарти … з піснею' calques 'with the song'; the instrumental 'піснею' is natural."
+   ]
+  },
+  {
+   "id": "OPEN-11c79d00d7d3d5bc6ef0",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-11cef74fd0322db74475",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-11d804a2d50ee88c706e",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o2 'Cornelius Brothers Sister Rose' lacks the '&' (defect copied from the English source); the act is Cornelius Brothers & Sister Rose (Polish has it right)."
+   ]
+  },
+  {
+   "id": "OPEN-11e53e10014ed66049d9",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Word order 'але хто її написав — стипендіат Родса?' reads as if asking whether the author was a Rhodes Scholar; the scholarship should be stated as the clue."
+   ]
+  },
+  {
+   "id": "OPEN-11e785abd9500db9cfc5",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-11fb42978e688cd8138f",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-121db530f9ad6f94f3d9",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1223d2296efa71ca4b04",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-122610b37e9810570973",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-12282b3608e712b7392f",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-124917ead34419aea4b0",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1258e29c041b3c27ad53",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Options join two song titles with the English word 'and'; it is not part of a title, so it should be 'і', with each title in «…» so the two songs read as separate.",
+    "Typos copied from the English source: 'Folsum' → 'Folsom', 'Dont' → 'Don’t' (fix the source too)."
+   ]
+  },
+  {
+   "id": "OPEN-125953f5ac37f3e32fd7",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1288c6a9b757f5b151f1",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-12b047ccdb75bf4c02e8",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-12e172cf8accb8df789c",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-132754682693356c5d8b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1389b1b0fe36af9dfdb9",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o1 'Sinead OConnor' lacks the apostrophe (defect copied from the English source); Polish has 'Sinead O'Connor'."
+   ]
+  },
+  {
+   "id": "OPEN-13a7798f41181410fa0d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-13b43dd9b66135ab1e56",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'надихнула назву' is unidiomatic (one inspires a person, not a title); 'дала назву' is natural."
+   ]
+  },
+  {
+   "id": "OPEN-13f9291b6c6e43d42c74",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Transliterated name: band member 'David' became 'Девіда', while the options keep Latin names (Eddie, Johnny); names stay as in the original."
+   ]
+  },
+  {
+   "id": "OPEN-1412ec46396466f96d3c",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'Vocal' from the category 'Best R&B Vocal Performance by a Duo' is dropped."
+   ]
+  },
+  {
+   "id": "OPEN-14353b512d877a1bc23d",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Giveaway: 'Яку співачку' (feminine) rules out the male option Jimi Hendrix; the English 'Which singer' is neutral."
+   ]
+  },
+  {
+   "id": "OPEN-143cbac9d31ce7ef0137",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'two' is dropped (options are pairs, so the meaning survives) and 'з’явився в пісні' is an unidiomatic rendering of 'were featured on'."
+   ]
+  },
+  {
+   "id": "OPEN-1457211fee2e94a9babc",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-145eafdea247cf9375a1",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1461316406d30a46eba3",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'через здоров’я' is colloquial and vague for 'due to health reasons'."
+   ]
+  },
+  {
+   "id": "OPEN-146b75a5dcf7030476da",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-147330cff4be15c15470",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1478117c2b58caf45ab1",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-14a28aaf5ef8fac685b2",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-14d5007cb5e8e1c6fcac",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-14db6ec95c57fca8fceb",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1503f41aa319f11ffc4a",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1525d334c3e6a711ebc0",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-15598b3bc1092e2ac44b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-15628b10718d0766e7b4",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1573075b8471a01b2cb3",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-15792db2cc53910e54ee",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Transliterated name: 'Марлі' in the second sentence must stay 'Marley' in Latin, as in the first sentence.",
+    "'потисли руки' is colloquial; standard is 'потиснули (одне одному) руки'."
+   ]
+  },
+  {
+   "id": "OPEN-157a3ac85a7c5b2816e2",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1598bd0b9c810e97b229",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-159d30193c677b640163",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-15a1396fc460d82959ed",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-15c2b567091613f489a0",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-15dbfd1847ab814b4005",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-15e5d1c38508d6f9bbab",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-15e9645d5c18ce5dff89",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-15fb3670f57342947cca",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-160cd8ee858c7896f78b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-164161ef850d477bcbcd",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o1 'Patti DArbanville' lacks the apostrophe (defect copied from the English source); the name is Patti D’Arbanville (Polish has it)."
+   ]
+  },
+  {
+   "id": "OPEN-167f82d5f8616f1cbec2",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o3 'Ill Be There For You' lacks the apostrophe (defect copied from the English source) and reads as the word 'ill'; the title is I’ll Be There For You (Polish has it)."
+   ]
+  },
+  {
+   "id": "OPEN-16888be621e24b2b1a7f",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o2 translates the name 'Tiger' as 'Тигр'; names and nicknames stay in the original (Polish keeps 'Tiger')."
+   ]
+  },
+  {
+   "id": "OPEN-16a37d92ff8dfbcf83ae",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o1 'Beyonce' lacks the accent (copied from the English); the stage name is Beyoncé, as spelled in another row of this file and in the Polish."
+   ]
+  },
+  {
+   "id": "OPEN-16e4a04f122d2b5e11d4",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'народилися в одному році' calques Russian 'в одном году'; Ukrainian says 'одного року'."
+   ]
+  },
+  {
+   "id": "OPEN-16fb27dc29a55a34512c",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Clumsy word order: '1982 року' between 'гурту' and the album title can read as 'the band of 1982'."
+   ]
+  },
+  {
+   "id": "OPEN-170271ceef63c85de772",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-171842e0119acfc3404e",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Inconsistent options: o1 and o4 are Ukrainian titles in «…», o2 and o3 stay in Latin without quotes, which hints that the two Cyrillic ones are the Russian operas. Established Ukrainian titles exist for all four."
+   ]
+  },
+  {
+   "id": "OPEN-17380e5308d24c2dada5",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1743ab377acf35f20cc1",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'найбільше відомий': the analytic superlative of an adjective takes 'найбільш'; 'відомий передусім як' is more natural."
+   ]
+  },
+  {
+   "id": "OPEN-174515313c99bc6e9a15",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1749e67b9abf0c208c73",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-17585df43f1023942aac",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Duo names in o1–o3 lost the '&' (defect in the English source): 'Peter Gordon' now looks like one person although the question asks for a duo, while only the wrong o4 'Chad & Jeremy' looks like a duo. Real names: Peter & Gordon, Sam & Dave, Buchner & Garcia (as in the Polish).",
+    "'хітом вона стала не в The Beatles, а в якого дуету' is unidiomatic; needs 'у виконанні'."
+   ]
+  },
+  {
+   "id": "OPEN-175c62926b6debbf2142",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Wrong word: 'діва' means maiden/virgin (or Virgo); the star-singer sense is 'дива'."
+   ]
+  },
+  {
+   "id": "OPEN-1762afb2ec38112c4e1f",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1763f4ddbf7ec12e8cb4",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-177af837a19f2255b742",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o4 'Earth, Wind Fire' lacks the '&' (defect copied from the English source); the band is Earth, Wind & Fire.",
+    "Feminine 'стала' agrees with an implied 'пісня'; add the noun."
+   ]
+  },
+  {
+   "id": "OPEN-17a8c36c19068fca877f",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-17ba9cee5f000454d1f9",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-17c66196fb254f6783d7",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-17f049f7237e6913cbcf",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o1 'Napoleon the XIV': the act is called Napoleon XIV, without 'the' (error from the English source; Polish has it right). o2 and o4 should follow the same pattern."
+   ]
+  },
+  {
+   "id": "OPEN-17ffcfc9aae1a842d763",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-181487ae4eec4fa5bb91",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'автори «Soul President Number 1»' says they wrote that song; the English 'the duo that brought us the song' only says they released/performed it."
+   ]
+  },
+  {
+   "id": "OPEN-18372b4ca0713155bac3",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o2 'Green ,Green Grass of Home' has a misplaced comma copied from the English source (Polish has it right)."
+   ]
+  },
+  {
+   "id": "OPEN-1853d49bb7a75047b86b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-187dd9d14992e688df98",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1895041e45ce07bd4146",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-18aa3e0ceb59c8b23438",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-18b660f3d843cf15a89c",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "All options lack the apostrophe in 'Rockin’' (defect copied from the English source; Polish has it)."
+   ]
+  },
+  {
+   "id": "OPEN-18ceecab7bfbf9622051",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-18d6018e39d86b864c3a",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'грав у Duke Ellington' is colloquial ('в оркестрі Duke Ellington'); 'з 1947 по 1951 рік': the standard range is 'з 1947 до 1951 року' or 'у 1947–1951 роках'."
+   ]
+  },
+  {
+   "id": "OPEN-18d63d7711f9963ff805",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Adds 'альбомі' (album), which the English does not say: 'Fireball' is both the album and its title track, and the Polish reads it as the song. 'perhaps' is dropped; 'найбільше відомий' should be 'найбільш відомий'."
+   ]
+  },
+  {
+   "id": "OPEN-18e3bdab4fe690a78210",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-18f7b286924f2a1ed5bc",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-18f95b30b8926295d03e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-18fef4df0b4353ee1b0d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-19082d0c788da32ff50e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-19257c13dfc210eec24d",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'не доживши до 28' is elliptical; add 'років'."
+   ]
+  },
+  {
+   "id": "OPEN-1937449f9ebfcb5bbb02",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-19385cc5c435d951ebdd",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o4 'Earth, Wind Fire' lacks the '&' (defect copied from the English source); the band is Earth, Wind & Fire."
+   ]
+  },
+  {
+   "id": "OPEN-19471cd0ce8dfc2ebcaa",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-195921aabb388f91c823",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'що стала його першим і єдиним хітом': 'його' can be read as John Denver (the nearest masculine noun), which would state a wrong fact; name the group explicitly."
+   ]
+  },
+  {
+   "id": "OPEN-195bb1dc5442efcee227",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-199982ddd4f2d460c535",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-19aca4306f4b6f35b1ee",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-19b0251d7fc8584ed34d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-19e658722fdedc572a56",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-19e8db8608cb8b24b8aa",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'засновника гурту' implies the sole founder; 'founding member' is 'одного із засновників'."
+   ]
+  },
+  {
+   "id": "OPEN-19f431d8f3ec66c64061",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-19f9ed0670ffefb720b3",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1a0a5fbec819f41705a1",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1a15e71df589d7b5de71",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "o1 'The Go-Gos' lacks the apostrophe (defect copied from the English source); the band is The Go-Go’s (Polish has it)."
+   ]
+  },
+  {
+   "id": "OPEN-1a19d15c7c333c8a50af",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1a32d9ba7c064d9e6f28",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Transliterated name: 'Елвіс' should stay 'Elvis' in Latin, as elsewhere in the file (Elvis Presley)."
+   ]
+  },
+  {
+   "id": "OPEN-1a3e39b700a28d5ea014",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1a538ca4f52942b9cd7e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1a67bf776b7d8c731315",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1a6a53294487a9c01b18",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1a721eaf5dcb7c41e0ce",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1a721f0ff02706bf3ce5",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1a88f00dc97131d07a8f",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Ambiguity: 'рятівниками року' reads as 'saviours of the year' (рік → року), especially next to '2001 року'; say 'рок-музики'."
+   ]
+  },
+  {
+   "id": "OPEN-1a8c7dca26c1d4befc6b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1a9ecba0c21aaf216613",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1aa242c72fa477806b76",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1ab479575ae3aadaa5de",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1abc8da74f0d51ccb427",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1ac49de7483d75332e4b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1adcc947793282ac000c",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1ae10c0b6b6028a46059",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; Polish has the correct spelling. o2 'Live While Were Young' lacks the apostrophe: the title is 'Live While We're Young'."
+   ]
+  },
+  {
+   "id": "OPEN-1b07259775a8f698e63a",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1b09e12c3b092747ad27",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; Polish has the correct spelling. o4 the band is 'Dilated Peoples', not 'Dilated People'."
+   ]
+  },
+  {
+   "id": "OPEN-1b1e7ca5a4595f5769a8",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1b1fade148bf0f6da8ac",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1b2461a7518ac89ca815",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1b2f96a37b3060a94aa5",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1b4d6058314a927808b3",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1b714e78d78433297eb6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1b774a07f8964c505548",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1b965ac34dcaea839c03",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1b9d71292f41689484d9",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1b9f21a6dca5b64bd464",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1bc525a31119bf3f9173",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1bd52e469a3dc3a141e6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1bd7128a45c0ffd279d6",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; Polish has the correct spelling. o1 (the correct answer) should be spelled 'Sinéad O’Connor'."
+   ]
+  },
+  {
+   "id": "OPEN-1bdd3666402e9763b842",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1c00560adb84c4ddc27e",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; Polish has the correct spelling. o1 (correct answer) 'Sir Mix -Alot' should be 'Sir Mix-a-Lot'; o4 'Ice T' should be 'Ice-T'."
+   ]
+  },
+  {
+   "id": "OPEN-1c157eb3cb2923ac427a",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1c3ef38df2b7e2c40d17",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1c44d4250562a9e2f8d0",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1c4f2c9c8548419c9917",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1c5288fe7deb52eea9ce",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1c57ffb76c213dde9b53",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'НЕ правдивий' sounds unnatural in a quiz question; 'НЕ відповідає дійсності' is the usual wording."
+   ]
+  },
+  {
+   "id": "OPEN-1c6fca2cf8e0d07fe8ff",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1c7004663addec6f711f",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1c7097ffec804517eac8",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1ca0d58e1251b997c3c9",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1cbb9e41c7fa91523bef",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1cbe122e9a60492170f6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1cc18a2c0f6d2d56dafc",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1cd5d20bb66a8094ac05",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1cdaad33ccfcb3401711",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1cdecdd6ea9c511b3ae2",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1d02ab231b47a214be9e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1d0930a230070aec7e4c",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1d131d9433101e583fe9",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1d20acf0f33a4e2ff602",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Broken grammar: 'альбому «Rob & Fab» 1993 року — дуету, колишніх Milli Vanilli, —' (the genitive plural 'колишніх' doesn't agree with anything; it reads as an unfinished phrase). Also 'надрукували' is odd for pressing records."
+   ]
+  },
+  {
+   "id": "OPEN-1d31d69d724ffd85a8df",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1d6d4bee9feae7bb8359",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1d8f55e9df1f5a603c28",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; Polish has the correct spelling. o2 should be 'Guns N’ Roses', o3 should be 'Megadeth' (not 'Megadeath')."
+   ]
+  },
+  {
+   "id": "OPEN-1d9444abd37ff3971417",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'Хукбальду' is a Russian-style transliteration; Ukrainian renders H as Г: 'Гукбальд'.",
+    "'напевно' is often read as 'probably' in modern Ukrainian; 'positively ascribed' = 'з певністю'."
+   ]
+  },
+  {
+   "id": "OPEN-1da429c2ff6a3c5fae4d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1da67372e74ab47c1f1e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1db8172773c637e6e1db",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1de10898a2f37cb6306d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1e05f5bb09e6494c4b10",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; Polish has the correct spelling. o2 'Ja-Rul' should be 'Ja Rule'."
+   ]
+  },
+  {
+   "id": "OPEN-1e075940acf07e47c5e3",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1e08dd929406b1fe47cf",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1e3fe3f5e09a9367f681",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1e40f49226098d86bccd",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'мав «золотий» сингл' reads the idiom 'struck gold' literally (a gold certification); English/Polish mean a big success. 'народжений на Ямайці' is also a clunky participle; 'уродженець Ямайки' is more natural."
+   ]
+  },
+  {
+   "id": "OPEN-1e491257e59dc7a22c47",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1e51476b3a07a914d11e",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; Polish has the correct spelling. o1 (correct answer) is 'Marc Anthony', not 'Mark Anthony'."
+   ]
+  },
+  {
+   "id": "OPEN-1e5582fd1ab83bb80e81",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1e89950e0d39631782e9",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1ea7536371a5b857b30f",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; Polish has the correct spelling. o2 should be 'Destiny’s Child'."
+   ]
+  },
+  {
+   "id": "OPEN-1ed4e6e9466b99ed4bf6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1f16f4198267f1876768",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Awkward structure: 'потрапила до першої десятки в якого виконавця' and 'очолила чарт у кантрі-дуету' (literally 'the duo had the chart'). Meaning is right but the sentence is hard to read."
+   ]
+  },
+  {
+   "id": "OPEN-1f29f3e04cac55dd01b0",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1f3880e18bf296053cc5",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1f44458f26fd0f59cde0",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1f4bc93b2fbc7511f74b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1f5145b848195c7b4cd6",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'Карнеґі-голі' is a rare spelling (and 'голі' can read as 'naked'); the established Ukrainian form is 'Карнегі-хол'."
+   ]
+  },
+  {
+   "id": "OPEN-1f552a6e10a02969e586",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1f8425b86177e21bce61",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1f98e56be2681d3ad758",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1fa2fa6a8f459e63f7d0",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1fb64049e7a3e7a11c6a",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1fbb113a20ede85f8625",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1fcb70d1793b84d01353",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1fcf8a177b5c54511542",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-1ff3da60c910412b9d1b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-203f02e5eba92160af01",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'здихають' is a coarse verb used for animals and changes the register of the quote ('good men die like dogs'); 'гинуть' matches English and Polish ('giną')."
+   ]
+  },
+  {
+   "id": "OPEN-204d84ea78c885d0673a",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-205014731bd1fd161ab8",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-205abf054f93e7115f59",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-205d2d85fa236d14657e",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "The added '(Aida)' after «Аїда» is redundant; the opera has an established Ukrainian title and English/Polish add nothing."
+   ]
+  },
+  {
+   "id": "OPEN-2063b1ff1136162c1581",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-20921e697a5b94e68fe1",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-209eb53979f8c1da7ffa",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Band members' first names are transliterated: 'Честер' (o1), 'Майка' (o3), 'Дейв', 'Майк' (o4). Names of artists must stay in Latin as in English (Chester, Mike, Dave). The place name 'Лінкольн-парк' can stay Ukrainian."
+   ]
+  },
+  {
+   "id": "OPEN-20a34e92d3bbe62c716f",
+   "verdict": "source_defect",
+   "severity": "error",
+   "problems": [
+    "SOURCE FACT, not a translation problem (the Ukrainian matches the English): Waylon Jennings gave his seat to J.P. 'The Big Bopper' Richardson, not to Ritchie Valens (Valens got his seat from Tommy Allsup in a coin toss). The keyed answer o1 is wrong, and o2 and o4 are the same person, so the question has two right options. Withhold or fix the record; no Ukrainian wording can fix it."
+   ],
+   "note": "Translation matches the English; the record is quarantined (content/review/project_quarantine.jsonl, BUG-002)."
+  },
+  {
+   "id": "OPEN-20b1e16b28d762eaf74e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-20b25bb767d438707599",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-20f1df9a57931a380ff5",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-210479421db72897a734",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-2120243edb3ac3b0390a",
+   "verdict": "fixed",
+   "severity": "error",
+   "problems": [
+    "Wrong case: 'диригувати' governs the instrumental ('диригувати чим'), so 'Яку симфонію ... диригував' must be 'Якою симфонією ... диригував' (the prompt already has 'першою й останньою' in the instrumental)."
+   ]
+  },
+  {
+   "id": "OPEN-2121a17a019825cab9de",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-214974e7e7a2a31ed248",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-2153030c423f580a6ed5",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-2153bea6276f4f83af3a",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-216b9abe4922760cf513",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-216d36a94e40823e3e0d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-2173a6b66ca08d426387",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-21a48bbec7ac3feb6031",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-21a68f4698f8204a618f",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-21af7553337c5579bffb",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-21cd0c616df4ccf46858",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-21d8249b47e9093dcfdc",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-21f2f06ee9d1d36ef4ac",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-225461a03145ebf95627",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-225f096b87c076f30d8d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-22884e9cc104877db1f3",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "The prompt transliterates the composer as 'Андреа да Фіренце' while the options keep the medieval composers' names in Latin; there is no well-established Ukrainian spelling, so keep the Latin name for consistency."
+   ]
+  },
+  {
+   "id": "OPEN-22c8f05e3ee132c8037a",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; Polish has the correct spelling. o1 (correct answer) is 'Babatunde Olatunji', not 'Olatinji'."
+   ]
+  },
+  {
+   "id": "OPEN-22caae9368b57736fa13",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-22e74abb14d76b106f68",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Clumsy word order: 'найбільше пишається, що написав яку баладу?' puts the question word at the end of a subordinate clause; hard to read in Ukrainian."
+   ]
+  },
+  {
+   "id": "OPEN-22ebcfcb8bd1559f2f5f",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'яку згодом переспівала Sinead O’Connor і очолила чарти' makes Sinead the subject of 'очолила'; in English the ballad (her cover) topped the charts. Small shift, better rephrased."
+   ]
+  },
+  {
+   "id": "OPEN-230646928ecc1315a242",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'Як він називався (1969 рік)?' is an awkward bracketed fragment; English asks for the band she joined in 1969."
+   ]
+  },
+  {
+   "id": "OPEN-230fcb8e037c28c81d73",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-233d7144340576806dad",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-234f7f32fe8edfadcc5a",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "City names are left in Latin in o1, o2, o4 while o3 is Ukrainian ('Нью-Йорк'); place names should all be Ukrainian."
+   ]
+  },
+  {
+   "id": "OPEN-23701afeb8da1e71af04",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; o1 (correct answer) is 'Brian Hyland', not 'Bryan Hyland'."
+   ]
+  },
+  {
+   "id": "OPEN-23acd6c5b78383cc9025",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-23b07715c759548f8de8",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-23b71ff6399c4a93f5a8",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; Polish has the correct spelling. o3 should be 'Don’t Tell a Soul'."
+   ]
+  },
+  {
+   "id": "OPEN-23b7317fc4ed1c3238a5",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over: o1 (correct answer) is spelled 'Jean-Michel Jarre' (with a hyphen)."
+   ]
+  },
+  {
+   "id": "OPEN-23bbfb8275753e65fa9b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-23c9c22905198f2bf072",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-23ea6ff6f91c025248ad",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-23f90d66c2501cca6017",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-23fd224fbd599c154e53",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-240aac4bc303e61f44f5",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-2414dbf5dbfb01abcae2",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-24181ef4f713213964fe",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-242644de7ebfa27d4ee4",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-2428b078edc70887a304",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-24515afd5eeba3124267",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-246e64c5100918785bb6",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-24b2ed6c13494a5f47b8",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over: o2 is 'Sign o’ the Times' (apostrophe dropped in the archive)."
+   ]
+  },
+  {
+   "id": "OPEN-24b36203cd123316b26b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-24b61d462d7b32e26416",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-24c871f135478e6d004d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-250ca00aa33f1e0bd3f7",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; Polish has the correct spelling. o2 should be 'Isn’t It a Pity', o4 'What Is Life'."
+   ]
+  },
+  {
+   "id": "OPEN-2529ae8eba8c5e9ab333",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'театром Moon River Theater' repeats 'theatre' twice; 'театром Moon River' is enough."
+   ]
+  },
+  {
+   "id": "OPEN-253f1ce24ef6e81a3b3e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-2541391a131be4ef4436",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typos carried over in distractors: o4 'Folsum' should be 'Folsom Prison Blues'; o2 is titled 'A Boy Named Sue'."
+   ]
+  },
+  {
+   "id": "OPEN-2556af0a7492e46153ad",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-2567e79ffa61b1b5a09c",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-256b38c875c54c4701bf",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-256eb1c2c4ba1d3c47db",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-25786bad50fbef9cdd4b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-257c288ecd6cc8645c9b",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-257fdee53cd8c1889d19",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-259cd0e1b43ffd6d05da",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'Хто з учасників піонерів психоделічної музики Grateful Dead' stacks two genitives and is hard to parse; put the description in apposition."
+   ]
+  },
+  {
+   "id": "OPEN-25af386057dad6c72d89",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-25c8b3cc07902547955d",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-25ceb46d8611bc6f6d9e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-25e61b67adc3d65bf78f",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-25f0b8a500250c704379",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-25f17e558f59c02b51e3",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-25f80dc2eb3fbd82934a",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-25f8b995e1702eab316c",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-260233acfb75d67e71bb",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typos carried over (apostrophes and case dropped): o1 'Don’t Make Me Over' (correct answer), o2 'Anyone Who Had a Heart', o3 'I’ll Never Fall in Love Again' ('Ill' reads as a different word)."
+   ]
+  },
+  {
+   "id": "OPEN-2632402b0e3c65e6ccc2",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-2651a11598f5089a0431",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-266b202e5985fc7765c7",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-268ec619384f62935343",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "'названий за поширеним ... сленгом про наркотики' is an unnatural construction; 'чия назва походить із ... наркотичного сленгу' reads better."
+   ]
+  },
+  {
+   "id": "OPEN-269ee637eee4eec6234e",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-26b7201c3e65ca8eb9b9",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-26c3390c518898a07534",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; Polish has the correct spelling. o2 should be 'Gladys Knight & the Pips' (the '&' was dropped)."
+   ]
+  },
+  {
+   "id": "OPEN-26ca89d1a542b42aa306",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-26eec629e095cb2864cf",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-26f192ddca7a8edf14de",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-26f7f73efd23051672a0",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; Polish has the correct spelling. Album titles are 'The Piper at the Gates of Dawn' (o1, correct answer) and 'The Dark Side of the Moon' (o4)."
+   ]
+  },
+  {
+   "id": "OPEN-26fbf46c56211767c46e",
+   "verdict": "fixed",
+   "severity": "minor",
+   "problems": [
+    "Source typo carried over from the English archive; Polish has the correct spelling. o2 should be 'Static-X'."
+   ]
+  },
+  {
+   "id": "OPEN-27048a16a368e95b7adc",
+   "verdict": "source_defect",
+   "severity": "error",
+   "problems": [
+    "SOURCE FACT, not a translation problem (the Ukrainian matches the English): 'Wake Me Up When September Ends' IS a Green Day song (American Idiot, 2004), so the statement 'is not a song by Green Day' is false, but the record keys o1 'True' as correct. Fix correctOptionId or withhold the record; no Ukrainian wording can fix it."
+   ],
+   "note": "Translation matches the English; the record is quarantined (content/review/project_quarantine.jsonl, BUG-002)."
+  },
+  {
+   "id": "OPEN-272f756f4ccbea59f082",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-276ddcbe3360a0ec4b37",
+   "verdict": "ok"
+  },
+  {
+   "id": "OPEN-2770395d53b70583b750",
+   "verdict": "ok"
+  }
+ ]
+}
