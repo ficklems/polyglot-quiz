@@ -110,7 +110,23 @@
     "showAnswer": "Show the answer",
     "feedbackSkipped": "The correct answer is: {{answer}}",
     "feedbackSkippedBelow": "The right answer is shown below.",
-    "feedbackSkippedMap": "The right place is marked green on the map."
+    "feedbackSkippedMap": "The right place is marked green on the map.",
+    "reportButton": "Report a mistake",
+    "reportSentButton": "Reported ✓",
+    "reportTitle": "What is wrong with this question?",
+    "reportReasonLegend": "Choose a reason",
+    "reportReasons": {
+      "wrong_answer": "Wrong answer",
+      "translation": "Bad translation",
+      "typo": "Typo",
+      "other": "Something else"
+    },
+    "reportComment": "Comment (optional)",
+    "reportSend": "Send",
+    "reportCancel": "Cancel",
+    "reportThanks": "Thank you! We will check this question.",
+    "reportClose": "Close",
+    "reportError": "Could not send. Please try again."
   },
   "result": {
     "title": "Round complete",

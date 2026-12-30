@@ -8,6 +8,7 @@ import { MatchingAnswer } from './MatchingAnswer';
 import { OrderAnswer } from './OrderAnswer';
 import { QuestionTimer } from './QuestionTimer';
 import { QuitDialog } from './QuitDialog';
+import { ReportDialog } from './ReportDialog';
 
 // The map and its country shapes load only when a map question appears.
 const MapAnswer = lazy(() => import('./MapAnswer').then((m) => ({ default: m.MapAnswer })));
@@ -41,6 +42,9 @@ export function QuizScreen({ round, title, onFinish, onQuit, onAnswered }: Props
   const [correctCount, setCorrectCount] = useState(0);
   const [missedIds, setMissedIds] = useState<string[]>([]);
   const [confirmingQuit, setConfirmingQuit] = useState(false);
+  const [reporting, setReporting] = useState(false);
+  // Questions reported in this round: the button then says so instead of offering it again.
+  const [reportedIds, setReportedIds] = useState<string[]>([]);
 
   const question = round.questions[index];
   const total = round.questions.length;
@@ -285,9 +289,31 @@ export function QuizScreen({ round, title, onFinish, onQuit, onAnswered }: Props
             {isLast ? t('quiz.finish') : t('quiz.next')}
           </button>
         )}
+        {phase === 'feedback' && question && (
+          <button
+            type="button"
+            className="secondary-button report-button"
+            onClick={() => setReporting(true)}
+            disabled={reportedIds.includes(question.id)}
+          >
+            {reportedIds.includes(question.id)
+              ? t('quiz.reportSentButton')
+              : t('quiz.reportButton')}
+          </button>
+        )}
       </div>
 
       <QuitDialog open={confirmingQuit} onStay={() => setConfirmingQuit(false)} onLeave={onQuit} />
+      {question && (
+        <ReportDialog
+          open={reporting}
+          questionId={question.id}
+          roundId={round.roundId}
+          lang={round.lang}
+          onClose={() => setReporting(false)}
+          onSent={(id) => setReportedIds((ids) => [...ids, id])}
+        />
+      )}
     </div>
   );
 }

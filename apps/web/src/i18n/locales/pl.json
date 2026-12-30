@@ -128,7 +128,23 @@
     "showAnswer": "Pokaż odpowiedź",
     "feedbackSkipped": "Poprawna odpowiedź: {{answer}}",
     "feedbackSkippedBelow": "Poprawna odpowiedź jest poniżej.",
-    "feedbackSkippedMap": "Właściwe miejsce jest zaznaczone na mapie na zielono."
+    "feedbackSkippedMap": "Właściwe miejsce jest zaznaczone na mapie na zielono.",
+    "reportButton": "Zgłoś błąd",
+    "reportSentButton": "Zgłoszono ✓",
+    "reportTitle": "Co jest nie tak z tym pytaniem?",
+    "reportReasonLegend": "Wybierz powód",
+    "reportReasons": {
+      "wrong_answer": "Błędna odpowiedź",
+      "translation": "Złe tłumaczenie",
+      "typo": "Literówka",
+      "other": "Coś innego"
+    },
+    "reportComment": "Komentarz (opcjonalnie)",
+    "reportSend": "Wyślij",
+    "reportCancel": "Anuluj",
+    "reportThanks": "Dziękujemy! Sprawdzimy to pytanie.",
+    "reportClose": "Zamknij",
+    "reportError": "Nie udało się wysłać. Spróbuj ponownie."
   },
   "result": {
     "title": "Runda zakończona",

@@ -128,7 +128,23 @@
     "showAnswer": "Показати відповідь",
     "feedbackSkipped": "Правильна відповідь: {{answer}}",
     "feedbackSkippedBelow": "Правильна відповідь нижче.",
-    "feedbackSkippedMap": "Правильне місце позначене на карті зеленим."
+    "feedbackSkippedMap": "Правильне місце позначене на карті зеленим.",
+    "reportButton": "Повідомити про помилку",
+    "reportSentButton": "Повідомлено ✓",
+    "reportTitle": "Що не так із цим питанням?",
+    "reportReasonLegend": "Виберіть причину",
+    "reportReasons": {
+      "wrong_answer": "Неправильна відповідь",
+      "translation": "Поганий переклад",
+      "typo": "Помилка в тексті",
+      "other": "Інше"
+    },
+    "reportComment": "Коментар (необов’язково)",
+    "reportSend": "Надіслати",
+    "reportCancel": "Скасувати",
+    "reportThanks": "Дякуємо! Ми перевіримо це питання.",
+    "reportClose": "Закрити",
+    "reportError": "Не вдалося надіслати. Спробуйте ще раз."
   },
   "result": {
     "title": "Раунд завершено",
