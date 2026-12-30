@@ -1,3 +1,4 @@
+import { z } from 'zod';
 import type { QuestionRecord, TranslationOverride } from '@pq/shared';
 
 export type TranslationResult =
@@ -62,11 +63,55 @@ export function approveTranslations(
     ...row,
     status: except.has(row.id) ? ('draft' as const) : ('approved' as const),
   }));
+  // Rows the owner sent back lose their review state too: they change before the next look.
   const ids = new Set(rows.map((r) => r.id));
   return {
     rows: updated,
     approved: updated.filter((r) => r.status === 'approved').length,
     drafts: updated.filter((r) => r.status === 'draft').length,
     unknownExceptions: [...except].filter((id) => !ids.has(id)),
+  };
+}
+
+/** The independent review of one translations file: one verdict per row (TRANSLATION_REVIEW_CHECKLIST.md). */
+export const translationReviewSchema = z.strictObject({
+  file: z.string(),
+  reviewer: z.string(),
+  checklist: z.string(),
+  reviewedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  rows: z.array(
+    z.strictObject({
+      id: z.string(),
+      /** ok: no problem; fixed: problems found and fixed; source_defect: the English is wrong, record quarantined. */
+      verdict: z.enum(['ok', 'fixed', 'source_defect']),
+      severity: z.enum(['error', 'minor']).optional(),
+      problems: z.array(z.string()).optional(),
+      note: z.string().optional(),
+    }),
+  ),
+});
+export type TranslationReview = z.infer<typeof translationReviewSchema>;
+
+/**
+ * Marks drafts `checked` once the independent review covers every row of the file. Approved
+ * rows stay approved. A review that misses rows, or names rows not in the file, checks nothing.
+ */
+export function markChecked(
+  rows: readonly TranslationOverride[],
+  review: TranslationReview,
+): { rows: TranslationOverride[]; checked: number; missing: string[]; unknown: string[] } {
+  const reviewed = new Set(review.rows.map((r) => r.id));
+  const ids = new Set(rows.map((r) => r.id));
+  const missing = rows.filter((r) => !reviewed.has(r.id)).map((r) => r.id);
+  const unknown = [...reviewed].filter((id) => !ids.has(id));
+  if (missing.length || unknown.length) return { rows: [...rows], checked: 0, missing, unknown };
+  const updated = rows.map((r) =>
+    r.status === 'draft' ? { ...r, status: 'checked' as const } : r,
+  );
+  return {
+    rows: updated,
+    checked: updated.filter((r) => r.status === 'checked').length,
+    missing,
+    unknown,
   };
 }
