@@ -1,0 +1,2 @@
+# Ukrainian words Hunspell (uk_UA) does not know but that are spelled right: one per line.
+# Add a word only after checking it in a dictionary (e.g. goroh.pp.ua, slovnyk.ua).
