@@ -97,6 +97,27 @@ for (const type of types) {
 }
 lines.push('');
 
+lines.push('## Explanations', '');
+lines.push(
+  'The "Why" line players see after answering. Texts that only repeat the answer ("Correct answer: …") are not served; written explanations in `content/explanations/` replace a record\'s own.',
+  '',
+);
+const explained = (lang: Language) =>
+  servedIn(lang).filter((q) => (q.record.localizations[lang].explanation ?? '').trim() !== '')
+    .length;
+lines.push(`| | ${LANGUAGES.map((l) => l.toUpperCase()).join(' | ')} |`);
+lines.push(`| --- | ${LANGUAGES.map(() => '---:').join(' | ')} |`);
+lines.push(
+  `| Served with an explanation | ${LANGUAGES.map((l) => n(explained(l))).join(' | ')} |`,
+  `| Served without one | ${LANGUAGES.map((l) => n(servedIn(l).length - explained(l))).join(' | ')} |`,
+  `| Answer-only texts not served | ${LANGUAGES.map((l) => n(report.explanations.hiddenAnswerOnly[l])).join(' | ')} |`,
+);
+lines.push(
+  '',
+  `Written explanations applied: ${n(report.explanations.written)}. Unknown ids: ${report.explanations.unknownIds.length}. Invalid rows: ${report.explanations.invalidRows.length}.`,
+  '',
+);
+
 const out = resolve(DEFAULT_CONTENT_DIR, '..', 'docs', 'CONTENT_REPORT.md');
 writeFileSync(out, `${lines.join('\n')}\n`);
 process.stdout.write(`Wrote ${out}\n`);
