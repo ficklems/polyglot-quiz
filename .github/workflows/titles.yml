@@ -2,11 +2,14 @@ name: Titles from Wikidata
 
 # Phase 7a: looks up the official Ukrainian and Polish titles of the films, series and books
 # the questions mention. The sandbox that writes the content cannot reach Wikidata, the runner
-# can: a push that changes the title list runs the lookup and commits the result to the branch.
+# can: a push that changes the title list (or the lookup) runs the lookup and commits the result to the branch.
 on:
   push:
     paths:
       - content/titles/candidates.json
+      # A changed lookup reruns it too.
+      - apps/api/src/content/titles.ts
+      - apps/api/src/content/titles-lookup-cli.ts
   workflow_dispatch:
 
 permissions:

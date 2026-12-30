@@ -130,13 +130,20 @@ export const CLASSES: Record<TitleKind, string[]> = {
   ],
 };
 
-const sparqlString = (s: string) => `"${s.replace(/\\/g, '\\\\').replace(/"/g, '\\"')}"@en`;
+const sparqlString = (s: string, lang: string) =>
+  `"${s.replace(/\\/g, '\\\\').replace(/"/g, '\\"')}"@${lang}`;
+
+/**
+ * Wikidata keeps a name shared by many languages once, under "mul", and drops the English
+ * label when it is the same: "Titanic" (1997) has no English label at all. Match both.
+ */
+const LABEL_LANGUAGES = ['en', 'mul'];
 
 /** One query for a batch of English titles; `alias` matches alternative labels instead. */
 export function titlesQuery(titles: readonly string[], alias = false): string {
   const classes = [...new Set(Object.values(CLASSES).flat())].map((q) => `wd:${q}`).join(' ');
   return `SELECT ?label ?item ?class ?year ?links ?uk ?pl ?ukwiki ?plwiki WHERE {
-  VALUES ?label { ${titles.map(sparqlString).join(' ')} }
+  VALUES ?label { ${titles.flatMap((t) => LABEL_LANGUAGES.map((l) => sparqlString(t, l))).join(' ')} }
   ?item ${alias ? 'skos:altLabel' : 'rdfs:label'} ?label ;
         wdt:P31 ?class ;
         wikibase:sitelinks ?links .
@@ -204,9 +211,11 @@ export type TitleEntry = {
   review: 'draft' | 'approved';
 };
 
-const stripQualifier = (article?: string) => article?.replace(/\s*\([^)]*\)\s*$/, '').trim();
+/** "Титанік (фільм, 1997)" → "Титанік": labels and articles both carry such qualifiers. */
+const stripQualifier = (title?: string) => title?.replace(/\s*\([^)]*\)\s*$/, '').trim();
 
-function localTitle(label?: string, rawArticle?: string): LocalTitle {
+function localTitle(rawLabel?: string, rawArticle?: string): LocalTitle {
+  const label = stripQualifier(rawLabel);
   const article = stripQualifier(rawArticle);
   return {
     ...(label || article ? { title: article ?? label } : {}),
