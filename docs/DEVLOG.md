@@ -4,6 +4,68 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-30 · Phase 7c, part 1: Taylor Swift themed quiz (branch `feat/taylor-swift-quiz`)
+
+### Done
+
+- **47 new questions** about Taylor Swift's career, in Ukrainian, English and Polish:
+  albums and release order, singles and chart records, Grammys, the Eras Tour (including the
+  three Warsaw shows, a Poland-region question), Folklore/Evermore, re-recordings and the
+  masters, The Life of a Showgirl. Facts only, no lyrics. Seven formats: multiple choice
+  (23), true/false (8, three of them false), guess the year (4), order (3), matching (3),
+  which came first (3), emoji puzzles (3); 11 easy, 26 medium, 10 hard.
+- Every fact was checked against sources found for this task (Wikipedia, Grammy.com,
+  Billboard, Guinness, NPR, CBC, Rolling Stone, Official Charts …), linked in each record.
+  Every question has a real explanation in all three languages (not "Correct answer: …").
+  Ukrainian and Polish were written directly, not machine-translated. Records stay drafts.
+- Stored as plain JSONL (`content/questions/music-taylor-swift.jsonl`), so the pull request
+  shows every question; the loader already reads any `.jsonl` there.
+- New subcategory **Music → Taylor Swift** and themed quiz **Taylor Swift** (rule: tag
+  `taylor_swift`, at least 30 questions, so rounds of 10, 20 and 30 work in every language).
+- **Review sheet tool**: `npm run content:review-sheet -- <file> <sheet.md> "<title>"` writes a
+  side-by-side sheet (UA / EN / PL, right answer marked, sources, checklist per question).
+  `docs/content-review/taylor-swift.md` is the first one, for the owner's review. Reusable for
+  7b (reviewing translations).
+
+### Decisions
+
+- Questions avoid facts that keep changing ("latest album", Grammy totals, records that may be
+  beaten); records are anchored in time ("when it ended in December 2024 …").
+- Personal life is left out (relationships); career, music and public records only.
+- Birthplace (Reading vs West Reading) and the age she moved to Tennessee (13 or 14) differ
+  between sources, so no question depends on them.
+- Explanations were checked so that none names the answer of another Taylor Swift question
+  that could come later in the same round (rule added to CLAUDE.md §8).
+- Album, song and artist names stay in English everywhere (original name policy); city names
+  are localised (Варшава / Warszawa).
+
+### Found
+
+- 21,832 of the 24,256 archive records have an "explanation" that only repeats the answer
+  ("Correct answer: John Lennon."). The game shows it as "Why: Correct answer: …", which
+  adds nothing. Planned for part 3: hide answer-only explanations and write real ones for the
+  most played categories.
+
+### Verified
+
+- `content:report`: 47 records read, 0 invalid, 0 structural problems, 0 exact duplicates,
+  served in UA, EN and PL (UA 2,866 → 2,913).
+- Vitest: content tests (all 47 loaded and served, sources, drafts, real explanations in 3
+  languages, album titles unchanged, 30-question quiz in every language), review sheet units.
+- Playwright: full round of right answers (1000 points, ranked), UA and PL rounds with the
+  oracle's answers (@i18n), the Music subcategory; API: catalog count ≥ 30 per language, a
+  round has only Taylor Swift questions. `--repeat-each=5` on Chromium, Pixel, API (120 passed);
+  full Chromium + API run 164 passed.
+- Screenshots (phone, UA): the long-song question with its explanation, the emoji puzzle.
+
+### Next
+
+- Owner: review the sheet (facts, UA, PL). Part 2: "guess the film from its plot" (needs
+  official UA/PL film titles: found by search here, or from Wikidata once allowed).
+  Part 3: explanations where missing.
+
+---
+
 ## 2026-12-30 · Phase 6a, part 2: Review Mistakes (branch `feat/review-mistakes`)
 
 ### Done

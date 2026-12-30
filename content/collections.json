@@ -417,5 +417,22 @@
     "seedMatchesBeforeLanguageRegionFilters": 982,
     "trilingualDraftMatches": 982,
     "countsProvisional": true
+  },
+  {
+    "id": "taylor_swift",
+    "name": {
+      "uk": "Taylor Swift",
+      "pl": "Taylor Swift",
+      "en": "Taylor Swift"
+    },
+    "description": "Albums, songs, records and the Eras Tour: facts about Taylor Swift's career, no lyrics. Written for polyglot-quiz (phase 7c).",
+    "rules": [
+      {
+        "anyTags": ["taylor_swift"]
+      }
+    ],
+    "defaultMode": "classic",
+    "settings": {},
+    "minimumUniqueQuestions": 30
   }
 ]

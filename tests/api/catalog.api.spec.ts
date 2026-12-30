@@ -6,6 +6,7 @@ import {
   formatCount,
   questionCount,
   subcategoryCount,
+  tagsOf,
   TOPIC_COUNT,
 } from '../data/questions';
 
@@ -127,5 +128,26 @@ test.describe('POST /api/rounds sources', () => {
     });
 
     expect(res.status()).toBe(404);
+  });
+});
+
+test.describe('Taylor Swift themed quiz over the API', () => {
+  for (const lang of LANGUAGES) {
+    test(`is in the catalog with enough questions for 30 in ${lang}`, async ({ request }) => {
+      const res = await request.get('/api/catalog', { params: { lang } });
+      const quiz = catalogResponseSchema
+        .parse(await res.json())
+        .collections.find((c) => c.id === 'taylor_swift');
+
+      expect(quiz, 'taylor_swift in the catalog').toBeDefined();
+      expect(quiz!.questionCount).toBeGreaterThanOrEqual(30);
+    });
+  }
+
+  test('a round takes only Taylor Swift questions and is ranked', async ({ quizApi }) => {
+    const round = await quizApi.createRound({ collectionId: 'taylor_swift' });
+
+    expect(round).toMatchObject({ collectionId: 'taylor_swift', ranked: true });
+    for (const q of round.questions) expect(tagsOf(q.id), q.id).toContain('taylor_swift');
   });
 });

@@ -10,6 +10,7 @@ const FEATURES: Record<string, string> = {
   'round-settings': 'Round settings: region, difficulty, length',
   quiz: 'Quiz round',
   modes: 'Game modes: learning, random mix, review mistakes',
+  'taylor-swift': 'Themed quiz: Taylor Swift',
   leaderboard: 'Leaderboard',
   topics: 'Topics and health',
   catalog: 'Catalog',
