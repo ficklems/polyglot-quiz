@@ -151,6 +151,16 @@ export function checkEntry(entry: TitleEntry, decision?: TitleDecision): TitleEn
   if (entry.status === 'ambiguous')
     notes.push('Several works with this title and different UA/PL titles');
   if (entry.matchedBy === 'alias') notes.push('Found by another English name: check the work');
+  // A remake or the novel behind a film: the year the question gives decides which work it is.
+  if (
+    entry.years.length &&
+    entry.year &&
+    !entry.years.some((y) => Math.abs(y - entry.year!) <= 1)
+  ) {
+    notes.push(
+      `The question says ${entry.years.join('/')}, the work matched is from ${entry.year}: check the work`,
+    );
+  }
   for (const [lang, c] of [
     ['UA', uk],
     ['PL', pl],
