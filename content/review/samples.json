@@ -35,5 +35,42 @@
       "OPEN-225f096b87c076f30d8d",
       "OPEN-2414dbf5dbfb01abcae2"
     ]
+  },
+  {
+    "id": "S-002",
+    "target": "content/titles/titles.json",
+    "size": 25,
+    "acceptMax": 1,
+    "seed": 1530494949,
+    "createdAt": "2026-12-31",
+    "kind": "titles",
+    "population": 1528,
+    "items": [
+      "A Fistful of Dollars",
+      "Agatha",
+      "Bolt",
+      "Care Bears Movie",
+      "Catch-22",
+      "Exit Strategy",
+      "Finding Forrester",
+      "Fletch",
+      "Independence Day",
+      "Mulan",
+      "One Life to Live",
+      "Rabbit Test",
+      "Roswell",
+      "Tamburlaine",
+      "That '70s Show",
+      "The Deer Hunter",
+      "The Hand of Ethelberta",
+      "The Little Mermaid",
+      "The Pilgrim's Progress",
+      "The Rescuers",
+      "The Taming of the Shrew",
+      "The Woman in White",
+      "Under Capricorn",
+      "Watchmen",
+      "WKRP in Cincinnati"
+    ]
   }
 ]
