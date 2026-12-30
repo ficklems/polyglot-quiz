@@ -160,7 +160,8 @@ Playwright rules (from the official best practices):
 - Modes: the home mode is stored in `pq.gameMode` (fresh per test); choose it with
   `homePage.chooseMode()`. Learning rounds have no timer in the browser or on the server, so
   test "late" answers in Vitest with `FakeClock`; `quizApi.createRound({ mode: 'random_mix' })`
-  needs no topic.
+  needs no topic. Review Mistakes reads `pq.mistakes` (fresh per test): make a mistake through
+  the UI when the list is what the test is about.
 - Map pins have no visible names (by design): pick them with `quizPage.pinButton(optionId)`
   (`data-testid="pin-<id>"`), the id from the oracle (`correctMapOptionId`).
 - Region matters for counts: the UI defaults to "by language" (`auto`), so oracle counts take a
