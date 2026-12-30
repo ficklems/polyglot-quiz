@@ -334,3 +334,10 @@ export function categoryOf(questionId: string): string {
   if (!q) throw new Error(`Unknown question ${questionId}`);
   return q.record.category;
 }
+
+/** The tags of a question by id (themed quizzes select by tag). */
+export function tagsOf(questionId: string): string[] {
+  const q = content.questions.find((x) => x.record.id === questionId);
+  if (!q) throw new Error(`Unknown question ${questionId}`);
+  return q.record.tags;
+}
