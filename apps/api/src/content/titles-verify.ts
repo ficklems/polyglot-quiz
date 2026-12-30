@@ -42,9 +42,7 @@ const hasLatinOnly = (s: string) => /\p{Script=Latin}/u.test(s) && !/\p{Script=C
  * kino-teatr.ua page title → film title. The page heading is the Ukrainian title; the page
  * <title> adds the year, the original title and the site name after it.
  */
-export function parseKinoteatr(
-  page: { h1?: string; ogTitle?: string } | undefined,
-): string | undefined {
+export function parseKinoteatr(page: TitleEntry['kinoteatrPage']): string | undefined {
   const raw = (page?.h1 ?? page?.ogTitle)?.replace(/\s+/g, ' ').trim();
   if (!raw) return undefined;
   const title = raw.split(/\s+[|—–]\s+|\s+-\s+|\s*\(\d{4}/)[0]!.trim();
