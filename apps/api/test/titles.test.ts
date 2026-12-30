@@ -88,10 +88,12 @@ describe('titleCandidates', () => {
 });
 
 describe('titlesQuery', () => {
-  it('asks for every title in one query, escaping quotes', () => {
+  it('asks for every title in one query, in English and the shared label, escaping quotes', () => {
     const q = titlesQuery(['Up', 'The "Best" Film']);
 
-    expect(q).toContain('VALUES ?label { "Up"@en "The \\"Best\\" Film"@en }');
+    expect(q).toContain(
+      'VALUES ?label { "Up"@en "Up"@mul "The \\"Best\\" Film"@en "The \\"Best\\" Film"@mul }',
+    );
     expect(q).toContain('rdfs:label ?label');
     expect(q).toContain('wd:Q11424');
   });
@@ -147,13 +149,13 @@ const film = (overrides: Partial<WikidataRow>): WikidataRow => ({
 });
 
 describe('chooseMatch', () => {
-  it('picks the best-known work and its Ukrainian and Polish titles', () => {
+  it('picks the best-known work and its Ukrainian and Polish titles, without qualifiers', () => {
     const entry = chooseMatch(candidate(), [
       film({
         year: 1997,
         uk: 'Титанік',
         ukwiki: 'Титанік (фільм, 1997)',
-        pl: 'Titanic',
+        pl: 'Titanic (film 1997)',
         plwiki: 'Titanic (film 1997)',
       }),
       film({ item: 'Q3', year: 1953, links: 20 }),
@@ -164,7 +166,7 @@ describe('chooseMatch', () => {
       wikidata: 'Q44578',
       year: 1997,
       uk: { title: 'Титанік', label: 'Титанік', article: 'Титанік' },
-      pl: { title: 'Titanic' },
+      pl: { title: 'Titanic', label: 'Titanic', article: 'Titanic' },
       notes: [],
       review: 'draft',
     });
