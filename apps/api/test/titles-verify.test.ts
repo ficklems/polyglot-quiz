@@ -164,6 +164,17 @@ describe('checkEntry', () => {
     ]);
   });
 
+  it('sends a work whose year differs from the question to the reviewer', () => {
+    const result = checkEntry(
+      entry({ years: [1983], year: 2015, uk: { article: 'Канікули' }, pl: { article: 'Wakacje' } }),
+    );
+
+    expect(result.review).toBe('draft');
+    expect(result.notes).toEqual([
+      'The question says 1983, the work matched is from 2015: check the work',
+    ]);
+  });
+
   it('keeps the original title of a title not found on Wikidata', () => {
     const result = checkEntry(entry({ status: 'not_found', wikidata: undefined, uk: undefined }));
     expect(result).toMatchObject({ review: 'checked', decidedBy: 'sources' });
