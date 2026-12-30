@@ -157,6 +157,10 @@ Playwright rules (from the official best practices):
 - Vitest API tests use the small fixture in `apps/api/test/fixtures/content/` (fast, one DB per
   test); `content-full.test.ts` checks the real dataset once.
 - Never assume a fixed number of options (true/false has 2) or a fixed set of topics.
+- Modes: the home mode is stored in `pq.gameMode` (fresh per test); choose it with
+  `homePage.chooseMode()`. Learning rounds have no timer in the browser or on the server, so
+  test "late" answers in Vitest with `FakeClock`; `quizApi.createRound({ mode: 'random_mix' })`
+  needs no topic.
 - Map pins have no visible names (by design): pick them with `quizPage.pinButton(optionId)`
   (`data-testid="pin-<id>"`), the id from the oracle (`correctMapOptionId`).
 - Region matters for counts: the UI defaults to "by language" (`auto`), so oracle counts take a

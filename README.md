@@ -21,7 +21,10 @@ period can take up to a minute while the server wakes up)
 
 ## How the game works
 
-1. Pick a language (UA / EN / PL). Then either build your own quiz (search the 31
+1. Pick a language (UA / EN / PL) and a **mode**: **Classic** (timed, points, leaderboard),
+   **Learning** (no timer, "show the answer", the right answer and why after every question)
+   or **Random mix** (every category in equal shares, one tap to start). For Classic and
+   Learning, either build your own quiz (search the 31
    categories, select one or more, or open a category and pick subcategories) or start one
    of the **20 themed quizzes** (Back to the 80s, Millionaire Challenge, Pub Quiz, …).
 2. Round settings (kept between visits): **region** (by language, worldwide, international
@@ -83,18 +86,18 @@ Highlights of the framework:
 
 ## API
 
-| Method & path                     | Purpose                                                                                                                |
-| --------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| `GET /api/health`                 | Liveness check                                                                                                         |
-| `GET /api/topics?lang=uk\|en\|pl` | Topics with names, descriptions and question counts                                                                    |
-| `GET /api/catalog?lang=…`         | Categories with subcategories, and themed quizzes, with counts                                                         |
-| `POST /api/rounds`                | Start a round `{ lang, topicId \| selection \| collectionId, region?, difficulty?, questionCount?, avoidIds?, seed? }` |
-| `GET /api/leaderboard`            | Top 10 `?topicId=` or `?collectionId=` (or all boards)                                                                 |
-| `GET /api/leaderboard/overall`    | Top 10 players: sum of each player's best score per topic and themed quiz                                              |
-| `POST /api/leaderboard`           | Save a finished ranked round `{ roundId, nickname }`                                                                   |
-| `POST /api/rounds/:id/answers`    | Answer `{ questionId, optionId \| null }` → result and score                                                           |
-| `POST /api/rounds/:id/next`       | Start the timer for the next question                                                                                  |
-| `GET /api/rounds/:id`             | Round summary                                                                                                          |
+| Method & path                     | Purpose                                                                                                                                                                       |
+| --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `GET /api/health`                 | Liveness check                                                                                                                                                                |
+| `GET /api/topics?lang=uk\|en\|pl` | Topics with names, descriptions and question counts                                                                                                                           |
+| `GET /api/catalog?lang=…`         | Categories with subcategories, and themed quizzes, with counts                                                                                                                |
+| `POST /api/rounds`                | Start a round `{ lang, mode?, topicId \| selection \| collectionId, region?, difficulty?, questionCount?, formats?, avoidIds?, seed? }`; `mode: "random_mix"` takes no source |
+| `GET /api/leaderboard`            | Top 10 `?topicId=` or `?collectionId=` (or all boards)                                                                                                                        |
+| `GET /api/leaderboard/overall`    | Top 10 players: sum of each player's best score per topic and themed quiz                                                                                                     |
+| `POST /api/leaderboard`           | Save a finished ranked round `{ roundId, nickname }`                                                                                                                          |
+| `POST /api/rounds/:id/answers`    | Answer `{ questionId, optionId \| null \| order \| pairs }` → result, correct answer and explanation                                                                          |
+| `POST /api/rounds/:id/next`       | Start the timer for the next question                                                                                                                                         |
+| `GET /api/rounds/:id`             | Round summary                                                                                                                                                                 |
 
 Errors always have the shape `{ statusCode, error, message, details? }`.
 
