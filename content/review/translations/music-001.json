@@ -1362,7 +1362,8 @@
    "problems": [
     "Transliterated name: 'Марлі' in the second sentence must stay 'Marley' in Latin, as in the first sentence.",
     "'потисли руки' is colloquial; standard is 'потиснули (одне одному) руки'."
-   ]
+   ],
+   "note": "Spelling fixed after the Hunspell check (content-language workflow)."
   },
   {
    "id": "OPEN-157a3ac85a7c5b2816e2",
@@ -1956,7 +1957,8 @@
   },
   {
    "id": "OPEN-1d6d4bee9feae7bb8359",
-   "verdict": "ok"
+   "verdict": "fixed",
+   "note": "Spelling fixed after the Hunspell check (content-language workflow)."
   },
   {
    "id": "OPEN-1d8f55e9df1f5a603c28",
@@ -2113,7 +2115,8 @@
   },
   {
    "id": "OPEN-1fcf8a177b5c54511542",
-   "verdict": "ok"
+   "verdict": "fixed",
+   "note": "Spelling fixed after the Hunspell check (content-language workflow)."
   },
   {
    "id": "OPEN-1ff3da60c910412b9d1b",
@@ -2222,7 +2225,8 @@
   },
   {
    "id": "OPEN-2173a6b66ca08d426387",
-   "verdict": "ok"
+   "verdict": "fixed",
+   "note": "Spelling fixed after the Hunspell check (content-language workflow)."
   },
   {
    "id": "OPEN-21a48bbec7ac3feb6031",
@@ -2298,7 +2302,8 @@
    "severity": "minor",
    "problems": [
     "'Як він називався (1969 рік)?' is an awkward bracketed fragment; English asks for the band she joined in 1969."
-   ]
+   ],
+   "note": "Spelling fixed after the Hunspell check (content-language workflow)."
   },
   {
    "id": "OPEN-230fcb8e037c28c81d73",
@@ -2566,7 +2571,8 @@
   },
   {
    "id": "OPEN-26f192ddca7a8edf14de",
-   "verdict": "ok"
+   "verdict": "fixed",
+   "note": "Spelling fixed after the Hunspell check (content-language workflow)."
   },
   {
    "id": "OPEN-26f7f73efd23051672a0",
