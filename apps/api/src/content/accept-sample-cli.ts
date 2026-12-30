@@ -9,7 +9,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { translationOverrideSchema } from '@pq/shared';
 import { decideSample } from './sampling';
-import { REPO_ROOT, TITLES_FILE, readSamples, writeSamples } from './sample-file';
+import { REPO_ROOT, TITLES_FILE, ownerDate, readSamples, writeSamples } from './sample-file';
 import type { TitleEntry } from './titles';
 import { writeTitlesSheet } from './titles-sheet-file';
 import { checkTitles, decisionOf, type TitleDecision } from './titles-verify';
@@ -27,7 +27,7 @@ if (!sample) {
   );
   process.exit(1);
 }
-const decided = decideSample(sample, errors, new Date().toISOString().slice(0, 10));
+const decided = decideSample(sample, errors, ownerDate());
 writeSamples(log.map((s) => (s.id === decided.id ? decided : s)));
 if (!decided.result!.accepted) {
   process.stdout.write(

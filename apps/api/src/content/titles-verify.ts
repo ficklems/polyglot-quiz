@@ -20,17 +20,32 @@ export type TitleDecision = {
   note?: string;
 };
 
-/** Differences that do not make another title: case, quotes, apostrophes, dashes, ґ/г, punctuation. */
-export function normalizeLocalTitle(s: string): string {
-  return (stripQualifier(s) ?? s)
+/**
+ * Differences that do not make another title: case, quotes, apostrophes, dashes, ґ/г,
+ * punctuation and, in Ukrainian, the euphonic alternations у/в, і/й/та, з/із/зі
+ * («Утікач» = «Втікач», «Ліло і Стіч» = «Ліло та Стіч»).
+ */
+export function normalizeLocalTitle(s: string, lang?: 'uk' | 'pl'): string {
+  const plain = (stripQualifier(s) ?? s)
     .toLowerCase()
     .replace(/[’ʼ`‘]/g, "'")
     .replace(/[«»"„“”]/g, '')
+    .replace(/(^|\s)'|'(\s|$)/g, '$1$2')
     .replace(/[–—]/g, '-')
     .replace(/ґ/g, 'г')
     .replace(/[.,:;!?]+/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+  if (lang !== 'uk') return plain;
+  return plain
+    .split(' ')
+    .map((w) => {
+      if (w === 'в' || w === 'у') return 'у';
+      if (w === 'й' || w === 'та') return 'і';
+      if (w === 'із' || w === 'зі' || w === 'зо') return 'з';
+      return w.replace(/^в(?=[бвгджзклмнпрстфхцчшщ])/, 'у');
+    })
+    .join(' ');
 }
 
 /** Russian-only letters: older IMDb titles for Ukraine are often Russian. */
@@ -72,7 +87,7 @@ export function checkLanguage(
     const title = stripQualifier(raw);
     if (!title || (lang === 'uk' && source !== 'Wikipedia' && !looksUkrainian(title))) continue;
     withTitle.add(source);
-    const key = normalizeLocalTitle(title);
+    const key = normalizeLocalTitle(title, lang);
     const g = groups.get(key) ?? { display: title, sources: new Set<string>(), rank };
     g.sources.add(source);
     if (rank < g.rank) Object.assign(g, { display: title, rank });
@@ -90,7 +105,8 @@ export function checkLanguage(
   if (withTitle.size === 1) {
     // Wikipedia names an article after the release title; a label alone or one database is weaker.
     const fromArticle =
-      !!t?.article && normalizeLocalTitle(t.article) === normalizeLocalTitle(best.display);
+      !!t?.article &&
+      normalizeLocalTitle(t.article, lang) === normalizeLocalTitle(best.display, lang);
     return { title: best.display, check: 'single', agreeing, accepted: fromArticle && !latinUk };
   }
   return { title: best.display, check: 'conflict', agreeing, accepted: false };
@@ -140,9 +156,9 @@ export function checkEntry(entry: TitleEntry, decision?: TitleDecision): TitleEn
     ['PL', pl],
   ] as const) {
     if (c.accepted) continue;
-    if (c.check === 'conflict') notes.push(`${lang}: sources disagree`);
-    else if (c.check === 'single') notes.push(`${lang}: only ${c.agreeing[0]} gives a title`);
-    else notes.push(`${lang}: title in Latin letters`);
+    if (lang === 'UA' && c.title && hasLatinOnly(c.title)) notes.push('UA: title in Latin letters');
+    else if (c.check === 'conflict') notes.push(`${lang}: sources disagree`);
+    else notes.push(`${lang}: only ${c.agreeing[0]} gives a title`);
   }
   const { review: _r, decidedBy: _d, ...rest } = entry;
   void _r;

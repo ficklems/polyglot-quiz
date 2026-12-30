@@ -3281,13 +3281,13 @@
     "Амелі",
     "Неймовірна доля Амелі Пулен"
    ],
-   "kinoteatr": "Амелі",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Амелі",
    "title": "Амелі"
   },
   "pl": {
@@ -3490,7 +3490,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only Wikipedia gives a title"
+   "UA: title in Latin letters"
   ],
   "wikidata": "Q201052",
   "ids": {
@@ -3746,9 +3746,7 @@
    "OPEN-88da78499519d955592d"
   ],
   "status": "found",
-  "notes": [
-   "UA: sources disagree"
-  ],
+  "notes": [],
   "wikidata": "Q474199",
   "year": 1993,
   "ids": {
@@ -3761,9 +3759,10 @@
    "imdb": [
     "Емос та Ендрю"
    ],
-   "check": "conflict",
+   "check": "confirmed",
    "agreeing": [
-    "Wikipedia"
+    "Wikipedia",
+    "IMDb"
    ],
    "title": "Емос і Ендрю"
   },
@@ -3780,7 +3779,8 @@
    ],
    "title": "Amos i Andrew"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "An American Tail",
@@ -5471,13 +5471,13 @@
    "imdb": [
     "Аватар"
    ],
-   "kinoteatr": "Аватар",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Аватар",
    "title": "Аватар"
   },
   "pl": {
@@ -5727,13 +5727,13 @@
    "imdb": [
     "Назад у майбутнє"
    ],
-   "kinoteatr": "Назад у майбутнє",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Назад у майбутнє",
    "title": "Назад у майбутнє"
   },
   "pl": {
@@ -5783,12 +5783,12 @@
    "imdb": [
     "Назад у майбутнє 2"
    ],
-   "kinoteatr": "Назад у майбутнє. Частина друга",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb"
    ],
+   "kinoteatr": "Назад у майбутнє. Частина друга",
    "title": "Назад у майбутнє 2"
   },
   "pl": {
@@ -6738,12 +6738,12 @@
    "imdb": [
     "Красуня і чудовисько"
    ],
-   "kinoteatr": "Красуня і чудовисько 3D",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb"
    ],
+   "kinoteatr": "Красуня і чудовисько 3D",
    "title": "Красуня і Чудовисько"
   },
   "pl": {
@@ -7114,9 +7114,7 @@
    "OPEN-dd18f3c02c8ef7e8cd7a"
   ],
   "status": "found",
-  "notes": [
-   "UA: sources disagree"
-  ],
+  "notes": [],
   "wikidata": "Q793074",
   "year": 1993,
   "ids": {
@@ -7129,9 +7127,10 @@
    "imdb": [
     "Бенні та Джун"
    ],
-   "check": "conflict",
+   "check": "confirmed",
    "agreeing": [
-    "Wikipedia"
+    "Wikipedia",
+    "IMDb"
    ],
    "title": "Бенні і Джун"
   },
@@ -7148,7 +7147,8 @@
    ],
    "title": "Benny i Joon"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "Bernice",
@@ -9010,13 +9010,13 @@
    "imdb": [
     "Відважна"
    ],
-   "kinoteatr": "Відважна",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Відважна",
    "title": "Відважна"
   },
   "pl": {
@@ -9189,13 +9189,13 @@
    "imdb": [
     "Бразилія"
    ],
-   "kinoteatr": "Бразилія",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Бразилія",
    "title": "Бразилія"
   },
   "pl": {
@@ -9457,13 +9457,13 @@
    "imdb": [
     "Братство вовка"
    ],
-   "kinoteatr": "Братство Вовка",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Братство Вовка",
    "title": "Братство вовка"
   },
   "pl": {
@@ -11187,13 +11187,13 @@
    "imdb": [
     "Чикаго"
    ],
-   "kinoteatr": "Чикаґо",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Чикаґо",
    "title": "Чикаго"
   },
   "pl": {
@@ -11977,7 +11977,7 @@
   "status": "found",
   "notes": [
    "Found by another English name: check the work",
-   "UA: sources disagree"
+   "UA: title in Latin letters"
   ],
   "wikidata": "Q4384067",
   "ids": {
@@ -12020,7 +12020,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only Wikipedia gives a title"
+   "UA: title in Latin letters"
   ],
   "wikidata": "Q738305",
   "ids": {
@@ -13717,12 +13717,12 @@
    "imdb": [
     "Шибайголова"
    ],
-   "kinoteatr": "Шабайголова",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb"
    ],
+   "kinoteatr": "Шабайголова",
    "title": "Шибайголова"
   },
   "pl": {
@@ -15990,7 +15990,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only Wikipedia gives a title"
+   "UA: title in Latin letters"
   ],
   "wikidata": "Q239506",
   "ids": {
@@ -17888,13 +17888,13 @@
    "imdb": [
     "Еван Всемогутній"
    ],
-   "kinoteatr": "Еван Всемогутній",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Еван Всемогутній",
    "title": "Еван Всемогутній"
   },
   "pl": {
@@ -18076,12 +18076,13 @@
    "imdb": [
     "Усе завжди і водночас"
    ],
-   "kinoteatr": "Все завжди і водночас",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
+    "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Все завжди і водночас",
    "title": "Все завжди і водночас"
   },
   "pl": {
@@ -20040,12 +20041,13 @@
    "imdb": [
     "В прольоті"
    ],
-   "kinoteatr": "У прольоті",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
-    "IMDb"
+    "IMDb",
+    "kino-teatr.ua"
    ],
+   "kinoteatr": "У прольоті",
    "title": "В прольоті"
   },
   "pl": {
@@ -21458,13 +21460,13 @@
    "imdb": [
     "Пастка"
    ],
-   "kinoteatr": "Пастка",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Пастка",
    "title": "Пастка"
   },
   "pl": {
@@ -21757,13 +21759,13 @@
    "imdb": [
     "Примарний вершник"
    ],
-   "kinoteatr": "Примарний вершник",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Примарний вершник",
    "title": "Примарний вершник"
   },
   "pl": {
@@ -22333,12 +22335,12 @@
    "imdb": [
     "Ґодзилла"
    ],
-   "kinoteatr": "Ґодзілла",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Ґодзілла",
    "title": "Ґодзілла"
   },
   "pl": {
@@ -22906,13 +22908,13 @@
    "imdb": [
     "Гравітація"
    ],
-   "kinoteatr": "Гравітація",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Гравітація",
    "title": "Гравітація"
   },
   "pl": {
@@ -26373,13 +26375,13 @@
    "imdb": [
     "Іда"
    ],
-   "kinoteatr": "Іда",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Іда",
    "title": "Іда"
   },
   "pl": {
@@ -27401,13 +27403,13 @@
    "imdb": [
     "Інтерстеллар"
    ],
-   "kinoteatr": "Інтерстеллар",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Інтерстеллар",
    "title": "Інтерстеллар"
   },
   "pl": {
@@ -27563,13 +27565,13 @@
    "imdb": [
     "Острів собак"
    ],
-   "kinoteatr": "Острів собак",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Острів собак",
    "title": "Острів собак"
   },
   "pl": {
@@ -29047,13 +29049,13 @@
    "imdb": [
     "Джуно"
    ],
-   "kinoteatr": "Джуно",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Джуно",
    "title": "Джуно"
   },
   "pl": {
@@ -29867,13 +29869,13 @@
     "Трішки вагітна",
     "Трошки вагітна"
    ],
-   "kinoteatr": "Трошки вагітна",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Трошки вагітна",
    "title": "Трошки вагітна"
   },
   "pl": {
@@ -30201,12 +30203,12 @@
    "imdb": [
     "Ла Ла Ленд"
    ],
-   "kinoteatr": "Ла Ла Ленд",
    "check": "confirmed",
    "agreeing": [
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Ла Ла Ленд",
    "title": "Ла Ла Ленд"
   },
   "pl": {
@@ -30804,13 +30806,13 @@
    "imdb": [
     "Лоуренс Аравійський"
    ],
-   "kinoteatr": "Лоуренс Аравійський",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Лоуренс Аравійський",
    "title": "Лоуренс Аравійський"
   },
   "pl": {
@@ -31027,7 +31029,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only Wikipedia gives a title"
+   "UA: title in Latin letters"
   ],
   "wikidata": "Q1027525",
   "uk": {
@@ -31417,9 +31419,7 @@
    "OPEN-ffc53b599b102fbb8c2c"
   ],
   "status": "found",
-  "notes": [
-   "UA: sources disagree"
-  ],
+  "notes": [],
   "wikidata": "Q36092",
   "year": 2002,
   "ids": {
@@ -31432,9 +31432,10 @@
    "imdb": [
     "Ліло та Стіч"
    ],
-   "check": "conflict",
+   "check": "confirmed",
    "agreeing": [
-    "Wikipedia"
+    "Wikipedia",
+    "IMDb"
    ],
    "title": "Ліло і Стіч"
   },
@@ -31451,7 +31452,8 @@
    ],
    "title": "Lilo i Stich"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "Lilo Stitch",
@@ -32734,13 +32736,13 @@
    "imdb": [
     "Щасливе число Слевіна"
    ],
-   "kinoteatr": "Щасливе число Слевіна",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Щасливе число Слевіна",
    "title": "Щасливе число Слевіна"
   },
   "pl": {
@@ -33557,12 +33559,12 @@
    "imdb": [
     "Лють"
    ],
-   "kinoteatr": "Гнів",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb"
    ],
+   "kinoteatr": "Гнів",
    "title": "Лють"
   },
   "pl": {
@@ -34351,9 +34353,7 @@
    "OPEN-96e1e29c27b5ddd5005e"
   ],
   "status": "found",
-  "notes": [
-   "UA: sources disagree"
-  ],
+  "notes": [],
   "wikidata": "Q49021",
   "year": 1999,
   "ids": {
@@ -34366,9 +34366,10 @@
    "imdb": [
     "Послання у пляшці"
    ],
-   "check": "conflict",
+   "check": "confirmed",
    "agreeing": [
-    "Wikipedia"
+    "Wikipedia",
+    "IMDb"
    ],
    "title": "Послання в пляшці"
   },
@@ -34392,7 +34393,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "Meteor",
@@ -34621,13 +34623,13 @@
    "imdb": [
     "Опівнічний експрес"
    ],
-   "kinoteatr": "Опівнічний експрес",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Опівнічний експрес",
    "title": "Опівнічний експрес"
   },
   "pl": {
@@ -35305,13 +35307,13 @@
    "imdb": [
     "Посмішка Мони Лізи"
    ],
-   "kinoteatr": "Посмішка Мони Лізи",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Посмішка Мони Лізи",
    "title": "Посмішка Мони Лізи"
   },
   "pl": {
@@ -37774,13 +37776,13 @@
    "imdb": [
     "Одинадцять друзів Оушена"
    ],
-   "kinoteatr": "Одинадцять друзів Оушена",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Одинадцять друзів Оушена",
    "title": "Одинадцять друзів Оушена"
   },
   "pl": {
@@ -37826,13 +37828,13 @@
    "imdb": [
     "Дванадцять друзів Оушена"
    ],
-   "kinoteatr": "Дванадцять друзів Оушена",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Дванадцять друзів Оушена",
    "title": "Дванадцять друзів Оушена"
   },
   "pl": {
@@ -38132,7 +38134,6 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree",
    "PL: sources disagree"
   ],
   "wikidata": "Q651740",
@@ -38147,9 +38148,10 @@
    "imdb": [
     "Одного разу вкушений"
    ],
-   "check": "conflict",
+   "check": "confirmed",
    "agreeing": [
-    "Wikipedia"
+    "Wikipedia",
+    "IMDb"
    ],
    "title": "Одного разу укушений"
   },
@@ -38410,7 +38412,7 @@
   "status": "ambiguous",
   "notes": [
    "Several works with this title and different UA/PL titles",
-   "UA: sources disagree",
+   "UA: title in Latin letters",
    "PL: only Wikipedia gives a title"
   ],
   "wikidata": "Q109526557",
@@ -38571,9 +38573,7 @@
    "OPEN-7565f0772760daba6709"
   ],
   "status": "found",
-  "notes": [
-   "PL: sources disagree"
-  ],
+  "notes": [],
   "wikidata": "Q699717",
   "year": 1959,
   "ids": {
@@ -38594,13 +38594,15 @@
    "imdb": [
     "Operacja 'Halka'"
    ],
-   "check": "conflict",
+   "check": "confirmed",
    "agreeing": [
-    "Wikipedia"
+    "Wikipedia",
+    "IMDb"
    ],
    "title": "Operacja „Halka”"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "Oppenheimer",
@@ -39170,13 +39172,13 @@
    "imdb": [
     "Паразити"
    ],
-   "kinoteatr": "Паразити",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Паразити",
    "title": "Паразити"
   },
   "pl": {
@@ -39255,13 +39257,13 @@
    "imdb": [
     "Париж, Техас"
    ],
-   "kinoteatr": "Париж, Техас",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Париж, Техас",
    "title": "Париж, Техас"
   },
   "pl": {
@@ -41075,13 +41077,13 @@
    "imdb": [
     "Красуня"
    ],
-   "kinoteatr": "Красуня",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Красуня",
    "title": "Красуня"
   },
   "pl": {
@@ -41299,13 +41301,13 @@
    "imdb": [
     "Втеча з в'язниці"
    ],
-   "kinoteatr": "Втеча з в’язниці",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Втеча з в’язниці",
    "title": "Втеча з в'язниці"
   },
   "pl": {
@@ -41599,13 +41601,13 @@
    "imdb": [
     "Кримінальне чтиво"
    ],
-   "kinoteatr": "Кримінальне чтиво",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Кримінальне чтиво",
    "title": "Кримінальне чтиво"
   },
   "pl": {
@@ -44841,13 +44843,13 @@
    "imdb": [
     "Сахара"
    ],
-   "kinoteatr": "Сахара",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Сахара",
    "title": "Сахара"
   },
   "pl": {
@@ -45892,13 +45894,13 @@
    "imdb": [
     "Фаворит"
    ],
-   "kinoteatr": "Фаворит",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Фаворит",
    "title": "Фаворит"
   },
   "pl": {
@@ -47856,12 +47858,12 @@
   "uk": {
    "label": "Соляріс",
    "article": "Соляріс",
-   "kinoteatr": "Соляріс",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Соляріс",
    "title": "Соляріс"
   },
   "pl": {
@@ -48597,13 +48599,13 @@
    "imdb": [
     "Швидкість"
    ],
-   "kinoteatr": "Швидкість",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Швидкість",
    "title": "Швидкість"
   },
   "pl": {
@@ -48852,9 +48854,7 @@
    "OPEN-922f9046234afc96a9fa"
   ],
   "status": "found",
-  "notes": [
-   "UA: sources disagree"
-  ],
+  "notes": [],
   "wikidata": "Q1365411",
   "ids": {
    "imdb": "tt0083481",
@@ -48866,9 +48866,10 @@
    "imdb": [
     "Людина-павук і його дивовижні друзі"
    ],
-   "check": "conflict",
+   "check": "confirmed",
    "agreeing": [
-    "Wikipedia"
+    "Wikipedia",
+    "IMDb"
    ],
    "title": "Людина-павук та його дивовижні друзі"
   },
@@ -48885,7 +48886,8 @@
    ],
    "title": "Człowiek-Pająk i jego niezwykli przyjaciele"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "Spider-Man: Into the Spider-Verse",
@@ -48911,13 +48913,13 @@
    "imdb": [
     "Людина-павук: Навколо всесвіту"
    ],
-   "kinoteatr": "Людина-павук: Навколо всесвіту",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Людина-павук: Навколо всесвіту",
    "title": "Людина-павук: Навколо всесвіту"
   },
   "pl": {
@@ -51312,13 +51314,13 @@
    "imdb": [
     "Сльози сонця"
    ],
-   "kinoteatr": "Сльози Сонця",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Сльози Сонця",
    "title": "Сльози сонця"
   },
   "pl": {
@@ -51579,13 +51581,13 @@
    "imdb": [
     "Тенет"
    ],
-   "kinoteatr": "Тенет",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Тенет",
    "title": "Тенет"
   },
   "pl": {
@@ -53221,13 +53223,13 @@
    "imdb": [
     "Теорія великого вибуху"
    ],
-   "kinoteatr": "Теорія великого вибуху",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Теорія великого вибуху",
    "title": "Теорія великого вибуху"
   },
   "pl": {
@@ -53972,13 +53974,13 @@
    "imdb": [
     "Перевага Борна"
    ],
-   "kinoteatr": "Перевага Борна",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Перевага Борна",
    "title": "Перевага Борна"
   },
   "pl": {
@@ -54536,12 +54538,13 @@
     "Хатина у лісі",
     "Хижа в лісі"
    ],
-   "kinoteatr": "Хижа у лісі",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
+    "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Хижа у лісі",
    "title": "Хижа у лісі"
   },
   "pl": {
@@ -55688,13 +55691,13 @@
    "imdb": [
     "Код да Вінчі"
    ],
-   "kinoteatr": "Код Да Вінчі",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Код Да Вінчі",
    "title": "Код да Вінчі"
   },
   "pl": {
@@ -56312,13 +56315,13 @@
    "imdb": [
     "Диявол носить Прада"
    ],
-   "kinoteatr": "Диявол носить Прада",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Диявол носить Прада",
    "title": "Диявол носить «Прада»"
   },
   "pl": {
@@ -57897,9 +57900,7 @@
    "OPEN-69cd3341dc6ff41fe860"
   ],
   "status": "found",
-  "notes": [
-   "UA: sources disagree"
-  ],
+  "notes": [],
   "wikidata": "Q156309",
   "year": 1993,
   "ids": {
@@ -57912,9 +57913,10 @@
    "imdb": [
     "Втікач"
    ],
-   "check": "conflict",
+   "check": "confirmed",
    "agreeing": [
-    "Wikipedia"
+    "Wikipedia",
+    "IMDb"
    ],
    "title": "Утікач"
   },
@@ -57948,7 +57950,8 @@
     "links": 4
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "The Gate at the End of the World",
@@ -58117,13 +58120,13 @@
    "imdb": [
     "Хрещений батько"
    ],
-   "kinoteatr": "Хрещений батько",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Хрещений батько",
    "title": "Хрещений батько"
   },
   "pl": {
@@ -58172,13 +58175,13 @@
     "Хрещений батько: Частина друга",
     "Хрещений батько. Частина II"
    ],
-   "kinoteatr": "Хрещений батько 2",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Хрещений батько 2",
    "title": "Хрещений батько 2"
   },
   "pl": {
@@ -58561,13 +58564,13 @@
    "imdb": [
     "Готель «Ґранд Будапешт»"
    ],
-   "kinoteatr": "Готель \"Гранд Будапешт\"",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Готель \"Гранд Будапешт\"",
    "title": "Готель «Гранд Будапешт»"
   },
   "pl": {
@@ -59496,13 +59499,13 @@
    "imdb": [
     "Гостя"
    ],
-   "kinoteatr": "Гостя",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Гостя",
    "title": "Гостя"
   },
   "pl": {
@@ -59592,9 +59595,7 @@
    "ANIMATION-EXT-00029"
   ],
   "status": "found",
-  "notes": [
-   "UA: sources disagree"
-  ],
+  "notes": [],
   "wikidata": "Q213787",
   "year": 1996,
   "ids": {
@@ -59607,9 +59608,10 @@
    "imdb": [
     "Горбань із Нотр-Даму"
    ],
-   "check": "conflict",
+   "check": "confirmed",
    "agreeing": [
-    "Wikipedia"
+    "Wikipedia",
+    "IMDb"
    ],
    "title": "Горбань з Нотр-Даму"
   },
@@ -59648,7 +59650,8 @@
     "pl": "Dzwonnik z Notre Dame"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "The Hunger Games",
@@ -59679,13 +59682,13 @@
    "imdb": [
     "Голодні ігри"
    ],
-   "kinoteatr": "Голодні ігри",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Голодні ігри",
    "title": "Голодні ігри"
   },
   "pl": {
@@ -60670,12 +60673,12 @@
    "imdb": [
     "Леді з Шанхаю"
    ],
-   "kinoteatr": "Леді из Шанхая",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb"
    ],
+   "kinoteatr": "Леді из Шанхая",
    "title": "Леді з Шанхаю"
   },
   "pl": {
@@ -61357,13 +61360,13 @@
    "imdb": [
     "Король Лев"
    ],
-   "kinoteatr": "Король Лев",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Король Лев",
    "title": "Король Лев"
   },
   "pl": {
@@ -61848,8 +61851,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles",
-   "UA: sources disagree"
+   "Several works with this title and different UA/PL titles"
   ],
   "wikidata": "Q1131669",
   "year": 2005,
@@ -61863,9 +61865,10 @@
    "imdb": [
     "Усе або нічого"
    ],
-   "check": "conflict",
+   "check": "confirmed",
    "agreeing": [
-    "Wikipedia"
+    "Wikipedia",
+    "IMDb"
    ],
    "title": "Все або нічого"
   },
@@ -63467,13 +63470,13 @@
    "imdb": [
     "Жах перед Різдвом"
    ],
-   "kinoteatr": "Жах перед Різдвом",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Жах перед Різдвом",
    "title": "Жах перед Різдвом"
   },
   "pl": {
@@ -66669,13 +66672,13 @@
    "imdb": [
     "Сверблячка сьомого року"
    ],
-   "kinoteatr": "Сверблячка сьомого року",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Сверблячка сьомого року",
    "title": "Сверблячка сьомого року"
   },
   "pl": {
@@ -67070,13 +67073,13 @@
    "imdb": [
     "Сімпсони"
    ],
-   "kinoteatr": "Сімпсони",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Сімпсони",
    "title": "Сімпсони"
   },
   "pl": {
@@ -67973,13 +67976,13 @@
    "imdb": [
     "Термінатор"
    ],
-   "kinoteatr": "Термінатор",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Термінатор",
    "title": "Термінатор"
   },
   "pl": {
@@ -68254,9 +68257,7 @@
    "OPEN-139ee635fbb67cc85cb8"
   ],
   "status": "found",
-  "notes": [
-   "UA: sources disagree"
-  ],
+  "notes": [],
   "wikidata": "Q372959",
   "year": 1974,
   "ids": {
@@ -68269,9 +68270,10 @@
    "imdb": [
     "Пекло у піднебессі"
    ],
-   "check": "conflict",
+   "check": "confirmed",
    "agreeing": [
-    "Wikipedia"
+    "Wikipedia",
+    "IMDb"
    ],
    "title": "Пекло в піднебессі"
   },
@@ -68288,7 +68290,8 @@
    ],
    "title": "Płonący wieżowiec"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "The Trial",
@@ -69502,13 +69505,13 @@
    "imdb": [
     "Іствікські відьми"
    ],
-   "kinoteatr": "Іствікські відьми",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Іствікські відьми",
    "title": "Іствікські відьми"
   },
   "pl": {
@@ -69613,14 +69616,14 @@
    "imdb": [
     "Жінка у чорному"
    ],
-   "kinoteatr": "Жінка у чорному",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
-   "title": "Жінка у чорному"
+   "kinoteatr": "Жінка у чорному",
+   "title": "Жінка в чорному"
   },
   "pl": {
    "label": "Kobieta w czerni",
@@ -69783,7 +69786,7 @@
   "status": "ambiguous",
   "notes": [
    "Several works with this title and different UA/PL titles",
-   "UA: only Wikipedia gives a title"
+   "UA: title in Latin letters"
   ],
   "wikidata": "Q4431988",
   "ids": {
@@ -70259,8 +70262,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree",
-   "PL: sources disagree"
+   "UA: sources disagree"
   ],
   "wikidata": "Q107724",
   "year": 1965,
@@ -70286,9 +70288,10 @@
    "imdb": [
     "Operacja 'Piorun'"
    ],
-   "check": "conflict",
+   "check": "confirmed",
    "agreeing": [
-    "Wikipedia"
+    "Wikipedia",
+    "IMDb"
    ],
    "title": "Operacja Piorun"
   },
@@ -70447,13 +70450,13 @@
     "Титанік",
     "Титанік: 25 років"
    ],
-   "kinoteatr": "Титанік",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Титанік",
    "title": "Титанік"
   },
   "pl": {
@@ -71349,13 +71352,13 @@
    "imdb": [
     "Трафік"
    ],
-   "kinoteatr": "Трафік",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Трафік",
    "title": "Трафік"
   },
   "pl": {
@@ -71472,13 +71475,13 @@
    "imdb": [
     "Трансформери: Помста полеглих"
    ],
-   "kinoteatr": "Трансформери: Помста полеглих",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Трансформери: Помста полеглих",
    "title": "Трансформери: Помста полеглих"
   },
   "pl": {
@@ -72642,13 +72645,13 @@
    "imdb": [
     "Канікули"
    ],
-   "kinoteatr": "Канікули",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Канікули",
    "title": "Канікули"
   },
   "pl": {
@@ -74234,9 +74237,7 @@
    "OPEN-616f33bbdf305a1ad4d8"
   ],
   "status": "found",
-  "notes": [
-   "UA: sources disagree"
-  ],
+  "notes": [],
   "wikidata": "Q936327",
   "year": 1971,
   "ids": {
@@ -74249,9 +74250,10 @@
    "imdb": [
     "Віллі Вонка та шоколадна фабрика"
    ],
-   "check": "conflict",
+   "check": "confirmed",
    "agreeing": [
-    "Wikipedia"
+    "Wikipedia",
+    "IMDb"
    ],
    "title": "Віллі Вонка і шоколадна фабрика"
   },
@@ -74268,7 +74270,8 @@
    ],
    "title": "Willy Wonka i fabryka czekolady"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "Wings",
@@ -74645,13 +74648,13 @@
    "imdb": [
     "Диво-жінка"
    ],
-   "kinoteatr": "Диво-жінка",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Диво-жінка",
    "title": "Диво-жінка"
   },
   "pl": {

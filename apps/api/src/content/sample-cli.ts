@@ -23,6 +23,7 @@ import {
   sampleSheetPath,
   writeMarkdown,
   writeSamples,
+  ownerDate,
 } from './sample-file';
 import { workLinks, type TitleEntry } from './titles';
 
@@ -57,7 +58,7 @@ const base = {
   size: SAMPLING_PLAN.size,
   acceptMax: SAMPLING_PLAN.acceptMax,
   seed,
-  createdAt: new Date().toISOString().slice(0, 10),
+  createdAt: ownerDate(),
 };
 
 let sample: SampleRecord;

@@ -23,3 +23,7 @@ export async function writeMarkdown(path: string, markdown: string): Promise<voi
   const options = (await resolveConfig(path)) ?? {};
   writeFileSync(path, await format(markdown, { ...options, filepath: path }));
 }
+
+/** Today in the owner's time zone (Warsaw): samples are drawn and decided on her calendar. */
+export const ownerDate = (now = new Date()) =>
+  new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Warsaw' }).format(now);
