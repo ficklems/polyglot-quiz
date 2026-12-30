@@ -350,3 +350,23 @@ export function tagsOf(questionId: string): string[] {
   if (!q) throw new Error(`Unknown question ${questionId}`);
   return q.record.tags;
 }
+
+/**
+ * Imported questions with a written Ukrainian translation (content/translations/uk): drafts
+ * wait for the owner's review and are not served in Ukrainian; approved ones are.
+ */
+export function translatedIds(status: 'draft' | 'approved'): string[] {
+  return content.questions
+    .filter((q) => q.record.id.startsWith('OPEN-'))
+    .filter((q) =>
+      status === 'draft'
+        ? q.exclusions.uk.includes('translation_awaiting_review')
+        : q.exclusions.uk.length === 0,
+    )
+    .map((q) => q.record.id);
+}
+
+/** The Ukrainian prompt the content gives a question (after any written translation). */
+export function ukrainianPrompt(questionId: string): string {
+  return content.questions.find((q) => q.record.id === questionId)!.record.localizations.uk.prompt;
+}

@@ -12,6 +12,7 @@ const FEATURES: Record<string, string> = {
   modes: 'Game modes: learning, random mix, review mistakes',
   'taylor-swift': 'Themed quiz: Taylor Swift',
   explanations: 'Explanations after an answer',
+  translations: 'Ukrainian translations',
   leaderboard: 'Leaderboard',
   topics: 'Topics and health',
   catalog: 'Catalog',

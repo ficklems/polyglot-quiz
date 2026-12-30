@@ -7,6 +7,8 @@ import {
   PLAYABLE_TYPES,
   type Language,
   type QuestionRecord,
+  type TranslationOverride,
+  translationOverrideSchema,
 } from '@pq/shared';
 import { DEFAULT_CONTENT_DIR, loadContent, type ContentBundle } from '../src/content/load-content';
 import { collectionPlan, matchesCollection } from '../src/content/selection';
@@ -260,6 +262,83 @@ describe('explanations (content/explanations)', () => {
     }
   });
 });
+
+describe('Ukrainian translations (content/translations/uk)', () => {
+  const rows = translationRows();
+  const recordOf = (id: string) => content.questions.find((q) => q.record.id === id)!.record;
+  // Apostrophes and quotes differ between the English source and Ukrainian typography.
+  const norm = (s: string) => s.replace(/[’‘`]/g, "'");
+
+  it('apply every row, with no unknown ids or invalid rows', () => {
+    expect(content.report.translations.unknownIds).toEqual([]);
+    expect(content.report.translations.invalidRows).toEqual([]);
+    expect(content.report.translations.written).toBe(rows.length);
+    expect(rows.length).toBeGreaterThanOrEqual(500);
+  });
+
+  it('translate only imported records whose Ukrainian was machine-translated', () => {
+    expect(rows.filter((r) => !r.id.startsWith('OPEN-')).map((r) => r.id)).toEqual([]);
+  });
+
+  it('serve only approved rows in Ukrainian', () => {
+    for (const row of rows) {
+      const reasons = content.questions.find((q) => q.record.id === row.id)!.exclusions.uk;
+      expect(reasons.includes('translation_awaiting_review'), row.id).toBe(row.status === 'draft');
+      expect(reasons, row.id).not.toContain('machine_translation_unreviewed');
+    }
+  });
+
+  it('are written in Ukrainian, with distinct options', () => {
+    const problems = rows.flatMap((row) => {
+      const record = recordOf(row.id);
+      const texts = record.localizations.uk.options!.map((o) => o.text);
+      return [
+        ...(/[а-щьюяєіїґ]/i.test(record.localizations.uk.prompt)
+          ? []
+          : [`${row.id}: no Ukrainian`]),
+        ...(new Set(texts).size === texts.length ? [] : [`${row.id}: repeated option`]),
+      ];
+    });
+    expect(problems).toEqual([]);
+  });
+
+  // content/original_name_policy.json: names of bands, songs, albums and artists stay as they are.
+  it('keep original names: an option the English and Polish share stays as it is or is translated into Ukrainian', () => {
+    const changed = rows.flatMap((row) => {
+      const record = recordOf(row.id);
+      const { en, pl, uk } = record.localizations;
+      return en.options!.flatMap((o) => {
+        const polish = pl.options!.find((p) => p.id === o.id)!.text;
+        const ukrainian = uk.options!.find((u) => u.id === o.id)!.text;
+        const kept = ukrainian === o.text || /[а-щьюяєіїґ]/i.test(ukrainian);
+        return polish === o.text && !kept ? [`${row.id}: ${o.text} → ${ukrainian}`] : [];
+      });
+    });
+    expect(changed).toEqual([]);
+  });
+
+  it('keep the titles the English and Polish both quote unchanged', () => {
+    const missing = rows.flatMap((row) => {
+      const { en, pl, uk } = recordOf(row.id).localizations;
+      return [...en.prompt.matchAll(/"([^"]{2,60})"/g)]
+        .map((m) => m[1]!.replace(/[,.?!]+$/, ''))
+        .filter((title) => norm(pl.prompt).includes(norm(title)))
+        .filter((title) => !norm(uk.prompt).includes(norm(title)))
+        .map((title) => `${row.id}: ${title}`);
+    });
+    expect(missing).toEqual([]);
+  });
+});
+
+/** The rows of content/translations/uk/*.jsonl. */
+function translationRows(): TranslationOverride[] {
+  const dir = join(DEFAULT_CONTENT_DIR, 'translations', 'uk');
+  return readdirSync(dir)
+    .filter((f) => f.endsWith('.jsonl'))
+    .flatMap((f) => readFileSync(join(dir, f), 'utf8').split('\n'))
+    .filter((line) => line.trim() !== '')
+    .map((line) => translationOverrideSchema.parse(JSON.parse(line)));
+}
 
 /** Ids of the rows in content/explanations/*.jsonl (the explanations written for the project). */
 function writtenIds(): Set<string> {
