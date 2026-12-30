@@ -4,6 +4,56 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-30 · Phase 7a: official film, series and book titles (branch `feat/titles`)
+
+### Done
+
+- **Titles found in the questions.** `content:titles-extract` lists the works the English
+  prompts of film/TV, animation, literature and pop culture questions quote (skipping songs,
+  albums, games and quoted lines), plus the options of "Which film/series/novel …" questions,
+  with the kind and year the question gives: 1,963 titles in 3,572 mentions
+  (`content/titles/candidates.json`).
+- **Lookup on Wikidata, in GitHub Actions.** This sandbox can't reach Wikidata, the runner can:
+  `.github/workflows/titles.yml` runs `content:titles-lookup` when the list or the lookup code
+  changes and commits `content/titles/titles.json` and the sheet to the branch. For each title it
+  takes the works of the right kind (film, series or book classes), prefers the year the question
+  gives, then the best-known work (most Wikipedia articles), and records the Ukrainian and Polish
+  labels and Wikipedia article titles.
+- **Review sheet** `docs/content-review/titles.md`, numbered rows in five groups: which work is
+  meant (75), titles to compare (165), UA or PL title missing (534), consistent (777), not found
+  (412). `content:approve-titles -- --except <numbers>` approves the rest after the owner's fixes;
+  approved titles survive later lookups.
+
+### Decisions and why
+
+- **Wikidata as the source, the owner as the judge.** Owner's request: check the real Ukrainian
+  and Polish titles instead of translating. Wikidata labels and Wikipedia article titles usually
+  follow the release title and can be fetched for all titles at once; the owner checks doubtful
+  ones on Filmweb, IMDb or kino-teatr.ua. Nothing is used before she approves it, and a title
+  with no Ukrainian or Polish release keeps the original.
+- **Shared labels.** Wikidata keeps a name used by many languages under `mul` and drops the
+  identical English label, so the first run missed the best-known works (Titanic, Top Gun) and
+  picked namesakes. The query matches both now; found with a throwaway diagnostic run.
+- **Namesakes only when they matter.** Several works with one title are flagged only if they
+  have different Ukrainian or Polish titles (a novel and its film usually share theirs).
+
+### Verified
+
+- Vitest: 20 unit tests for extraction, query, matching, approval and the sheet; 5 content-full
+  checks on the real files (the list is up to date with the content, every title looked up with
+  the same questions, statuses consistent, Ukrainian titles in Cyrillic or flagged). Spot checks
+  of the result (Titanic, Top Gun, Up, American Beauty, Gone with the Wind …). Lint, typecheck,
+  Prettier clean.
+
+### Next
+
+- Owner review of `docs/content-review/titles.md`; then fixes and `content:approve-titles`.
+- Phase 7b continues: translations of film, series and book questions use the approved titles,
+  and the content-full title check accepts an approved Ukrainian title instead of the original.
+  The debug branch `debug/wikidata` can be deleted.
+
+---
+
 ## 2026-12-30 · Phase 7b, part 1: Ukrainian translations (branch `feat/uk-translations`)
 
 ### Done

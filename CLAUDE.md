@@ -85,6 +85,7 @@ quiz-game/
 │   ├── questions/*.jsonl.gz      # 31 category files; the aggregate file is NOT imported
 │   ├── legacy/questions.jsonl    # The 45 questions of milestones 0–2, dataset schema
 │   ├── migrations/               # legacy-duplicate-map.json (retired id → kept id)
+│   ├── titles/                   # Film/series/book titles: candidates.json, titles.json (Wikidata)
 │   ├── review/                   # Audit findings used to decide what is served
 │   ├── categories.json, collections.json, sampling_policy.json, original_name_policy.json, …
 │   └── DATA_SOURCES.md, RESEARCH_SOURCES.md, licenses/   # Sources: repo docs only, never in the UI
@@ -193,6 +194,9 @@ Playwright rules (from the official best practices):
 | `npm run content:report`                                        | Validate `content/` and write `docs/CONTENT_REPORT.md`               |
 | `npm run content:review-sheet -- <in.jsonl> <out.md> [t]`       | Side-by-side review sheet (3 languages, answers, sources, checklist) |
 | `npm run content:approve-translations -- <file> [--except ids]` | Mark a reviewed translations file approved, except the listed ids    |
+| `npm run content:titles-extract`                                | List the film, series and book titles the questions quote            |
+| `npm run content:titles-sheet`                                  | Review sheet for `content/titles/titles.json`                        |
+| `npm run content:approve-titles -- [--except numbers]`          | Approve reviewed titles, except the sheet numbers listed             |
 | `TEST_DATABASE_URL=postgres://… npm test`                       | Also run the Postgres leaderboard-store tests (CI does)              |
 | `PW_CHANNEL=chrome npm run test:e2e -- --project=chromium`      | Use an installed Chrome instead of downloading browsers              |
 
@@ -241,6 +245,12 @@ draft`, sources per record, a real explanation (not "Correct answer: …") in al
   bands, songs, albums and artists stay as in the original; questions with film, series or book
   titles wait for phase 7a (official titles). Translations by Claude are machine translations
   too: never mark them reviewed yourself.
+- Film, series and book titles: `content/titles/`. `content:titles-extract` lists them
+  (`candidates.json`); pushing a changed list runs `.github/workflows/titles.yml`, which looks
+  them up on Wikidata (the sandbox can't reach it) and commits `titles.json` and
+  `docs/content-review/titles.md` to the branch: pull before the next commit. Translations use
+  only titles the owner approved (`content:approve-titles`); with no Ukrainian or Polish release
+  title the original stays. Never invent or literally translate a title.
 - No question may give away another one through its explanation when both can appear in one
   round (e.g. don't name an album's lead single in the explanation of a different question).
   `content-full.test.ts` checks the same subcategory automatically; across a category check by hand:

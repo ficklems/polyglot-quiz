@@ -133,7 +133,11 @@ side-by-side review sheet with the right answers marked and a checklist per ques
 texts that only repeat the answer ("Correct answer: …") are not shown. Ukrainian translations of
 imported questions (whose Ukrainian was machine-translated) go in `content/translations/uk/*.jsonl`
 as drafts; the owner reviews each file's sheet, and `npm run content:approve-translations -- <file>
---except <ids>` marks the rest approved, which is when they appear in the game.
+--except <ids>` marks the rest approved, which is when they appear in the game. Film, series and book
+titles use their official Ukrainian and Polish release titles, never literal translations: the
+titles the questions quote are looked up on Wikidata by a GitHub Actions workflow
+(`content/titles/`), and the owner approves them from a review sheet
+([titles](docs/content-review/titles.md)) before any translation uses them.
 
 ### Sources and licenses
 
