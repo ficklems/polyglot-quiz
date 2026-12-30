@@ -99,6 +99,18 @@ const SCHEMA = `
     ON leaderboard_entries (topic_id, score DESC, created_at, id);
   CREATE INDEX IF NOT EXISTS leaderboard_by_collection
     ON leaderboard_entries (collection_id, score DESC, created_at, id);
+
+  -- "Report a mistake": no foreign keys, a report may outlive its round and even the question.
+  CREATE TABLE IF NOT EXISTS question_reports (
+    id          INTEGER PRIMARY KEY AUTOINCREMENT,
+    question_id TEXT NOT NULL,
+    lang        TEXT NOT NULL,
+    reason      TEXT NOT NULL,
+    comment     TEXT,
+    round_id    TEXT,
+    created_at  INTEGER NOT NULL
+  );
+  CREATE INDEX IF NOT EXISTS question_reports_by_question ON question_reports (question_id);
 `;
 
 /**

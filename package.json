@@ -24,6 +24,7 @@
     "test:e2e": "npm run test:e2e -w @pq/tests",
     "test:api": "npm run test:api -w @pq/tests",
     "test:report": "npm run allure:generate -w @pq/tests && npm run allure:open -w @pq/tests",
+    "reports:list": "npm run reports:list -w @pq/api --",
     "content:report": "npm run content:report -w @pq/api && prettier --write docs/CONTENT_REPORT.md",
     "content:review-sheet": "npm run content:review-sheet -w @pq/api --",
     "content:approve-translations": "npm run content:approve-translations -w @pq/api --",

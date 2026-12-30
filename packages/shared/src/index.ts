@@ -7,3 +7,4 @@ export * from './content';
 export * from './catalog';
 export * from './settings';
 export * from './modes';
+export * from './reports';
