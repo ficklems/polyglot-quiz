@@ -118,6 +118,37 @@ lines.push(
   '',
 );
 
+lines.push('## Ukrainian translations', '');
+lines.push(
+  'Written Ukrainian texts in `content/translations/uk/` for records whose Ukrainian was machine-translated (`OPEN-*`). A row is served in Ukrainian only after the owner approves it; drafts wait for review.',
+  '',
+);
+const t = report.translations;
+const byCategory = new Map<string, { draft: number; approved: number }>();
+for (const q of questions) {
+  const reasons = q.exclusions.uk;
+  const draft = reasons.includes('translation_awaiting_review');
+  const approved =
+    q.record.id.startsWith('OPEN-') &&
+    !reasons.includes('machine_translation_unreviewed') &&
+    !draft;
+  if (!draft && !approved) continue;
+  const c = byCategory.get(q.record.category) ?? { draft: 0, approved: 0 };
+  if (draft) c.draft++;
+  else c.approved++;
+  byCategory.set(q.record.category, c);
+}
+lines.push('| Category | Approved (served) | Awaiting review |', '| --- | ---: | ---: |');
+for (const [category, c] of [...byCategory].sort(([a], [b]) => a.localeCompare(b))) {
+  lines.push(`| ${category} | ${n(c.approved)} | ${n(c.draft)} |`);
+}
+lines.push(
+  `| **Total** | **${n(t.approved)}** | **${n(t.written - t.approved)}** |`,
+  '',
+  `Rows applied: ${n(t.written)}. Unknown ids: ${t.unknownIds.length}. Invalid rows: ${t.invalidRows.length}.`,
+  '',
+);
+
 const out = resolve(DEFAULT_CONTENT_DIR, '..', 'docs', 'CONTENT_REPORT.md');
 writeFileSync(out, `${lines.join('\n')}\n`);
 process.stdout.write(`Wrote ${out}\n`);

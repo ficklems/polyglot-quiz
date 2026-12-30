@@ -108,6 +108,23 @@ export const explanationOverrideSchema = z.strictObject({
 });
 export type ExplanationOverride = z.infer<typeof explanationOverrideSchema>;
 
+/**
+ * A Ukrainian text written for a record whose Ukrainian was machine-translated
+ * (content/translations/uk/*.jsonl): replaces the record's Ukrainian prompt and option texts.
+ * Option ids, the answer and the other languages stay as they are. Only an `approved` row is
+ * served; a `draft` waits for the owner's review.
+ */
+export const TRANSLATION_STATUSES = ['draft', 'approved'] as const;
+export const translationOverrideSchema = z.strictObject({
+  id: z.string().regex(/^[A-Za-z0-9_-]{3,64}$/),
+  prompt: z.string().trim().min(3),
+  options: z
+    .array(z.strictObject({ id: contentOptionIdSchema, text: z.string().trim().min(1) }))
+    .min(2),
+  status: z.enum(TRANSLATION_STATUSES),
+});
+export type TranslationOverride = z.infer<typeof translationOverrideSchema>;
+
 export const categorySchema = z.object({
   id: z.string().regex(/^[a-z0-9]+(?:_[a-z0-9]+)*$/),
   name: z.object({ uk: z.string().min(1), en: z.string().min(1), pl: z.string().min(1) }),
@@ -124,6 +141,7 @@ export const EXCLUSION_REASONS = [
   'critical_flag_remaining',
   'profanity',
   'machine_translation_unreviewed',
+  'translation_awaiting_review',
 ] as const;
 export type ExclusionReason = (typeof EXCLUSION_REASONS)[number];
 

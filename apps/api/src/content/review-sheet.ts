@@ -3,20 +3,37 @@ import {
   type ExplanationOverride,
   type Language,
   type QuestionRecord,
+  type TranslationOverride,
 } from '@pq/shared';
+import { withTranslation } from './translations';
+
+export type SheetOptions = {
+  /** Lines under the title, after the question count. */
+  intro?: string[];
+  /** Boxes under each question; by default facts and the text in every language. */
+  checklist?: string[];
+};
+
+const DEFAULT_CHECKLIST = ['Facts', 'UA text', 'EN text', 'PL text'];
 
 /**
  * A Markdown sheet for reviewing questions by hand: every language side by side, the right
  * answer marked, the sources linked and a checklist per question. Written for owner review of
  * new or translated content (phase 7), so nothing has to be read out of raw JSON.
  */
-export function reviewSheet(records: readonly QuestionRecord[], title: string): string {
+export function reviewSheet(
+  records: readonly QuestionRecord[],
+  title: string,
+  options: SheetOptions = {},
+): string {
   const lines = [`# ${title}`, ''];
   lines.push(
     `${records.length} questions. Tick a box when that part is checked; note fixes under the question.`,
     'The right answer is marked ✅ (for order and matching questions the right order or pairs are shown).',
+    ...(options.intro ?? []),
     '',
   );
+  const checklist = options.checklist ?? DEFAULT_CHECKLIST;
   for (const record of records) {
     lines.push(
       `## ${record.id} · ${record.type.replaceAll('_', ' ')} · ${record.difficulty} · ${record.region}`,
@@ -26,7 +43,10 @@ export function reviewSheet(records: readonly QuestionRecord[], title: string): 
     lines.push(`| --- | ${LANGUAGES.map(() => '---').join(' | ')} |`);
     lines.push(row('Question', record, (l) => record.localizations[l].prompt));
     lines.push(row('Answer', record, (l) => answerCell(record, l)));
-    lines.push(row('Why', record, (l) => record.localizations[l].explanation ?? '—'));
+    // Imported questions came without explanations: no empty "Why" row for them.
+    if (LANGUAGES.some((l) => record.localizations[l].explanation)) {
+      lines.push(row('Why', record, (l) => record.localizations[l].explanation ?? '—'));
+    }
     lines.push('');
     const urls = record.sources
       .map((s) => (s && typeof s === 'object' ? (s as { url?: unknown }).url : undefined))
@@ -35,7 +55,7 @@ export function reviewSheet(records: readonly QuestionRecord[], title: string): 
       urls.length ? `Sources: ${urls.map((u, i) => `[${i + 1}](${u})`).join(' · ')}` : 'Sources: —',
       '',
     );
-    lines.push('- [ ] Facts', ...LANGUAGES.map((l) => `- [ ] ${LABEL[l]} text`), '');
+    lines.push(...checklist.map((item) => `- [ ] ${item}`), '');
   }
   return lines.join('\n');
 }
@@ -89,5 +109,23 @@ export function recordsWithWrittenExplanations(
       localizations[lang] = { ...localizations[lang], explanation: row.explanation[lang] };
     }
     return { ...record, localizations, sources: row.sources };
+  });
+}
+
+/**
+ * For a file of Ukrainian translations: the records with the written Ukrainian in place of the
+ * machine translation, so the sheet shows it next to the English and Polish it came from.
+ */
+export function recordsWithTranslations(
+  rows: readonly TranslationOverride[],
+  records: readonly QuestionRecord[],
+): QuestionRecord[] {
+  const byId = new Map(records.map((r) => [r.id, r]));
+  return rows.map((row) => {
+    const record = byId.get(row.id);
+    if (!record) throw new Error(`No question with id ${row.id}`);
+    const translated = withTranslation(record, row);
+    if (translated.problem) throw new Error(translated.problem);
+    return translated.record;
   });
 }
