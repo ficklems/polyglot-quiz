@@ -1,5 +1,10 @@
 import type { FastifyInstance } from 'fastify';
-import { POINTS_PER_CORRECT, roundSummarySchema, TIME_LIMIT_SECONDS } from '@pq/shared';
+import {
+  MAX_REVIEW_IDS,
+  POINTS_PER_CORRECT,
+  roundSummarySchema,
+  TIME_LIMIT_SECONDS,
+} from '@pq/shared';
 import { afterEach, describe, expect, it } from 'vitest';
 import { TIME_GRACE_SECONDS } from '../src/routes/rounds/service';
 import {
@@ -170,6 +175,128 @@ describe('Learning mode', () => {
   });
 });
 
+/** Fixture questions served in English, by category, in fixture order. */
+const servedIds = (category: string) =>
+  FIXTURE.questions
+    .filter((q) => q.record.category === category && q.exclusions.en.length === 0)
+    .map((q) => q.record.id);
+const withheldInEnglish = FIXTURE.questions.find((q) => q.exclusions.en.length > 0)!.record.id;
+
+describe('Review mistakes', () => {
+  it('plays exactly the sent questions, untimed and not ranked', async () => {
+    app = await buildTestApp();
+    const ids = servedIds('general').slice(0, 3);
+    const round = await startRound(app, { mode: 'review_mistakes', questionIds: ids });
+
+    expect(round.questions.map((q) => q.id).sort()).toEqual([...ids].sort());
+    expect(round).toMatchObject({
+      mode: 'review_mistakes',
+      timed: false,
+      ranked: false,
+      topicId: null,
+      collectionId: null,
+      unavailableIds: [],
+    });
+  });
+
+  it('takes the first ones in the order sent (oldest mistakes) up to the round length', async () => {
+    app = await buildTestApp();
+    const ids = [...servedIds('general'), ...servedIds('history')].slice(0, 15);
+    const round = await startRound(app, { mode: 'review_mistakes', questionIds: ids });
+
+    expect(round.questions.map((q) => q.id).sort()).toEqual(ids.slice(0, 10).sort());
+  });
+
+  it('ignores region, difficulty and formats: they are the player’s own questions', async () => {
+    app = await buildTestApp();
+    const ids = servedIds('history').slice(0, 4);
+    const round = await startRound(app, {
+      mode: 'review_mistakes',
+      questionIds: ids,
+      region: 'global',
+      difficulty: 'hard',
+      formats: ['true_false'],
+    });
+
+    expect(round.questions).toHaveLength(4);
+  });
+
+  it('reports ids it cannot play (unknown, or not served in the language)', async () => {
+    app = await buildTestApp();
+    const [first] = servedIds('music');
+    const round = await startRound(app, {
+      mode: 'review_mistakes',
+      questionIds: [first!, 'NOPE-404', withheldInEnglish],
+    });
+
+    expect(round.questions.map((q) => q.id)).toEqual([first]);
+    expect(round.unavailableIds).toEqual(['NOPE-404', withheldInEnglish]);
+  });
+
+  it('counts a repeated id once', async () => {
+    app = await buildTestApp();
+    const [a, b] = servedIds('general');
+    const round = await startRound(app, { mode: 'review_mistakes', questionIds: [a!, b!, a!] });
+
+    expect(round.questions).toHaveLength(2);
+  });
+
+  it('says so when none of them can be played (422)', async () => {
+    app = await buildTestApp();
+    const res = await createRound({
+      mode: 'review_mistakes',
+      questionIds: ['NOPE-404', withheldInEnglish],
+    });
+
+    expect(res.statusCode).toBe(422);
+    expect(res.json().message).toBe('None of these 2 questions can be played in "en"');
+  });
+
+  it('accepts an answer however long the player thinks', async () => {
+    const clock = new FakeClock();
+    app = await buildTestApp(clock);
+    const [id] = servedIds('general');
+    const round = await startRound(app, { mode: 'review_mistakes', questionIds: [id!] });
+
+    clock.advance(10 * 60);
+    const res = await answer(app, round.roundId, { questionId: id!, ...correctAnswerOf(id!) });
+
+    expect(res.json()).toMatchObject({ correct: true, timedOut: false, finished: true });
+  });
+
+  for (const [name, payload, message] of [
+    ['without questionIds', { mode: 'review_mistakes' }, 'A review needs questionIds'],
+    [
+      'with a topic',
+      { mode: 'review_mistakes', questionIds: ['music-01'], topicId: 'music' },
+      'A review_mistakes round chooses its own questions: send no topicId, selection or collectionId',
+    ],
+    [
+      'questionIds in a classic round',
+      { topicId: 'music', questionIds: ['music-01'] },
+      'questionIds are only for a review_mistakes round',
+    ],
+  ] as const) {
+    it(`rejects a request ${name} with 400`, async () => {
+      app = await buildTestApp();
+      const res = await createRound(payload);
+
+      expect(res.statusCode).toBe(400);
+      expect(issues(res)).toContain(message);
+    });
+  }
+
+  it('rejects an empty list and more ids than allowed with 400', async () => {
+    app = await buildTestApp();
+    const tooMany = Array.from({ length: MAX_REVIEW_IDS + 1 }, (_, i) => `q-${i}`);
+
+    expect((await createRound({ mode: 'review_mistakes', questionIds: [] })).statusCode).toBe(400);
+    expect((await createRound({ mode: 'review_mistakes', questionIds: tooMany })).statusCode).toBe(
+      400,
+    );
+  });
+});
+
 describe('Modes in general', () => {
   it('a round is classic and timed unless asked otherwise', async () => {
     const clock = new FakeClock();
@@ -177,7 +304,7 @@ describe('Modes in general', () => {
     const round = await startRound(app);
     const q = round.questions[0]!;
 
-    expect(round).toMatchObject({ mode: 'classic', timed: true });
+    expect(round).toMatchObject({ mode: 'classic', timed: true, unavailableIds: [] });
     clock.advance(TIME_LIMIT_SECONDS + TIME_GRACE_SECONDS + 1);
     const res = await answer(app, round.roundId, { questionId: q.id, ...correctAnswerOf(q.id) });
     expect(res.json()).toMatchObject({ correct: false, timedOut: true });

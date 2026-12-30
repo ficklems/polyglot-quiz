@@ -32,7 +32,7 @@ import {
 } from '../../content/selection';
 import type { Database } from '../../db/database';
 import { badRequest, conflict, notFound, unprocessable } from '../../lib/http-errors';
-import { createRng, type Rng } from '../../lib/random';
+import { createRng, shuffle, type Rng } from '../../lib/random';
 import {
   grade,
   playerQuestion,
@@ -80,6 +80,7 @@ type RoundSource = {
   ranked: boolean;
   questions: QuestionMeta[];
   repeatedCount: number;
+  unavailableIds: string[];
 };
 
 type Source = {
@@ -194,12 +195,36 @@ function resolveSource(db: Database, pool: QuestionPool, request: CreateRoundReq
   };
 }
 
+/**
+ * Review Mistakes: the player's own list, not a pool to sample. The first `questionCount` ids
+ * that can still be served in this language, in the order sent (oldest mistake first), shown
+ * in random order. Region, difficulty and formats don't apply: they are the player's mistakes.
+ */
+function reviewQuestions(pool: QuestionPool, request: CreateRoundRequest, rng: Rng): RoundSource {
+  const served = new Map(pool.questions(request.lang).map((q) => [q.id, q]));
+  const ids = [...new Set(request.questionIds ?? [])];
+  const playable = ids.flatMap((id) => served.get(id) ?? []);
+  if (playable.length === 0) {
+    throw unprocessable(`None of these ${ids.length} questions can be played in "${request.lang}"`);
+  }
+  return {
+    topicId: null,
+    collectionId: null,
+    selection: null,
+    ranked: false,
+    questions: shuffle(playable.slice(0, request.questionCount), rng),
+    repeatedCount: 0,
+    unavailableIds: ids.filter((id) => !served.has(id)),
+  };
+}
+
 function chooseQuestions(
   db: Database,
   pool: QuestionPool,
   request: CreateRoundRequest,
   rng: Rng,
 ): RoundSource {
+  if (request.mode === 'review_mistakes') return reviewQuestions(pool, request, rng);
   const source = resolveSource(db, pool, request);
   const eligible = source.candidates.filter((q) => matchesSettings(q, source.filter));
   requireEnough(eligible.length, source.needed, source.what, request);
@@ -237,6 +262,7 @@ function chooseQuestions(
     ranked: source.rankable && standardSettings && request.mode === 'classic',
     questions,
     repeatedCount,
+    unavailableIds: [],
   };
 }
 
@@ -336,6 +362,7 @@ export function createRound(
     timed: isTimedMode(request.mode),
     lang,
     repeatedCount: source.repeatedCount,
+    unavailableIds: source.unavailableIds,
     timeLimitSeconds: TIME_LIMIT_SECONDS,
     questions: picked.map((q, i) => playerQuestion(q.id, q.type, q.payload, lang, orders[i] ?? [])),
   };

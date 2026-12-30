@@ -5,6 +5,8 @@ import type { GameMode } from '@pq/shared';
 import { isSourceMode } from '../features/modes/game-mode';
 import { ModePicker } from '../features/modes/components/ModePicker';
 import { RandomMixCard } from '../features/modes/components/RandomMixCard';
+import { ReviewCard } from '../features/modes/components/ReviewCard';
+import { readMistakes } from '../features/modes/mistakes';
 import { useGameMode } from '../features/modes/use-game-mode';
 import type { RoundSource } from '../features/quiz/api/rounds-api';
 import {
@@ -59,6 +61,9 @@ export function HomePage({ lang, settings, onSettingsChange, onStart, onOpenLead
   const [startFailed, setStartFailed] = useState(false);
   const slowLoad = useAfterDelay(state.status === 'loading', WAKE_UP_HINT_MS);
   const { mode, setMode } = useGameMode();
+  // Read when the home screen opens (after every round) and after a failed review start,
+  // which may have dropped questions that can't be played any more.
+  const [mistakeBook, setMistakeBook] = useState(readMistakes);
 
   const change = (next: PickerSelection) => {
     setSelection(next);
@@ -74,6 +79,7 @@ export function HomePage({ lang, settings, onSettingsChange, onStart, onOpenLead
       console.error(error);
       setStartFailed(true);
       setStarting(false);
+      setMistakeBook(readMistakes());
     }
   };
 
@@ -94,6 +100,16 @@ export function HomePage({ lang, settings, onSettingsChange, onStart, onOpenLead
       />
 
       <RoundSettingsPanel lang={lang} settings={settings} onChange={onSettingsChange} />
+
+      {/* Review needs no catalog: it plays the player's own list. */}
+      {mode === 'review_mistakes' && (
+        <ReviewCard
+          mistakes={mistakeBook[lang]}
+          questionCount={settings.questionCount}
+          starting={starting}
+          onStart={() => void start({ kind: 'review' }, t('modes.review_mistakes.name'))}
+        />
+      )}
 
       {state.status === 'loading' && (
         <p className="status" role="status">

@@ -62,6 +62,18 @@ export class HomePage {
     return this.randomMixRegion.getByRole('button', { name: text(this.lang, 'home.widenRegion') });
   }
 
+  get reviewRegion(): Locator {
+    return this.page.getByRole('region', { name: text(this.lang, 'modes.review_mistakes.name') });
+  }
+
+  get reviewStatus(): Locator {
+    return this.reviewRegion.getByRole('status');
+  }
+
+  get reviewStartButton(): Locator {
+    return this.reviewRegion.getByRole('button', { name: text(this.lang, 'review.start') });
+  }
+
   // ---------- round settings ----------
 
   get settingsRegion(): Locator {

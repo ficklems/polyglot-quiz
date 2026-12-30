@@ -20,7 +20,7 @@ export function RandomMixCard({ catalog, settings, starting, onWiden, onStart }:
   const enough = count >= needed;
 
   return (
-    <section className="selection-summary random-mix" aria-label={t('modes.random_mix.name')}>
+    <section className="selection-summary mode-panel" aria-label={t('modes.random_mix.name')}>
       <p className="selection-status" role="status">
         {enough
           ? t('randomMix.available', { count, categories })

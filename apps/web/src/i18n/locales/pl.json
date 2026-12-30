@@ -147,7 +147,12 @@
     "home": "Wróć do wyboru tematu",
     "notRanked": "Własne miksy nie trafiają do tabeli, więc nie ma czego zapisać. Zagraj w jedną kategorię lub quiz tematyczny, by trafić do tabeli.",
     "notRankedLearning": "Rundy nauki nie trafiają do rankingu, więc nie ma czego zapisać. Aby trafić do rankingu, graj w trybie klasycznym.",
-    "notRankedRandom": "Losowy miks nie trafia do rankingu, więc nie ma czego zapisać. Aby trafić do rankingu, zagraj jedną kategorię albo quiz tematyczny w trybie klasycznym."
+    "notRankedRandom": "Losowy miks nie trafia do rankingu, więc nie ma czego zapisać. Aby trafić do rankingu, zagraj jedną kategorię albo quiz tematyczny w trybie klasycznym.",
+    "notRankedReview": "Powtórka błędów nie trafia do rankingu. Pytania z poprawną odpowiedzią zniknęły z listy.",
+    "retryMissed_one": "Powtórz {{count}} pytanie z błędem",
+    "retryMissed_few": "Powtórz {{count}} pytania z błędami",
+    "retryMissed_many": "Powtórz {{count}} pytań z błędami",
+    "retryMissed_other": "Powtórz {{count}} pytania z błędami"
   },
   "leaderboard": {
     "open": "Tabela wyników",
@@ -247,7 +252,11 @@
       "hint": "Pytania ze wszystkich kategorii po równo. Start jednym kliknięciem."
     },
     "noTimer": "bez zegara",
-    "noTimerLabel": "Bez limitu czasu"
+    "noTimerLabel": "Bez limitu czasu",
+    "review_mistakes": {
+      "name": "Powtórka błędów",
+      "hint": "Pytania z błędną lub pominiętą odpowiedzią, zapisane w tej przeglądarce. Bez zegara; poprawna odpowiedź usuwa pytanie z listy."
+    }
   },
   "randomMix": {
     "available_one": "{{count}} pytanie · kategorie: {{categories}}",
@@ -260,5 +269,18 @@
     "tooFew_other": "Twoim ustawieniom odpowiada tylko {{count}} pytania, a runda potrzebuje {{needed}}.",
     "notRanked": "Dla zabawy: losowy miks nie trafia do rankingu.",
     "start": "Zacznij losowy miks"
+  },
+  "review": {
+    "empty": "Na razie nie ma czego powtarzać. Trafią tu pytania z błędną odpowiedzią, pominięte albo te, na które zabrakło czasu.",
+    "pending_one": "{{count}} pytanie do powtórki",
+    "pending_few": "{{count}} pytania do powtórki",
+    "pending_many": "{{count}} pytań do powtórki",
+    "pending_other": "{{count}} pytania do powtórki",
+    "breakdown": "Błędne: {{wrong}} · pominięte: {{skipped}}",
+    "roundSize_one": "W tej rundzie: {{count}} pytanie, bez zegara.",
+    "roundSize_few": "W tej rundzie: {{count}} pytania, bez zegara.",
+    "roundSize_many": "W tej rundzie: {{count}} pytań, bez zegara.",
+    "roundSize_other": "W tej rundzie: {{count}} pytania, bez zegara.",
+    "start": "Zacznij powtórkę"
   }
 }

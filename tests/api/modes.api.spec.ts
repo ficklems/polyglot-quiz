@@ -54,3 +54,41 @@ test.describe('Learning mode over the API', () => {
     expect(res.status()).toBe(400);
   });
 });
+
+test.describe('Review mistakes over the API', () => {
+  test('plays the sent questions and reports the ones it cannot play', async ({
+    request,
+    quizApi,
+  }) => {
+    const missed = (await quizApi.createRound({ topicId: 'history', seed: 7 })).questions
+      .slice(0, 3)
+      .map((q) => q.id);
+
+    const res = await create(request, {
+      mode: 'review_mistakes',
+      questionIds: [...missed, 'NOPE-404'],
+    });
+    expect(res.status()).toBe(201);
+    const round = roundSchema.parse(await res.json());
+
+    expect(round.questions.map((q) => q.id).sort()).toEqual([...missed].sort());
+    expect(round).toMatchObject({
+      mode: 'review_mistakes',
+      timed: false,
+      ranked: false,
+      unavailableIds: ['NOPE-404'],
+    });
+  });
+
+  test('says when none of the questions can be played (422)', async ({ request }) => {
+    const res = await create(request, { mode: 'review_mistakes', questionIds: ['NOPE-404'] });
+
+    expect(res.status()).toBe(422);
+  });
+
+  test('needs questionIds (400)', async ({ request }) => {
+    const res = await create(request, { mode: 'review_mistakes' });
+
+    expect(res.status()).toBe(400);
+  });
+});

@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { languageSchema } from './languages';
 import { collectionIdSchema, selectionSchema } from './catalog';
-import { gameModeSchema, needsSource } from './modes';
+import { gameModeSchema, MAX_REVIEW_IDS, needsSource } from './modes';
 import {
   difficultySettingSchema,
   formatFilterSchema,
@@ -31,7 +31,7 @@ export const questionIdSchema = z
 /**
  * Classic and learning rounds take exactly one source of questions: a single topic (category),
  * the player's own selection of categories and subcategories, or a themed quiz (collection).
- * A random mix takes none: it draws from every category.
+ * A random mix takes none: it draws from every category. A review takes `questionIds`.
  */
 export const createRoundRequestSchema = z
   .object({
@@ -46,6 +46,11 @@ export const createRoundRequestSchema = z
     questionCount: questionCountSchema.default(10),
     /** Only these formats; empty = all (then the round can be ranked). */
     formats: formatFilterSchema.default([]).transform(normalizeFormats),
+    /**
+     * Review Mistakes: the player's pending questions, oldest first. The round plays the first
+     * `questionCount` that can be served in `lang`; region, difficulty and formats don't apply.
+     */
+    questionIds: z.array(questionIdSchema).min(1).max(MAX_REVIEW_IDS).optional(),
     /** Recently played ids: the server prefers other questions and reports any repeats. */
     avoidIds: z.array(z.string().max(64)).max(MAX_AVOID_IDS).default([]),
     /** Fixes question and option order. Meant for tests and for replaying a round. */
@@ -69,6 +74,12 @@ export const createRoundRequestSchema = z
         code: 'custom',
         message: `A ${r.mode} round chooses its own questions: send no topicId, selection or collectionId`,
       });
+    }
+    if (r.mode === 'review_mistakes' && r.questionIds === undefined) {
+      ctx.addIssue({ code: 'custom', message: 'A review needs questionIds' });
+    }
+    if (r.mode !== 'review_mistakes' && r.questionIds !== undefined) {
+      ctx.addIssue({ code: 'custom', message: 'questionIds are only for a review_mistakes round' });
     }
   });
 export type CreateRoundRequest = z.infer<typeof createRoundRequestSchema>;
@@ -156,6 +167,11 @@ export const roundSchema = z.strictObject({
   lang: languageSchema,
   /** Questions that were in avoidIds but had to be used because the pool ran out. */
   repeatedCount: z.number().int().min(0),
+  /**
+   * Review: sent ids that can't be played (no longer served in this language, or unknown).
+   * The browser drops them from its list. Always empty in other modes.
+   */
+  unavailableIds: z.array(z.string()),
   timeLimitSeconds: z.number().int().positive(),
   questions: z.array(roundQuestionSchema).min(1).max(MAX_QUESTIONS_PER_ROUND),
 });

@@ -23,9 +23,25 @@ export class ResultPage {
   }
 
   /** The same, after a round in a mode that is never ranked. */
-  notRankedNoteFor(mode: 'learning' | 'random_mix'): Locator {
-    const key = mode === 'learning' ? 'result.notRankedLearning' : 'result.notRankedRandom';
+  notRankedNoteFor(mode: 'learning' | 'random_mix' | 'review_mistakes'): Locator {
+    const key = {
+      learning: 'result.notRankedLearning',
+      random_mix: 'result.notRankedRandom',
+      review_mistakes: 'result.notRankedReview',
+    }[mode];
     return this.page.getByText(text(this.lang, key));
+  }
+
+  /** "Retry N missed questions": starts a review of this round's misses. */
+  retryMissedButton(count: number): Locator {
+    const key = count === 1 ? 'result.retryMissed_one' : 'result.retryMissed_other';
+    return this.page.getByRole('button', { name: text(this.lang, key, { count: String(count) }) });
+  }
+
+  /** Any "retry missed" button, whatever the count. */
+  get anyRetryMissedButton(): Locator {
+    const prefix = text(this.lang, 'result.retryMissed_other').split('{{count}}')[0]!;
+    return this.page.getByRole('button').filter({ hasText: prefix });
   }
 
   /** The nickname field of the save-score form (only after a ranked round). */

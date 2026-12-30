@@ -373,17 +373,22 @@ h3 {
 }
 
 /* One card with its own start button: nothing to scroll past, so it needn't stick. */
-.selection-summary.random-mix {
+.selection-summary.mode-panel {
   position: static;
   flex-direction: column;
   align-items: stretch;
 }
 
-.random-mix .section-hint {
+.mode-panel .section-hint {
   order: 0;
 }
 
-.random-mix .primary-button {
+/* In a column a flex-basis would become a height: let the texts take only what they need. */
+.mode-panel > * {
+  flex: none;
+}
+
+.mode-panel .primary-button {
   width: 100%;
 }
 
@@ -747,8 +752,14 @@ h3 {
 
 .mode-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-2);
+}
+
+@media (min-width: 640px) {
+  .mode-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 
 .mode-card {
@@ -1115,7 +1126,8 @@ h3 {
   color: var(--color-text) !important;
 }
 
-.result-home {
+.result-home,
+.result-retry {
   align-self: center;
 }
 

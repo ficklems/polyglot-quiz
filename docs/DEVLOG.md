@@ -4,6 +4,56 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-30 · Phase 6a, part 2: Review Mistakes (branch `feat/review-mistakes`)
+
+### Done
+
+- **Review mistakes**, the fourth mode on the home screen. Every wrong answer, time-out and
+  "Show the answer" is kept in the browser (`pq.mistakes`, per language, at most 200, oldest
+  dropped first), in every mode. A right answer, in any mode, takes the question off the
+  list; missing it again moves it to the end.
+- The review card says how many questions wait (wrong / skipped) and how many this round
+  plays (the round length setting). Empty state when there is nothing to review.
+- A review round is untimed like learning, not ranked, and plays the oldest mistakes first
+  (shown in random order). Region, difficulty and formats don't apply to it.
+- **"Retry N missed questions"** on every result screen starts a review of exactly that
+  round's misses (spec: "allow retry of missed questions from session results"). After a
+  review it replaces "Play again".
+- API: `mode: "review_mistakes"` with `questionIds` (1–300; required for a review, refused
+  otherwise). The round reports `unavailableIds` (unknown, or no longer served in the
+  language) and the browser drops them; 422 when none can be played.
+- Fixed on the way: the random-mix card had a gap under its first line on phones (a flex
+  basis turned into a height in the column layout).
+
+### Decisions
+
+- Per language, not per question id across languages: a mistake is reviewed in the language
+  it was made in, and the count on the home screen is exactly what a review will play.
+- Untimed: the point of a review is to fix the mistake, not to race the clock.
+- The order sent is the priority (oldest first), so a long list is worked through instead of
+  the same random few coming back.
+
+### Verified
+
+- Vitest: 11 API tests (exact questions, order and length, settings ignored, unavailable ids,
+  duplicates, 422, untimed, 400s), 11 web units for the mistake list (record, resolve,
+  re-miss, per language, cap, forgetting, tolerant parsing, counts).
+- Playwright: empty state; a wrong answer lands on the list and a right one in the review
+  takes it off (@smoke); a time-out counts as skipped; a wrong answer in the review keeps it;
+  the list survives a reload and stays in its language; "Retry missed" replays exactly the
+  missed 10, untimed. API: plays sent ids and reports unknown ones, 422, 400.
+- Chromium + API full run 156 passed; mode specs `--repeat-each=5` on Chromium, Pixel and API
+  (230 passed). The first full run caught a race in the new time-out test (clock moved before
+  the question was shown); fixed by waiting for the question, as the timer tests do.
+- Screenshots (phone, UA light, PL dark): 2×2 mode grid, review card, result with "Retry".
+
+### Next
+
+- Phase 6a is done. Next per plan: 7a (official UA/PL titles from Wikidata; needs Wikidata
+  access allowed in the account settings) or 7b/7c, as the owner prefers.
+
+---
+
 ## 2026-12-30 · Phase 6a, part 1: game modes, Learning and Random Mix (branch `feat/game-modes`)
 
 ### Done
