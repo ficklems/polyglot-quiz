@@ -1292,8 +1292,7 @@
     "links": 1
    },
    {
-    "wikidata": "Q60664035",
-    "year": 1977,
+    "wikidata": "Q142443792",
     "links": 0
    }
   ]
@@ -3287,14 +3286,14 @@
     "pl": "Ariel"
    },
    {
-    "wikidata": "Q121863673",
-    "links": 9
-   },
-   {
     "wikidata": "Q2385110",
     "year": 1941,
     "links": 9,
     "uk": "Аріель"
+   },
+   {
+    "wikidata": "Q121863673",
+    "links": 9
    }
   ]
  },
@@ -5498,12 +5497,6 @@
   "pl": {},
   "alternatives": [
    {
-    "wikidata": "Q3213874",
-    "year": 2004,
-    "links": 5,
-    "pl": "Gong wu"
-   },
-   {
     "wikidata": "Q4927563",
     "year": 2007,
     "links": 5,
@@ -5513,6 +5506,12 @@
     "wikidata": "Q3790915",
     "year": 1974,
     "links": 5
+   },
+   {
+    "wikidata": "Q3213874",
+    "year": 2004,
+    "links": 5,
+    "pl": "Gong wu"
    }
   ]
  },
@@ -7781,14 +7780,14 @@
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
-  "wikidata": "Q5123660",
-  "year": 2001,
+  "wikidata": "Q125968472",
+  "year": 2023,
   "uk": {},
   "pl": {},
   "alternatives": [
    {
-    "wikidata": "Q125968472",
-    "year": 2023,
+    "wikidata": "Q5123660",
+    "year": 2001,
     "links": 2
    },
    {
@@ -9169,13 +9168,13 @@
   "pl": {},
   "alternatives": [
    {
+    "wikidata": "Q5223536",
+    "links": 1
+   },
+   {
     "wikidata": "Q30918820",
     "links": 1,
     "pl": "Dark of the Moon"
-   },
-   {
-    "wikidata": "Q5223536",
-    "links": 1
    },
    {
     "wikidata": "Q131417496",
@@ -11506,11 +11505,11 @@
     "links": 2
    },
    {
-    "wikidata": "Q123735705",
+    "wikidata": "Q5372710",
     "links": 1
    },
    {
-    "wikidata": "Q5372710",
+    "wikidata": "Q5372711",
     "links": 1
    }
   ]
@@ -11578,12 +11577,12 @@
     "links": 2
    },
    {
-    "wikidata": "Q112739472",
+    "wikidata": "Q5375850",
+    "year": 1995,
     "links": 1
    },
    {
-    "wikidata": "Q5375850",
-    "year": 1995,
+    "wikidata": "Q112739472",
     "links": 1
    }
   ]
@@ -12354,7 +12353,8 @@
     "links": 3
    },
    {
-    "wikidata": "Q115945787",
+    "wikidata": "Q16652021",
+    "year": 2012,
     "links": 2
    }
   ]
@@ -12582,12 +12582,12 @@
     "links": 9
    },
    {
-    "wikidata": "Q16992081",
+    "wikidata": "Q28442822",
+    "year": 2013,
     "links": 1
    },
    {
-    "wikidata": "Q28442822",
-    "year": 2013,
+    "wikidata": "Q16992081",
     "links": 1
    }
   ]
@@ -13537,13 +13537,13 @@
     "links": 6
    },
    {
-    "wikidata": "Q5500447",
-    "year": 2001,
+    "wikidata": "Q64850488",
+    "year": 2016,
     "links": 5
    },
    {
-    "wikidata": "Q64850488",
-    "year": 2016,
+    "wikidata": "Q5500447",
+    "year": 2001,
     "links": 5
    }
   ]
@@ -28514,7 +28514,8 @@
     "links": 2
    },
    {
-    "wikidata": "Q19096859",
+    "wikidata": "Q759598",
+    "year": 1996,
     "links": 1
    }
   ]
@@ -32607,9 +32608,9 @@
     "links": 1
    },
    {
-    "wikidata": "Q123372684",
-    "year": 1979,
-    "links": 0
+    "wikidata": "Q22092344",
+    "links": 0,
+    "uk": "Зоряні війни"
    }
   ]
  },
@@ -33267,13 +33268,13 @@
     "links": 3
    },
    {
-    "wikidata": "Q108131444",
-    "links": 2
-   },
-   {
     "wikidata": "Q7647267",
     "links": 2,
     "pl": "Survivor"
+   },
+   {
+    "wikidata": "Q108131444",
+    "links": 2
    }
   ]
  },
@@ -33706,11 +33707,11 @@
     "links": 2
    },
    {
-    "wikidata": "Q111459159",
+    "wikidata": "Q6139347",
     "links": 1
    },
    {
-    "wikidata": "Q6139347",
+    "wikidata": "Q12005287",
     "links": 1
    }
   ]
@@ -34752,25 +34753,22 @@
   "status": "ambiguous",
   "notes": [
    "Several works with this title: check which one the questions mean",
-   "UA label «Учень» and Wikipedia article «Учень. Історія Трампа» differ"
+   "No UA title on Wikidata: keep the original or find the release title"
   ],
-  "wikidata": "Q123582987",
-  "year": 2024,
-  "uk": {
-   "title": "Учень. Історія Трампа",
-   "label": "Учень",
-   "article": "Учень. Історія Трампа"
-  },
+  "wikidata": "Q863122",
+  "uk": {},
   "pl": {
-   "title": "Wybraniec",
-   "label": "Wybraniec",
-   "article": "Wybraniec"
+   "title": "The Apprentice",
+   "label": "The Apprentice",
+   "article": "The Apprentice"
   },
   "alternatives": [
    {
-    "wikidata": "Q863122",
+    "wikidata": "Q123582987",
+    "year": 2024,
     "links": 31,
-    "pl": "The Apprentice"
+    "uk": "Учень. Історія Трампа",
+    "pl": "Wybraniec"
    },
    {
     "wikidata": "Q1195764",
@@ -39711,15 +39709,15 @@
   },
   "alternatives": [
    {
-    "wikidata": "Q2282514",
-    "links": 18,
-    "pl": "Incredible Hulk"
-   },
-   {
     "wikidata": "Q670579",
     "year": 1977,
     "links": 18,
     "pl": "The Incredible Hulk"
+   },
+   {
+    "wikidata": "Q2282514",
+    "links": 18,
+    "pl": "Incredible Hulk"
    },
    {
     "wikidata": "Q1421795",
@@ -40125,17 +40123,17 @@
   "pl": {},
   "alternatives": [
    {
-    "wikidata": "Q7744315",
-    "year": 1970,
-    "links": 1
-   },
-   {
     "wikidata": "Q105730370",
     "links": 1
    },
    {
     "wikidata": "Q137399940",
     "year": 1947,
+    "links": 1
+   },
+   {
+    "wikidata": "Q7744315",
+    "year": 1970,
     "links": 1
    }
   ]
@@ -44046,11 +44044,12 @@
     "uk": "Усе для людожерів"
    },
    {
-    "wikidata": "Q19098631",
+    "wikidata": "Q7762387",
+    "year": 1985,
     "links": 1
    },
    {
-    "wikidata": "Q19098629",
+    "wikidata": "Q19098631",
     "links": 1
    }
   ]
@@ -47577,8 +47576,8 @@
     "links": 5
    },
    {
-    "wikidata": "Q136222933",
-    "year": 2024,
+    "wikidata": "Q50280855",
+    "year": 1998,
     "links": 4
    }
   ]
