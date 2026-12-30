@@ -4,6 +4,52 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-30 · Phase 7b, part 1: Ukrainian translations (branch `feat/uk-translations`)
+
+### Done
+
+- **Owner's decisions** (asked before starting): she reviews every translation herself and
+  only approved ones appear in Ukrainian; biggest categories first; about 500 questions per
+  pull request; questions with film, series or book titles wait for phase 7a.
+- **Translations overlay.** `content/translations/uk/*.jsonl` rows (`translationOverrideSchema`:
+  id, prompt, options by id, `draft` | `approved`) replace the machine-translated Ukrainian of
+  an imported record. The loader checks that the options match the record (otherwise the row is
+  reported and not applied); a draft is withheld as the new reason
+  `translation_awaiting_review`, an approved row lifts `machine_translation_unreviewed`. The
+  content report has a "Ukrainian translations" section per category.
+- **Review and approval.** `content:review-sheet` takes a translations file (UA next to EN and
+  PL, one "UA approved" box, no empty "Why" row for imported questions);
+  `npm run content:approve-translations -- <file> --except <ids>` marks a reviewed file
+  approved, keeping the listed ids as drafts and stopping on an id that is not in the file.
+- **510 music questions translated** (`music-001.jsonl`, all drafts) with their review sheet.
+  Names of bands, songs, albums and artists stay as in the original; true/false statements use
+  «Правда / Неправда», yes/no questions «Так / Ні». Skipped: questions built on lyrics (opening
+  lines, rhymes), ones that need a clip, and ones with film titles.
+
+### Decisions and why
+
+- **Drafts by default, approval in a command.** The owner chose to review everything; checkboxes
+  in a Markdown file can't be clicked on GitHub, so she sends the ids that need fixes and the
+  command approves the rest. The JSONL is written in the command's own format, so an approval
+  diff shows only the status changes.
+- **Checks that guard the name policy.** An option the English and Polish share (a name) must stay
+  as it is or be truly translated into Cyrillic; a title both quote must appear unchanged in the
+  Ukrainian prompt. They caught nicknames and a car brand translated by mistake.
+
+### Verified
+
+- Vitest: API 305 passed / 10 skipped (13 new translation tests, 6 new content-full checks), web
+  80 passed. Playwright: new API spec `--repeat-each=5` (10 passed; the approved-row test skips
+  until a row is approved and passed with five rows approved temporarily); full chromium + api
+  run (176 passed, 1 skipped). Approval command tried on a copy. Lint, typecheck, Prettier clean.
+
+### Next
+
+- Owner review of `docs/content-review/translations-uk-music-001.md`; then the approval
+  command. Next batch: ~500 more from music, then history and science.
+
+---
+
 ## 2026-12-30 · Phase 7c, part 3: explanations everywhere (branch `feat/explanations-2`)
 
 ### Done
