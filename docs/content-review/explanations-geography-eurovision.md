@@ -65,11 +65,11 @@ Sources: [1](https://en.wikipedia.org/wiki/Reykjav%C3%ADk)
 
 ## GEOGRAPHY-00032 · multiple choice · easy · global
 
-|          | UA                                                                  | EN                                                                                  | PL                                                                               |
-| -------- | ------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| Question | Яка столиця країни «Велика Британія»?                               | What is the capital of United Kingdom?                                              | Jaka jest stolica kraju „Wielka Brytania”?                                       |
-| Answer   | ✅ **Лондон**<br>Сантьяго<br>Оттава<br>Богота                       | ✅ **London**<br>Santiago<br>Ottawa<br>Bogotá                                       | ✅ **Londyn**<br>Santiago<br>Ottawa<br>Bogota                                    |
-| Why      | Лондон, що стоїть на Темзі, — столиця і Великої Британії, і Англії. | London, on the River Thames, is the capital of both the United Kingdom and England. | Londyn, leżący nad Tamizą, jest stolicą zarówno Wielkiej Brytanii, jak i Anglii. |
+|          | UA                                                                                                | EN                                                                                                           | PL                                                                                                              |
+| -------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- |
+| Question | Яка столиця країни «Велика Британія»?                                                             | What is the capital of United Kingdom?                                                                       | Jaka jest stolica kraju „Wielka Brytania”?                                                                      |
+| Answer   | ✅ **Лондон**<br>Сантьяго<br>Оттава<br>Богота                                                     | ✅ **London**<br>Santiago<br>Ottawa<br>Bogotá                                                                | ✅ **Londyn**<br>Santiago<br>Ottawa<br>Bogota                                                                   |
+| Why      | Лондон — столиця і Великої Британії, і Англії; у Великому Лондоні живе близько 9 мільйонів людей. | London is the capital of both the United Kingdom and England; about 9 million people live in Greater London. | Londyn jest stolicą zarówno Wielkiej Brytanii, jak i Anglii; w Wielkim Londynie mieszka około 9 milionów ludzi. |
 
 Sources: [1](https://en.wikipedia.org/wiki/London)
 
@@ -95,11 +95,11 @@ Sources: [1](https://en.wikipedia.org/wiki/Ulaanbaatar)
 
 ## GEOGRAPHY-00104 · guess location · easy · global
 
-|          | UA                                              | EN                                          | PL                                          |
-| -------- | ----------------------------------------------- | ------------------------------------------- | ------------------------------------------- |
-| Question | Знайди на карті місто: Париж.                   | Find this city on the map: Paris.           | Znajdź na mapie miasto: Paryż.              |
-| Answer   | ✅ **Париж**<br>Лондон<br>Берлін<br>Рим         | ✅ **Paris**<br>London<br>Berlin<br>Rome    | ✅ **Paryż**<br>Londyn<br>Berlin<br>Rzym    |
-| Why      | Париж розташований на Сені, на півночі Франції. | Paris lies on the Seine in northern France. | Paryż leży nad Sekwaną, na północy Francji. |
+|          | UA                                                                                                                     | EN                                                                                                                                  | PL                                                                                                                        |
+| -------- | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Question | Знайди на карті місто: Париж.                                                                                          | Find this city on the map: Paris.                                                                                                   | Znajdź na mapie miasto: Paryż.                                                                                            |
+| Answer   | ✅ **Париж**<br>Лондон<br>Берлін<br>Рим                                                                                | ✅ **Paris**<br>London<br>Berlin<br>Rome                                                                                            | ✅ **Paryż**<br>Londyn<br>Berlin<br>Rzym                                                                                  |
+| Why      | Париж був столицею Франції більшу частину її історії від Середньовіччя; у самому місті живе близько 2 мільйонів людей. | Paris has been the capital of France for most of its history since the Middle Ages; about 2 million people live in the city itself. | Paryż jest stolicą Francji przez większość jej historii od średniowiecza; w samym mieście mieszka około 2 milionów ludzi. |
 
 Sources: [1](https://en.wikipedia.org/wiki/Paris)
 
@@ -230,11 +230,11 @@ Sources: [1](https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2004)
 
 ## MUSIC-00041 · guess year · medium · global
 
-|          | UA                                                                                                           | EN                                                                                            | PL                                                                                                                 |
-| -------- | ------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| Question | У якому році Джамала виграла Євробачення?                                                                    | In what year did Jamala win Eurovision?                                                       | W którym roku Jamala wygrała Eurowizję?                                                                            |
-| Answer   | ✅ **2016**<br>2012<br>2014<br>2018                                                                          | ✅ **2016**<br>2012<br>2014<br>2018                                                           | ✅ **2016**<br>2012<br>2014<br>2018                                                                                |
-| Why      | Джамала перемогла в Стокгольмі 2016 року — це друга перемога України на Євробаченні після Руслани у 2004-му. | Jamala won in Stockholm in 2016 — Ukraine’s second Eurovision victory, after Ruslana in 2004. | Jamala wygrała w Sztokholmie w 2016 roku — było to drugie zwycięstwo Ukrainy w Eurowizji, po Rusłanie w 2004 roku. |
+|          | UA                                                                                                                             | EN                                                                                                                             | PL                                                                                                                                  |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Question | У якому році Джамала виграла Євробачення?                                                                                      | In what year did Jamala win Eurovision?                                                                                        | W którym roku Jamala wygrała Eurowizję?                                                                                             |
+| Answer   | ✅ **2016**<br>2012<br>2014<br>2018                                                                                            | ✅ **2016**<br>2012<br>2014<br>2018                                                                                            | ✅ **2016**<br>2012<br>2014<br>2018                                                                                                 |
+| Why      | Джамала перемогла в Стокгольмі з піснею про історію свого народу, кримських татар, — це друга перемога України на Євробаченні. | Jamala won in Stockholm with a song about the history of her people, the Crimean Tatars — Ukraine’s second Eurovision victory. | Jamala wygrała w Sztokholmie piosenką o historii swojego narodu, Tatarów krymskich – było to drugie zwycięstwo Ukrainy w Eurowizji. |
 
 Sources: [1](https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2016)
 

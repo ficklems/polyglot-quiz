@@ -28,4 +28,27 @@ test.describe('Written explanations', () => {
       await quizPage.continue();
     }
   });
+
+  test.describe('in Polish', () => {
+    test.use({ uiLang: 'pl' });
+
+    test('an emoji question explains its clue @i18n', async ({ homePage, quizPage }) => {
+      const film = topicName('film_tv', 'pl');
+      await homePage.goto();
+      await homePage.search(film);
+      await homePage.expandButton(film).click();
+      await homePage.subcategory(film, subcategoryName('emoji', 'pl')).click();
+      await homePage.startButton.click();
+
+      for (let i = 0; i < 2; i++) {
+        const prompt = await quizPage.questionText();
+        const expected = explanationOnScreen(prompt, await quizPage.optionTexts(), 'pl');
+        expect(expected, 'the oracle has a written explanation').not.toBeNull();
+        await quizPage.answerWrongly();
+
+        await expect(quizPage.explanation).toContainText(expected!);
+        await quizPage.continue();
+      }
+    });
+  });
 });

@@ -4,6 +4,53 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-30 · Phase 7c, part 3: explanations everywhere (branch `feat/explanations-2`)
+
+### Done
+
+- **All 415 remaining answer-only explanations replaced** with written ones in UA, EN and PL,
+  in five new files in `content/explanations/`: science and technology (59), history and
+  geography (60), culture, food and sport (106), film and animation (64), music (126).
+  Every row has sources. Every served question outside the imported OpenTriviaQA set
+  (OPEN-\*, EN/PL only, no explanations) now has a "Why" line: 2,913 in UA, 2,981 in EN and PL.
+- **Give-away check.** A first draft named answers of other questions: the archive asks the
+  release year of dozens of albums, films, animated films and books, so "Nevermind (1991)"
+  or "Shrek (2001)" would answer another question in the same round. Other examples: Cerberus,
+  Thomas Jefferson, Hiram Bingham, Bernie Taupin, Max Martin, the Thames, the Seine. All were
+  rewritten. The same check found seven rows of the first batch (part 2) that did the same
+  (e.g. Jamala's explanation named Ruslana's winning year); fixed.
+- **Tests** (content-full): no answer-only text left; every served question outside OPEN-\* has
+  an explanation in each language; no written explanation names the correct answer of another
+  served question of the same subcategory. API spec: five subcategories (UA/EN/PL) where every
+  archive question carries its written explanation. E2E: an emoji question in Polish.
+- Review sheets for the five new files; the two first-batch sheets regenerated.
+
+### Decisions and why
+
+- **Facts kept to what could be backed.** Well-known facts (units, organs, dates of events)
+  link to a reference article. For Polish and Ukrainian songs, where years and albums are hard to
+  confirm, the explanation describes the artist (city, founding year, frontperson) and gives the
+  song's year or album only where a source confirmed it. All rows stay drafts until the owner's
+  review; the sheets list the links.
+- **The automatic check stops at the subcategory and skips OPEN-\* answers** ("June",
+  "France", "piano" are too common to match on). Collisions with the rest of the category were
+  checked with a script and fixed by hand; what is left is reviewed and harmless (e.g. an Olympic
+  explanation naming the host country, which the city already implies).
+
+### Verified
+
+- Vitest: API 286 passed / 10 skipped, web 80 passed. Playwright: new and changed specs
+  `--repeat-each=5` on chromium, mobile-chrome and api (60 passed); full chromium + api run
+  (174 passed). `content:report`: 515 written, 0 answer-only, 0 unknown ids, 0 invalid rows.
+  Lint, typecheck and Prettier clean.
+
+### Next
+
+- Owner review of the seven explanation sheets (facts, UA, PL). Then 7c "guess the film from its
+  plot" or phase 7a/7b.
+
+---
+
 ## 2026-12-30 · Phase 7c, part 2: explanations (branch `feat/explanations`)
 
 ### Done
