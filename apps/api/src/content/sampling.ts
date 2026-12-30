@@ -10,7 +10,7 @@ import type { LocalTitle, TitleEntry } from './titles';
 
 export const SAMPLING_PLAN = { size: 25, acceptMax: 1 } as const;
 
-export type SampleKind = 'translations' | 'titles';
+export type SampleKind = 'translations' | 'titles' | 'edits';
 
 export type SampleRecord = {
   /** S-001, S-002 … */
@@ -161,6 +161,32 @@ export function titleSampleSheet(sample: SampleRecord, items: readonly TitleSamp
           .join(' · ') || '—'
       }`,
       ...(prompt ? [`- Question: ${prompt}`] : []),
+      '',
+    ]),
+  ].join('\n');
+}
+
+export type EditSampleItem = {
+  id: string;
+  category: string;
+  changes: { field: string; before: string; after: string; en?: string }[];
+};
+
+/** Sheet for a sample of text edits (content/edits/<lang>/): each changed field before and after. */
+export function editSampleSheet(sample: SampleRecord, items: readonly EditSampleItem[]): string {
+  return [
+    ...header(sample, 'text edits'),
+    'Each row shows the text served now and the edited text. Check that only what the edit is for changed (e.g. people’s names written in Ukrainian, declined correctly) and that nothing else in the meaning moved.',
+    '',
+    ...items.flatMap((item, i) => [
+      `## ${i + 1}. ${item.id} · ${item.category}`,
+      '',
+      ...item.changes.flatMap((c) => [
+        `- **${c.field}**`,
+        `  - now: ${c.before}`,
+        `  - edited: ${c.after}`,
+        ...(c.en ? [`  - EN: ${c.en}`] : []),
+      ]),
       '',
     ]),
   ].join('\n');

@@ -1,13 +1,13 @@
 /**
  * Records the owner's verdict on a sample (sampling.ts). With at most `acceptMax` wrong rows the
- * batch is approved: every checked row of the translations file becomes `approved`, or every
+ * batch is approved: every checked row of the translations or edits file becomes `approved`, or every
  * checked title gets an approved decision in content/titles/decisions.json. Fix the rows she
  * reported before running it. With more wrong rows the batch is rejected (exit code 2).
  *   npm run content:accept-sample -- S-001 [--errors 3,17]
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { translationOverrideSchema } from '@pq/shared';
+import { textEditSchema, translationOverrideSchema } from '@pq/shared';
 import { decideSample } from './sampling';
 import { REPO_ROOT, TITLES_FILE, ownerDate, readSamples, writeSamples } from './sample-file';
 import type { TitleEntry } from './titles';
@@ -56,10 +56,11 @@ if (decided.target === TITLES_FILE) {
     `${decided.id} accepted: ${checked.filter((e) => e.review === 'approved').length} titles approved\n`,
   );
 } else {
+  const schema = decided.target.includes('/edits/') ? textEditSchema : translationOverrideSchema;
   const rows = readFileSync(path, 'utf8')
     .split('\n')
     .filter((line) => line.trim() !== '')
-    .map((line) => translationOverrideSchema.parse(JSON.parse(line)));
+    .map((line) => schema.parse(JSON.parse(line)));
   const updated = rows.map((r) =>
     r.status === 'checked' ? { ...r, status: 'approved' as const } : r,
   );

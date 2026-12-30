@@ -73,7 +73,7 @@ export function approveTranslations(
   };
 }
 
-/** The independent review of one translations file: one verdict per row (TRANSLATION_REVIEW_CHECKLIST.md). */
+/** The independent review of one translations or edits file: one verdict per row. */
 export const translationReviewSchema = z.strictObject({
   file: z.string(),
   reviewer: z.string(),
@@ -96,10 +96,10 @@ export type TranslationReview = z.infer<typeof translationReviewSchema>;
  * Marks drafts `checked` once the independent review covers every row of the file. Approved
  * rows stay approved. A review that misses rows, or names rows not in the file, checks nothing.
  */
-export function markChecked(
-  rows: readonly TranslationOverride[],
+export function markChecked<T extends { id: string; status: TranslationOverride['status'] }>(
+  rows: readonly T[],
   review: TranslationReview,
-): { rows: TranslationOverride[]; checked: number; missing: string[]; unknown: string[] } {
+): { rows: T[]; checked: number; missing: string[]; unknown: string[] } {
   const reviewed = new Set(review.rows.map((r) => r.id));
   const ids = new Set(rows.map((r) => r.id));
   const missing = rows.filter((r) => !reviewed.has(r.id)).map((r) => r.id);
