@@ -206,7 +206,7 @@ export type TitleEntry = {
   year?: number;
   uk?: LocalTitle;
   pl?: LocalTitle;
-  alternatives?: { wikidata: string; year?: number; links: number }[];
+  alternatives?: { wikidata: string; year?: number; links: number; uk?: string; pl?: string }[];
   /** The owner confirms every title before translations use it. */
   review: 'draft' | 'approved';
 };
@@ -260,13 +260,20 @@ export function chooseMatch(candidate: TitleCandidate, rows: readonly WikidataRo
   if (candidate.years.length && pool.some(yearFits)) pool = pool.filter(yearFits);
   pool.sort((a, b) => b.links - a.links);
   const best = pool[0]!;
-  const rival = pool[1];
+  const titlesOf = (i: WikidataRow) => ({
+    uk: localTitle(i.uk, i.ukwiki),
+    pl: localTitle(i.pl, i.plwiki),
+  });
+  const { uk, pl } = titlesOf(best);
 
   const notes: string[] = [];
-  const ambiguous = rival !== undefined && rival.links >= best.links * 0.5;
-  if (ambiguous) notes.push('Several works with this title: check which one the questions mean');
-  const uk = localTitle(best.uk, best.ukwiki);
-  const pl = localTitle(best.pl, best.plwiki);
+  // A namesake matters only when it is nearly as well known and released under other titles:
+  // the novel "The Grapes of Wrath" and its film share theirs.
+  const rival = pool.slice(1).find((i) => {
+    const t = titlesOf(i);
+    return i.links >= best.links * 0.5 && (t.uk.title !== uk.title || t.pl.title !== pl.title);
+  });
+  if (rival) notes.push('Several works with this title: check which one the questions mean');
   for (const [lang, t] of [
     ['UA', uk],
     ['PL', pl],
@@ -274,13 +281,16 @@ export function chooseMatch(candidate: TitleCandidate, rows: readonly WikidataRo
     if (!t.title)
       notes.push(`No ${lang} title on Wikidata: keep the original or find the release title`);
     else if (t.label && t.article && t.label !== t.article) {
-      notes.push(`${lang} label and Wikipedia article differ`);
+      notes.push(`${lang} label «${t.label}» and Wikipedia article «${t.article}» differ`);
     }
+  }
+  if (uk.title && /\p{Script=Latin}/u.test(uk.title) && !/\p{Script=Cyrillic}/u.test(uk.title)) {
+    notes.push('UA title is in Latin letters: check the release title');
   }
   const year = best.years.length ? Math.min(...best.years) : undefined;
   return {
     ...base,
-    status: ambiguous ? 'ambiguous' : 'found',
+    status: rival ? 'ambiguous' : 'found',
     notes,
     wikidata: best.item,
     ...(year ? { year } : {}),
@@ -288,52 +298,127 @@ export function chooseMatch(candidate: TitleCandidate, rows: readonly WikidataRo
     pl,
     ...(pool.length > 1
       ? {
-          alternatives: pool.slice(1, 4).map((i) => ({
-            wikidata: i.item,
-            ...(i.years.length ? { year: Math.min(...i.years) } : {}),
-            links: i.links,
-          })),
+          alternatives: pool.slice(1, 4).map((i) => {
+            const t = titlesOf(i);
+            return {
+              wikidata: i.item,
+              ...(i.years.length ? { year: Math.min(...i.years) } : {}),
+              links: i.links,
+              ...(t.uk.title ? { uk: t.uk.title } : {}),
+              ...(t.pl.title ? { pl: t.pl.title } : {}),
+            };
+          }),
         }
       : {}),
   };
 }
 
+/**
+ * Marks every draft approved except the numbers given (the "#" column of the sheet, 1-based
+ * positions in titles.json). Approved entries keep their titles when the lookup reruns.
+ */
+export function approveTitles(
+  entries: readonly TitleEntry[],
+  except: readonly number[],
+): { entries: TitleEntry[]; approved: number; drafts: number; unknownNumbers: number[] } {
+  const keep = new Set(except);
+  const result = entries.map((e, i) =>
+    keep.has(i + 1) ? e : { ...e, review: 'approved' as const },
+  );
+  return {
+    entries: result,
+    approved: result.filter((e) => e.review === 'approved').length,
+    drafts: result.filter((e) => e.review === 'draft').length,
+    unknownNumbers: except.filter((n) => !Number.isInteger(n) || n < 1 || n > entries.length),
+  };
+}
+
 const cell = (s: string | undefined) => (s ?? '—').replaceAll('|', '\\|');
 const wd = (q?: string) => (q ? `[${q}](https://www.wikidata.org/wiki/${q})` : '—');
+const short = (s: string, max = 110) => (s.length > max ? `${s.slice(0, max - 1)}…` : s);
 
-/** Review sheet: what needs the owner's eye first, then the titles Wikidata gives consistently. */
-export function titlesSheet(entries: readonly TitleEntry[], title: string): string {
-  const check = entries.filter((e) => e.status !== 'not_found' && e.notes.length > 0);
-  const clean = entries.filter((e) => e.status === 'found' && e.notes.length === 0);
-  const missing = entries.filter((e) => e.status === 'not_found');
-  const table = (rows: readonly TitleEntry[], withNotes: boolean) => [
-    `| Original | Year | UA | PL | Wikidata | Questions |${withNotes ? ' Check |' : ''}`,
-    `| --- | ---: | --- | --- | --- | ---: |${withNotes ? ' --- |' : ''}`,
+/**
+ * Review sheet: what needs the owner's eye first, then the titles Wikidata gives consistently.
+ * Each section starts with the titles most questions use. `prompts` (question id → English
+ * prompt) shows one question per title to check, to tell namesakes apart.
+ */
+export function titlesSheet(
+  entries: readonly TitleEntry[],
+  title: string,
+  prompts: ReadonlyMap<string, string> = new Map(),
+): string {
+  const numbered = entries.map((e, i) => ({ ...e, n: i + 1 }));
+  const byUse = (a: { questionIds: string[]; title: string }, b: typeof a) =>
+    b.questionIds.length - a.questionIds.length || a.title.localeCompare(b.title);
+  const pending = numbered.filter((e) => e.review === 'draft');
+  const which = pending.filter((e) => e.status === 'ambiguous').sort(byUse);
+  const missingTitle = /^No (UA|PL) title/;
+  const differ = pending
+    .filter((e) => e.status === 'found' && e.notes.some((n) => !missingTitle.test(n)))
+    .sort(byUse);
+  const partial = pending
+    .filter(
+      (e) => e.status === 'found' && e.notes.length && e.notes.every((n) => missingTitle.test(n)),
+    )
+    .sort(byUse);
+  const clean = pending.filter((e) => e.status === 'found' && e.notes.length === 0).sort(byUse);
+  const missing = pending.filter((e) => e.status === 'not_found').sort(byUse);
+  const approved = entries.length - pending.length;
+
+  const whichCell = (e: TitleEntry) => {
+    const also = (e.alternatives ?? []).map((a) =>
+      `${wd(a.wikidata)} ${a.year ?? ''} ${a.uk ?? '—'} / ${a.pl ?? '—'}`.replace(/\s+/g, ' '),
+    );
+    const prompt = prompts.get(e.questionIds[0]!);
+    return cell(
+      [`Also: ${also.join(', ')}`, ...(prompt ? [`Q: ${short(prompt)}`] : [])].join('<br>'),
+    );
+  };
+  type Row = TitleEntry & { n: number };
+  const table = (rows: readonly Row[], last?: [string, (e: Row) => string]) => [
+    `| # | Original | Year | UA | PL | Wikidata | Questions |${last ? ` ${last[0]} |` : ''}`,
+    `| ---: | --- | ---: | --- | --- | --- | ---: |${last ? ' --- |' : ''}`,
     ...rows.map(
       (e) =>
-        `| ${cell(e.title)} | ${e.year ?? '—'} | ${cell(e.uk?.title)} | ${cell(e.pl?.title)} | ${wd(e.wikidata)} | ${e.questionIds.length} |${withNotes ? ` ${cell(e.notes.join('; '))} |` : ''}`,
+        `| ${e.n} | ${cell(e.title)} | ${e.year ?? '—'} | ${cell(e.uk?.title)} | ${cell(e.pl?.title)} | ${wd(e.wikidata)} | ${e.questionIds.length} |${last ? ` ${last[1](e)} |` : ''}`,
     ),
   ];
   return [
     `# ${title}`,
     '',
-    `${entries.length} titles from the questions: ${clean.length} consistent, ${check.length} to check, ${missing.length} not found.`,
-    'UA and PL are the Wikidata labels and Ukrainian/Polish Wikipedia article titles (they usually follow the release title). Check doubtful ones on Filmweb, IMDb ("Also known as") or kino-teatr.ua.',
-    'Nothing is used in translations until approved: send Claude the titles to fix (with the right title) and the rest is approved.',
+    `${entries.length} titles from the questions: ${approved} approved, ${pending.length} awaiting review.`,
     '',
-    `## To check (${check.length})`,
+    'UA and PL come from Wikidata: the work’s Ukrainian and Polish labels and the titles of its Ukrainian and Polish Wikipedia articles, which usually follow the release title. Check doubtful ones on Filmweb, IMDb ("Also known as") or kino-teatr.ua. With no title found, the original stays.',
     '',
-    ...table(check, true),
+    'Nothing is used in translations until approved. Send Claude the numbers (#) to fix, with the right title or "keep original"; the rest is approved with `npm run content:approve-titles -- --except <numbers>`.',
     '',
-    `## Consistent (${clean.length})`,
+    `## 1. Which work is meant? (${which.length})`,
     '',
-    ...table(clean, false),
+    'Several works share the title and have different UA or PL titles. The row shows the best-known one; "Also" lists the others and "Q" one question that uses the title.',
     '',
-    `## Not found on Wikidata (${missing.length})`,
+    ...table(which, ['Others and a question', whichCell]),
     '',
-    'These keep the original title unless you know the Ukrainian or Polish release title.',
+    `## 2. Titles to compare (${differ.length})`,
     '',
-    ...missing.map((e) => `- ${e.title} (${e.questionIds.length})`),
+    'The Wikidata label and the Wikipedia article give different titles, the UA title is in Latin letters, or the work was found by another English name.',
+    '',
+    ...table(differ, ['Check', (e) => cell(e.notes.join('; '))]),
+    '',
+    `## 3. UA or PL title missing (${partial.length})`,
+    '',
+    'Usually the work was not released there under its own title, and the original stays. Write the release title if you know one.',
+    '',
+    ...table(partial),
+    '',
+    `## 4. Consistent (${clean.length})`,
+    '',
+    ...table(clean),
+    '',
+    `## 5. Not found on Wikidata (${missing.length})`,
+    '',
+    'These keep the original title unless you know the Ukrainian or Polish release title. Many are not works at all (names, nicknames) and stay as they are anyway.',
+    '',
+    ...missing.map((e) => `- #${e.n} ${e.title} (${e.questionIds.length})`),
     '',
   ].join('\n');
 }

@@ -14,7 +14,8 @@
     "content:approve-translations": "tsx src/content/approve-translations-cli.ts",
     "content:titles-extract": "tsx src/content/titles-extract-cli.ts",
     "content:titles-lookup": "tsx src/content/titles-lookup-cli.ts",
-    "content:titles-sheet": "tsx src/content/titles-sheet-cli.ts"
+    "content:titles-sheet": "tsx src/content/titles-sheet-cli.ts",
+    "content:approve-titles": "tsx src/content/approve-titles-cli.ts"
   },
   "dependencies": {
     "@fastify/cors": "^11.4.3",
