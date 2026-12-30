@@ -2,6 +2,14 @@
 
 ## Data actually used
 
+- Written for polyglot-quiz (phase 7c, 2026-12-30): `questions/music-taylor-swift.jsonl`, 47
+  questions about Taylor Swift's career in Ukrainian, English and Polish. Wording, options,
+  explanations and emoji clues are original; facts were checked against the sources listed in
+  each record (Wikipedia, Grammy.com, Billboard, Guinness World Records, NPR, CBC, Rolling Stone,
+  Official Charts and others), by the authoring AI assistant, not independently. No lyrics are
+  reproduced. Ukrainian and Polish were written directly, not machine-translated; native-speaker
+  review is pending (`docs/content-review/taylor-swift.md`).
+
 - CountryInfo, installed 0.1.2, https://github.com/porimol/countryinfo — MIT project license, Copyright (c) Porimol Chandro. Geographic fact snapshot, not up-to-date population data. CountryInfo-derived facts plus manually corrected coordinates are included in structured_facts.json. Upstream data provenance may vary; review source-specific notices before external publication.
 - Babel / Unicode CLDR, https://cldr.unicode.org/ and https://www.unicode.org/license.txt — localized country, language and currency data; Unicode data license. Babel package uses BSD license.
 - pycountry, https://github.com/pycountry/pycountry — ISO code lookup via installed snapshot; underlying ISO data provenance and license notices should be retained when redistributed.
