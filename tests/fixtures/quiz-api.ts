@@ -16,9 +16,11 @@ export class QuizApi {
 
   async createRound(body: Record<string, unknown> = {}): Promise<Round> {
     const res = await this.request.post('/api/rounds', {
-      // A "general" topic round unless the test picks another source.
+      // A "general" topic round unless the test picks another source (or a random mix).
       data: {
-        ...('selection' in body || 'collectionId' in body ? {} : { topicId: 'general' }),
+        ...('selection' in body || 'collectionId' in body || body.mode === 'random_mix'
+          ? {}
+          : { topicId: 'general' }),
         lang: 'en',
         ...body,
       },

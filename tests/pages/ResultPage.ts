@@ -22,6 +22,17 @@ export class ResultPage {
     return this.page.getByText(text(this.lang, 'result.notRanked'));
   }
 
+  /** The same, after a round in a mode that is never ranked. */
+  notRankedNoteFor(mode: 'learning' | 'random_mix'): Locator {
+    const key = mode === 'learning' ? 'result.notRankedLearning' : 'result.notRankedRandom';
+    return this.page.getByText(text(this.lang, key));
+  }
+
+  /** The nickname field of the save-score form (only after a ranked round). */
+  get nicknameInput(): Locator {
+    return this.page.getByLabel(text(this.lang, 'save.label'));
+  }
+
   get playAgainButton(): Locator {
     return this.page.getByRole('button', { name: text(this.lang, 'result.playAgain') });
   }
