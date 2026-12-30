@@ -4,6 +4,54 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-30 · Phase 6a, part 1: game modes, Learning and Random Mix (branch `feat/game-modes`)
+
+### Done
+
+- **Mode picker** on the home screen (spec §6 main menu): Classic, Learning, Random mix, with
+  a line explaining the chosen mode. Remembered between visits (`pq.gameMode`), like the
+  round settings, so "Back to topics" returns to the same mode.
+- **Learning**: no timer (an "∞ no timer" block instead), and the server never counts an
+  answer as late. "Show the answer" reveals the right answer (and the explanation, when the
+  question has one) without points; it is shown in neutral colour, not red, since asking
+  isn't a mistake. Works with categories, own selections and themed quizzes; never ranked.
+- **Random mix**: one button. Every category in equal shares, region, difficulty, length and
+  formats still apply; the card counts the matching questions and offers "all regions" when
+  there are too few. Timed, not ranked.
+- API: `mode` on `POST /api/rounds` (`classic` default, `learning`, `random_mix`); the round
+  and its summary say `mode` and `timed`. A random mix takes no topic, selection or themed
+  quiz (400); classic and learning need exactly one (400). Database v4: `rounds.mode`, added
+  to existing databases with every old round counted as classic.
+- The result screen says why a learning or random-mix round has nothing to save.
+
+### Decisions
+
+- Learning is untimed on the server too, not only hidden in the browser: otherwise a slow
+  answer would still be marked late.
+- Random mix has no leaderboard of its own: its rounds differ too much to compare.
+- "Show the answer" sends the same `optionId: null` as a time-out, so part 2 (Review
+  Mistakes) can treat both as "skipped" without a new answer shape.
+
+### Verified
+
+- Vitest: 16 API tests (random mix spread and settings, 400/422 cases, learning accepts an
+  answer after 10 minutes, skip reveals the answer, classic still times out, summary mode),
+  2 migration tests (v3 → v4, idempotent), web units for the stored mode.
+- Playwright: mode picker (default, remembered after reload, panels switch), learning (no
+  timer after 60 s of clock time, "Show the answer", not ranked, "Play again" stays in
+  learning), random mix (count matches the oracle, one-tap start, too-few blocks the start,
+  not ranked); API: spread over ≥ 6 categories in every language, 400s.
+- Spread of 900 random mixes (300 seeds × 3 languages): 7–10 categories per 10 questions.
+- Chromium + API full run 147 passed; mode specs `--repeat-each=5` on Chromium, Pixel and API
+  (155 passed). Screenshots (phone, UA light, PL dark): picker, random mix card, learning.
+
+### Next
+
+- Part 2: Review Mistakes (wrong and skipped questions kept in the browser per language,
+  resolved when answered right, "retry the ones I missed" on the result screen).
+
+---
+
 ## 2026-12-30 · Phase 5, part 3: map questions (branch `feat/map-questions`)
 
 ### Done

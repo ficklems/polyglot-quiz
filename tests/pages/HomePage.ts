@@ -1,5 +1,5 @@
 import type { Locator, Page } from '@playwright/test';
-import type { Language } from '@pq/shared';
+import type { GameMode, Language } from '@pq/shared';
 import { text } from '../data/i18n';
 import { step } from './step';
 
@@ -23,6 +23,43 @@ export class HomePage {
 
   get themeToggle(): Locator {
     return this.page.getByRole('button', { name: text(this.lang, 'settings.darkTheme') });
+  }
+
+  // ---------- game modes ----------
+
+  get modeGroup(): Locator {
+    return this.page.getByRole('group', { name: text(this.lang, 'modes.heading') });
+  }
+
+  modeButton(mode: GameMode): Locator {
+    return this.modeGroup.getByRole('button', { name: text(this.lang, `modes.${mode}.name`) });
+  }
+
+  /** The line under the mode buttons that explains the chosen mode. */
+  modeHint(mode: GameMode): Locator {
+    return this.page.getByText(text(this.lang, `modes.${mode}.hint`));
+  }
+
+  async chooseMode(mode: GameMode): Promise<void> {
+    return step(`Choose the ${mode} mode`, async () => {
+      await this.modeButton(mode).click();
+    });
+  }
+
+  get randomMixRegion(): Locator {
+    return this.page.getByRole('region', { name: text(this.lang, 'modes.random_mix.name') });
+  }
+
+  get randomMixStatus(): Locator {
+    return this.randomMixRegion.getByRole('status');
+  }
+
+  get randomMixStartButton(): Locator {
+    return this.randomMixRegion.getByRole('button', { name: text(this.lang, 'randomMix.start') });
+  }
+
+  get randomMixWidenButton(): Locator {
+    return this.randomMixRegion.getByRole('button', { name: text(this.lang, 'home.widenRegion') });
   }
 
   // ---------- round settings ----------

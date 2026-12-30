@@ -11,8 +11,9 @@ export type Database = DatabaseSync;
 /**
  * v1 = milestones 0–2 (3 topics, 45 questions). v2 = imported content dataset.
  * v3 = rounds and leaderboard entries for themed quizzes and custom selections.
+ * v4 = game mode per round (classic, learning, random mix).
  */
-export const SCHEMA_VERSION = 3;
+export const SCHEMA_VERSION = 4;
 
 const SCHEMA = `
   CREATE TABLE IF NOT EXISTS meta (
@@ -56,6 +57,7 @@ const SCHEMA = `
     collection_id      TEXT,
     selection          TEXT,  -- JSON Selection, for custom mixes
     ranked             INTEGER NOT NULL DEFAULT 1,
+    mode               TEXT NOT NULL DEFAULT 'classic',
     lang               TEXT NOT NULL,
     score              INTEGER NOT NULL DEFAULT 0,
     created_at         INTEGER NOT NULL,
@@ -119,6 +121,7 @@ export function openDatabase(path: string, content: ContentBundle): Database {
     rebuildRoundTables(db, SCHEMA);
   }
   db.exec(SCHEMA);
+  addMissingColumns(db);
   syncContent(db, content);
   db.exec(`PRAGMA user_version = ${SCHEMA_VERSION};`);
 
@@ -128,6 +131,17 @@ export function openDatabase(path: string, content: ContentBundle): Database {
   }
   db.exec('PRAGMA foreign_keys = ON;');
   return db;
+}
+
+/**
+ * Columns added after a table existed: CREATE TABLE IF NOT EXISTS leaves an older table as it
+ * was, so a v3 database gets `rounds.mode` here (its rounds were all classic).
+ */
+function addMissingColumns(db: DatabaseSync): void {
+  const columns = db.prepare('PRAGMA table_info(rounds)').all() as { name: string }[];
+  if (!columns.some((c) => c.name === 'mode')) {
+    db.exec(`ALTER TABLE rounds ADD COLUMN mode TEXT NOT NULL DEFAULT 'classic'`);
+  }
 }
 
 function userVersion(db: DatabaseSync): number {

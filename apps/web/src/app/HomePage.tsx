@@ -1,6 +1,11 @@
 import type { CatalogResponse, Language } from '@pq/shared';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import type { GameMode } from '@pq/shared';
+import { isSourceMode } from '../features/modes/game-mode';
+import { ModePicker } from '../features/modes/components/ModePicker';
+import { RandomMixCard } from '../features/modes/components/RandomMixCard';
+import { useGameMode } from '../features/modes/use-game-mode';
 import type { RoundSource } from '../features/quiz/api/rounds-api';
 import {
   EMPTY_SELECTION,
@@ -53,6 +58,7 @@ export function HomePage({ lang, settings, onSettingsChange, onStart, onOpenLead
   const [starting, setStarting] = useState(false);
   const [startFailed, setStartFailed] = useState(false);
   const slowLoad = useAfterDelay(state.status === 'loading', WAKE_UP_HINT_MS);
+  const { mode, setMode } = useGameMode();
 
   const change = (next: PickerSelection) => {
     setSelection(next);
@@ -79,6 +85,14 @@ export function HomePage({ lang, settings, onSettingsChange, onStart, onOpenLead
         <p>{t('home.subtitle')}</p>
       </section>
 
+      <ModePicker
+        mode={mode}
+        onChange={(next) => {
+          setMode(next);
+          setStartFailed(false);
+        }}
+      />
+
       <RoundSettingsPanel lang={lang} settings={settings} onChange={onSettingsChange} />
 
       {state.status === 'loading' && (
@@ -102,7 +116,17 @@ export function HomePage({ lang, settings, onSettingsChange, onStart, onOpenLead
         </p>
       )}
 
-      {state.status === 'success' && (
+      {state.status === 'success' && mode === 'random_mix' && (
+        <RandomMixCard
+          catalog={state.catalog}
+          settings={settings}
+          starting={starting}
+          onWiden={() => onSettingsChange({ region: 'all' })}
+          onStart={() => void start({ kind: 'random' }, t('modes.random_mix.name'))}
+        />
+      )}
+
+      {state.status === 'success' && isSourceMode(mode) && (
         <>
           <CategoryPicker
             categories={state.catalog.categories}
@@ -113,17 +137,21 @@ export function HomePage({ lang, settings, onSettingsChange, onStart, onOpenLead
             catalog={state.catalog}
             selection={selection}
             settings={settings}
+            mode={mode}
             starting={starting}
             onWiden={() => onSettingsChange({ region: 'all' })}
             onStart={(title) =>
-              void start({ kind: 'selection', selection: toRequestSelection(selection) }, title)
+              void start(
+                { kind: 'selection', selection: toRequestSelection(selection), mode },
+                title,
+              )
             }
           />
           <CollectionList
             collections={state.catalog.collections}
             questionCount={settings.questionCount}
             busy={starting}
-            onStart={(c) => void start({ kind: 'collection', collectionId: c.id }, c.name)}
+            onStart={(c) => void start({ kind: 'collection', collectionId: c.id, mode }, c.name)}
           />
         </>
       )}
@@ -143,6 +171,7 @@ function SelectionSummary({
   catalog,
   selection,
   settings,
+  mode,
   starting,
   onWiden,
   onStart,
@@ -150,6 +179,7 @@ function SelectionSummary({
   catalog: CatalogResponse;
   selection: PickerSelection;
   settings: RoundSettings;
+  mode: GameMode;
   starting: boolean;
   onWiden: () => void;
   onStart: (title: string) => void;
@@ -161,11 +191,14 @@ function SelectionSummary({
   const single = singleTitle(catalog, selection);
   // Exactly one whole category is that topic's round; anything else is a custom mix.
   const oneTopic = selection.categories.size === 1 && selection.subcategories.size === 0;
-  const rankedHint = !oneTopic
-    ? t('home.mixNotRanked')
-    : isStandard(settings)
-      ? t('home.ranked')
-      : t('home.notStandard');
+  const rankedHint =
+    mode === 'learning'
+      ? t('home.learningNotRanked')
+      : !oneTopic
+        ? t('home.mixNotRanked')
+        : isStandard(settings)
+          ? t('home.ranked')
+          : t('home.notStandard');
 
   let message: string;
   if (isEmpty(selection)) message = t('home.selectNothing');

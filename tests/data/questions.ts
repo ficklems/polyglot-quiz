@@ -308,3 +308,29 @@ export function mapQuestionMeta(prompt: string, lang: Language) {
   if (!record) throw new Error(`No map question "${prompt}" in ${lang}`);
   return { category: record.category, subcategory: record.subcategory, tags: record.tags };
 }
+
+/**
+ * Playable questions across every category under these settings: what the random mix counts
+ * on the home screen.
+ */
+export function totalCount(
+  lang: Language,
+  { region = 'auto', formats = [] }: { region?: RegionPreference; formats?: string[] } = {},
+): number {
+  return playable(lang).filter(
+    (q) =>
+      inRegion(q.record, lang, region) && (formats.length === 0 || formats.includes(q.record.type)),
+  ).length;
+}
+
+/** Categories with at least one playable question under the default region. */
+export function categoriesWithQuestions(lang: Language): number {
+  return content.categories.filter((c) => questionCount(c.id, lang) > 0).length;
+}
+
+/** The category of a question by id. */
+export function categoryOf(questionId: string): string {
+  const q = content.questions.find((x) => x.record.id === questionId);
+  if (!q) throw new Error(`Unknown question ${questionId}`);
+  return q.record.category;
+}

@@ -2,12 +2,14 @@ import { randomUUID } from 'node:crypto';
 import {
   DEFAULT_DIFFICULTY,
   DEFAULT_QUESTION_COUNT,
+  isTimedMode,
   POINTS_PER_CORRECT,
   resolveRegion,
   TIME_LIMIT_SECONDS,
   type AnswerRequest,
   type AnswerResult,
   type CreateRoundRequest,
+  type GameMode,
   type Language,
   type Round,
   type RoundSummary,
@@ -52,6 +54,7 @@ type RoundRow = {
   topic_id: string | null;
   collection_id: string | null;
   ranked: number;
+  mode: GameMode;
   lang: Language;
   score: number;
   current_started_at: number | null;
@@ -129,6 +132,23 @@ function resolveSource(db: Database, pool: QuestionPool, request: CreateRoundReq
       plan: basePlan(standard),
       needed: questionCount,
       what: `Topic "${topicId}"`,
+      filter: standard,
+      fixedLength: false,
+    };
+  }
+
+  if (request.mode === 'random_mix') {
+    // Every category gets an equal share (balanceBy: 'category'), so music or science with
+    // thousands of questions doesn't crowd out the small ones.
+    return {
+      topicId: null,
+      collectionId: null,
+      selection: null,
+      rankable: false,
+      candidates: all,
+      plan: basePlan(standard),
+      needed: questionCount,
+      what: 'The random mix',
       filter: standard,
       fixedLength: false,
     };
@@ -213,7 +233,8 @@ function chooseQuestions(
     topicId: source.topicId,
     collectionId: source.collectionId,
     selection: source.selection,
-    ranked: source.rankable && standardSettings,
+    // Learning has no timer, so its scores aren't comparable with timed rounds.
+    ranked: source.rankable && standardSettings && request.mode === 'classic',
     questions,
     repeatedCount,
   };
@@ -283,15 +304,16 @@ export function createRound(
   db.exec('BEGIN');
   try {
     db.prepare(
-      `INSERT INTO rounds (id, topic_id, collection_id, selection, ranked, lang, created_at,
+      `INSERT INTO rounds (id, topic_id, collection_id, selection, ranked, mode, lang, created_at,
          current_started_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     ).run(
       roundId,
       source.topicId,
       source.collectionId,
       source.selection ? JSON.stringify(source.selection) : null,
       source.ranked ? 1 : 0,
+      request.mode,
       lang,
       startedAt,
       startedAt,
@@ -310,6 +332,8 @@ export function createRound(
     topicId: source.topicId,
     collectionId: source.collectionId,
     ranked: source.ranked,
+    mode: request.mode,
+    timed: isTimedMode(request.mode),
     lang,
     repeatedCount: source.repeatedCount,
     timeLimitSeconds: TIME_LIMIT_SECONDS,
@@ -320,7 +344,8 @@ export function createRound(
 function getRoundRow(db: Database, roundId: string): RoundRow {
   const round = db
     .prepare(
-      `SELECT id, topic_id, collection_id, ranked, lang, score, current_started_at, finished_at
+      `SELECT id, topic_id, collection_id, ranked, mode, lang, score, current_started_at,
+              finished_at
          FROM rounds WHERE id = ?`,
     )
     .get(roundId) as RoundRow | undefined;
@@ -377,9 +402,11 @@ export function answerQuestion(
 
   const answeredAt = now();
   const elapsedSeconds = (answeredAt - round.current_started_at) / 1000;
+  // In an untimed round only an explicit skip (optionId: null) counts as "timed out".
   const timedOut =
     answer.optionId === null ||
-    elapsedSeconds > timeLimitOf(target.type, payload) + TIME_GRACE_SECONDS;
+    (isTimedMode(round.mode) &&
+      elapsedSeconds > timeLimitOf(target.type, payload) + TIME_GRACE_SECONDS);
   // Sent only now, with the result: before the answer it would give the answer away.
   const explanation = payload.localizations[round.lang]?.explanation?.trim() || null;
   const correct = !timedOut && graded.correct;
@@ -446,6 +473,7 @@ export function getRoundSummary(db: Database, roundId: string): RoundSummary {
     topicId: round.topic_id,
     collectionId: round.collection_id,
     ranked: round.ranked === 1,
+    mode: round.mode,
     lang: round.lang,
     score: round.score,
     correctCount: answered.filter((q) => q.is_correct === 1).length,

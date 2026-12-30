@@ -1,5 +1,11 @@
 import type { FastifyInstance } from 'fastify';
-import { roundSchema, type AnswerRequest, type CreateRoundInput, type Round } from '@pq/shared';
+import {
+  needsSource,
+  roundSchema,
+  type AnswerRequest,
+  type CreateRoundInput,
+  type Round,
+} from '@pq/shared';
 import { join } from 'node:path';
 import { buildApp, type BuildAppOptions } from '../src/app';
 import { loadContent, type ContentBundle } from '../src/content/load-content';
@@ -40,9 +46,11 @@ export async function startRound(
   const res = await app.inject({
     method: 'POST',
     url: '/api/rounds',
-    // A topic round of "general" unless the test picks another source.
+    // A topic round of "general" unless the test picks another source (or a mode without one).
     payload: {
-      ...(body.selection || body.collectionId ? {} : { topicId: 'general' }),
+      ...(body.selection || body.collectionId || (body.mode && !needsSource(body.mode))
+        ? {}
+        : { topicId: 'general' }),
       lang: 'en',
       // The fixture's history and part of music are regional (UA/PL/CE); "all" keeps every
       // fixture question eligible. Region rules have their own tests in settings.test.ts.

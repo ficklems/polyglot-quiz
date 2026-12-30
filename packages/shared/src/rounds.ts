@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { languageSchema } from './languages';
 import { collectionIdSchema, selectionSchema } from './catalog';
+import { gameModeSchema, needsSource } from './modes';
 import {
   difficultySettingSchema,
   formatFilterSchema,
@@ -28,12 +29,14 @@ export const questionIdSchema = z
 // ---------- POST /api/rounds ----------
 
 /**
- * Exactly one source of questions: a single topic (category), the player's own selection
- * of categories and subcategories, or a themed quiz (collection).
+ * Classic and learning rounds take exactly one source of questions: a single topic (category),
+ * the player's own selection of categories and subcategories, or a themed quiz (collection).
+ * A random mix takes none: it draws from every category.
  */
 export const createRoundRequestSchema = z
   .object({
     lang: languageSchema,
+    mode: gameModeSchema.default('classic'),
     topicId: topicIdSchema.optional(),
     selection: selectionSchema.optional(),
     collectionId: collectionIdSchema.optional(),
@@ -53,12 +56,21 @@ export const createRoundRequestSchema = z
       .max(2 ** 32 - 1)
       .optional(),
   })
-  .refine(
-    (r) =>
-      [r.topicId, r.selection, r.collectionId].filter((source) => source !== undefined).length ===
-      1,
-    { message: 'Send exactly one of topicId, selection or collectionId' },
-  );
+  .superRefine((r, ctx) => {
+    const sources = [r.topicId, r.selection, r.collectionId].filter((s) => s !== undefined);
+    if (needsSource(r.mode) && sources.length !== 1) {
+      ctx.addIssue({
+        code: 'custom',
+        message: 'Send exactly one of topicId, selection or collectionId',
+      });
+    }
+    if (!needsSource(r.mode) && sources.length > 0) {
+      ctx.addIssue({
+        code: 'custom',
+        message: `A ${r.mode} round chooses its own questions: send no topicId, selection or collectionId`,
+      });
+    }
+  });
 export type CreateRoundRequest = z.infer<typeof createRoundRequestSchema>;
 /** What a client sends (defaults not applied yet, e.g. `subcategories` may be left out). */
 export type CreateRoundInput = z.input<typeof createRoundRequestSchema>;
@@ -138,6 +150,9 @@ export const roundSchema = z.strictObject({
    * the default length. Custom mixes and easier or longer rounds would not be comparable.
    */
   ranked: z.boolean(),
+  mode: gameModeSchema,
+  /** False in learning mode: no timer, and the server never counts an answer as late. */
+  timed: z.boolean(),
   lang: languageSchema,
   /** Questions that were in avoidIds but had to be used because the pool ran out. */
   repeatedCount: z.number().int().min(0),
@@ -158,7 +173,8 @@ export type MatchPair = z.infer<typeof matchPairSchema>;
 
 /**
  * One answer shape per kind: `optionId` for a choice, `order` for sorting, `pairs` for matching.
- * `optionId: null` means the timer ran out, whatever the kind.
+ * `optionId: null` means the timer ran out (or, in an untimed round, "show me the answer"),
+ * whatever the kind.
  */
 export const answerRequestSchema = z
   .object({
@@ -179,6 +195,7 @@ export type AnswerInput = z.input<typeof answerRequestSchema>;
 export const answerResultSchema = z.strictObject({
   questionId: questionIdSchema,
   correct: z.boolean(),
+  /** Late or skipped (`optionId: null`): no points, and the right answer is revealed. */
   timedOut: z.boolean(),
   /** The correct answer, revealed with the result: one of these is set, by kind. */
   correctOptionId: optionIdSchema.nullable(),
@@ -201,6 +218,7 @@ export const roundSummarySchema = z.strictObject({
   topicId: topicIdSchema.nullable(),
   collectionId: collectionIdSchema.nullable(),
   ranked: z.boolean(),
+  mode: gameModeSchema,
   lang: languageSchema,
   score: z.number().int().min(0),
   correctCount: z.number().int().min(0),

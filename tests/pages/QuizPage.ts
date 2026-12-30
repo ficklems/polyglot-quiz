@@ -165,6 +165,16 @@ export class QuizPage {
     return this.page.getByRole('timer');
   }
 
+  /** Shown instead of the timer in learning mode. */
+  get noTimer(): Locator {
+    return this.page.getByRole('img', { name: text(this.lang, 'modes.noTimerLabel') });
+  }
+
+  /** Learning mode: reveal the answer instead of guessing (no points). */
+  get showAnswerButton(): Locator {
+    return this.page.getByRole('button', { name: text(this.lang, 'quiz.showAnswer') });
+  }
+
   get progress(): Locator {
     return this.page.getByRole('progressbar', { name: text(this.lang, 'quiz.progressLabel') });
   }
