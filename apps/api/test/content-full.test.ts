@@ -184,3 +184,51 @@ describe('Taylor Swift questions (written for the project)', () => {
     expect(quiz.minimumUniqueQuestions).toBe(30);
   });
 });
+
+describe('explanations (content/explanations)', () => {
+  it('apply every written row: no unknown ids, no invalid rows', () => {
+    expect(content.report.explanations.unknownIds).toEqual([]);
+    expect(content.report.explanations.invalidRows).toEqual([]);
+    expect(content.report.explanations.written).toBeGreaterThanOrEqual(100);
+  });
+
+  it.each(LANGUAGES)('never serve a text that only repeats the answer in %s', (lang) => {
+    const answerOnly = served(lang).filter((q) =>
+      /^\s*(?:the\s+)?correct answer|^\s*правильна відповідь|^\s*poprawna odpowiedź/iu.test(
+        q.record.localizations[lang].explanation ?? '',
+      ),
+    );
+    expect(answerOnly.map((q) => q.record.id)).toEqual([]);
+  });
+
+  it('cover every served question from milestones 0–2 in all three languages', () => {
+    const legacy = content.questions.filter(
+      (q) => q.origin === 'legacy' && q.exclusions.en.length === 0,
+    );
+    expect(legacy).toHaveLength(30);
+    for (const { record } of legacy) {
+      for (const lang of LANGUAGES) {
+        expect(
+          record.localizations[lang].explanation?.length ?? 0,
+          `${record.id} ${lang}`,
+        ).toBeGreaterThan(30);
+      }
+    }
+  });
+
+  it('name the host city of every Olympic question in each language', () => {
+    const hosts = content.questions.filter((q) => q.record.subcategory === 'olympic_hosts');
+    const written = hosts.filter((q) =>
+      (q.record.localizations.en.explanation ?? '').includes('Olympics were held'),
+    );
+    expect(written.length).toBeGreaterThanOrEqual(52);
+    for (const { record } of written) {
+      const answer = record.answer as { correctOptionId: string };
+      for (const lang of LANGUAGES) {
+        const loc = record.localizations[lang];
+        const city = loc.options!.find((o) => o.id === answer.correctOptionId)!.text;
+        expect(loc.explanation, `${record.id} ${lang}`).toContain(city);
+      }
+    }
+  });
+});
