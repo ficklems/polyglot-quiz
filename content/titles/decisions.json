@@ -315,6 +315,13 @@
   "note": "UA from IMDb; PL kept the original (work: Q832515)"
  },
  {
+  "title": "Body Heat",
+  "uk": "Жар тіла",
+  "pl": "Żar ciała",
+  "by": "reviewer",
+  "note": "Matched 1981 film is right; 1978 is Kathleen Turner's TV debut mentioned in the same prompt (work: Q472096)"
+ },
+ {
   "title": "Boy Meets World",
   "uk": "Хлопець пізнає світ",
   "pl": "Chłopiec poznaje świat",
@@ -637,6 +644,13 @@
   "note": "Kept its English title in Poland; no UA title (work: Q2478848)"
  },
  {
+  "title": "Dirty Dancing",
+  "uk": "Брудні танці",
+  "pl": null,
+  "by": "reviewer",
+  "note": "1987 film (Swayze, Grey, Orbach); 2004 comes from the Havana Nights sequel question. PL keeps 'Dirty Dancing' (plwiki article, TV/DVD title); 'Wirujący seks' was only the 1980s cinema title (work: Q253978)"
+ },
+ {
   "title": "Double Whammy",
   "uk": null,
   "pl": null,
@@ -649,6 +663,13 @@
   "pl": "Włóczęga z Beverly Hills",
   "by": "reviewer",
   "note": "UA from the Wikipedia article (work: Q218290)"
+ },
+ {
+  "title": "Dracula",
+  "uk": "Дракула",
+  "pl": "Drakula",
+  "by": "reviewer",
+  "note": "Stoker's 1897 novel; 1977 comes from a question on the 1977 Broadway production of the Dracula stage play, which takes the same UA/PL title (work: Q41542)"
  },
  {
   "title": "Dragon Ball",
@@ -980,6 +1001,13 @@
   "note": "1960s US sitcom never shown in Ukraine; the UA label alone is just a translation, so keep the original (work: Q3230693)"
  },
  {
+  "title": "Gulliver's Travels",
+  "uk": "Мандри Гуллівера",
+  "pl": "Podróże Guliwera",
+  "by": "reviewer",
+  "note": "Swift's novel; the 1935 question is about a cartoon version (the Soviet 'The New Gulliver') but the prompt names the novel, so the book title fits (work: Q181488)"
+ },
+ {
   "title": "Gun Crazy",
   "uk": null,
   "pl": "Zabójcza mania",
@@ -1218,6 +1246,13 @@
   "note": "PL from the Wikipedia article (work: Q1340934)"
  },
  {
+  "title": "Journey Back to Oz",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Same film: released 1972 (UK), 1974 in the US; no Ukrainian or Polish release title known, keep the original (work: Q1152663)"
+ },
+ {
   "title": "Journey to the Center of the Earth",
   "uk": "Подорож до центру Землі",
   "pl": "Podróż do wnętrza Ziemi",
@@ -1449,6 +1484,13 @@
   "note": "Here the statuette in the 1941 film; same UA/PL name (work: Q221462)"
  },
  {
+  "title": "Man Beast",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "The only film of that title (1956, Jerry Warren, starring Rock Madison); no UA/PL release, keep the original. Fact check: the prompt's 1951 is wrong and the answer 'No' is doubtful (work: Q48674437)"
+ },
+ {
   "title": "Man on the Moon",
   "uk": "Людина на Місяці",
   "pl": "Człowiek z księżyca",
@@ -1547,6 +1589,13 @@
   "note": "Question is about the game franchise (Kenshi), not the 1995 film; franchise name stays Mortal Kombat in UA and PL"
  },
  {
+  "title": "Moulin Rouge",
+  "uk": "Мулен Руж!",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Means Luhrmann's 2001 'Moulin Rouge!' (Kidman), not the 1952 film and not in otherWorks; Q-id from a web search. UA per ukwiki 'Мулен Руж! (фільм, 2001)'; PL release kept 'Moulin Rouge!'. The '!' is part of the title: don't double it (work: Q193573) [reviewer's own knowledge]"
+ },
+ {
   "title": "My Left Foot",
   "uk": "Моя ліва нога",
   "pl": "Moja lewa stopa",
@@ -1566,6 +1615,13 @@
   "pl": "Mam na imię Earl",
   "by": "reviewer",
   "note": "UA Wikipedia article/label agree; IMDb variant (work: Q34659)"
+ },
+ {
+  "title": "My Own True Love",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "A 1962 song by The Duprees (lyrics set to Tara's Theme), not a film or book; song titles are never translated (original_name_policy). Matched 1950 item is unrelated"
  },
  {
   "title": "National Lampoon's Animal House",
@@ -1750,6 +1806,13 @@
   "note": "1989 Greengrass film; PL IMDb title; no UA title (work: Q7316492)"
  },
  {
+  "title": "Return of the Jedi",
+  "uk": "Повернення джедая",
+  "pl": "Powrót Jedi",
+  "by": "reviewer",
+  "note": "The 1983 film Star Wars: Episode VI (2004 is its DVD re-release), not the matched Q3795592; short titles as used in UA/PL ('Зоряні війни. Епізод VI…', 'Gwiezdne wojny: część VI – Powrót Jedi') (work: Q181803) [reviewer's own knowledge]"
+ },
+ {
   "title": "Robin Hood: Men in Tights",
   "uk": "Робін Гуд: Чоловіки в трико",
   "pl": "Robin Hood: Faceci w rajtuzach",
@@ -1902,6 +1965,13 @@
   "pl": "Węże w samolocie",
   "by": "reviewer",
   "note": "UA Wikipedia article/label (work: Q822660)"
+ },
+ {
+  "title": "Snow",
+  "uk": "Сніг",
+  "pl": "Śnieg",
+  "by": "reviewer",
+  "note": "Pamuk's novel 'Kar' (2002); 2006 is the Nobel year. Fact check: the Nobel was for his work as a whole, not for this novel (work: Q1478870)"
  },
  {
   "title": "Song of Susannah",
@@ -2163,6 +2233,13 @@
   "note": "1988 Brad Pitt film (distractor); PL IMDb title; no UA title (work: Q167051)"
  },
  {
+  "title": "The Dark Tower",
+  "uk": "Темна Вежа",
+  "pl": "Mroczna Wieża",
+  "by": "reviewer",
+  "note": "King's series (1982–2004); several prompts mean book VII 'The Dark Tower', which has the same UA/PL title. 2007 comes from the Marvel comics question. Not C. S. Lewis's 1977 fragment (work: Q280898)"
+ },
+ {
   "title": "The Death of Ivan Ilyich",
   "uk": "Смерть Івана Ілліча",
   "pl": "Śmierć Iwana Iljicza",
@@ -2287,6 +2364,13 @@
   "pl": "Polowanie na Czerwony Październik",
   "by": "reviewer",
   "note": "Film and novel share the UA Wikipedia title (work: Q507994)"
+ },
+ {
+  "title": "The Incredibles",
+  "uk": "Суперсімейка",
+  "pl": "Iniemamocni",
+  "by": "reviewer",
+  "note": "2004 Pixar film; 2001 is Monsters, Inc. in the same prompt (work: Q213326)"
  },
  {
   "title": "The Inheritance of Loss",
@@ -2660,6 +2744,13 @@
   "note": "PL IMDb main title (Wicher i lew is a variant); no UA title (work: Q1198096)"
  },
  {
+  "title": "The Wind in the Willows",
+  "uk": "Вітер у вербах",
+  "pl": "O czym szumią wierzby",
+  "by": "reviewer",
+  "note": "Grahame's 1908 novel; the 1949 question is about Disney's segment of the same name based on it, which takes the book title (work: Q936276)"
+ },
+ {
   "title": "The Wings of Eagles",
   "uk": null,
   "pl": "Skrzydła orłów",
@@ -2770,6 +2861,13 @@
   "pl": "Bez przebaczenia",
   "by": "reviewer",
   "note": "UA Wikipedia; IMDb misspelt (work: Q104137)"
+ },
+ {
+  "title": "Vacation",
+  "uk": "Канікули",
+  "pl": "W krzywym zwierciadle: Wakacje",
+  "by": "reviewer",
+  "note": "Means the 1983 National Lampoon's Vacation, not the 2015 remake ('W nowym zwierciadle: Wakacje'); Q-id from a web search. UA per ukwiki 'Канікули (фільм, 1983)'; PL per Filmweb. Where a prompt means the film series, PL is 'W krzywym zwierciadle' (work: Q1219310) [reviewer's own knowledge]"
  },
  {
   "title": "Valley Girl",

@@ -1,13 +1,13 @@
 # BUG-002: Imported questions with wrong answer keys or wrong facts
 
-| Field       | Value                                                                                           |
-| ----------- | ----------------------------------------------------------------------------------------------- |
-| Severity    | High (a player who knows the answer is marked wrong)                                            |
-| Priority    | P2                                                                                              |
-| Status      | Fixed (records quarantined; corrected versions not written yet)                                 |
-| Component   | Content (`content/questions/music.jsonl.gz`, imported OpenTriviaQA records)                     |
-| Environment | Content as of 2026-12-31, all languages                                                         |
-| Found by    | Independent review of the Ukrainian translations (`content/review/translations/music-001.json`) |
+| Field       | Value                                                                                                                                                |
+| ----------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Severity    | High (a player who knows the answer is marked wrong)                                                                                                 |
+| Priority    | P2                                                                                                                                                   |
+| Status      | Fixed (records quarantined; corrected versions not written yet)                                                                                      |
+| Component   | Content (`content/questions/music.jsonl.gz`, imported OpenTriviaQA records)                                                                          |
+| Environment | Content as of 2026-12-31, all languages                                                                                                              |
+| Found by    | Independent reviews of the Ukrainian translations (`content/review/translations/music-001.json`) and of the titles (`content/titles/decisions.json`) |
 
 ## Steps to reproduce
 
@@ -28,6 +28,8 @@ The correct option is accepted, and the prompt states only true facts.
 | `OPEN-00a6c98e374d079b59e7` | "Dishonorably discharged" keyed True; Jerry Garcia is reported to have had a general discharge          |
 | `OPEN-01a1f369f1d60e383f2b` | Prompt says Axl Rose was born William Bailey; he was born William Bruce Rose Jr.                        |
 | `OPEN-0d9e7e3c5824226e9cbc` | Prompt calls Pilot a U.S. group; the band was Scottish                                                  |
+| `OPEN-51380e3359db0103e94b` | Says "Man Beast" is from 1951 (it is from 1956) and keys "No" although Rock Madison starred in it       |
+| `OPEN-2c81ef9c96e0c77614a0` | Says Orhan Pamuk won the Nobel Prize for "Snow"; it was for his work as a whole                         |
 
 ## Evidence
 
