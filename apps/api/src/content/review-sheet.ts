@@ -1,4 +1,9 @@
-import { LANGUAGES, type Language, type QuestionRecord } from '@pq/shared';
+import {
+  LANGUAGES,
+  type ExplanationOverride,
+  type Language,
+  type QuestionRecord,
+} from '@pq/shared';
 
 /**
  * A Markdown sheet for reviewing questions by hand: every language side by side, the right
@@ -65,4 +70,24 @@ function answerCell(record: QuestionRecord, lang: Language): string {
 /** Pipes and line breaks would break the table. */
 function escape(text: string): string {
   return text.replaceAll('|', '\\|').replaceAll('\n', ' ');
+}
+
+/**
+ * For a file of written explanations: the records they belong to, with the written text and
+ * the row's sources, so the sheet shows the question, its answer and the new explanation.
+ */
+export function recordsWithWrittenExplanations(
+  rows: readonly ExplanationOverride[],
+  records: readonly QuestionRecord[],
+): QuestionRecord[] {
+  const byId = new Map(records.map((r) => [r.id, r]));
+  return rows.map((row) => {
+    const record = byId.get(row.id);
+    if (!record) throw new Error(`No question with id ${row.id}`);
+    const localizations = { ...record.localizations };
+    for (const lang of LANGUAGES) {
+      localizations[lang] = { ...localizations[lang], explanation: row.explanation[lang] };
+    }
+    return { ...record, localizations, sources: row.sources };
+  });
 }
