@@ -109,11 +109,11 @@ Errors always have the shape `{ statusCode, error, message, details? }`.
 | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Records                    | 24,256 imported + 92 written for this project (45 early ones, 15 retired as duplicates; 47 about Taylor Swift)                                             |
 | Categories                 | 31 (e.g. Music, History & Events, Movies & TV, Geography, Memes)                                                                                           |
-| Served in English / Polish | 23,998 each                                                                                                                                                |
+| Served in English / Polish | 23,991 each                                                                                                                                                |
 | Served in Ukrainian        | 2,913 (records with reviewed Ukrainian text; the rest is unrevised machine translation)                                                                    |
 | Verification               | **All drafts.** 499 answers externally confirmed, 22,571 still pending                                                                                     |
 | Explanations ("Why")       | Every Ukrainian question (2,913); 2,981 in English/Polish (the imported OpenTriviaQA set has none); 515 written for the project in `content/explanations/` |
-| Ukrainian translations     | 510 imported music questions translated for the project in `content/translations/uk/`; shown in Ukrainian once the owner approves them                     |
+| Ukrainian translations     | 510 imported music questions translated for the project, independently reviewed and spellchecked; shown in Ukrainian once a random sample passes           |
 
 Full counts per category and language, and why records are withheld:
 [`docs/CONTENT_REPORT.md`](docs/CONTENT_REPORT.md) (generated with `npm run content:report`).
@@ -132,12 +132,19 @@ side-by-side review sheet with the right answers marked and a checklist per ques
 `content/explanations/*.jsonl` (id, text in three languages, sources) instead of the archive;
 texts that only repeat the answer ("Correct answer: …") are not shown. Ukrainian translations of
 imported questions (whose Ukrainian was machine-translated) go in `content/translations/uk/*.jsonl`
-as drafts; the owner reviews each file's sheet, and `npm run content:approve-translations -- <file>
---except <ids>` marks the rest approved, which is when they appear in the game. Film, series and book
+as drafts. They are checked automatically (structure, original names, titles, Hunspell
+spelling in CI) and by an independent reviewer who checks every row against the English and
+Polish ([checklist](docs/content-review/TRANSLATION_REVIEW_CHECKLIST.md)); the review is kept in
+`content/review/translations/`. The owner then checks a random sample of 25 rows
+(`npm run content:sample`), and with at most one error the batch is approved
+(`npm run content:accept-sample`) and appears in the game. Defects the reviews find in the
+imported questions themselves (wrong answer keys) are quarantined
+([BUG-002](docs/bug-reports/BUG-002-imported-questions-wrong-answer-keys.md)). Film, series and book
 titles use their official Ukrainian and Polish release titles, never literal translations: the
-titles the questions quote are looked up on Wikidata by a GitHub Actions workflow
-(`content/titles/`), and the owner approves them from a review sheet
-([titles](docs/content-review/titles.md)) before any translation uses them.
+titles the questions quote are looked up on Wikidata and cross-checked with IMDb titles for
+Ukraine and Poland and kino-teatr.ua by a GitHub Actions workflow (`content/titles/`); a title
+two sources agree on is settled, an independent reviewer decides the rest, and batches are
+approved from random samples like translations ([status of all titles](docs/content-review/titles.md)).
 
 ### Sources and licenses
 

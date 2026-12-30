@@ -156,3 +156,23 @@ Specific answer checks and their scope are recorded in `review/independent_fact_
 - [The Guardian](https://www.theguardian.com/lifeandstyle/2019/nov/08/experience-hide-the-pain-harold-face-became-meme-turned-it-into-career)
 - [NPR / WBUR](https://www.wbur.org/npr/1151624434/a-decade-on-the-creator-of-this-is-fine-wants-to-put-the-famous-dog-to-rest)
 - [WIRED — interview with photographer](https://www.wired.com/story/distracted-boyfriend-meme-photographer-interview)
+
+## Film, series and book titles (phase 7a) — 2026-12-31
+
+Used only to check the official Ukrainian and Polish titles of works the questions name
+(`content/titles/`); no other data is taken from them, and nothing is shown with a source link
+in the game.
+
+- **Wikidata** (CC0) https://www.wikidata.org/ — Ukrainian and Polish labels, titles of the
+  Ukrainian and Polish Wikipedia articles, and the ids of each work on IMDb (P345),
+  kino-teatr.ua (P5311) and Filmweb (P5032). Queried through https://query.wikidata.org/.
+- **IMDb Non-Commercial Datasets** https://developer.imdb.com/non-commercial-datasets/ —
+  `title.akas.tsv.gz`, titles for the regions UA and PL, used as a second source for a few
+  hundred works, under IMDb's terms for personal and non-commercial use. The dataset is read in
+  GitHub Actions and not stored; `titles.json` keeps only the Ukrainian/Polish titles of the
+  works the questions name.
+- **kino-teatr.ua** https://kino-teatr.ua/ — the heading of the film page for works whose id
+  Wikidata gives (65 pages), fetched politely (one request per 0.6 s, robots.txt honored).
+- Decisions where sources disagree were made by an independent reviewer and are recorded in
+  `content/titles/decisions.json`; the owner accepts batches from random samples
+  (`content/review/samples.json`).

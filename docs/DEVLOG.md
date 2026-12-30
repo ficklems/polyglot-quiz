@@ -4,6 +4,64 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · Review without reading everything: independent review and sampling (branch `feat/auto-review`)
+
+### Done
+
+- **Owner's decision** (asked first): she will not read every translation and title. Rows pass
+  automated checks and an independent reviewer (`checked`); she checks a random sample of 25 per
+  batch, and the batch is approved with at most one error. A "report a mistake" button comes next.
+- **Translations.** Status `checked` between `draft` and `approved`. Three reviewer agents with a
+  fresh context checked all 510 music rows against the English and Polish
+  (`docs/content-review/TRANSLATION_REVIEW_CHECKLIST.md`): 374 ok, 134 fixed (21 errors: feminine
+  wording that ruled out male options, names written in Cyrillic, place names left in Latin, a
+  wrong case, a mistranslated true/false statement; 113 minor: names misspelled in the English
+  archive, calques, word order). One verdict per row is kept in
+  `content/review/translations/music-001.json`; `content:mark-checked` needs it to cover the file.
+- **Hunspell** (uk_UA) in a new workflow over every Ukrainian row: it found «ворогуючих»
+  (a Russian-style participle), «маріхуани», «свінґову»; 25 real words it lacks are allowlisted.
+- **Defects in the imported questions** found by the review: two wrong answer keys and three
+  false facts in the English: quarantined through `content/review/project_quarantine.jsonl`
+  (BUG-002).
+- **Titles cross-checked.** The workflow now also reads IMDb titles for Ukraine and Poland (IMDb
+  non-commercial dataset) and kino-teatr.ua pages (ids from Wikidata). A language is settled when
+  two sources agree (Ukrainian у/в, і/та variants count as one title) or only a Wikipedia article
+  gives one; no local title keeps the original. 1,527 titles were settled that way; reviewer
+  agents decided 413 of the rest (`content/titles/decisions.json`), and titles whose year differs
+  from the question went to a reviewer too. The workflow no longer runs on main.
+- **Sampling.** `content:sample` draws a seeded sample and writes its sheet
+  (`docs/content-review/samples/`); `content:accept-sample` records the verdict in
+  `content/review/samples.json` and approves the batch or rejects it. S-001 (translations) and
+  S-002 (titles) wait for the owner.
+
+### Decisions and why
+
+- **Acceptance sampling instead of full review** (n = 25, Ac = 1): a QA technique that makes the
+  owner's time predictable and still measures quality; a rejected batch goes back for fixes.
+- **Independent reviewers, not self-review.** The translator does not grade its own work: each
+  reviewer starts with a fresh context and only the checklist and the data.
+- **Sources before judgment for titles.** Two independent sources agreeing is evidence; the
+  reviewer only decides what the sources leave open. Reviewers noted that agreeing sources prove
+  the titles of the matched work, not that it is the work the question means (remakes,
+  characters, episodes), which is why the year check was added and why the sample matters.
+
+### Verified
+
+- Vitest: new tests for sampling, review records, the project quarantine, checked rows held back,
+  Hunspell word extraction, title cross-checks; content-full checks that checked or approved
+  translations have a review of every row and that names change only by a recorded spelling
+  fix. Spelling workflow green. Lint, typecheck, Prettier clean.
+
+### Next
+
+- Owner: samples S-001 and S-002; then `content:accept-sample`.
+- "Report a mistake" button (owner's decision).
+- When film questions are translated, check each title against the question's work: one English
+  title can mean different works in different questions (per-question exceptions).
+- Delete the leftover branch `debug/wikidata` on GitHub.
+
+---
+
 ## 2026-12-30 · Phase 7a: official film, series and book titles (branch `feat/titles`)
 
 ### Done

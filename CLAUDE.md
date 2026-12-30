@@ -194,9 +194,13 @@ Playwright rules (from the official best practices):
 | `npm run content:report`                                        | Validate `content/` and write `docs/CONTENT_REPORT.md`               |
 | `npm run content:review-sheet -- <in.jsonl> <out.md> [t]`       | Side-by-side review sheet (3 languages, answers, sources, checklist) |
 | `npm run content:approve-translations -- <file> [--except ids]` | Mark a reviewed translations file approved, except the listed ids    |
+| `npm run content:mark-checked -- <file> <review.json>`          | Mark a translations file checked after its independent review        |
+| `npm run content:sample -- <file>`                              | Random sample of 25 checked rows (translations or titles) for owner  |
+| `npm run content:accept-sample -- S-001 [--errors n,n]`         | Record the owner's verdict; approve the batch with ≤1 error          |
+| `npm run content:spellcheck [-- --strict]`                      | Hunspell (uk_UA) over the Ukrainian translations                     |
 | `npm run content:titles-extract`                                | List the film, series and book titles the questions quote            |
-| `npm run content:titles-sheet`                                  | Review sheet for `content/titles/titles.json`                        |
-| `npm run content:approve-titles -- [--except numbers]`          | Approve reviewed titles, except the sheet numbers listed             |
+| `npm run content:titles-check`                                  | Settle titles offline from the sources and `decisions.json`          |
+| `npm run content:titles-sheet`                                  | Status sheet for `content/titles/titles.json`                        |
 | `TEST_DATABASE_URL=postgres://… npm test`                       | Also run the Postgres leaderboard-store tests (CI does)              |
 | `PW_CHANNEL=chrome npm run test:e2e -- --project=chromium`      | Use an installed Chrome instead of downloading browsers              |
 
@@ -239,18 +243,28 @@ draft`, sources per record, a real explanation (not "Correct answer: …") in al
   write new ones. `content:review-sheet` takes these files too.
 - Ukrainian translations of imported records (`OPEN-*`, machine-translated Ukrainian):
   `content/translations/uk/*.jsonl` rows (`translationOverrideSchema`: id, prompt, options by id,
-  status). Every row starts as `draft` and is served in Ukrainian only after the owner approves
-  it (owner's decision): she reviews the file's sheet, and
-  `npm run content:approve-translations -- <file> --except <ids>` approves the rest. Names of
-  bands, songs, albums and artists stay as in the original; questions with film, series or book
-  titles wait for phase 7a (official titles). Translations by Claude are machine translations
-  too: never mark them reviewed yourself.
+  status). Review (owner's decision of 2026-12-31; she does not read every row):
+  `draft` → `checked` → `approved`. A batch becomes `checked` only after the automated checks
+  (content-full tests, Hunspell spelling workflow) and an **independent reviewer**: a separate
+  agent with a fresh context, given `docs/content-review/TRANSLATION_REVIEW_CHECKLIST.md`, that
+  writes one verdict per row; apply or dismiss each finding, store the result in
+  `content/review/translations/<file>.json`, then `content:mark-checked`. Never mark rows
+  checked without that review, and never approve them yourself: `content:sample` draws 25 rows
+  for the owner and `content:accept-sample` records her verdict (approved with ≤1 error).
+  Names of bands, songs, albums and artists stay as in the original (spelling errors of the
+  archive may be fixed); place names and generic words are translated; wording must not hint at
+  the answer (e.g. a feminine noun when options include men).
+- Defects of the imported questions themselves (wrong answer key, false fact in the prompt):
+  quarantine them in `content/review/project_quarantine.jsonl` with the problem and a bug report.
 - Film, series and book titles: `content/titles/`. `content:titles-extract` lists them
-  (`candidates.json`); pushing a changed list runs `.github/workflows/titles.yml`, which looks
-  them up on Wikidata (the sandbox can't reach it) and commits `titles.json` and
-  `docs/content-review/titles.md` to the branch: pull before the next commit. Translations use
-  only titles the owner approved (`content:approve-titles`); with no Ukrainian or Polish release
-  title the original stays. Never invent or literally translate a title.
+  (`candidates.json`); pushing a changed list runs `.github/workflows/titles.yml` (never on
+  main), which looks them up on Wikidata, adds IMDb titles for Ukraine/Poland and kino-teatr.ua
+  (the sandbox can't reach them), settles what the sources agree on (`content:titles-check`) and
+  commits `titles.json`, `sources.json` and `docs/content-review/titles.md` to the branch: pull
+  before the next commit. Undecided titles go to an independent reviewer; decisions live in
+  `decisions.json` and survive new lookups. Translations use only approved titles; with no
+  Ukrainian or Polish release title the original stays. Never invent or literally translate a
+  title.
 - No question may give away another one through its explanation when both can appear in one
   round (e.g. don't name an album's lead single in the explanation of a different question).
   `content-full.test.ts` checks the same subcategory automatically; across a category check by hand:
