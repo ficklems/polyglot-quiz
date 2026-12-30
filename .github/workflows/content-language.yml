@@ -1,0 +1,35 @@
+name: Ukrainian spelling
+
+# One of the automated checks on Ukrainian translations (phase 7b): Hunspell with the uk_UA
+# dictionary over every row in content/translations/uk/. Unknown lowercase words fail the job;
+# real words Hunspell lacks go in content/review/spelling-allowlist-uk.txt.
+on:
+  push:
+    paths:
+      - content/translations/**
+      - content/review/spelling-allowlist-uk.txt
+      - apps/api/src/content/spellcheck*.ts
+      - .github/workflows/content-language.yml
+  pull_request:
+    paths:
+      - content/translations/**
+      - content/review/spelling-allowlist-uk.txt
+      - apps/api/src/content/spellcheck*.ts
+
+permissions:
+  contents: read
+
+jobs:
+  spelling:
+    name: Spellcheck Ukrainian translations
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: sudo apt-get update && sudo apt-get install -y hunspell hunspell-uk
+      - run: npm run content:spellcheck -- --strict

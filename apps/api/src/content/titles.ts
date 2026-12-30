@@ -4,8 +4,9 @@ import type { QuestionRecord } from '@pq/shared';
  * Phase 7a: official Ukrainian and Polish titles of films, series and books. Questions name
  * these works in English; a translation must use the title the work was released under in
  * Ukraine and Poland (or keep the original), never a literal translation. This module finds
- * the titles in the questions, builds the Wikidata queries and picks the matching work. The
- * network part runs in GitHub Actions (titles-lookup-cli.ts), where the internet is reachable.
+ * the titles in the questions, builds the Wikidata queries and picks the matching work; the
+ * titles are then cross-checked against other sources (titles-verify.ts). The network part
+ * runs in GitHub Actions (titles-lookup-cli.ts, titles-sources-cli.ts).
  */
 
 export type TitleKind = 'film' | 'series' | 'book';
@@ -139,10 +140,13 @@ const sparqlString = (s: string, lang: string) =>
  */
 const LABEL_LANGUAGES = ['en', 'mul'];
 
+/** Identifiers of the work on other sites: IMDb (P345), kino-teatr.ua (P5311), Filmweb (P5032). */
+export type WorkIds = { imdb?: string; kinoteatr?: string; filmweb?: string };
+
 /** One query for a batch of English titles; `alias` matches alternative labels instead. */
 export function titlesQuery(titles: readonly string[], alias = false): string {
   const classes = [...new Set(Object.values(CLASSES).flat())].map((q) => `wd:${q}`).join(' ');
-  return `SELECT ?label ?item ?class ?year ?links ?uk ?pl ?ukwiki ?plwiki WHERE {
+  return `SELECT ?label ?item ?class ?year ?links ?uk ?pl ?ukwiki ?plwiki ?imdb ?kinoteatr ?filmweb WHERE {
   VALUES ?label { ${titles.flatMap((t) => LABEL_LANGUAGES.map((l) => sparqlString(t, l))).join(' ')} }
   ?item ${alias ? 'skos:altLabel' : 'rdfs:label'} ?label ;
         wdt:P31 ?class ;
@@ -153,6 +157,9 @@ export function titlesQuery(titles: readonly string[], alias = false): string {
   OPTIONAL { ?item rdfs:label ?pl . FILTER(LANG(?pl) = "pl") }
   OPTIONAL { ?u schema:about ?item ; schema:isPartOf <https://uk.wikipedia.org/> ; schema:name ?ukwiki . }
   OPTIONAL { ?p schema:about ?item ; schema:isPartOf <https://pl.wikipedia.org/> ; schema:name ?plwiki . }
+  OPTIONAL { ?item wdt:P345 ?imdb . }
+  OPTIONAL { ?item wdt:P5311 ?kinoteatr . }
+  OPTIONAL { ?item wdt:P5032 ?filmweb . }
 }`;
 }
 
@@ -166,32 +173,40 @@ export type WikidataRow = {
   pl?: string;
   ukwiki?: string;
   plwiki?: string;
-};
+} & WorkIds;
 
 type Binding = Record<string, { value: string } | undefined>;
 
 /** SPARQL JSON results → plain rows (ids without the entity URL prefix). */
 export function parseResults(json: { results: { bindings: Binding[] } }): WikidataRow[] {
   const id = (url?: string) => url?.replace('http://www.wikidata.org/entity/', '');
+  const optional = ['uk', 'pl', 'ukwiki', 'plwiki', 'imdb', 'kinoteatr', 'filmweb'] as const;
   return json.results.bindings.map((b) => ({
     label: b.label!.value,
     item: id(b.item!.value)!,
     class: id(b.class!.value)!,
     ...(b.year ? { year: Number(b.year.value) } : {}),
     links: Number(b.links?.value ?? 0),
-    ...(b.uk ? { uk: b.uk.value } : {}),
-    ...(b.pl ? { pl: b.pl.value } : {}),
-    ...(b.ukwiki ? { ukwiki: b.ukwiki.value } : {}),
-    ...(b.plwiki ? { plwiki: b.plwiki.value } : {}),
+    ...Object.fromEntries(optional.filter((k) => b[k]).map((k) => [k, b[k]!.value])),
   }));
 }
 
+/** How a local title was settled (titles-verify.ts). */
+export type TitleCheck = 'confirmed' | 'single' | 'conflict' | 'none';
+
 export type LocalTitle = {
-  /** The title to use, or undefined: keep the original. */
+  /** The title to use, or undefined: keep the original. Set by the check step. */
   title?: string;
   /** Wikidata label and Wikipedia article title (without "(film, 1997)"), when they exist. */
   label?: string;
   article?: string;
+  /** IMDb titles for Ukraine / Poland (titles-sources-cli.ts). */
+  imdb?: string[];
+  /** Title on kino-teatr.ua (Ukrainian only). */
+  kinoteatr?: string;
+  check?: TitleCheck;
+  /** Sources that agree on `title`. */
+  agreeing?: string[];
 };
 
 export type TitleEntry = {
@@ -200,19 +215,28 @@ export type TitleEntry = {
   years: number[];
   questionIds: string[];
   status: 'found' | 'ambiguous' | 'not_found';
-  /** What the owner should look at, if anything. */
+  /** Found through an alternative English name: the work itself needs a check. */
+  matchedBy?: 'alias';
+  /** Why the entry is not settled yet, or how it was. */
   notes: string[];
   wikidata?: string;
   year?: number;
+  ids?: WorkIds;
   uk?: LocalTitle;
   pl?: LocalTitle;
   alternatives?: { wikidata: string; year?: number; links: number; uk?: string; pl?: string }[];
-  /** The owner confirms every title before translations use it. */
-  review: 'draft' | 'approved';
+  /** Raw page data the kino-teatr.ua title is read from, kept so parsing can change offline. */
+  kinoteatrPage?: { h1?: string; ogTitle?: string; error?: string };
+  /**
+   * draft: not settled; checked: settled by agreeing sources or the independent reviewer;
+   * approved: in a batch the owner accepted after checking a random sample.
+   */
+  review: 'draft' | 'checked' | 'approved';
+  decidedBy?: 'sources' | 'reviewer' | 'owner';
 };
 
 /** "Титанік (фільм, 1997)" → "Титанік": labels and articles both carry such qualifiers. */
-const stripQualifier = (title?: string) => title?.replace(/\s*\([^)]*\)\s*$/, '').trim();
+export const stripQualifier = (title?: string) => title?.replace(/\s*\([^)]*\)\s*$/, '').trim();
 
 function localTitle(rawLabel?: string, rawArticle?: string): LocalTitle {
   const label = stripQualifier(rawLabel);
@@ -227,8 +251,8 @@ function localTitle(rawLabel?: string, rawArticle?: string): LocalTitle {
 /**
  * Picks the work a question means among the Wikidata items with its English title: the kind
  * the question names, then the year it gives, then the best-known item (most Wikipedia
- * articles). When another item is nearly as well known and nothing else decides, the entry is
- * marked ambiguous for the owner.
+ * articles). When another item is nearly as well known and released under other titles, the
+ * entry is ambiguous and goes to the reviewer.
  */
 export function chooseMatch(candidate: TitleCandidate, rows: readonly WikidataRow[]): TitleEntry {
   const base = {
@@ -266,34 +290,25 @@ export function chooseMatch(candidate: TitleCandidate, rows: readonly WikidataRo
   });
   const { uk, pl } = titlesOf(best);
 
-  const notes: string[] = [];
   // A namesake matters only when it is nearly as well known and released under other titles:
   // the novel "The Grapes of Wrath" and its film share theirs.
   const rival = pool.slice(1).find((i) => {
     const t = titlesOf(i);
     return i.links >= best.links * 0.5 && (t.uk.title !== uk.title || t.pl.title !== pl.title);
   });
-  if (rival) notes.push('Several works with this title: check which one the questions mean');
-  for (const [lang, t] of [
-    ['UA', uk],
-    ['PL', pl],
-  ] as const) {
-    if (!t.title)
-      notes.push(`No ${lang} title on Wikidata: keep the original or find the release title`);
-    else if (t.label && t.article && t.label !== t.article) {
-      notes.push(`${lang} label «${t.label}» and Wikipedia article «${t.article}» differ`);
-    }
-  }
-  if (uk.title && /\p{Script=Latin}/u.test(uk.title) && !/\p{Script=Cyrillic}/u.test(uk.title)) {
-    notes.push('UA title is in Latin letters: check the release title');
-  }
   const year = best.years.length ? Math.min(...best.years) : undefined;
+  const ids: WorkIds = {
+    ...(best.imdb ? { imdb: best.imdb } : {}),
+    ...(best.kinoteatr ? { kinoteatr: best.kinoteatr } : {}),
+    ...(best.filmweb ? { filmweb: best.filmweb } : {}),
+  };
   return {
     ...base,
     status: rival ? 'ambiguous' : 'found',
-    notes,
+    notes: rival ? ['Several works with this title and different UA/PL titles'] : [],
     wikidata: best.item,
     ...(year ? { year } : {}),
+    ...(Object.keys(ids).length ? { ids } : {}),
     uk,
     pl,
     ...(pool.length > 1
@@ -313,112 +328,71 @@ export function chooseMatch(candidate: TitleCandidate, rows: readonly WikidataRo
   };
 }
 
-/**
- * Marks every draft approved except the numbers given (the "#" column of the sheet, 1-based
- * positions in titles.json). Approved entries keep their titles when the lookup reruns.
- */
-export function approveTitles(
-  entries: readonly TitleEntry[],
-  except: readonly number[],
-): { entries: TitleEntry[]; approved: number; drafts: number; unknownNumbers: number[] } {
-  const keep = new Set(except);
-  const result = entries.map((e, i) =>
-    keep.has(i + 1) ? e : { ...e, review: 'approved' as const },
-  );
-  return {
-    entries: result,
-    approved: result.filter((e) => e.review === 'approved').length,
-    drafts: result.filter((e) => e.review === 'draft').length,
-    unknownNumbers: except.filter((n) => !Number.isInteger(n) || n < 1 || n > entries.length),
-  };
-}
+export const workLinks = (e: Pick<TitleEntry, 'wikidata' | 'ids'>, filmwebFormat?: string) => ({
+  ...(e.wikidata ? { wikidata: `https://www.wikidata.org/wiki/${e.wikidata}` } : {}),
+  ...(e.ids?.imdb ? { imdb: `https://www.imdb.com/title/${e.ids.imdb}/` } : {}),
+  ...(e.ids?.kinoteatr
+    ? { kinoteatr: `https://kino-teatr.ua/uk/main/film/film_id/${e.ids.kinoteatr}.phtml` }
+    : {}),
+  ...(e.ids?.filmweb && filmwebFormat
+    ? { filmweb: filmwebFormat.replace('$1', e.ids.filmweb) }
+    : {}),
+});
 
 const cell = (s: string | undefined) => (s ?? '—').replaceAll('|', '\\|');
 const wd = (q?: string) => (q ? `[${q}](https://www.wikidata.org/wiki/${q})` : '—');
-const short = (s: string, max = 110) => (s.length > max ? `${s.slice(0, max - 1)}…` : s);
+
+const how = (e: TitleEntry) => {
+  if (e.decidedBy && e.decidedBy !== 'sources') return e.decidedBy;
+  const part = (lang: string, t?: LocalTitle) =>
+    !t?.title ? `${lang}: original` : `${lang}: ${(t.agreeing ?? []).join(' + ') || t.check}`;
+  return `${part('UA', e.uk)}; ${part('PL', e.pl)}`;
+};
 
 /**
- * Review sheet: what needs the owner's eye first, then the titles Wikidata gives consistently.
- * Each section starts with the titles most questions use. `prompts` (question id → English
- * prompt) shows one question per title to check, to tell namesakes apart.
+ * Status sheet of all titles: what still needs a decision, then what agreeing sources or the
+ * reviewer settled, then what the owner's accepted samples approved. The owner does not read
+ * it all: she checks random samples (sampling.ts); this sheet is for looking things up.
  */
-export function titlesSheet(
-  entries: readonly TitleEntry[],
-  title: string,
-  prompts: ReadonlyMap<string, string> = new Map(),
-): string {
+export function titlesSheet(entries: readonly TitleEntry[], title: string): string {
   const numbered = entries.map((e, i) => ({ ...e, n: i + 1 }));
-  const byUse = (a: { questionIds: string[]; title: string }, b: typeof a) =>
+  type Row = (typeof numbered)[number];
+  const byUse = (a: Row, b: Row) =>
     b.questionIds.length - a.questionIds.length || a.title.localeCompare(b.title);
-  const pending = numbered.filter((e) => e.review === 'draft');
-  const which = pending.filter((e) => e.status === 'ambiguous').sort(byUse);
-  const missingTitle = /^No (UA|PL) title/;
-  const differ = pending
-    .filter((e) => e.status === 'found' && e.notes.some((n) => !missingTitle.test(n)))
+  const draft = numbered.filter((e) => e.review === 'draft').sort(byUse);
+  const settled = numbered
+    .filter((e) => e.review !== 'draft' && e.status !== 'not_found')
     .sort(byUse);
-  const partial = pending
-    .filter(
-      (e) => e.status === 'found' && e.notes.length && e.notes.every((n) => missingTitle.test(n)),
-    )
-    .sort(byUse);
-  const clean = pending.filter((e) => e.status === 'found' && e.notes.length === 0).sort(byUse);
-  const missing = pending.filter((e) => e.status === 'not_found').sort(byUse);
-  const approved = entries.length - pending.length;
-
-  const whichCell = (e: TitleEntry) => {
-    const also = (e.alternatives ?? []).map((a) =>
-      `${wd(a.wikidata)} ${a.year ?? ''} ${a.uk ?? '—'} / ${a.pl ?? '—'}`.replace(/\s+/g, ' '),
-    );
-    const prompt = prompts.get(e.questionIds[0]!);
-    return cell(
-      [`Also: ${also.join(', ')}`, ...(prompt ? [`Q: ${short(prompt)}`] : [])].join('<br>'),
-    );
-  };
-  type Row = TitleEntry & { n: number };
-  const table = (rows: readonly Row[], last?: [string, (e: Row) => string]) => [
-    `| # | Original | Year | UA | PL | Wikidata | Questions |${last ? ` ${last[0]} |` : ''}`,
-    `| ---: | --- | ---: | --- | --- | --- | ---: |${last ? ' --- |' : ''}`,
+  const original = numbered.filter((e) => e.review !== 'draft' && e.status === 'not_found');
+  const count = (r: TitleEntry['review']) => entries.filter((e) => e.review === r).length;
+  const table = (rows: readonly Row[], last: [string, (e: Row) => string]) => [
+    `| # | Original | Year | UA | PL | Wikidata | Questions | ${last[0]} |`,
+    '| ---: | --- | ---: | --- | --- | --- | ---: | --- |',
     ...rows.map(
       (e) =>
-        `| ${e.n} | ${cell(e.title)} | ${e.year ?? '—'} | ${cell(e.uk?.title)} | ${cell(e.pl?.title)} | ${wd(e.wikidata)} | ${e.questionIds.length} |${last ? ` ${last[1](e)} |` : ''}`,
+        `| ${e.n} | ${cell(e.title)} | ${e.year ?? '—'} | ${cell(e.uk?.title)} | ${cell(e.pl?.title)} | ${wd(e.wikidata)} | ${e.questionIds.length} | ${cell(last[1](e))} |`,
     ),
   ];
   return [
     `# ${title}`,
     '',
-    `${entries.length} titles from the questions: ${approved} approved, ${pending.length} awaiting review.`,
+    `${entries.length} titles from the questions: ${count('approved')} approved, ${count('checked')} checked, ${count('draft')} awaiting a decision.`,
     '',
-    'UA and PL come from Wikidata: the work’s Ukrainian and Polish labels and the titles of its Ukrainian and Polish Wikipedia articles, which usually follow the release title. Check doubtful ones on Filmweb, IMDb ("Also known as") or kino-teatr.ua. With no title found, the original stays.',
+    'A title is **checked** when at least two independent sources agree on it (Ukrainian or Polish Wikipedia / Wikidata, IMDb titles for Ukraine or Poland, kino-teatr.ua), when only the Wikipedia article gives one, when no source has a local title (the original stays), or when the independent reviewer settled it. It is **approved** once the owner accepts its batch after checking a random sample. Translations use approved titles only.',
     '',
-    'Nothing is used in translations until approved. Send Claude the numbers (#) to fix, with the right title or "keep original"; the rest is approved with `npm run content:approve-titles -- --except <numbers>`.',
+    `## Awaiting a decision (${draft.length})`,
     '',
-    `## 1. Which work is meant? (${which.length})`,
+    ...table(draft, ['Why', (e) => e.notes.join('; ')]),
     '',
-    'Several works share the title and have different UA or PL titles. The row shows the best-known one; "Also" lists the others and "Q" one question that uses the title.',
+    `## Checked or approved (${settled.length})`,
     '',
-    ...table(which, ['Others and a question', whichCell]),
+    ...table(settled, ['How', (e) => `${how(e)}${e.review === 'approved' ? ' · approved' : ''}`]),
     '',
-    `## 2. Titles to compare (${differ.length})`,
+    `## Not on Wikidata: original kept (${original.length})`,
     '',
-    'The Wikidata label and the Wikipedia article give different titles, the UA title is in Latin letters, or the work was found by another English name.',
+    'Many are not works at all (names, nicknames).',
     '',
-    ...table(differ, ['Check', (e) => cell(e.notes.join('; '))]),
-    '',
-    `## 3. UA or PL title missing (${partial.length})`,
-    '',
-    'Usually the work was not released there under its own title, and the original stays. Write the release title if you know one.',
-    '',
-    ...table(partial),
-    '',
-    `## 4. Consistent (${clean.length})`,
-    '',
-    ...table(clean),
-    '',
-    `## 5. Not found on Wikidata (${missing.length})`,
-    '',
-    'These keep the original title unless you know the Ukrainian or Polish release title. Many are not works at all (names, nicknames) and stay as they are anyway.',
-    '',
-    ...missing.map((e) => `- #${e.n} ${e.title} (${e.questionIds.length})`),
+    ...original.map((e) => `- #${e.n} ${e.title} (${e.questionIds.length})`),
     '',
   ].join('\n');
 }

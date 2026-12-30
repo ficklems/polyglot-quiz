@@ -30,7 +30,12 @@
     "content:titles-extract": "npm run content:titles-extract -w @pq/api",
     "content:titles-lookup": "npm run content:titles-lookup -w @pq/api",
     "content:titles-sheet": "npm run content:titles-sheet -w @pq/api",
-    "content:approve-titles": "npm run content:approve-titles -w @pq/api --"
+    "content:titles-sources": "npm run content:titles-sources -w @pq/api",
+    "content:titles-check": "npm run content:titles-check -w @pq/api",
+    "content:sample": "npm run content:sample -w @pq/api --",
+    "content:accept-sample": "npm run content:accept-sample -w @pq/api --",
+    "content:mark-checked": "npm run content:mark-checked -w @pq/api --",
+    "content:spellcheck": "npm run content:spellcheck -w @pq/api --"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

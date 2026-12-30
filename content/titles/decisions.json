@@ -1,0 +1,2991 @@
+[
+ {
+  "title": "2001: A Space Odyssey",
+  "uk": "2001: Космічна одіссея",
+  "pl": "2001: Odyseja kosmiczna",
+  "by": "reviewer",
+  "note": "IMDb and Suspilne (public broadcaster) use '2001: Космічна одіссея'; the Wikipedia article 'Космічна одіссея 2001 року' looks like a Russian calque (work: Q103474)"
+ },
+ {
+  "title": "3:10 to Yuma",
+  "uk": "Потяг до Юми",
+  "pl": "3:10 do Yumy",
+  "by": "reviewer",
+  "note": "Options include Tommy Darden, a gang member in the 2007 remake, so the 2007 film is meant (work: Q746029)"
+ },
+ {
+  "title": "A Civil Action",
+  "uk": "Цивільний позов",
+  "pl": "Adwokat",
+  "by": "reviewer",
+  "note": "UA from IMDb, plausibly the TV title and a faithful rendering; PL settled (work: Q206886)"
+ },
+ {
+  "title": "A Few Good Men",
+  "uk": "Декілька хороших хлопців",
+  "pl": "Ludzie honoru",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (IMDb variant 'Кілька хороших хлопців') (work: Q108946)"
+ },
+ {
+  "title": "A Series of Unfortunate Events",
+  "uk": "Лихо та й годі",
+  "pl": "Seria niefortunnych zdarzeń",
+  "by": "reviewer",
+  "note": "Question is about the franchise and its characters (Esme, Hector); 'Лихо та й годі' is the Ukrainian title of the book series (confirmed at book-ye.com.ua) (work: Q213841)"
+ },
+ {
+  "title": "A Star Is Born",
+  "uk": "Народження зірки",
+  "pl": "Narodziny gwiazdy",
+  "by": "reviewer",
+  "note": "Kris Kristofferson starred in the 1976 version; every version uses the same UA/PL title (work: Q300568) [reviewer's own knowledge]"
+ },
+ {
+  "title": "A View to a Kill",
+  "uk": "Вид на вбивство",
+  "pl": "Zabójczy widok",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article; the IMDb '007:' prefix is a TV/video variant (work: Q332368)"
+ },
+ {
+  "title": "Adventures in Babysitting",
+  "uk": "Пригоди няні",
+  "pl": "Zwariowana noc",
+  "by": "reviewer",
+  "note": "1987 film (Sara, Thor); filmweb.pl lists 'Zwariowana noc' as the Polish title (work: Q1215038)"
+ },
+ {
+  "title": "Alice",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Means the 1976–85 CBS sitcom 'Alice'; the matched item is an unrelated Korean series. No UA/PL release title, so keep the original"
+ },
+ {
+  "title": "Alice in Wonderland",
+  "uk": "Аліса в Країні Чудес",
+  "pl": "Alicja w Krainie Czarów",
+  "by": "reviewer",
+  "note": "Disney 1951 film/novel; UA from the Wikipedia article (IMDb 'Дивокраї' is an alternative translation) (work: Q189875)"
+ },
+ {
+  "title": "Alien",
+  "uk": "Чужий",
+  "pl": "Obcy – ósmy pasażer Nostromo",
+  "by": "reviewer",
+  "note": "PL from the Wikipedia article (IMDb variants only differ in spelling of '8.') (work: Q103569)"
+ },
+ {
+  "title": "Aliens",
+  "uk": "Чужі",
+  "pl": "Obcy – decydujące starcie",
+  "by": "reviewer",
+  "note": "PL from the Wikipedia article (work: Q104814)"
+ },
+ {
+  "title": "All That Jazz",
+  "uk": "Весь цей джаз",
+  "pl": "Cały ten zgiełk",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q1353441)"
+ },
+ {
+  "title": "American Dad",
+  "uk": "Американський тато!",
+  "pl": "Amerykański tata",
+  "by": "reviewer",
+  "note": "Alternative-name match is correct (American Dad!); settled titles (work: Q210311)"
+ },
+ {
+  "title": "American Idol",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Show kept its English name in both languages (settled 'American Idol') (work: Q201052)"
+ },
+ {
+  "title": "American Pastoral",
+  "uk": "Американська пастораль",
+  "pl": "Amerykańska sielanka",
+  "by": "reviewer",
+  "note": "Philip Roth novel; UA label matches the title of the 2016 film release in Ukraine; PL settled (work: Q470057)"
+ },
+ {
+  "title": "Anchorman: The Legend of Ron Burgundy",
+  "uk": "Телеведучий: Легенда про Рона Борганді",
+  "pl": "Legenda telewizji",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (IMDb gives a shortened form) (work: Q467076)"
+ },
+ {
+  "title": "And Then There Were None",
+  "uk": "І не лишилось жодного",
+  "pl": "I nie było już nikogo",
+  "by": "reviewer",
+  "note": "Agatha Christie novel; the current Ukrainian edition is titled 'І не лишилось жодного' (book-ye.com.ua, Wikidata label), so I chose it over the settled older title 'Таємниця Індіанського острова' (work: Q214132)"
+ },
+ {
+  "title": "Angel",
+  "uk": "Ангел",
+  "pl": "Anioł ciemności",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q212156)"
+ },
+ {
+  "title": "Angel and the Badman",
+  "uk": null,
+  "pl": "Anioł i złoczyńca",
+  "by": "reviewer",
+  "note": "1947 John Wayne film; PL from IMDb (TV title); no UA title (work: Q645771)"
+ },
+ {
+  "title": "Animal House",
+  "uk": "Звіринець",
+  "pl": "Menażeria",
+  "by": "reviewer",
+  "note": "UA from IMDb, plausible TV title (work: Q960125)"
+ },
+ {
+  "title": "Annie",
+  "uk": "Енні",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA transliteration from IMDb; PL kept 'Annie' (work: Q566890)"
+ },
+ {
+  "title": "Apocalypse Now",
+  "uk": "Апокаліпсис сьогодні",
+  "pl": "Czas apokalipsy",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q182692)"
+ },
+ {
+  "title": "Arsenic and Old Lace",
+  "uk": "Миш'як і старі мережива",
+  "pl": "Arszenik i stare koronki",
+  "by": "reviewer",
+  "note": "UA from IMDb, faithful rendering; PL settled (work: Q59317)"
+ },
+ {
+  "title": "Attack",
+  "uk": null,
+  "pl": "Atak",
+  "by": "reviewer",
+  "note": "Distractor in a WWII question, so the 1956 WWII film 'Attack' fits; it has no UA title (work: Q638884)"
+ },
+ {
+  "title": "Attack of the Giant Leeches",
+  "uk": null,
+  "pl": "Atak gigantycznych pijawek",
+  "by": "reviewer",
+  "note": "PL from IMDb (TV/video title); no UA title (work: Q4817961)"
+ },
+ {
+  "title": "Augie Doggie and Doggie Daddy",
+  "uk": null,
+  "pl": "Augie Doggie i Doggie Daddy",
+  "by": "reviewer",
+  "note": "PL from the Wikipedia article (work: Q2327259)"
+ },
+ {
+  "title": "Austin Powers: International Man of Mystery",
+  "uk": "Остін Паверс: Міжнародна людина-загадка",
+  "pl": "Austin Powers: Agent specjalnej troski",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q501703)"
+ },
+ {
+  "title": "Back to School",
+  "uk": "Знову до школи",
+  "pl": "Powrót do szkoły",
+  "by": "reviewer",
+  "note": "UA from IMDb, plausible TV title (work: Q598633)"
+ },
+ {
+  "title": "Barbershop 2: Back in Business",
+  "uk": "Перукарня 2: Знов у справі",
+  "pl": "Barbershop 2: Z powrotem w interesie",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q807816)"
+ },
+ {
+  "title": "Batman Begins",
+  "uk": "Бетмен: Початок",
+  "pl": "Batman: Początek",
+  "by": "reviewer",
+  "note": "PL from the Wikipedia article (work: Q166262)"
+ },
+ {
+  "title": "Be Kind Rewind",
+  "uk": "Перемотка",
+  "pl": "Ratunku! Awaria",
+  "by": "reviewer",
+  "note": "PL from IMDb (the Polish release title; punctuation as on IMDb) (work: Q320236)"
+ },
+ {
+  "title": "Bear",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "'Bear' here is Paul Bryant's nickname, not the title of a work; keep it as is"
+ },
+ {
+  "title": "Beloved",
+  "uk": "Кохана",
+  "pl": "Umiłowana",
+  "by": "reviewer",
+  "note": "Toni Morrison novel; settled (work: Q971767)"
+ },
+ {
+  "title": "Berserk",
+  "uk": "Берсерк",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Anime kept 'Berserk' in Poland (work: Q18559016)"
+ },
+ {
+  "title": "Better Than Chocolate",
+  "uk": "Краще, ніж шоколад",
+  "pl": "Lepsze od czekolady",
+  "by": "reviewer",
+  "note": "Distractor (1999 Canadian film); IMDb titles are plausible TV titles (work: Q832444)"
+ },
+ {
+  "title": "Beverly Hills Cop",
+  "uk": "Поліцейський із Беверлі-Гіллз",
+  "pl": "Gliniarz z Beverly Hills",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q722267)"
+ },
+ {
+  "title": "Beyond the Wall",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Ambrose Bierce short story (1907), not the 2022 series; no UA/PL titles known (work: Q20007820)"
+ },
+ {
+  "title": "Big Brother",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "US reality show (first season evictee); the franchise kept the name 'Big Brother'; the matched 1923 film is unrelated"
+ },
+ {
+  "title": "Big Sur",
+  "uk": "Біґ-Сур",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Kerouac novel named after a place; UA label is the place-name transliteration; the Polish edition kept 'Big Sur' (work: Q2571011)"
+ },
+ {
+  "title": "Black Dog",
+  "uk": "Чорний пес",
+  "pl": "Czarny pies",
+  "by": "reviewer",
+  "note": "1998 Patrick Swayze film; UA from IMDb (work: Q880226)"
+ },
+ {
+  "title": "Blade: The Series",
+  "uk": "Блейд",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from IMDb (TV title); PL kept the English title (work: Q583870)"
+ },
+ {
+  "title": "Bleak House",
+  "uk": "Холодний дім",
+  "pl": "Samotnia",
+  "by": "reviewer",
+  "note": "Dickens novel; 'Samotnia' is the established Polish title (work: Q883305)"
+ },
+ {
+  "title": "Blood Brothers",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Title of a M*A*S*H episode, not the matched 1975 film; no known official UA/PL episode title, so keep the original"
+ },
+ {
+  "title": "Blues Brothers 2000",
+  "uk": "Брати Блюз 2000",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from IMDb; PL kept the original (work: Q832515)"
+ },
+ {
+  "title": "Body Heat",
+  "uk": "Жар тіла",
+  "pl": "Żar ciała",
+  "by": "reviewer",
+  "note": "Matched 1981 film is right; 1978 is Kathleen Turner's TV debut mentioned in the same prompt (work: Q472096)"
+ },
+ {
+  "title": "Boy Meets World",
+  "uk": "Хлопець пізнає світ",
+  "pl": "Chłopiec poznaje świat",
+  "by": "reviewer",
+  "note": "UA from IMDb, matches the PL title pattern (work: Q509485)"
+ },
+ {
+  "title": "Boyz n the Hood",
+  "uk": "Хлопці по сусідству",
+  "pl": "Chłopaki z sąsiedztwa",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q896103)"
+ },
+ {
+  "title": "Bram Stoker's Dracula",
+  "uk": "Дракула",
+  "pl": "Drakula",
+  "by": "reviewer",
+  "note": "Coppola 1992 film (distractor); PL from the Wikipedia article, UA settled (work: Q107325)"
+ },
+ {
+  "title": "Braveheart",
+  "uk": "Хоробре серце",
+  "pl": "Braveheart. Waleczne serce",
+  "by": "reviewer",
+  "note": "PL from the Wikipedia article (work: Q162729)"
+ },
+ {
+  "title": "Buffy",
+  "uk": "Баффі — винищувачка вампірів",
+  "pl": "Buffy: Postrach wampirów",
+  "by": "reviewer",
+  "note": "Short name for Buffy the Vampire Slayer; settled (work: Q183513)"
+ },
+ {
+  "title": "Bull Durham",
+  "uk": "Даргемський бик",
+  "pl": "Byki z Durham",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q567072)"
+ },
+ {
+  "title": "Butterfly",
+  "uk": null,
+  "pl": "Motyl",
+  "by": "reviewer",
+  "note": "1982 Pia Zadora film; PL from IMDb; no UA title (work: Q5002915)"
+ },
+ {
+  "title": "CHiPs",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Series kept 'CHiPs' in Poland; no UA title (work: Q1023688)"
+ },
+ {
+  "title": "CSI Miami",
+  "uk": "CSI: Місце злочину. Маямі",
+  "pl": "CSI: Kryminalne zagadki Miami",
+  "by": "reviewer",
+  "note": "Distractor; settled (work: Q189411)"
+ },
+ {
+  "title": "Camp Rock",
+  "uk": "Рок-табір",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (IMDb variant is a Russian calque); PL kept 'Camp Rock' (work: Q217250)"
+ },
+ {
+  "title": "Cape Fear",
+  "uk": "Мис страху",
+  "pl": "Przylądek strachu",
+  "by": "reviewer",
+  "note": "Both versions (1962, 1991) have the same UA/PL titles (work: Q501995)"
+ },
+ {
+  "title": "Care Bears Movie",
+  "uk": "Дбайливі ведмедики",
+  "pl": "Opowieść o troskliwych misiach",
+  "by": "reviewer",
+  "note": "1985 Care Bears Movie (distractor); UA from IMDb (work: Q2546045)"
+ },
+ {
+  "title": "Carmen: A Hip Hopera",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "PL Wikipedia keeps the English title; no UA title (work: Q2939587)"
+ },
+ {
+  "title": "Cashmere Mafia",
+  "uk": "Кашемірова мафія",
+  "pl": "Kaszmirowa mafia",
+  "by": "reviewer",
+  "note": "UA from IMDb, matches PL (work: Q427453)"
+ },
+ {
+  "title": "Casualties of War",
+  "uk": "Військові втрати",
+  "pl": "Ofiary wojny",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (IMDb 'Жертви війни') (work: Q1126637)"
+ },
+ {
+  "title": "Catcher in the Rye",
+  "uk": "Ловець у житі",
+  "pl": "Buszujący w zbożu",
+  "by": "reviewer",
+  "note": "Salinger novel (distractor); settled (work: Q183883)"
+ },
+ {
+  "title": "Chappelle's Show",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "No Ukrainian release; IMDb 'Шоу Шапела' looks unofficial (and misspells Chappelle), so keep the original; PL kept the original (work: Q1062804)"
+ },
+ {
+  "title": "Cheech and Chong's Next Movie",
+  "uk": "Наступний фільм Чіча й Чонга",
+  "pl": "Nowy film Cheecha i Chonga",
+  "by": "reviewer",
+  "note": "IMDb titles in both languages (TV/video releases) (work: Q4423293)"
+ },
+ {
+  "title": "Clueless",
+  "uk": "Безголові",
+  "pl": "Słodkie zmartwienia",
+  "by": "reviewer",
+  "note": "filmweb.pl gives 'Słodkie zmartwienia' as the Polish title (IMDb agrees); PL Wikipedia just uses the original (work: Q931165)"
+ },
+ {
+  "title": "Code Geass",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Anime is known by its original name; the UA IMDb title is a fan translation (work: Q4384067)"
+ },
+ {
+  "title": "Codename: Kids Next Door",
+  "uk": null,
+  "pl": "Kryptonim: Klan na drzewie",
+  "by": "reviewer",
+  "note": "UA settled on the original; PL settled (work: Q738305)"
+ },
+ {
+  "title": "Cold Comfort",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Maggie Anderson poetry collection (1986), not the matched 1989 film; keep the original"
+ },
+ {
+  "title": "Colors",
+  "uk": "Кольори",
+  "pl": "Barwy",
+  "by": "reviewer",
+  "note": "1988 Sean Penn/Robert Duvall film; UA from IMDb (work: Q1111758)"
+ },
+ {
+  "title": "Coming to America",
+  "uk": "Поїздка до Америки",
+  "pl": "Książę w Nowym Jorku",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q493755)"
+ },
+ {
+  "title": "Communist Manifesto",
+  "uk": "Маніфест комуністичної партії",
+  "pl": "Manifest komunistyczny",
+  "by": "reviewer",
+  "note": "Settled; correct work (work: Q40591)"
+ },
+ {
+  "title": "Convoy",
+  "uk": "Конвой",
+  "pl": "Konwój",
+  "by": "reviewer",
+  "note": "1978 Kristofferson film; UA from IMDb (work: Q510388)"
+ },
+ {
+  "title": "Copper Mountain",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Obscure 1983 Jim Carrey film; IMDb lists two different PL titles and no other source, so keep the original (work: Q2583192)"
+ },
+ {
+  "title": "Cops",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Distractor among 1990s comedies; no specific work identifiable (the matched 2018 Austrian film is not meant), keep the original"
+ },
+ {
+  "title": "Criminal Minds",
+  "uk": "Криміналісти: Мислити як злочинець",
+  "pl": "Zabójcze umysły",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (IMDb gives the short form) (work: Q202141)"
+ },
+ {
+  "title": "Cronos",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "'Cronos' here is a computer password in The Incredibles, not a film title; keep as is"
+ },
+ {
+  "title": "Crouching Tiger, Hidden Dragon",
+  "uk": "Тигр підкрадається, дракон ховається",
+  "pl": "Przyczajony tygrys, ukryty smok",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q273978)"
+ },
+ {
+  "title": "Cruel and Unusual",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Patricia Cornwell novel (1993); the sources give no UA/PL title (work: Q3549696)"
+ },
+ {
+  "title": "Cuckoo",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "'Cuckoo' here is a foreign release title quoted in the question, not a work to localize; keep as is"
+ },
+ {
+  "title": "Curb Your Enthusiasm",
+  "uk": "Вгамуй свій ентузіазм",
+  "pl": "Pohamuj entuzjazm",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q23722)"
+ },
+ {
+  "title": "Dark Shadows",
+  "uk": "Похмурі тіні",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from IMDb (also the UA title of the 2012 film remake); PL kept 'Dark Shadows' (work: Q1166225)"
+ },
+ {
+  "title": "Dark Tower",
+  "uk": "Темна Вежа",
+  "pl": "Mroczna Wieża",
+  "by": "reviewer",
+  "note": "Stephen King series; settled (work: Q280898)"
+ },
+ {
+  "title": "Dark of the Moon",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Distractor novel title in a Wilkie Collins question; no identifiable work, keep the original"
+ },
+ {
+  "title": "Davis Rules",
+  "uk": null,
+  "pl": "Zasady Davisa",
+  "by": "reviewer",
+  "note": "1991 sitcom (distractor); PL from IMDb; no UA title (work: Q5241959)"
+ },
+ {
+  "title": "Dear John",
+  "uk": null,
+  "pl": "Kochany John",
+  "by": "reviewer",
+  "note": "US sitcom (1988); PL from IMDb (work: Q3660497)"
+ },
+ {
+  "title": "Death to Smoochy",
+  "uk": "Вбити Смучі",
+  "pl": "Smoochy",
+  "by": "reviewer",
+  "note": "PL release title per IMDb (work: Q602600)"
+ },
+ {
+  "title": "Deathwatch",
+  "uk": null,
+  "pl": "Dolina cieni",
+  "by": "reviewer",
+  "note": "Distractor; the 2002 film is the best-known 'Deathwatch'; PL from IMDb (work: Q699278)"
+ },
+ {
+  "title": "Deceiver",
+  "uk": "Детектор брехні",
+  "pl": "Kłamca",
+  "by": "reviewer",
+  "note": "UA from IMDb (TV/video title) (work: Q1524544)"
+ },
+ {
+  "title": "Demon Slayer",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Name of a RuneScape quest, not the anime; keep as is"
+ },
+ {
+  "title": "Detroit Rock City",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "The IMDb UA title 'Детройт - місто року' is a bad calque (in Ukrainian 'року' reads as 'of the year'); keep the original. PL kept the original (work: Q1304457)"
+ },
+ {
+  "title": "Diamonds Are Forever",
+  "uk": "Діаманти залишаються назавжди",
+  "pl": "Diamenty są wieczne",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q107914)"
+ },
+ {
+  "title": "Diff'rent Strokes",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Kept its English title in Poland; no UA title (work: Q2478848)"
+ },
+ {
+  "title": "Dirty Dancing",
+  "uk": "Брудні танці",
+  "pl": null,
+  "by": "reviewer",
+  "note": "1987 film (Swayze, Grey, Orbach); 2004 comes from the Havana Nights sequel question. PL keeps 'Dirty Dancing' (plwiki article, TV/DVD title); 'Wirujący seks' was only the 1980s cinema title (work: Q253978)"
+ },
+ {
+  "title": "Double Whammy",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Carl Hiaasen novel (1987), not the matched 2001 film; no UA/PL titles known (work: Q5299946)"
+ },
+ {
+  "title": "Down and Out in Beverly Hills",
+  "uk": "Без копійки в Беверлі Гіллз",
+  "pl": "Włóczęga z Beverly Hills",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q218290)"
+ },
+ {
+  "title": "Dracula",
+  "uk": "Дракула",
+  "pl": "Drakula",
+  "by": "reviewer",
+  "note": "Stoker's 1897 novel; 1977 comes from a question on the 1977 Broadway production of the Dracula stage play, which takes the same UA/PL title (work: Q41542)"
+ },
+ {
+  "title": "Dragon Ball",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Kept 'Dragon Ball' in both (settled) (work: Q239506)"
+ },
+ {
+  "title": "Dreams",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Title of a M*A*S*H episode, not Kurosawa's 'Dreams'; no known official UA/PL episode title, keep the original"
+ },
+ {
+  "title": "Due South",
+  "uk": "Прямуючи на південь",
+  "pl": "Na południe",
+  "by": "reviewer",
+  "note": "UA from IMDb (TV title) (work: Q24620)"
+ },
+ {
+  "title": "Earthquake",
+  "uk": "Землетрус",
+  "pl": "Trzęsienie ziemi",
+  "by": "reviewer",
+  "note": "1974 film; settled (work: Q500280)"
+ },
+ {
+  "title": "Ed",
+  "uk": "Ед",
+  "pl": "Małpa na boisku",
+  "by": "reviewer",
+  "note": "1996 Razzie film; PL from IMDb (video title) (work: Q1134452)"
+ },
+ {
+  "title": "End of the Century",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Means the 2003 Ramones documentary, not the matched 2019 film; no UA/PL titles known, keep the original"
+ },
+ {
+  "title": "End of the Line",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Distractor in a question about a 2005 film; no specific work identifiable (1987 and 2007 films share the name), keep the original"
+ },
+ {
+  "title": "Enemy at the Gates",
+  "uk": "Ворог коло брами",
+  "pl": "Wróg u bram",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q271006)"
+ },
+ {
+  "title": "Eve of Destruction",
+  "uk": null,
+  "pl": "W przededniu zagłady",
+  "by": "reviewer",
+  "note": "1991 film; PL from IMDb (work: Q3284422)"
+ },
+ {
+  "title": "Everyone's Hero",
+  "uk": "Переможець",
+  "pl": "I ty możesz zostać bohaterem",
+  "by": "reviewer",
+  "note": "UA from IMDb (the release title, like the Russian 'Победитель') (work: Q1847868)"
+ },
+ {
+  "title": "Fairy Tail",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Anime is known by its original name in both; the UA IMDb title is unofficial (work: Q16510277)"
+ },
+ {
+  "title": "Family Feud",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Means the US show; local adaptations had other names ('Сто до одного', 'Familiada') that don't apply to it, so keep the original"
+ },
+ {
+  "title": "Family Ties",
+  "uk": null,
+  "pl": "Więzy rodzinne",
+  "by": "reviewer",
+  "note": "PL from IMDb (Polish TV title) (work: Q1144624)"
+ },
+ {
+  "title": "Far and Away",
+  "uk": "Далека країна",
+  "pl": "Za horyzontem",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q839341)"
+ },
+ {
+  "title": "Fat Albert",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Here 'Fat Albert' is the character (the answer to a catchphrase question), not the series title; keep the name"
+ },
+ {
+  "title": "Fifteen and Pregnant",
+  "uk": "15 і вагітна",
+  "pl": "Nieletnia matka",
+  "by": "reviewer",
+  "note": "PL from IMDb (TV title) (work: Q227460)"
+ },
+ {
+  "title": "Finding Forrester",
+  "uk": "В пошуках Форрестера",
+  "pl": "Szukając siebie",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q1140439)"
+ },
+ {
+  "title": "Flesh and Bone",
+  "uk": "Плоть від плоті",
+  "pl": "Krew z krwi, kość z kości",
+  "by": "reviewer",
+  "note": "IMDb titles in both languages (work: Q1413403)"
+ },
+ {
+  "title": "Fletch Lives",
+  "uk": "Флетч живий",
+  "pl": "Fletch żyje",
+  "by": "reviewer",
+  "note": "UA from IMDb (work: Q1754850)"
+ },
+ {
+  "title": "Flipper",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Distractor; the original 'Flipper' series kept its name in Poland; no UA title (work: Q1428962)"
+ },
+ {
+  "title": "Flowers in the Attic",
+  "uk": null,
+  "pl": "Kwiaty na poddaszu",
+  "by": "reviewer",
+  "note": "PL from IMDb, same as the Polish title of the V. C. Andrews novel (work: Q886185)"
+ },
+ {
+  "title": "Fly Away Home",
+  "uk": "Летіть додому",
+  "pl": "Droga do domu",
+  "by": "reviewer",
+  "note": "UA from IMDb (work: Q49018)"
+ },
+ {
+  "title": "For All Time",
+  "uk": "На всі часи",
+  "pl": "Magiczny zegar",
+  "by": "reviewer",
+  "note": "Distractor (2000 TV film); PL from IMDb (work: Q5466655)"
+ },
+ {
+  "title": "For Ellen",
+  "uk": "Для Еллен",
+  "pl": "Dla Ellen",
+  "by": "reviewer",
+  "note": "PL from IMDb (work: Q5466705)"
+ },
+ {
+  "title": "For Love of the Game",
+  "uk": "Заради любові до гри",
+  "pl": "Gra o miłość",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q777591)"
+ },
+ {
+  "title": "For Your Eyes Only",
+  "uk": "Тільки для ваших очей",
+  "pl": "Tylko dla twoich oczu",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q332330)"
+ },
+ {
+  "title": "Fort Apache",
+  "uk": "Форт Апачі",
+  "pl": null,
+  "by": "reviewer",
+  "note": "PL Wikipedia keeps 'Fort Apache'; the IMDb variants are old alternatives (work: Q773276)"
+ },
+ {
+  "title": "Frankenstein",
+  "uk": "Франкенштейн",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Covers both the 1931 film and the novel: 'Франкенштейн' in UA, 'Frankenstein' in PL (work: Q546829)"
+ },
+ {
+  "title": "Freedom",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "'Freedom!' is a line shouted in Braveheart, not a work title; keep as is"
+ },
+ {
+  "title": "Freedom Writers",
+  "uk": "Вільні письменники",
+  "pl": "Wolność słowa",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q288150)"
+ },
+ {
+  "title": "Friday the 13th",
+  "uk": "П'ятниця, 13-те",
+  "pl": "Piątek, trzynastego",
+  "by": "reviewer",
+  "note": "Franchise/1980 film; UA from the Wikipedia article (work: Q1243029)"
+ },
+ {
+  "title": "Frosty the Snowman",
+  "uk": "Пригоди Сніговика Фрості",
+  "pl": "Śnieżny bałwanek Mrozik",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q5506238)"
+ },
+ {
+  "title": "Full Frontal",
+  "uk": null,
+  "pl": "Full Frontal. Wszystko na wierzchu",
+  "by": "reviewer",
+  "note": "IMDb UA 'Повною мірою' looks unofficial and loses the meaning; keep the original. PL settled (work: Q1432710)"
+ },
+ {
+  "title": "Full House",
+  "uk": null,
+  "pl": "Pełna chata",
+  "by": "reviewer",
+  "note": "1987 sitcom; no UA title (work: Q465472)"
+ },
+ {
+  "title": "Full Metal Jacket",
+  "uk": "Суцільнометалева оболонка",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA per the Wikidata label and Suspilne (public broadcaster); the Wikipedia article form is non-standard. PL kept the original (work: Q243439)"
+ },
+ {
+  "title": "Futurama",
+  "uk": "Футурама",
+  "pl": null,
+  "by": "reviewer",
+  "note": "PL Wikipedia keeps 'Futurama' (work: Q73622)"
+ },
+ {
+  "title": "Get Smart",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "1965 sitcom; the UA label is the Ukrainian title of the 2008 film, and the PL IMDb 'Agent 86' is unverified. Keep the original (work: Q1247268)"
+ },
+ {
+  "title": "Ghost Hunters",
+  "uk": null,
+  "pl": "Łowcy duchów",
+  "by": "reviewer",
+  "note": "PL from IMDb (TV title) (work: Q951562)"
+ },
+ {
+  "title": "Ghost Whisperer",
+  "uk": "Та, що говорить з привидами",
+  "pl": "Zaklinacz dusz",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q318649)"
+ },
+ {
+  "title": "Ghostbusters",
+  "uk": "Мисливці на привидів",
+  "pl": "Pogromcy duchów",
+  "by": "reviewer",
+  "note": "1984 film (distractor); UA from the Wikipedia article (work: Q108745)"
+ },
+ {
+  "title": "Gigli",
+  "uk": "Джилі",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article; PL kept 'Gigli' (work: Q260533)"
+ },
+ {
+  "title": "GoldenEye",
+  "uk": "Золоте око",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article; PL kept 'GoldenEye' (work: Q19089)"
+ },
+ {
+  "title": "Goldfinger",
+  "uk": "Голдфінгер",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article; PL kept 'Goldfinger' (work: Q106440)"
+ },
+ {
+  "title": "Good Morning, Vietnam",
+  "uk": "Доброго ранку, В'єтнаме",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article; PL kept the original (work: Q741878)"
+ },
+ {
+  "title": "Gothic",
+  "uk": null,
+  "pl": "Gotyk",
+  "by": "reviewer",
+  "note": "IMDb UA 'У готичному стилі' looks unofficial; keep the original. PL settled (work: Q644297)"
+ },
+ {
+  "title": "Grease 2",
+  "uk": "Бріолін 2",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from IMDb ('Grease' is known as 'Бріолін'); PL kept the original (work: Q1138932)"
+ },
+ {
+  "title": "Green Acres",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "1960s US sitcom never shown in Ukraine; the UA label alone is just a translation, so keep the original (work: Q3230693)"
+ },
+ {
+  "title": "Gulliver's Travels",
+  "uk": "Мандри Гуллівера",
+  "pl": "Podróże Guliwera",
+  "by": "reviewer",
+  "note": "Swift's novel; the 1935 question is about a cartoon version (the Soviet 'The New Gulliver') but the prompt names the novel, so the book title fits (work: Q181488)"
+ },
+ {
+  "title": "Gun Crazy",
+  "uk": null,
+  "pl": "Zabójcza mania",
+  "by": "reviewer",
+  "note": "Distractor; the 1950 lovers-on-the-run film fits; PL from IMDb (work: Q783258)"
+ },
+ {
+  "title": "Happy Days",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "PL Wikipedia keeps 'Happy Days' (IMDb 'Beztroskie lata' is an alternative); no UA title (work: Q518589)"
+ },
+ {
+  "title": "Harlan County War",
+  "uk": null,
+  "pl": "Co się zdarzyło w Harlan",
+  "by": "reviewer",
+  "note": "PL from IMDb (TV title) (work: Q5658294)"
+ },
+ {
+  "title": "Hart to Hart",
+  "uk": "Подружжя Гарт",
+  "pl": "Państwo Hart",
+  "by": "reviewer",
+  "note": "PL from IMDb (Polish TV title) (work: Q1541739)"
+ },
+ {
+  "title": "Harvey Birdman",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Harvey Birdman, Attorney at Law; kept its English title (work: Q2668194)"
+ },
+ {
+  "title": "Hawaii Five-O",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "PL Wikipedia keeps 'Hawaii Five-O'; no UA title (work: Q697407)"
+ },
+ {
+  "title": "Heavyweights",
+  "uk": "Товстунці",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Distractor (1995 film); UA from IMDb; IMDb lists two different PL titles, so PL keeps the original (work: Q239413)"
+ },
+ {
+  "title": "Hell's Kitchen",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "US version kept the name 'Hell's Kitchen' (PL Wikipedia); no UA title (work: Q1012139)"
+ },
+ {
+  "title": "High School Musical",
+  "uk": "Шкільний мюзикл",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (IMDb variant is a Russian calque); PL kept the original (work: Q53110)"
+ },
+ {
+  "title": "Highway to Hell",
+  "uk": "Дорога в пекло",
+  "pl": "Autostrada do piekła",
+  "by": "reviewer",
+  "note": "PL per IMDb (the label lacks the ogonek) (work: Q1540481)"
+ },
+ {
+  "title": "Hitchhiker's Guide to the Galaxy",
+  "uk": "Путівник по Галактиці",
+  "pl": "Autostopem przez Galaktykę",
+  "by": "reviewer",
+  "note": "Settled; the series' Ukrainian edition title is 'Путівник Галактикою для космотуристів', but the settled short form fits the series name (work: Q25169)"
+ },
+ {
+  "title": "Hocus Pocus",
+  "uk": "Фокус-покус",
+  "pl": "Hokus pokus",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q431140)"
+ },
+ {
+  "title": "Homicide: Life on the Street",
+  "uk": null,
+  "pl": "Wydział zabójstw Baltimore",
+  "by": "reviewer",
+  "note": "PL from IMDb (Polish TV title) (work: Q1247158)"
+ },
+ {
+  "title": "Hook",
+  "uk": "Капітан Гак",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article ('Гак' is the Ukrainian name of Captain Hook); PL kept 'Hook' (work: Q646389)"
+ },
+ {
+  "title": "House of 1000 Corpses",
+  "uk": "Будинок 1000 трупів",
+  "pl": "Dom tysiąca trupów",
+  "by": "reviewer",
+  "note": "PL from the Wikipedia article (work: Q691788)"
+ },
+ {
+  "title": "House of Payne",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Tyler Perry's House of Payne; no UA/PL title (work: Q10563926)"
+ },
+ {
+  "title": "How to Win Friends and Influence People",
+  "uk": "Як здобувати друзів і впливати на людей",
+  "pl": "Jak zdobyć przyjaciół i zjednać sobie ludzi",
+  "by": "reviewer",
+  "note": "PL label is the established Polish title (work: Q960077)"
+ },
+ {
+  "title": "Howard the Duck",
+  "uk": "Качур Говард",
+  "pl": "Kaczor Howard",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q1146570)"
+ },
+ {
+  "title": "Huckleberry Finn",
+  "uk": "Гекльберрі Фінн",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Refers to the character/book, not the 1931 film; the name is transliterated in UA and kept in PL"
+ },
+ {
+  "title": "Huckleberry Hound",
+  "uk": null,
+  "pl": "Pies Huckleberry",
+  "by": "reviewer",
+  "note": "Distractor; PL settled; no UA title (work: Q1089174)"
+ },
+ {
+  "title": "Human Nature",
+  "uk": "Природа людини",
+  "pl": "Wojna plemników",
+  "by": "reviewer",
+  "note": "2001 Gondry film; UA from the Wikipedia article, PL from IMDb (the Polish release title) (work: Q1515221)"
+ },
+ {
+  "title": "Idiocracy",
+  "uk": "Ідіократія",
+  "pl": "Idiokracja",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q1347609)"
+ },
+ {
+  "title": "In America",
+  "uk": "В Америці",
+  "pl": "Nasza Ameryka",
+  "by": "reviewer",
+  "note": "UA from IMDb (work: Q1536722)"
+ },
+ {
+  "title": "In Good Company",
+  "uk": "Крута компанія",
+  "pl": "W doborowym towarzystwie",
+  "by": "reviewer",
+  "note": "UA from IMDb (release title) (work: Q1138876)"
+ },
+ {
+  "title": "In Harm's Way",
+  "uk": null,
+  "pl": "Wojna o ocean",
+  "by": "reviewer",
+  "note": "PL from IMDb (TV title) (work: Q1362240)"
+ },
+ {
+  "title": "In the Bleak Midwinter",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Christina Rossetti poem; the UA label is only a translation, no established title. Keep the original (work: Q3797415)"
+ },
+ {
+  "title": "Indiana Jones",
+  "uk": "Індіана Джонс",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Character/franchise name; standard Ukrainian transliteration, PL keeps the original [reviewer's own knowledge]"
+ },
+ {
+  "title": "Inherit the Wind",
+  "uk": "Пожнеш бурю",
+  "pl": "Kto sieje wiatr",
+  "by": "reviewer",
+  "note": "UA from IMDb (work: Q1500395)"
+ },
+ {
+  "title": "Isn't It Romantic",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Wendy Wasserstein play (1981), not the matched 2019 film; keep the original"
+ },
+ {
+  "title": "JAG",
+  "uk": "Військово-юридична служба",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from IMDb (TV title); PL Wikipedia keeps 'JAG' (work: Q754197)"
+ },
+ {
+  "title": "James Bond",
+  "uk": "Джеймс Бонд",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Franchise/character name; UA transliteration, PL keeps the original (work: Q844)"
+ },
+ {
+  "title": "Jerry Maguire",
+  "uk": "Джеррі Магвайр",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article; PL kept the original (work: Q329131)"
+ },
+ {
+  "title": "Joe Dirt",
+  "uk": "Пригоди Джо Замазури",
+  "pl": null,
+  "by": "reviewer",
+  "note": "PL kept 'Joe Dirt' (work: Q1691401)"
+ },
+ {
+  "title": "Johnny Dangerously",
+  "uk": "Небезпечний Джонні",
+  "pl": "Niebezpieczny Johnny",
+  "by": "reviewer",
+  "note": "PL from the Wikipedia article (work: Q1340934)"
+ },
+ {
+  "title": "Journey Back to Oz",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Same film: released 1972 (UK), 1974 in the US; no Ukrainian or Polish release title known, keep the original (work: Q1152663)"
+ },
+ {
+  "title": "Journey to the Center of the Earth",
+  "uk": "Подорож до центру Землі",
+  "pl": "Podróż do wnętrza Ziemi",
+  "by": "reviewer",
+  "note": "Atlantis and Hans' pet duck mean the 1959 film, not the matched 2008 one (work: Q1215745)"
+ },
+ {
+  "title": "Judge Judy",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "US court show; the PL label 'Sędzia Judy' is unverified as a broadcast title. Keep the original (work: Q2367409)"
+ },
+ {
+  "title": "Kanał",
+  "uk": "Канал",
+  "pl": "Kanał",
+  "by": "reviewer",
+  "note": "Wajda's 1956 film; the original Polish title is used as is (work: Q94792)"
+ },
+ {
+  "title": "Kids in America",
+  "uk": "Американські дітки",
+  "pl": "Uczniowie zmieniają świat",
+  "by": "reviewer",
+  "note": "PL from IMDb (work: Q2565121)"
+ },
+ {
+  "title": "King Kong",
+  "uk": "Кінг-Конг",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Distractor in two questions (1933 and 2005 versions share the titles); PL kept 'King Kong' (work: Q309048)"
+ },
+ {
+  "title": "King of the Corner",
+  "uk": null,
+  "pl": "Król narożnika",
+  "by": "reviewer",
+  "note": "PL from IMDb (work: Q6412333)"
+ },
+ {
+  "title": "Knightfall",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Batman comics storyline, not the matched 'Knightfall' TV series; keep the original"
+ },
+ {
+  "title": "Lassie",
+  "uk": "Лессі",
+  "pl": null,
+  "by": "reviewer",
+  "note": "1954 series named after the dog; UA uses the transliteration 'Лессі', as for the other Lassie works; PL kept 'Lassie' (work: Q289537) [reviewer's own knowledge]"
+ },
+ {
+  "title": "Laugh-In",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Rowan & Martin's Laugh-In; no UA/PL title (work: Q3235088)"
+ },
+ {
+  "title": "Leave It to Beaver",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Kept its English title in Poland; no UA title (work: Q1247688)"
+ },
+ {
+  "title": "Left Behind",
+  "uk": null,
+  "pl": "Powieść o czasach ostatecznych",
+  "by": "reviewer",
+  "note": "Book series; UA has no title; PL settled (work: Q1027525)"
+ },
+ {
+  "title": "Life, the Universe and Everything",
+  "uk": "Життя, Всесвіт та все інше",
+  "pl": "Życie, wszechświat i cała reszta",
+  "by": "reviewer",
+  "note": "PL label is the Polish edition title (work: Q721)"
+ },
+ {
+  "title": "Life-Size",
+  "uk": null,
+  "pl": "Niezwykła przyjaciółka",
+  "by": "reviewer",
+  "note": "PL from IMDb (work: Q228992)"
+ },
+ {
+  "title": "Lipstick",
+  "uk": null,
+  "pl": "Dziewczyna z reklamy",
+  "by": "reviewer",
+  "note": "1976 film; PL from IMDb (work: Q1768442)"
+ },
+ {
+  "title": "Little Britain",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Washington Irving's essay 'Little Britain', not the TV comedy; keep the original"
+ },
+ {
+  "title": "Little Women",
+  "uk": "Маленькі жінки",
+  "pl": "Małe kobietki",
+  "by": "reviewer",
+  "note": "Means the 1994 film (Susan Sarandon), not the matched series; it uses the standard titles of the novel in both languages [reviewer's own knowledge]"
+ },
+ {
+  "title": "Lone Ranger",
+  "uk": "Самотній рейнджер",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Refers to the character (Tonto's partner); UA name fits, but the PL 'Jeździec znikąd' is only the 2013 film's title, so PL keeps the original (work: Q548919)"
+ },
+ {
+  "title": "Lonesome Dove",
+  "uk": null,
+  "pl": "Na południe od Brazos",
+  "by": "reviewer",
+  "note": "Robert Urich was in the 1989 miniseries (PL 'Na południe od Brazos'), not the novel; no UA title (work: Q2547946)"
+ },
+ {
+  "title": "Look Who's Talking",
+  "uk": "Дивись, хто говорить",
+  "pl": "I kto to mówi",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q1324330)"
+ },
+ {
+  "title": "Looney Tunes",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Means the Looney Tunes franchise, which keeps its name in both; the matched item is The Bugs Bunny Show"
+ },
+ {
+  "title": "Loose Cannons",
+  "uk": "Зрушення по фазі",
+  "pl": "Zwariowani detektywi",
+  "by": "reviewer",
+  "note": "Gene Wilder starred in the 1990 film, not the matched 2010 Italian one; titles from that work (work: Q1194122)"
+ },
+ {
+  "title": "Lord of the Rings",
+  "uk": "Володар перснів",
+  "pl": "Władca Pierścieni",
+  "by": "reviewer",
+  "note": "Franchise name; settled (work: Q15228)"
+ },
+ {
+  "title": "Lost",
+  "uk": "Загублені",
+  "pl": "Zagubieni",
+  "by": "reviewer",
+  "note": "PL from the Wikipedia article (work: Q23567)"
+ },
+ {
+  "title": "Lost in Space",
+  "uk": "Загублені у космосі",
+  "pl": "Zagubieni w kosmosie",
+  "by": "reviewer",
+  "note": "June Lockhart as Maureen means the 1965 series, not the matched 2018 one; UA uses the franchise title (settled for the remake) (work: Q536137) [reviewer's own knowledge]"
+ },
+ {
+  "title": "Lou Grant",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Kept 'Lou Grant' (work: Q421733)"
+ },
+ {
+  "title": "Love Story",
+  "uk": "Історія кохання",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article; PL kept 'Love Story' (work: Q729991)"
+ },
+ {
+  "title": "Lucas",
+  "uk": "Лукас",
+  "pl": null,
+  "by": "reviewer",
+  "note": "PL kept 'Lucas' (work: Q507214)"
+ },
+ {
+  "title": "M*A*S*H",
+  "uk": "Польовий шпиталь",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (the label keeps 'M*A*S*H'); PL Wikipedia keeps 'M*A*S*H' (work: Q494244)"
+ },
+ {
+  "title": "MAD",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Distractor (MADtv); keep the original (work: Q916946)"
+ },
+ {
+  "title": "MASH",
+  "uk": "Польовий шпиталь",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Altman 1970 film; UA Wikipedia article title; Polish release kept MASH (work: Q494085)"
+ },
+ {
+  "title": "MacGyver",
+  "uk": "Макгайвер",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Original 1985 series; PL kept 'MacGyver' (work: Q210257)"
+ },
+ {
+  "title": "Major League",
+  "uk": "Вища ліга",
+  "pl": "Pierwsza liga",
+  "by": "reviewer",
+  "note": "UA from IMDb (work: Q1213621)"
+ },
+ {
+  "title": "Maltese Falcon",
+  "uk": "Мальтійський сокіл",
+  "pl": "Sokół maltański",
+  "by": "reviewer",
+  "note": "Here the statuette in the 1941 film; same UA/PL name (work: Q221462)"
+ },
+ {
+  "title": "Man Beast",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "The only film of that title (1956, Jerry Warren, starring Rock Madison); no UA/PL release, keep the original. Fact check: the prompt's 1951 is wrong and the answer 'No' is doubtful (work: Q48674437)"
+ },
+ {
+  "title": "Man on the Moon",
+  "uk": "Людина на Місяці",
+  "pl": "Człowiek z księżyca",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q1125282)"
+ },
+ {
+  "title": "March of the Penguins",
+  "uk": "Марш пінгвінів",
+  "pl": "Marsz pingwinów",
+  "by": "reviewer",
+  "note": "UA from the Wikipedia article (work: Q330113)"
+ },
+ {
+  "title": "Maude",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "US sitcom with no UA title; PL IMDb keeps original (work: Q1247562)"
+ },
+ {
+  "title": "Mean Girls",
+  "uk": "Погані дівчиська",
+  "pl": "Wredne dziewczyny",
+  "by": "reviewer",
+  "note": "2004 film; UA Wikipedia article/label agree, IMDb alternative (work: Q631103)"
+ },
+ {
+  "title": "Meet the Robinsons",
+  "uk": "Секрет Робінсонів",
+  "pl": "Rodzinka Robinsonów",
+  "by": "reviewer",
+  "note": "Sources agree; IMDb variant only has a Latin 'c' typo (work: Q221679)"
+ },
+ {
+  "title": "Meteor",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "1979 film released in Poland as Meteor (same as original); no UA source (work: Q1529877)"
+ },
+ {
+  "title": "Midnight Express",
+  "uk": "Опівнічний експрес",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Known in Poland under original title Midnight Express (PL Wikipedia); IMDb gives a literal alternative (work: Q174699)"
+ },
+ {
+  "title": "Midnight Sting",
+  "uk": "Діггстаун",
+  "pl": "Pojedynek oszustów",
+  "by": "reviewer",
+  "note": "Midnight Sting is the UK title of Diggstown (1992), a boxing film, plausible distractor next to Raging Bull; UA Wikipedia, PL IMDb (work: Q3211250)"
+ },
+ {
+  "title": "Miracle",
+  "uk": "Диво",
+  "pl": "Cud w Lake Placid",
+  "by": "reviewer",
+  "note": "2004 Disney film; UA title only from IMDb, no conflicting source (work: Q1312200)"
+ },
+ {
+  "title": "Mona Lisa",
+  "uk": "Мона Ліза",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Question is about the Leonardo painting, not the 1986 film; painting is Мона Ліза in UA, Mona Lisa in PL (work: Q12418)"
+ },
+ {
+  "title": "Monty Python Live at the Hollywood Bowl",
+  "uk": null,
+  "pl": "Monty Python na żywo w Hollywood Bowl",
+  "by": "reviewer",
+  "note": "UA Wikidata label is incomplete and not a release title, keep original; PL Wikipedia article/label (work: Q1273232)"
+ },
+ {
+  "title": "Monty Python's Flying Circus",
+  "uk": "Літаючий цирк Монті Пайтона",
+  "pl": "Latający cyrk Monty Pythona",
+  "by": "reviewer",
+  "note": "UA Wikipedia article title; IMDb variant Летючий also used (work: Q16401)"
+ },
+ {
+  "title": "Moral Orel",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Adult Swim show (distractor); no official UA release, IMDb UA title looks like a fan translation; PL keeps original (work: Q1947125)"
+ },
+ {
+  "title": "Mortal Kombat",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Question is about the game franchise (Kenshi), not the 1995 film; franchise name stays Mortal Kombat in UA and PL"
+ },
+ {
+  "title": "Moulin Rouge",
+  "uk": "Мулен Руж!",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Means Luhrmann's 2001 'Moulin Rouge!' (Kidman), not the 1952 film and not in otherWorks; Q-id from a web search. UA per ukwiki 'Мулен Руж! (фільм, 2001)'; PL release kept 'Moulin Rouge!'. The '!' is part of the title: don't double it (work: Q193573) [reviewer's own knowledge]"
+ },
+ {
+  "title": "My Left Foot",
+  "uk": "Моя ліва нога",
+  "pl": "Moja lewa stopa",
+  "by": "reviewer",
+  "note": "1989 Jim Sheridan film; Wikipedia titles (work: Q746574)"
+ },
+ {
+  "title": "My Left Foot: The Story of Christy Brown",
+  "uk": "Моя ліва нога",
+  "pl": "Moja lewa stopa",
+  "by": "reviewer",
+  "note": "Same 1989 film under its full title; Wikipedia titles (work: Q746574)"
+ },
+ {
+  "title": "My Name Is Earl",
+  "uk": "Мене звати Ерл",
+  "pl": "Mam na imię Earl",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label agree; IMDb variant (work: Q34659)"
+ },
+ {
+  "title": "My Own True Love",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "A 1962 song by The Duprees (lyrics set to Tara's Theme), not a film or book; song titles are never translated (original_name_policy). Matched 1950 item is unrelated"
+ },
+ {
+  "title": "National Lampoon's Animal House",
+  "uk": "Звіринець",
+  "pl": "Menażeria",
+  "by": "reviewer",
+  "note": "Correct work (1978 Animal House); UA title only from IMDb, matches the film's established post-Soviet title (work: Q960125)"
+ },
+ {
+  "title": "National Lampoon's Christmas Vacation",
+  "uk": "Різдвяні канікули",
+  "pl": "W krzywym zwierciadle: Witaj, Święty Mikołaju",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label agree (work: Q1421476)"
+ },
+ {
+  "title": "Nero Wolfe",
+  "uk": "Ніро Вульф",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Refers to Rex Stout's Nero Wolfe book series/character, not a TV work; character name is Ніро Вульф in UA, Nero Wolfe in PL [reviewer's own knowledge]"
+ },
+ {
+  "title": "New York Stories",
+  "uk": "Нью-йоркські історії",
+  "pl": "Nowojorskie opowieści",
+  "by": "reviewer",
+  "note": "UA Wikidata label is the established title (work: Q977372)"
+ },
+ {
+  "title": "Night Court",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "1984 sitcom; no UA title; PL IMDb keeps original (work: Q1248182)"
+ },
+ {
+  "title": "Night of the Comet",
+  "uk": "Ніч комети",
+  "pl": "Noc komety",
+  "by": "reviewer",
+  "note": "PL IMDb title is the Polish release title (work: Q743872)"
+ },
+ {
+  "title": "Notorious",
+  "uk": "Лиха слава",
+  "pl": "Osławiona",
+  "by": "reviewer",
+  "note": "1946 Hitchcock film (distractor); UA Wikipedia article/label agree (work: Q587419)"
+ },
+ {
+  "title": "Old Yeller",
+  "uk": "Старий брехун",
+  "pl": "Żółte psisko",
+  "by": "reviewer",
+  "note": "1957 Disney film; both titles only from IMDb; UA matches the film's established post-Soviet title (work: Q1851869)"
+ },
+ {
+  "title": "On Her Majesty's Secret Service",
+  "uk": "На секретній службі Її Величності",
+  "pl": "W tajnej służbie Jej Królewskiej Mości",
+  "by": "reviewer",
+  "note": "UA Wikipedia title; IMDb only adds 007 prefix (work: Q107894)"
+ },
+ {
+  "title": "On the Road",
+  "uk": "В дорозі",
+  "pl": "W drodze",
+  "by": "reviewer",
+  "note": "Kerouac novel; settled titles (work: Q743180)"
+ },
+ {
+  "title": "Once Bitten",
+  "uk": "Одного разу укушений",
+  "pl": "Raz ugryziona",
+  "by": "reviewer",
+  "note": "1985 Jim Carrey film; PL Wikipedia article/label agree, IMDb gives a TV alternative (work: Q651740)"
+ },
+ {
+  "title": "One Day at a Time",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Alex Handris is from the 1975-84 original series, not the 2017 remake; no UA/PL release titles known, keep original (work: Q1248669)"
+ },
+ {
+  "title": "One Piece",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Question is about the manga/anime (Usopp), not the live-action series; title stays One Piece in UA and PL (work: Q710324)"
+ },
+ {
+  "title": "Paint Your Wagon",
+  "uk": "Пофарбуй свій фургон",
+  "pl": "Pomaluj swój wóz",
+  "by": "reviewer",
+  "note": "PL IMDb title is the Polish release title (work: Q637192)"
+ },
+ {
+  "title": "Party Monster",
+  "uk": "Клубна манія",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Released in Poland as Party Monster (work: Q1780723)"
+ },
+ {
+  "title": "Places in the Heart",
+  "uk": "Місце у серці",
+  "pl": "Miejsca w sercu",
+  "by": "reviewer",
+  "note": "UA title only from IMDb (TV title), no conflicting source (work: Q59073)"
+ },
+ {
+  "title": "Plan 9 from Outer Space",
+  "uk": "План 9 з відкритого космосу",
+  "pl": "Plan dziewięć z kosmosu",
+  "by": "reviewer",
+  "note": "PL Wikipedia article/label; IMDb has the same title with a numeral (Plan 9 z kosmosu) (work: Q257515)"
+ },
+ {
+  "title": "Playboy",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Playboy magazine, not a film; brand name stays original in UA and PL"
+ },
+ {
+  "title": "Point Break",
+  "uk": "На гребені хвилі",
+  "pl": "Na fali",
+  "by": "reviewer",
+  "note": "1991 film (Anthony Kiedis cameo); settled titles (work: Q1146552)"
+ },
+ {
+  "title": "Popeye the Sailor",
+  "uk": "Моряк Попай",
+  "pl": "Popeye",
+  "by": "reviewer",
+  "note": "Question is about the 1933 cartoon/character, not the 1960 series; UA name from IMDb, PL Wikipedia uses Popeye"
+ },
+ {
+  "title": "Porky's",
+  "uk": "Поркі",
+  "pl": "Świntuch",
+  "by": "reviewer",
+  "note": "Wikipedia article/label titles; IMDb variants (Бар Поркі, misspelt Świńtuch) (work: Q1284961)"
+ },
+ {
+  "title": "Pygmalion",
+  "uk": "Пігмаліон",
+  "pl": "Pigmalion",
+  "by": "reviewer",
+  "note": "1938 film of Shaw's play; UA title matches the play's established UA title (work: Q1196539)"
+ },
+ {
+  "title": "Rabbit Test",
+  "uk": null,
+  "pl": "Test królika",
+  "by": "reviewer",
+  "note": "PL IMDb title; no UA title (work: Q7278621)"
+ },
+ {
+  "title": "Raising Arizona",
+  "uk": "Виховуючи Аризону",
+  "pl": "Arizona Junior",
+  "by": "reviewer",
+  "note": "UA Wikipedia article title (work: Q670439)"
+ },
+ {
+  "title": "Red Dawn",
+  "uk": "Червоний світанок",
+  "pl": "Czerwony świt",
+  "by": "reviewer",
+  "note": "Both versions share titles; settled (work: Q506400)"
+ },
+ {
+  "title": "Resurrected",
+  "uk": null,
+  "pl": "Zmartwychwstały",
+  "by": "reviewer",
+  "note": "1989 Greengrass film; PL IMDb title; no UA title (work: Q7316492)"
+ },
+ {
+  "title": "Return of the Jedi",
+  "uk": "Повернення джедая",
+  "pl": "Powrót Jedi",
+  "by": "reviewer",
+  "note": "The 1983 film Star Wars: Episode VI (2004 is its DVD re-release), not the matched Q3795592; short titles as used in UA/PL ('Зоряні війни. Епізод VI…', 'Gwiezdne wojny: część VI – Powrót Jedi') (work: Q181803) [reviewer's own knowledge]"
+ },
+ {
+  "title": "Robin Hood: Men in Tights",
+  "uk": "Робін Гуд: Чоловіки в трико",
+  "pl": "Robin Hood: Faceci w rajtuzach",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label; IMDb has singular typo (work: Q1334948)"
+ },
+ {
+  "title": "Rocky II",
+  "uk": "Роккі 2",
+  "pl": "Rocky II",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q478366)"
+ },
+ {
+  "title": "Rocky IV",
+  "uk": "Роккі 4",
+  "pl": "Rocky IV",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q387638)"
+ },
+ {
+  "title": "Romeo Must Die",
+  "uk": "Ромео повинен померти",
+  "pl": "Romeo musi umrzeć",
+  "by": "reviewer",
+  "note": "UA title only from IMDb, standard title of the film (work: Q748080)"
+ },
+ {
+  "title": "Rubberface",
+  "uk": null,
+  "pl": "Przedstawiamy... Janet",
+  "by": "reviewer",
+  "note": "Rubberface = Introducing... Janet (1981); PL IMDb title follows the alternative title (work: Q2365635)"
+ },
+ {
+  "title": "Rudolph the Red-Nosed Reindeer",
+  "uk": null,
+  "pl": "Rudolf – renifer z czerwonym noskiem",
+  "by": "reviewer",
+  "note": "1964 TV special; UA IMDb title looks unofficial, keep original (work: Q726898)"
+ },
+ {
+  "title": "Rugrats Go Wild",
+  "uk": "Карапузи зустрічають Торнберрі",
+  "pl": "Pełzaki szaleją",
+  "by": "reviewer",
+  "note": "UA title only from IMDb (Rugrats = Карапузи in UA); PL Wikipedia (Rugrats = Pełzaki in PL) (work: Q3180765)"
+ },
+ {
+  "title": "Rumpole of the Bailey",
+  "uk": null,
+  "pl": "Adwokat z Old Bailey",
+  "by": "reviewer",
+  "note": "PL IMDb (TV) title; no UA title (work: Q2900109)"
+ },
+ {
+  "title": "Sabrina the Teenage Witch",
+  "uk": "Сабріна — юна відьма",
+  "pl": "Sabrina, nastoletnia czarownica",
+  "by": "reviewer",
+  "note": "1996 series; UA Wikipedia article title (work: Q383104)"
+ },
+ {
+  "title": "Sahara",
+  "uk": "Сахара",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Distractor next to The Maltese Falcon, likely the 1943 Bogart film; all versions are Сахара / Sahara (work: Q769280)"
+ },
+ {
+  "title": "Santa Claus Is Comin' to Town",
+  "uk": null,
+  "pl": "Święty Mikołaj przybywa do miasta",
+  "by": "reviewer",
+  "note": "1970 TV special; PL IMDb title; UA IMDb title looks unofficial (work: Q7419362)"
+ },
+ {
+  "title": "Saved by the Bell",
+  "uk": "Врятовані дзвінком",
+  "pl": "Byle do dzwonka",
+  "by": "reviewer",
+  "note": "UA title only from IMDb, no conflicting source (work: Q1026823)"
+ },
+ {
+  "title": "Saw",
+  "uk": "Пила: Гра на виживання",
+  "pl": "Piła",
+  "by": "reviewer",
+  "note": "2004 feature film; UA Wikipedia article/label (work: Q486239)"
+ },
+ {
+  "title": "Scary Movie",
+  "uk": "Дуже страшне кіно",
+  "pl": "Straszny film",
+  "by": "reviewer",
+  "note": "2000 film; settled (work: Q219424)"
+ },
+ {
+  "title": "Se7en",
+  "uk": "Сім",
+  "pl": "Siedem",
+  "by": "reviewer",
+  "note": "Se7en = Seven (1995), correct work; settled (work: Q190908)"
+ },
+ {
+  "title": "Shogun",
+  "uk": "Сьоґун",
+  "pl": "Szogun",
+  "by": "reviewer",
+  "note": "Question is about the 1980 miniseries (Mifune), not the matched 2024 series; titles from the other Shogun item (work: Q1778567)"
+ },
+ {
+  "title": "Shrek the Third",
+  "uk": "Шрек Третій",
+  "pl": "Shrek Trzeci",
+  "by": "reviewer",
+  "note": "Ukrainian dub release title (work: Q486588)"
+ },
+ {
+  "title": "Sleepers",
+  "uk": "Ті, що сплять",
+  "pl": "Uśpieni",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q1145732)"
+ },
+ {
+  "title": "Sleepless in Seattle",
+  "uk": "Несплячі в Сієтлі",
+  "pl": "Bezsenność w Seattle",
+  "by": "reviewer",
+  "note": "UA Wikipedia article title (label differs only in spelling of Seattle) (work: Q107167)"
+ },
+ {
+  "title": "Smokey and the Bandit",
+  "uk": "Смокі і Бандит",
+  "pl": "Mistrz kierownicy ucieka",
+  "by": "reviewer",
+  "note": "UA title only from IMDb, plain rendering of the names (work: Q521948)"
+ },
+ {
+  "title": "Smokey and the Bandit II",
+  "uk": "Смокі і Бандит 2",
+  "pl": "Mistrz kierownicy ucieka 2",
+  "by": "reviewer",
+  "note": "UA title only from IMDb, consistent with part 1 (work: Q957698)"
+ },
+ {
+  "title": "Snakes on a Plane",
+  "uk": "Зміїний політ",
+  "pl": "Węże w samolocie",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q822660)"
+ },
+ {
+  "title": "Snow",
+  "uk": "Сніг",
+  "pl": "Śnieg",
+  "by": "reviewer",
+  "note": "Pamuk's novel 'Kar' (2002); 2006 is the Nobel year. Fact check: the Nobel was for his work as a whole, not for this novel (work: Q1478870)"
+ },
+ {
+  "title": "Song of Susannah",
+  "uk": "Темна Вежа VI: Пісня Сюзанни",
+  "pl": "Mroczna Wieża VI: Pieśń Susannah",
+  "by": "reviewer",
+  "note": "Correct work (Dark Tower VI); settled publication titles (work: Q1637738)"
+ },
+ {
+  "title": "Sophie's Choice",
+  "uk": "Вибір Софії",
+  "pl": "Wybór Zofii",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q165627)"
+ },
+ {
+  "title": "South Park: Bigger, Longer & Uncut",
+  "uk": "Південний парк: Більший, довший і необрізаний",
+  "pl": "Miasteczko South Park",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label; PL settled release title (work: Q656118)"
+ },
+ {
+  "title": "Soylent Green",
+  "uk": "Зелений сойлент",
+  "pl": "Zielona pożywka",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q426196)"
+ },
+ {
+  "title": "Speed",
+  "uk": "Швидкість",
+  "pl": "Speed: Niebezpieczna prędkość",
+  "by": "reviewer",
+  "note": "PL Wikipedia article/label; IMDb differs only in punctuation (work: Q108006)"
+ },
+ {
+  "title": "SpongeBob",
+  "uk": "Губка Боб",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Prompt names the character, not the series: character is Губка Боб in UA, SpongeBob in PL (work: Q83279) [reviewer's own knowledge]"
+ },
+ {
+  "title": "Star Wars: A New Hope",
+  "uk": "Зоряні війни: Епізод IV — Нова надія",
+  "pl": "Gwiezdne wojny: część IV – Nowa nadzieja",
+  "by": "reviewer",
+  "note": "Correct work (1977); settled (work: Q17738)"
+ },
+ {
+  "title": "Street Fight",
+  "uk": null,
+  "pl": "Walki uliczne",
+  "by": "reviewer",
+  "note": "2005 documentary (distractor); PL IMDb title; no UA title (work: Q7622831)"
+ },
+ {
+  "title": "Stripes",
+  "uk": "Добровольці мимоволі",
+  "pl": "Szarże",
+  "by": "reviewer",
+  "note": "UA title only from IMDb, matches the film's established post-Soviet title (work: Q174153)"
+ },
+ {
+  "title": "Sunrise: A Song of Two Humans",
+  "uk": "Схід: Пісня двох людей",
+  "pl": "Wschód słońca",
+  "by": "reviewer",
+  "note": "1927 Murnau film (distractor); UA Wikipedia article/label (work: Q431093)"
+ },
+ {
+  "title": "Superbad",
+  "uk": "Суперперці",
+  "pl": "Supersamiec",
+  "by": "reviewer",
+  "note": "UA Wikipedia; IMDb differs only by a space (work: Q679611)"
+ },
+ {
+  "title": "Talladega Nights: The Ballad of Ricky Bobby",
+  "uk": "Рікі Боббі: Король дороги",
+  "pl": "Ricky Bobby – Demon prędkości",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label = release title; IMDb is a literal translation (work: Q1421593)"
+ },
+ {
+  "title": "Tangled",
+  "uk": "Рапунцель: Заплутана історія",
+  "pl": "Zaplątani",
+  "by": "reviewer",
+  "note": "Ukrainian release title (IMDb, Ukrainian sites) includes Рапунцель; Wikipedia article drops it (work: Q188439)"
+ },
+ {
+  "title": "Taxi",
+  "uk": "Таксі",
+  "pl": null,
+  "by": "reviewer",
+  "note": "1978 sitcom; UA Wikidata label; Polish keeps Taxi (work: Q427529)"
+ },
+ {
+  "title": "Team America: World Police",
+  "uk": "Команда Америка: Світова поліція",
+  "pl": "Ekipa Ameryka: Policjanci z jajami",
+  "by": "reviewer",
+  "note": "UA title only from IMDb, no conflicting source (work: Q907640)"
+ },
+ {
+  "title": "Teenage Mutant Ninja Turtles",
+  "uk": "Черепашки-ніндзя",
+  "pl": "Wojownicze Żółwie Ninja",
+  "by": "reviewer",
+  "note": "Questions are about the cartoon series; UA Wikipedia article/label (work: Q158869)"
+ },
+ {
+  "title": "Tenacious D in The Pick of Destiny",
+  "uk": null,
+  "pl": "Kostka przeznaczenia",
+  "by": "reviewer",
+  "note": "UA IMDb title Вибір долі mistranslates 'pick', keep original; PL Wikipedia article/label (work: Q667799)"
+ },
+ {
+  "title": "That '70s Show",
+  "uk": "Шоу 70-х",
+  "pl": "Różowe lata siedemdziesiąte",
+  "by": "reviewer",
+  "note": "Wikipedia article/label titles; IMDb variants differ only in numeral style (work: Q208072)"
+ },
+ {
+  "title": "The Addams Family",
+  "uk": "Родина Адамсів",
+  "pl": "Rodzina Addamsów",
+  "by": "reviewer",
+  "note": "1964 series / animated series share the franchise title; settled (work: Q266532)"
+ },
+ {
+  "title": "The Alamo",
+  "uk": "Форт Аламо",
+  "pl": "Alamo",
+  "by": "reviewer",
+  "note": "Questions use both the 1960 and 2004 films; both are Форт Аламо in UA and Alamo in PL (work: Q1621909)"
+ },
+ {
+  "title": "The Alligator People",
+  "uk": null,
+  "pl": "Ludzie-aligatory",
+  "by": "reviewer",
+  "note": "PL IMDb title; no UA title (work: Q4006124)"
+ },
+ {
+  "title": "The Amazing Race",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Reality show, original title kept (work: Q60096)"
+ },
+ {
+  "title": "The Apprentice",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Question is about the reality show (first season), not the 2024 film; show title stays The Apprentice (work: Q863122)"
+ },
+ {
+  "title": "The Bad News Bears",
+  "uk": null,
+  "pl": "Straszne misie",
+  "by": "reviewer",
+  "note": "1976 film; PL IMDb title; no UA title (work: Q1211829)"
+ },
+ {
+  "title": "The Best Little Whorehouse in Texas",
+  "uk": "Найкращий маленький бордель в Техасі",
+  "pl": "Najlepszy mały burdelik w Teksasie",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q2298633)"
+ },
+ {
+  "title": "The Big Valley",
+  "uk": "Велика долина",
+  "pl": "Wielka dolina",
+  "by": "reviewer",
+  "note": "PL IMDb title (work: Q582053)"
+ },
+ {
+  "title": "The Bionic Woman",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "PL IMDb keeps original; no UA title (work: Q1216258)"
+ },
+ {
+  "title": "The Blair Witch Project",
+  "uk": "Відьма з Блер: Курсова з того світу",
+  "pl": "Blair Witch Project",
+  "by": "reviewer",
+  "note": "UA Wikipedia; IMDb identical but mixes Latin letters (work: Q644554)"
+ },
+ {
+  "title": "The Blue Bird",
+  "uk": "Синій птах",
+  "pl": "Błękitny ptak",
+  "by": "reviewer",
+  "note": "Distractor; every Blue Bird film is Синій птах / Błękitny ptak, so the choice of version does not matter (work: Q1198394)"
+ },
+ {
+  "title": "The Bodyguard",
+  "uk": "Охоронець",
+  "pl": "Bodyguard",
+  "by": "reviewer",
+  "note": "1992 film (distractor); UA Wikipedia article/label (work: Q725946)"
+ },
+ {
+  "title": "The Boondocks",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Adult Swim show (distractor); original title kept in UA and PL (work: Q2456777)"
+ },
+ {
+  "title": "The Bullwinkle Show",
+  "uk": null,
+  "pl": "Rocky, Łoś Superktoś i przyjaciele",
+  "by": "reviewer",
+  "note": "Same series (later name The Bullwinkle Show); UA IMDb title looks unofficial, keep original; PL settled (work: Q2318552)"
+ },
+ {
+  "title": "The Changeling",
+  "uk": "Підміна",
+  "pl": "Zemsta po latach",
+  "by": "reviewer",
+  "note": "1980 film; UA title only from IMDb, matches its post-Soviet title (work: Q1168623)"
+ },
+ {
+  "title": "The Cheetah Girls",
+  "uk": null,
+  "pl": "Dziewczyny Cheetah",
+  "by": "reviewer",
+  "note": "UA IMDb gives only a transliteration of unclear origin; keep original (work: Q261704)"
+ },
+ {
+  "title": "The City",
+  "uk": "Місто",
+  "pl": "Miasto",
+  "by": "reviewer",
+  "note": "Answer is Valerian Pidmohylnyi: his 1928 novel Місто (PL Miasto), not the matched item [reviewer's own knowledge]"
+ },
+ {
+  "title": "The Crocodile Hunter: Collision Course",
+  "uk": "Мисливець на крокодилів: Сутичка",
+  "pl": "Łowca krokodyli",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q1140738)"
+ },
+ {
+  "title": "The Dark Side of the Sun",
+  "uk": null,
+  "pl": "Ciemna strona słońca",
+  "by": "reviewer",
+  "note": "1988 Brad Pitt film (distractor); PL IMDb title; no UA title (work: Q167051)"
+ },
+ {
+  "title": "The Dark Tower",
+  "uk": "Темна Вежа",
+  "pl": "Mroczna Wieża",
+  "by": "reviewer",
+  "note": "King's series (1982–2004); several prompts mean book VII 'The Dark Tower', which has the same UA/PL title. 2007 comes from the Marvel comics question. Not C. S. Lewis's 1977 fragment (work: Q280898)"
+ },
+ {
+  "title": "The Death of Ivan Ilyich",
+  "uk": "Смерть Івана Ілліча",
+  "pl": "Śmierć Iwana Iljicza",
+  "by": "reviewer",
+  "note": "Standard UA title of Tolstoy's novella (Wikidata label) (work: Q396602)"
+ },
+ {
+  "title": "The Doll",
+  "uk": "Лялька",
+  "pl": "Lalka",
+  "by": "reviewer",
+  "note": "Answer is Bolesław Prus: his novel Lalka; settled (work: Q7476662)"
+ },
+ {
+  "title": "The Drawing of the Three",
+  "uk": "Темна Вежа II: Крізь час",
+  "pl": "Mroczna Wieża II: Powołanie trójki",
+  "by": "reviewer",
+  "note": "Correct work (Dark Tower II); settled publication titles (work: Q1256948)"
+ },
+ {
+  "title": "The Drew Carey Show",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Original title kept in Poland (PL Wikipedia); no UA title (work: Q1258715)"
+ },
+ {
+  "title": "The Dunwich Horror",
+  "uk": "Жахіття Данвіча",
+  "pl": "Koszmar w Dunwich",
+  "by": "reviewer",
+  "note": "Lovecraft story (not the films); settled (work: Q2468877)"
+ },
+ {
+  "title": "The Eclipse",
+  "uk": null,
+  "pl": "Eklipsa",
+  "by": "reviewer",
+  "note": "2009 film (distractor to The Sixth Sense); PL IMDb title; no UA title (work: Q7731503)"
+ },
+ {
+  "title": "The Exorcist",
+  "uk": "Екзорцист",
+  "pl": "Egzorcysta",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label; IMDb gives the old Russian-derived title (work: Q274167)"
+ },
+ {
+  "title": "The Fantasticks",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Jerry Orbach played El Gallo in the 1960 stage musical, not the matched 1995 film; no established UA/PL title for the musical, keep original"
+ },
+ {
+  "title": "The Four Feathers",
+  "uk": "Чотири пера",
+  "pl": "Cena honoru",
+  "by": "reviewer",
+  "note": "Heath Ledger distractor, so the 2002 film; settled (work: Q391540)"
+ },
+ {
+  "title": "The Four Seasons",
+  "uk": "Пори року",
+  "pl": "Cztery pory roku",
+  "by": "reviewer",
+  "note": "1981 Alan Alda film; titles only from IMDb, consistent with its known titles (work: Q1757188)"
+ },
+ {
+  "title": "The Fresh Prince of Bel-Air",
+  "uk": "Принц із Беверлі-Гіллз",
+  "pl": "Bajer z Bel-Air",
+  "by": "reviewer",
+  "note": "UA Wikipedia article title (work: Q309063)"
+ },
+ {
+  "title": "The Glimmer Man",
+  "uk": null,
+  "pl": "Nieuchwytny",
+  "by": "reviewer",
+  "note": "UA IMDb title not corroborated by any other source, keep original (work: Q539545)"
+ },
+ {
+  "title": "The Golden Compass",
+  "uk": "Північне сяйво",
+  "pl": "Zorza północna",
+  "by": "reviewer",
+  "note": "Correct work (Pullman novel, UK title Northern Lights); Polish edition title Zorza północna (work: Q169976) [reviewer's own knowledge]"
+ },
+ {
+  "title": "The Haunting",
+  "uk": "Привид будинку на пагорбі",
+  "pl": "Nawiedzony",
+  "by": "reviewer",
+  "note": "1999 Razzie nominee, so the 1999 film; settled (work: Q786019)"
+ },
+ {
+  "title": "The Hollywood Knights",
+  "uk": null,
+  "pl": "Rycerze hollywoodzkich nocy",
+  "by": "reviewer",
+  "note": "PL IMDb title; no UA title (work: Q7739998)"
+ },
+ {
+  "title": "The Host",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Jack Hill's 1960 student short, not the 2013 or 2006 films; no UA/PL title, keep original"
+ },
+ {
+  "title": "The Hunger Games",
+  "uk": "Голодні ігри",
+  "pl": "Igrzyska śmierci",
+  "by": "reviewer",
+  "note": "Film and novel share the titles; settled (work: Q212965)"
+ },
+ {
+  "title": "The Hunt for Red October",
+  "uk": "Полювання за «Червоним Жовтнем»",
+  "pl": "Polowanie na Czerwony Październik",
+  "by": "reviewer",
+  "note": "Film and novel share the UA Wikipedia title (work: Q507994)"
+ },
+ {
+  "title": "The Incredibles",
+  "uk": "Суперсімейка",
+  "pl": "Iniemamocni",
+  "by": "reviewer",
+  "note": "2004 Pixar film; 2001 is Monsters, Inc. in the same prompt (work: Q213326)"
+ },
+ {
+  "title": "The Inheritance of Loss",
+  "uk": null,
+  "pl": "Brzemię rzeczy utraconych",
+  "by": "reviewer",
+  "note": "Polish translation title (Wikidata label); no UA translation known (work: Q2657435)"
+ },
+ {
+  "title": "The Interpretation of Dreams",
+  "uk": "Тлумачення сновидінь",
+  "pl": "Objaśnianie marzeń sennych",
+  "by": "reviewer",
+  "note": "Freud's book (distractor); standard Polish title (Wikidata label) (work: Q726382)"
+ },
+ {
+  "title": "The Jew of Malta",
+  "uk": "Мальтійський єврей",
+  "pl": "Żyd z Malty",
+  "by": "reviewer",
+  "note": "Marlowe play; PL Wikidata label; UA title as used in Ukrainian literary references (work: Q649741) [reviewer's own knowledge]"
+ },
+ {
+  "title": "The Joker",
+  "uk": "Джокер",
+  "pl": "Joker",
+  "by": "reviewer",
+  "note": "Generic distractor next to Batman films (answer The Dark Knight), not the 1928 film; render as the character/2019 film name [reviewer's own knowledge]"
+ },
+ {
+  "title": "The King of Queens",
+  "uk": "Король Квінсу",
+  "pl": "Diabli nadali",
+  "by": "reviewer",
+  "note": "UA title only from IMDb, faithful and no conflicting source (work: Q826594)"
+ },
+ {
+  "title": "The Kiss",
+  "uk": "Поцілунок",
+  "pl": "Pocałunek",
+  "by": "reviewer",
+  "note": "Means the 1896 Edison short, not the 1929 film; every version is Поцілунок / Pocałunek"
+ },
+ {
+  "title": "The Lagoon",
+  "uk": "Лагуна",
+  "pl": "Laguna",
+  "by": "reviewer",
+  "note": "Conrad story; Polish translation title Laguna (work: Q7745219)"
+ },
+ {
+  "title": "The Last Dance",
+  "uk": "Останній танець",
+  "pl": "Ostatni taniec",
+  "by": "reviewer",
+  "note": "Generic distractor next to invented titles (answer The Last Picture Show), not a specific work; any The Last Dance is Останній танець / Ostatni taniec [reviewer's own knowledge]"
+ },
+ {
+  "title": "The Last Waltz",
+  "uk": null,
+  "pl": "Ostatni walc",
+  "by": "reviewer",
+  "note": "1978 Scorsese documentary; PL IMDb title; no UA title (work: Q847599)"
+ },
+ {
+  "title": "The Lion King II: Simba's Pride",
+  "uk": "Король Лев 2: Гордість Сімби",
+  "pl": "Król lew II: Czas Simby",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label; IMDb short form (work: Q191803)"
+ },
+ {
+  "title": "The Long Walk Home",
+  "uk": null,
+  "pl": "Długa droga do domu",
+  "by": "reviewer",
+  "note": "1990 film (distractor); PL IMDb title; no UA title (work: Q1199337)"
+ },
+ {
+  "title": "The Longest Yard",
+  "uk": null,
+  "pl": "Najdłuższy jard",
+  "by": "reviewer",
+  "note": "Both prompts mean the original 1974 film, not the matched 2005 remake (Все або нічого / Wykiwać klawisza); 1974 film has no UA title (work: Q1218665)"
+ },
+ {
+  "title": "The Lord of the Rings",
+  "uk": "Володар перснів",
+  "pl": "Władca Pierścieni",
+  "by": "reviewer",
+  "note": "Questions mean the Jackson film trilogy / Tolkien novel, not the 1978 animated film; all share Володар перснів / Władca Pierścieni"
+ },
+ {
+  "title": "The Lost Continent",
+  "uk": null,
+  "pl": "Zaginiony kontynent",
+  "by": "reviewer",
+  "note": "1968 film; PL IMDb title; no UA title (work: Q1765133)"
+ },
+ {
+  "title": "The Lost Tribe",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Distractor next to jungle films, most likely the 1949 Jungle Jim film, not the 2010 film with the PL IMDb title; no UA/PL titles, keep original (work: Q16160879)"
+ },
+ {
+  "title": "The Lost Weekend",
+  "uk": "Втрачений вікенд",
+  "pl": "Stracony weekend",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q237134)"
+ },
+ {
+  "title": "The Love Boat",
+  "uk": "Корабель кохання",
+  "pl": "Statek miłości",
+  "by": "reviewer",
+  "note": "UA Wikidata label, natural title, no conflicting source (work: Q181998)"
+ },
+ {
+  "title": "The Love Guru",
+  "uk": "Секс-гуру",
+  "pl": "Guru miłości",
+  "by": "reviewer",
+  "note": "2008 release; UA title only from IMDb (Ukrainian distribution era) (work: Q656664)"
+ },
+ {
+  "title": "The Man Who Would Be King",
+  "uk": null,
+  "pl": "O człowieku, który chciał być królem",
+  "by": "reviewer",
+  "note": "Question lists Kipling stories, so the 1888 story, not the 1975 film; PL story title from the other item; no UA story title known (work: Q1129936)"
+ },
+ {
+  "title": "The Man Without a Face",
+  "uk": null,
+  "pl": "Człowiek bez twarzy",
+  "by": "reviewer",
+  "note": "Prompt means the 1993 Mel Gibson film (matched item is listed as a series); Polish release title Człowiek bez twarzy; no UA source [reviewer's own knowledge]"
+ },
+ {
+  "title": "The Man with the Golden Gun",
+  "uk": "Чоловік із золотим пістолетом",
+  "pl": "Człowiek ze złotym pistoletem",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q309289)"
+ },
+ {
+  "title": "The Mary Tyler Moore Show",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "PL IMDb gives only the star's name; keep original series title (work: Q615944)"
+ },
+ {
+  "title": "The Miracle Worker",
+  "uk": null,
+  "pl": "Cudotwórczyni",
+  "by": "reviewer",
+  "note": "1979 TV film; PL IMDb title (same as the 1962 film); no UA title (work: Q17000911)"
+ },
+ {
+  "title": "The Muppet Show",
+  "uk": "Маппет-шоу",
+  "pl": "Muppet Show",
+  "by": "reviewer",
+  "note": "PL Wikipedia article/label = broadcast title; IMDb alternative (work: Q2120540)"
+ },
+ {
+  "title": "The Nutty Professor",
+  "uk": "Божевільний професор",
+  "pl": "Gruby i chudszy",
+  "by": "reviewer",
+  "note": "Eddie Murphy, so the 1996 film; settled (work: Q936576)"
+ },
+ {
+  "title": "The Odd Couple",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "1970 TV series; no UA/PL broadcast title in sources (Dziwna para belongs to another version) (work: Q1424202)"
+ },
+ {
+  "title": "The Outsiders",
+  "uk": "Вигнанці",
+  "pl": "Outsiderzy",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q1055332)"
+ },
+ {
+  "title": "The Passionate Shepherd to His Love",
+  "uk": null,
+  "pl": "Zakochany pasterz do swojej pani",
+  "by": "reviewer",
+  "note": "Marlowe poem; PL Wikidata label; no UA title (work: Q7756286)"
+ },
+ {
+  "title": "The Pelican Brief",
+  "uk": "Справа пеліканів",
+  "pl": "Raport Pelikana",
+  "by": "reviewer",
+  "note": "1993 film (distractor); UA Wikipedia article/label (work: Q728404)"
+ },
+ {
+  "title": "The Piano",
+  "uk": "Фортепіано",
+  "pl": "Fortepian",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q117315)"
+ },
+ {
+  "title": "The Pilgrim",
+  "uk": "Пілігрим",
+  "pl": "Pielgrzym",
+  "by": "reviewer",
+  "note": "Distractor among Chaplin films, so Chaplin's 1923 The Pilgrim, not the 2014 Coelho film [reviewer's own knowledge]"
+ },
+ {
+  "title": "The Pilgrim's Progress",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "1977 film with Liam Neeson, not the matched 2019 film; no UA/PL release title, keep original"
+ },
+ {
+  "title": "The Proud Family",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "PL Wikipedia keeps the original title; IMDb Rodzina Dumnych is an alternative; no UA title (work: Q1215573)"
+ },
+ {
+  "title": "The Purple Rose of Cairo",
+  "uk": "Пурпурова троянда Каїра",
+  "pl": "Purpurowa róża z Kairu",
+  "by": "reviewer",
+  "note": "UA Wikipedia article title (work: Q912729)"
+ },
+ {
+  "title": "The Queen",
+  "uk": "Королева",
+  "pl": "Królowa",
+  "by": "reviewer",
+  "note": "Prompt means the 2006 Frears film with Helen Mirren, not the matched series; UA Королева, PL Królowa [reviewer's own knowledge]"
+ },
+ {
+  "title": "The Real Ghostbusters",
+  "uk": "Справжні мисливці за привидами",
+  "pl": "Prawdziwe duchołapy",
+  "by": "reviewer",
+  "note": "UA IMDb title faithful; PL Wikipedia article/label (work: Q733938)"
+ },
+ {
+  "title": "The Red Baron",
+  "uk": "Червоний Барон",
+  "pl": "Czerwony Baron",
+  "by": "reviewer",
+  "note": "Distractor (answer The Blue Max); every Red Baron film is Червоний Барон / Czerwony Baron (work: Q835581)"
+ },
+ {
+  "title": "The Restaurant at the End of the Universe",
+  "uk": "Ресторан «Кінець світу»",
+  "pl": "Restauracja na końcu wszechświata",
+  "by": "reviewer",
+  "note": "UA settled; PL Wikidata label = Polish edition title (work: Q578895)"
+ },
+ {
+  "title": "The Rocky Horror Picture Show",
+  "uk": "Шоу жахів Роккі Хоррора",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Original title kept in Poland (PL Wikipedia) (work: Q751921)"
+ },
+ {
+  "title": "The Ron Clark Story",
+  "uk": "Історія Рона Кларка",
+  "pl": "Młodzi gniewni. Historia Rona Clarka",
+  "by": "reviewer",
+  "note": "Distractor; PL Wikipedia article/label, IMDb differs only in punctuation (work: Q1765262)"
+ },
+ {
+  "title": "The Rugrats Movie",
+  "uk": "Карапузи",
+  "pl": "Pełzaki: Gdzie jest bobas?",
+  "by": "reviewer",
+  "note": "UA title only from IMDb (series name, also the post-Soviet film title) (work: Q857211)"
+ },
+ {
+  "title": "The Running Man",
+  "uk": "Людина, що біжить",
+  "pl": "Uciekinier",
+  "by": "reviewer",
+  "note": "1987 film; settled (work: Q1058512)"
+ },
+ {
+  "title": "The Santa Clause",
+  "uk": "Санта-Клаус",
+  "pl": "Śnięty Mikołaj",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label; IMDb differs only by a hyphen (work: Q497850)"
+ },
+ {
+  "title": "The Shield",
+  "uk": "Щит",
+  "pl": "The Shield: Świat glin",
+  "by": "reviewer",
+  "note": "PL Wikipedia article/label (AXN title) (work: Q265152)"
+ },
+ {
+  "title": "The Stepford Husbands",
+  "uk": null,
+  "pl": "Mężowie ze Stepford",
+  "by": "reviewer",
+  "note": "1996 TV film (distractor); PL IMDb title; no UA title (work: Q4442283)"
+ },
+ {
+  "title": "The Stepford Wives",
+  "uk": "Степфордські дружини",
+  "pl": "Żony ze Stepford",
+  "by": "reviewer",
+  "note": "2004 film; settled (work: Q1212768)"
+ },
+ {
+  "title": "The Tempest",
+  "uk": "Буря",
+  "pl": "Burza",
+  "by": "reviewer",
+  "note": "Distractor among plays: Shakespeare's The Tempest, standard UA/PL titles [reviewer's own knowledge]"
+ },
+ {
+  "title": "The True Story of Jesse James",
+  "uk": null,
+  "pl": "Prawdziwa historia Jesse Jamesa",
+  "by": "reviewer",
+  "note": "1957 film; PL IMDb title; no UA title (work: Q3177619)"
+ },
+ {
+  "title": "The View",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "US talk show, original title kept (work: Q1197928)"
+ },
+ {
+  "title": "The War of the Roses",
+  "uk": "Війна подружжя Роуз",
+  "pl": "Wojna państwa Rose",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q1121597)"
+ },
+ {
+  "title": "The White Tiger",
+  "uk": "Білий тигр",
+  "pl": "Biały Tygrys",
+  "by": "reviewer",
+  "note": "Adiga's novel; UA Wikidata label; Polish edition title Biały Tygrys (work: Q2301826) [reviewer's own knowledge]"
+ },
+ {
+  "title": "The Wild Bunch",
+  "uk": "Дика банда",
+  "pl": "Dzika banda",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q994481)"
+ },
+ {
+  "title": "The Wind and the Lion",
+  "uk": null,
+  "pl": "Wiatr i lew",
+  "by": "reviewer",
+  "note": "PL IMDb main title (Wicher i lew is a variant); no UA title (work: Q1198096)"
+ },
+ {
+  "title": "The Wind in the Willows",
+  "uk": "Вітер у вербах",
+  "pl": "O czym szumią wierzby",
+  "by": "reviewer",
+  "note": "Grahame's 1908 novel; the 1949 question is about Disney's segment of the same name based on it, which takes the book title (work: Q936276)"
+ },
+ {
+  "title": "The Wings of Eagles",
+  "uk": null,
+  "pl": "Skrzydła orłów",
+  "by": "reviewer",
+  "note": "PL Wikipedia article/label; no UA title (work: Q1185095)"
+ },
+ {
+  "title": "The X Factor",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Talent show (distractor), original title kept (work: Q5453652)"
+ },
+ {
+  "title": "There's Something About Mary",
+  "uk": "Усі в захваті від Мері",
+  "pl": "Sposób na blondynkę",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q177374)"
+ },
+ {
+  "title": "ThunderCats",
+  "uk": "Громові коти",
+  "pl": null,
+  "by": "reviewer",
+  "note": "UA Wikidata label (same for the franchise item); PL keeps ThunderCats (work: Q699655)"
+ },
+ {
+  "title": "Thunderball",
+  "uk": "Кульова блискавка",
+  "pl": "Operacja Piorun",
+  "by": "reviewer",
+  "note": "UA Wikipedia; IMDb only adds 007 prefix (work: Q107724)"
+ },
+ {
+  "title": "Tigerland",
+  "uk": "Країна тигрів",
+  "pl": "Kraina tygrysów",
+  "by": "reviewer",
+  "note": "UA title only from IMDb, matches its known title (work: Q1423020)"
+ },
+ {
+  "title": "Tom Sawyer",
+  "uk": "Том Соєр",
+  "pl": "Tomek Sawyer",
+  "by": "reviewer",
+  "note": "Prompt names Twain's character, not the 1973 film; UA settled spelling, PL character name Tomek Sawyer"
+ },
+ {
+  "title": "Tommy Boy",
+  "uk": "Тюхтій Томмі",
+  "pl": "Tomcio Grubasek",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q644041)"
+ },
+ {
+  "title": "Toothless",
+  "uk": null,
+  "pl": "Zębowa wróżka",
+  "by": "reviewer",
+  "note": "1997 Disney TV film; PL IMDb title; no UA title (work: Q1217666)"
+ },
+ {
+  "title": "Top Gun",
+  "uk": "Кращий стрілець",
+  "pl": "Top Gun",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q110138)"
+ },
+ {
+  "title": "Trouble in Paradise",
+  "uk": "Неприємності у раю",
+  "pl": "Złote sidła",
+  "by": "reviewer",
+  "note": "Classic-film distractor, so Lubitsch 1932; UA only IMDb, matches its post-Soviet title (work: Q256416)"
+ },
+ {
+  "title": "Twilight",
+  "uk": "Сутінки",
+  "pl": "Zmierzch",
+  "by": "reviewer",
+  "note": "Meyer novel; settled (work: Q189378)"
+ },
+ {
+  "title": "Twins",
+  "uk": "Близнюки",
+  "pl": "Bliźniacy",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q785157)"
+ },
+ {
+  "title": "UHF",
+  "uk": "УВЧ",
+  "pl": "Ultrakrótkie",
+  "by": "reviewer",
+  "note": "Weird Al film; both titles only from IMDb (УВЧ = UHF abbreviation) (work: Q2093100)"
+ },
+ {
+  "title": "Underdog",
+  "uk": null,
+  "pl": "Superpies",
+  "by": "reviewer",
+  "note": "Cartoon character Underdog; PL Wikipedia; no UA source (work: Q1031065)"
+ },
+ {
+  "title": "Unforgiven",
+  "uk": "Непрощений",
+  "pl": "Bez przebaczenia",
+  "by": "reviewer",
+  "note": "UA Wikipedia; IMDb misspelt (work: Q104137)"
+ },
+ {
+  "title": "Vacation",
+  "uk": "Канікули",
+  "pl": "W krzywym zwierciadle: Wakacje",
+  "by": "reviewer",
+  "note": "Means the 1983 National Lampoon's Vacation, not the 2015 remake ('W nowym zwierciadle: Wakacje'); Q-id from a web search. UA per ukwiki 'Канікули (фільм, 1983)'; PL per Filmweb. Where a prompt means the film series, PL is 'W krzywym zwierciadle' (work: Q1219310) [reviewer's own knowledge]"
+ },
+ {
+  "title": "Valley Girl",
+  "uk": "Дівчина з долини",
+  "pl": "Dziewczyna z doliny",
+  "by": "reviewer",
+  "note": "1983 film; PL IMDb title (work: Q1745428)"
+ },
+ {
+  "title": "Wanted: Dead or Alive",
+  "uk": null,
+  "pl": "Poszukiwany: żywy lub martwy",
+  "by": "reviewer",
+  "note": "1958 series; PL IMDb title; no UA title (work: Q2699780)"
+ },
+ {
+  "title": "Watchmen",
+  "uk": "Вартові",
+  "pl": "Strażnicy",
+  "by": "reviewer",
+  "note": "Questions are about the comic's universe/storyline, so the 1986 comic, not the 2009 film (Хранителі / Watchmen: Strażnicy) (work: Q128444)"
+ },
+ {
+  "title": "We're Not Married",
+  "uk": "Ми не одружені!",
+  "pl": "Uprzejmie informujemy, że nie są państwo małżeństwem",
+  "by": "reviewer",
+  "note": "Correct work (1952 We're Not Married!); PL IMDb title (work: Q1289882)"
+ },
+ {
+  "title": "Where the Truth Lies",
+  "uk": "Де ховається правда",
+  "pl": "Gdzie leży prawda",
+  "by": "reviewer",
+  "note": "2005 film; UA title only from IMDb, no conflicting source (work: Q151848)"
+ },
+ {
+  "title": "White Heat",
+  "uk": "Білий гарт",
+  "pl": "Biały żar",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label; IMDb Біла гарячка means delirium tremens (work: Q607337)"
+ },
+ {
+  "title": "White Oleander",
+  "uk": "Білий олеандр",
+  "pl": "Biały oleander",
+  "by": "reviewer",
+  "note": "UA title only from IMDb, faithful (work: Q820218)"
+ },
+ {
+  "title": "Will & Grace",
+  "uk": "Вілл і Грейс",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Polish broadcast kept Will & Grace (PL Wikipedia) (work: Q212135)"
+ },
+ {
+  "title": "Without a Trace",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "1918 German animated film (Spurlos versenkt), not the 1983 film with the PL IMDb title; no UA/PL title, keep original"
+ },
+ {
+  "title": "Wizard and Glass",
+  "uk": "Темна Вежа IV: Чаклун та сфера",
+  "pl": "Mroczna Wieża IV: Czarnoksiężnik i kryształ",
+  "by": "reviewer",
+  "note": "Correct work (Dark Tower IV); settled (work: Q670552)"
+ },
+ {
+  "title": "Wolves of the Calla",
+  "uk": "Темна Вежа V: Вовки Кальї",
+  "pl": "Mroczna Wieża V: Wilki z Calla",
+  "by": "reviewer",
+  "note": "Correct work (Dark Tower V); settled (work: Q247364)"
+ },
+ {
+  "title": "Wooly Boys",
+  "uk": null,
+  "pl": "Męskie sprawy",
+  "by": "reviewer",
+  "note": "2001 film; PL IMDb title; no UA title (work: Q4020802)"
+ },
+ {
+  "title": "Working Girl",
+  "uk": "Ділова дівчина",
+  "pl": "Pracująca dziewczyna",
+  "by": "reviewer",
+  "note": "1988 film (distractor); UA Wikipedia article/label (work: Q126183)"
+ },
+ {
+  "title": "X-Men",
+  "uk": "Люди Ікс",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Questions are about the animated series / franchise; UA Люди Ікс, PL keeps X-Men"
+ },
+ {
+  "title": "Xena: Warrior Princess",
+  "uk": "Ксена: принцеса-воїн",
+  "pl": "Xena: Wojownicza księżniczka",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q38497)"
+ },
+ {
+  "title": "You Only Live Twice",
+  "uk": "Живеш тільки двічі",
+  "pl": "Żyje się tylko dwa razy",
+  "by": "reviewer",
+  "note": "UA Wikipedia; IMDb only adds 007 prefix (work: Q107761)"
+ },
+ {
+  "title": "Young Frankenstein",
+  "uk": "Молодий Франкенштейн",
+  "pl": "Młody Frankenstein",
+  "by": "reviewer",
+  "note": "UA Wikipedia article/label (work: Q651923)"
+ }
+]

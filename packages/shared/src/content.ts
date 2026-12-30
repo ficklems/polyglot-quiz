@@ -114,7 +114,12 @@ export type ExplanationOverride = z.infer<typeof explanationOverrideSchema>;
  * Option ids, the answer and the other languages stay as they are. Only an `approved` row is
  * served; a `draft` waits for the owner's review.
  */
-export const TRANSLATION_STATUSES = ['draft', 'approved'] as const;
+/**
+ * draft: written, not yet reviewed; checked: passed the automated checks and the independent
+ * reviewer; approved: in a batch the owner accepted after checking a random sample (or approved
+ * herself). Only approved rows are served.
+ */
+export const TRANSLATION_STATUSES = ['draft', 'checked', 'approved'] as const;
 export const translationOverrideSchema = z.strictObject({
   id: z.string().regex(/^[A-Za-z0-9_-]{3,64}$/),
   prompt: z.string().trim().min(3),

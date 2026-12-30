@@ -185,6 +185,10 @@ function loadFlags(dir: string, hash: ReturnType<typeof createHash>): ReviewFlag
   }
   flags.musicNamePending = idsOf(readJsonl(jsonlPath(review, 'music_name_review_pending'), hash));
   flags.quarantined = idsOf(readJsonl(jsonlPath(review, 'quarantine_index'), hash));
+  // Defects found while working on the project (wrong answer keys, wrong facts): BUG-002.
+  for (const id of idsOf(readJsonl(jsonlPath(review, 'project_quarantine'), hash))) {
+    flags.quarantined.add(id);
+  }
   for (const row of readJsonl(jsonlPath(review, 'independent_duplicate_map'), hash)) {
     const r = row as { id?: string; action?: string };
     if (r.id && r.action === 'quarantine') flags.quarantined.add(r.id);

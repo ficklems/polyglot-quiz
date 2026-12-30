@@ -6,7 +6,12 @@ import type { QuestionRecord, TranslationOverride } from '@pq/shared';
 import { afterEach, describe, expect, it } from 'vitest';
 import { loadContent } from '../src/content/load-content';
 import { recordsWithTranslations, reviewSheet } from '../src/content/review-sheet';
-import { approveTranslations, withTranslation } from '../src/content/translations';
+import {
+  approveTranslations,
+  markChecked,
+  withTranslation,
+  type TranslationReview,
+} from '../src/content/translations';
 import { buildTestApp, FIXTURE, FIXTURE_DIR, startRound } from './helpers';
 
 const OPEN_1 = 'OPEN-fixture0000000001';
@@ -98,6 +103,31 @@ describe('approveTranslations', () => {
   });
 });
 
+describe('markChecked', () => {
+  const review = (ids: string[]): TranslationReview => ({
+    file: 'content/translations/uk/memes.jsonl',
+    reviewer: 'independent reviewer',
+    checklist: 'docs/content-review/TRANSLATION_REVIEW_CHECKLIST.md',
+    reviewedAt: '2026-12-31',
+    rows: ids.map((id) => ({ id, verdict: 'ok' as const })),
+  });
+  const rows = [row({ status: 'draft' }), row({ id: OPEN_2, status: 'approved' })];
+
+  it('marks drafts checked when the review covers every row, keeping approved rows', () => {
+    const result = markChecked(rows, review([OPEN_1, OPEN_2]));
+
+    expect(result.rows.map((r) => r.status)).toEqual(['checked', 'approved']);
+    expect(result).toMatchObject({ checked: 1, missing: [], unknown: [] });
+  });
+
+  it('checks nothing when the review misses a row or names one not in the file', () => {
+    expect(markChecked(rows, review([OPEN_1]))).toMatchObject({ checked: 0, missing: [OPEN_2] });
+    const extra = markChecked(rows, review([OPEN_1, OPEN_2, 'OPEN-x']));
+    expect(extra).toMatchObject({ checked: 0, unknown: ['OPEN-x'] });
+    expect(extra.rows.map((r) => r.status)).toEqual(['draft', 'approved']);
+  });
+});
+
 /** The fixture plus a second imported record and a translations file, in a temporary folder. */
 function contentWith(translations: unknown[]): { dir: string } {
   const dir = mkdtempSync(join(tmpdir(), 'pq-translations-'));
@@ -121,6 +151,29 @@ describe('content loader and translations', () => {
   afterEach(() => {
     if (dir) rmSync(dir, { recursive: true, force: true });
     dir = undefined;
+  });
+
+  it('holds a checked translation back until its batch is approved', () => {
+    ({ dir } = contentWith([row({ status: 'checked' })]));
+
+    const content = loadContent(dir);
+    const question = content.questions.find((q) => q.record.id === OPEN_1)!;
+
+    expect(question.exclusions.uk).toEqual(['translation_awaiting_review']);
+    expect(content.report.translations.approved).toBe(0);
+  });
+
+  it('quarantines records listed in the project quarantine, in every language', () => {
+    ({ dir } = contentWith([row()]));
+    writeFileSync(
+      join(dir, 'review', 'project_quarantine.jsonl'),
+      JSON.stringify({ id: OPEN_1, action: 'quarantine', problem: 'wrong answer key' }),
+    );
+
+    const question = loadContent(dir).questions.find((q) => q.record.id === OPEN_1)!;
+
+    expect(question.exclusions.en).toContain('quarantined');
+    expect(question.exclusions.uk).toContain('quarantined');
   });
 
   it('serves an approved translation in Ukrainian and holds a draft back for review', () => {

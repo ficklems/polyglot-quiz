@@ -120,7 +120,7 @@ lines.push(
 
 lines.push('## Ukrainian translations', '');
 lines.push(
-  'Written Ukrainian texts in `content/translations/uk/` for records whose Ukrainian was machine-translated (`OPEN-*`). A row is served in Ukrainian only after the owner approves it; drafts wait for review.',
+  'Written Ukrainian texts in `content/translations/uk/` for records whose Ukrainian was machine-translated (`OPEN-*`). A row is served in Ukrainian once its batch is approved: drafts, and checked rows (automated checks and the independent review done, the owner’s random sample pending), wait.',
   '',
 );
 const t = report.translations;

@@ -1,0 +1,27 @@
+# Ukrainian words Hunspell (uk_UA) does not know but that are spelled right: one per line.
+# Add a word only after checking it in a dictionary (e.g. goroh.pp.ua, slovnyk.ua).
+багатоплатиновим
+барабанщик
+барабанщика
+барабанщиків
+барабанщиком
+бендах
+вісайська
+гонзо
+кул
+лейбл
+лейбла
+лейблі
+лейблів
+лейблом
+мелотрон
+пауер
+поліцейської
+прийом
+прогресив
+реґі
+реслер
+сервітів
+сіетлський
+хард
+хопу
