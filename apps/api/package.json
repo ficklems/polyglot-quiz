@@ -15,7 +15,12 @@
     "content:titles-extract": "tsx src/content/titles-extract-cli.ts",
     "content:titles-lookup": "tsx src/content/titles-lookup-cli.ts",
     "content:titles-sheet": "tsx src/content/titles-sheet-cli.ts",
-    "content:approve-titles": "tsx src/content/approve-titles-cli.ts"
+    "content:titles-sources": "tsx src/content/titles-sources-cli.ts",
+    "content:titles-check": "tsx src/content/titles-check-cli.ts",
+    "content:sample": "tsx src/content/sample-cli.ts",
+    "content:accept-sample": "tsx src/content/accept-sample-cli.ts",
+    "content:mark-checked": "tsx src/content/mark-checked-cli.ts",
+    "content:spellcheck": "tsx src/content/spellcheck-cli.ts"
   },
   "dependencies": {
     "@fastify/cors": "^11.4.3",

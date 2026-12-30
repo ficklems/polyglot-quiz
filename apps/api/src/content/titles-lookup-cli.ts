@@ -2,10 +2,11 @@
  * Looks the titles of content/titles/candidates.json up on Wikidata and writes
  * content/titles/titles.json (UA/PL labels, Wikipedia article titles, the chosen work and what
  * to check). Needs the internet, so it runs in GitHub Actions (.github/workflows/titles.yml).
- * Rows the owner already approved keep their reviewed titles.
+ * Decisions (reviewer, owner, approved batches) live in decisions.json and are applied by
+ * titles-check-cli.ts, so a new lookup never loses them.
  *   npm run content:titles-lookup
  */
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { DEFAULT_CONTENT_DIR } from './load-content';
 import {
@@ -27,9 +28,6 @@ const candidates = JSON.parse(
   readFileSync(join(dir, 'candidates.json'), 'utf8'),
 ) as TitleCandidate[];
 const outPath = join(dir, 'titles.json');
-const previous = existsSync(outPath)
-  ? new Map((JSON.parse(readFileSync(outPath, 'utf8')) as TitleEntry[]).map((e) => [e.title, e]))
-  : new Map<string, TitleEntry>();
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -82,20 +80,9 @@ const missing = entries.filter((e) => e.status === 'not_found').map((e) => e.tit
 const aliasRows = byLabel(await lookUp(missing, true));
 entries = entries.map((e, i) =>
   e.status === 'not_found' && aliasRows.has(e.title)
-    ? {
-        ...chooseMatch(candidates[i]!, aliasRows.get(e.title)!),
-        notes: [
-          'Matched by an alternative English name',
-          ...chooseMatch(candidates[i]!, aliasRows.get(e.title)!).notes,
-        ],
-      }
+    ? { ...chooseMatch(candidates[i]!, aliasRows.get(e.title)!), matchedBy: 'alias' as const }
     : e,
 );
-// Keep the owner's reviewed titles; only the question list follows the content.
-entries = entries.map((e) => {
-  const old = previous.get(e.title);
-  return old?.review === 'approved' ? { ...old, questionIds: e.questionIds } : e;
-});
 
 writeFileSync(outPath, JSON.stringify(entries, null, 1) + '\n');
 const count = (s: TitleEntry['status']) => entries.filter((e) => e.status === s).length;
