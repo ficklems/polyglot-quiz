@@ -112,6 +112,7 @@ Errors always have the shape `{ statusCode, error, message, details? }`.
 | Served in English / Polish | 23,998 each                                                                                                    |
 | Served in Ukrainian        | 2,913 (records with reviewed Ukrainian text; the rest is unrevised machine translation)                        |
 | Verification               | **All drafts.** 499 answers externally confirmed, 22,571 still pending                                         |
+| Explanations ("Why")       | 2,500 of 2,913 in Ukrainian, 2,568 in English/Polish; 100 written for the project in `content/explanations/`   |
 
 Full counts per category and language, and why records are withheld:
 [`docs/CONTENT_REPORT.md`](docs/CONTENT_REPORT.md) (generated with `npm run content:report`).
@@ -126,7 +127,9 @@ questions written for the project go in their own plain JSONL file there (readab
 request, e.g. `music-taylor-swift.jsonl`), each with sources and a real explanation in all
 three languages. `npm run content:review-sheet -- <file> <sheet.md>` turns a file into a
 side-by-side review sheet with the right answers marked and a checklist per question
-([example](docs/content-review/taylor-swift.md)).
+([example](docs/content-review/taylor-swift.md)). Explanations for existing questions go in
+`content/explanations/*.jsonl` (id, text in three languages, sources) instead of the archive;
+texts that only repeat the answer ("Correct answer: …") are not shown.
 
 ### Sources and licenses
 

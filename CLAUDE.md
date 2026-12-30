@@ -228,6 +228,10 @@ draft`, sources per record, a real explanation (not "Correct answer: …") in al
   languages, Ukrainian and Polish written directly, never machine-translated. Check every fact
   against the sources first. Generate a review sheet for the owner with
   `npm run content:review-sheet -- <file> docs/content-review/<name>.md "<title>"`.
+- Explanations for existing records: `content/explanations/*.jsonl` rows
+  (`explanationOverrideSchema`: id, uk/en/pl text, sources), never edits of the gzip archive.
+  Texts that only repeat the answer ("Correct answer: …") are dropped by the loader; don't
+  write new ones. `content:review-sheet` takes these files too.
 - No question may give away another one through its explanation when both can appear in one
   round (e.g. don't name an album's lead single in the explanation of a different question).
 - Music: facts only (year, artist, album); no lyrics or audio clips.
