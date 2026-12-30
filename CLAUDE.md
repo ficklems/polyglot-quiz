@@ -234,6 +234,8 @@ draft`, sources per record, a real explanation (not "Correct answer: …") in al
   write new ones. `content:review-sheet` takes these files too.
 - No question may give away another one through its explanation when both can appear in one
   round (e.g. don't name an album's lead single in the explanation of a different question).
+  `content-full.test.ts` checks the same subcategory automatically; across a category check by hand:
+  the archive asks release years of many albums, films and books, so leave those years out.
 - Music: facts only (year, artist, album); no lyrics or audio clips.
 - History/politics: verifiable facts (dates, places, events), neutral wording.
 - Assets: only CC0 / clearly licensed (e.g. Kenney.nl), credited in README → Credits.

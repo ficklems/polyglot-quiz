@@ -105,14 +105,14 @@ Errors always have the shape `{ statusCode, error, message, details? }`.
 
 ## Content
 
-|                            |                                                                                                                |
-| -------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| Records                    | 24,256 imported + 92 written for this project (45 early ones, 15 retired as duplicates; 47 about Taylor Swift) |
-| Categories                 | 31 (e.g. Music, History & Events, Movies & TV, Geography, Memes)                                               |
-| Served in English / Polish | 23,998 each                                                                                                    |
-| Served in Ukrainian        | 2,913 (records with reviewed Ukrainian text; the rest is unrevised machine translation)                        |
-| Verification               | **All drafts.** 499 answers externally confirmed, 22,571 still pending                                         |
-| Explanations ("Why")       | 2,500 of 2,913 in Ukrainian, 2,568 in English/Polish; 100 written for the project in `content/explanations/`   |
+|                            |                                                                                                                                                            |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Records                    | 24,256 imported + 92 written for this project (45 early ones, 15 retired as duplicates; 47 about Taylor Swift)                                             |
+| Categories                 | 31 (e.g. Music, History & Events, Movies & TV, Geography, Memes)                                                                                           |
+| Served in English / Polish | 23,998 each                                                                                                                                                |
+| Served in Ukrainian        | 2,913 (records with reviewed Ukrainian text; the rest is unrevised machine translation)                                                                    |
+| Verification               | **All drafts.** 499 answers externally confirmed, 22,571 still pending                                                                                     |
+| Explanations ("Why")       | Every Ukrainian question (2,913); 2,981 in English/Polish (the imported OpenTriviaQA set has none); 515 written for the project in `content/explanations/` |
 
 Full counts per category and language, and why records are withheld:
 [`docs/CONTENT_REPORT.md`](docs/CONTENT_REPORT.md) (generated with `npm run content:report`).
