@@ -1,7 +1,6 @@
 import type { QuestionRecord } from '@pq/shared';
 import { describe, expect, it } from 'vitest';
 import {
-  approveTitles,
   chooseMatch,
   parseResults,
   titleCandidates,
@@ -9,7 +8,9 @@ import {
   titlesSheet,
   type TitleCandidate,
   type WikidataRow,
+  workLinks,
 } from '../src/content/titles';
+import { checkEntry } from '../src/content/titles-verify';
 
 function question(
   id: string,
@@ -105,7 +106,7 @@ describe('titlesQuery', () => {
 });
 
 describe('parseResults', () => {
-  it('turns SPARQL bindings into rows with plain ids', () => {
+  it('turns SPARQL bindings into rows with plain ids, including the ids on film sites', () => {
     const rows = parseResults({
       results: {
         bindings: [
@@ -116,6 +117,8 @@ describe('parseResults', () => {
             year: { value: '2009' },
             links: { value: '80' },
             uk: { value: 'Вперед і вгору' },
+            imdb: { value: 'tt1049413' },
+            kinoteatr: { value: '1234' },
           },
         ],
       },
@@ -129,6 +132,8 @@ describe('parseResults', () => {
         year: 2009,
         links: 80,
         uk: 'Вперед і вгору',
+        imdb: 'tt1049413',
+        kinoteatr: '1234',
       },
     ]);
   });
@@ -150,7 +155,7 @@ const film = (overrides: Partial<WikidataRow>): WikidataRow => ({
 });
 
 describe('chooseMatch', () => {
-  it('picks the best-known work and its Ukrainian and Polish titles, without qualifiers', () => {
+  it('picks the best-known work, its titles without qualifiers and its ids on film sites', () => {
     const entry = chooseMatch(candidate(), [
       film({
         year: 1997,
@@ -158,6 +163,7 @@ describe('chooseMatch', () => {
         ukwiki: 'Титанік (фільм, 1997)',
         pl: 'Titanic (film 1997)',
         plwiki: 'Titanic (film 1997)',
+        imdb: 'tt0120338',
       }),
       film({ item: 'Q3', year: 1953, links: 20 }),
     ]);
@@ -166,8 +172,9 @@ describe('chooseMatch', () => {
       status: 'found',
       wikidata: 'Q44578',
       year: 1997,
-      uk: { title: 'Титанік', label: 'Титанік', article: 'Титанік' },
-      pl: { title: 'Titanic', label: 'Titanic', article: 'Titanic' },
+      ids: { imdb: 'tt0120338' },
+      uk: { label: 'Титанік', article: 'Титанік' },
+      pl: { label: 'Titanic', article: 'Titanic' },
       notes: [],
       review: 'draft',
     });
@@ -188,110 +195,69 @@ describe('chooseMatch', () => {
     expect(entry.status).toBe('not_found');
   });
 
-  it('marks near-equal works with other titles as ambiguous for the owner', () => {
+  it('marks near-equal works with other titles as ambiguous', () => {
     const entry = chooseMatch(candidate(), [
       film({ links: 50, uk: 'Титанік' }),
       film({ item: 'Q3', year: 1953, links: 40, uk: 'Титанік 1953' }),
     ]);
 
     expect(entry.status).toBe('ambiguous');
-    expect(entry.notes[0]).toMatch(/Several works/);
     expect(entry.alternatives).toEqual([
       { wikidata: 'Q3', year: 1953, links: 40, uk: 'Титанік 1953' },
     ]);
   });
 
-  it('does not ask which work when the namesakes share their titles', () => {
+  it('does not treat namesakes that share their titles as ambiguous', () => {
     const entry = chooseMatch(candidate({ kinds: [] }), [
       film({ links: 50, uk: 'Грона гніву', pl: 'Grona gniewu' }),
       film({ item: 'Q3', class: 'Q8261', links: 45, uk: 'Грона гніву', pl: 'Grona gniewu' }),
     ]);
 
     expect(entry.status).toBe('found');
-    expect(entry.notes).toEqual([]);
-  });
-
-  it('notes a missing title and a label that differs from the article', () => {
-    const entry = chooseMatch(candidate(), [film({ uk: 'Титанік', ukwiki: 'Титанік 2' })]);
-
-    expect(entry.uk!.title).toBe('Титанік 2');
-    expect(entry.notes).toEqual([
-      'UA label «Титанік» and Wikipedia article «Титанік 2» differ',
-      'No PL title on Wikidata: keep the original or find the release title',
-    ]);
-  });
-
-  it('notes a Ukrainian title written in Latin letters', () => {
-    const entry = chooseMatch(candidate(), [film({ uk: 'Titanic', pl: 'Titanic' })]);
-    expect(entry.notes).toEqual(['UA title is in Latin letters: check the release title']);
-  });
-
-  it('accepts a Ukrainian title made of digits', () => {
-    const entry = chooseMatch(candidate({ title: '1984', kinds: ['book'] }), [
-      film({ label: '1984', class: 'Q8261', uk: '1984', pl: 'Rok 1984' }),
-    ]);
-    expect(entry.notes).toEqual([]);
   });
 });
 
-describe('approveTitles', () => {
-  const entries = [
-    candidate({ title: 'A' }),
-    candidate({ title: 'B' }),
-    candidate({ title: 'C' }),
-  ].map((c) => chooseMatch(c, []));
+describe('workLinks', () => {
+  it('links the work on Wikidata, IMDb, kino-teatr.ua and Filmweb', () => {
+    const links = workLinks(
+      {
+        wikidata: 'Q44578',
+        ids: { imdb: 'tt0120338', kinoteatr: '42', filmweb: 'film/Titanic-1997-1116' },
+      },
+      'https://www.filmweb.pl/$1',
+    );
 
-  it('approves every title except the numbers given', () => {
-    const result = approveTitles(entries, [2]);
-
-    expect(result.entries.map((e) => e.review)).toEqual(['approved', 'draft', 'approved']);
-    expect(result).toMatchObject({ approved: 2, drafts: 1, unknownNumbers: [] });
-  });
-
-  it('reports numbers that are not in the sheet', () => {
-    expect(approveTitles(entries, [0, 4]).unknownNumbers).toEqual([0, 4]);
+    expect(links).toEqual({
+      wikidata: 'https://www.wikidata.org/wiki/Q44578',
+      imdb: 'https://www.imdb.com/title/tt0120338/',
+      kinoteatr: 'https://kino-teatr.ua/uk/main/film/film_id/42.phtml',
+      filmweb: 'https://www.filmweb.pl/film/Titanic-1997-1116',
+    });
   });
 });
 
 describe('titlesSheet', () => {
-  it('groups the titles by what the owner has to do, numbered by their place in the file', () => {
-    const consistent = chooseMatch(candidate(), [film({ uk: 'Титанік', pl: 'Titanic' })]);
-    const partial = chooseMatch(candidate({ title: 'Up' }), [
-      film({ label: 'Up', uk: 'Вперед і вгору' }),
-    ]);
-    const which = chooseMatch(candidate({ title: 'Scarface', questionIds: ['Q9'] }), [
-      film({ label: 'Scarface', links: 50, uk: 'Обличчя зі шрамом' }),
-      film({ label: 'Scarface', item: 'Q5', year: 1932, links: 40 }),
-    ]);
-    const missing = chooseMatch(candidate({ title: 'Obscure' }), []);
-
-    const sheet = titlesSheet(
-      [consistent, partial, which, missing],
-      'Titles',
-      new Map([['Q9', 'Who directed the 1983 film "Scarface"?']]),
+  it('lists drafts with the reason, settled titles with how, and titles kept in the original', () => {
+    const settled = checkEntry(
+      chooseMatch(candidate(), [
+        film({ uk: 'Титанік', ukwiki: 'Титанік', pl: 'Titanic', plwiki: 'Titanic' }),
+      ]),
     );
-
-    expect(sheet).toContain('4 titles from the questions: 0 approved, 4 awaiting review.');
-    const order = [
-      '## 1. Which work',
-      '## 2. Titles to compare',
-      '## 3. UA or PL',
-      '## 4. Consistent',
-      '## 5. Not found',
-    ];
-    expect(order.map((h) => sheet.indexOf(h))).toEqual(
-      order.map((h) => sheet.indexOf(h)).sort((a, b) => a - b),
+    const draft = checkEntry(
+      chooseMatch(candidate({ title: 'Up' }), [film({ label: 'Up', uk: 'Вгору' })]),
     );
-    expect(sheet).toContain('| 2 | Up | — | Вперед і вгору | — |');
-    expect(sheet).toContain('Also: [Q5](https://www.wikidata.org/wiki/Q5) 1932 — / —');
-    expect(sheet).toContain('Q: Who directed the 1983 film "Scarface"?');
-    expect(sheet).toContain('- #4 Obscure (1)');
-  });
+    const missing = checkEntry(chooseMatch(candidate({ title: 'Obscure' }), []));
 
-  it('leaves approved titles out', () => {
-    const { entries } = approveTitles([chooseMatch(candidate(), [])], []);
-    expect(titlesSheet(entries, 'Titles')).toContain(
-      '1 titles from the questions: 1 approved, 0 awaiting review.',
+    const sheet = titlesSheet([settled, draft, missing], 'Titles');
+
+    expect(sheet).toContain(
+      '3 titles from the questions: 0 approved, 2 checked, 1 awaiting a decision.',
     );
+    expect(sheet).toContain(
+      '| 2 | Up | — | Вгору | — | [Q44578](https://www.wikidata.org/wiki/Q44578) | 1 | UA: only Wikipedia gives a title |',
+    );
+    expect(sheet).toContain('| 1 | Titanic | — | Титанік | Titanic |');
+    expect(sheet).toContain('UA: Wikipedia; PL: Wikipedia');
+    expect(sheet).toContain('- #3 Obscure (1)');
   });
 });
