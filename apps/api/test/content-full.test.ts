@@ -13,6 +13,7 @@ import {
 import { DEFAULT_CONTENT_DIR, loadContent, type ContentBundle } from '../src/content/load-content';
 import { collectionPlan, matchesCollection } from '../src/content/selection';
 import { titleCandidates, type TitleCandidate, type TitleEntry } from '../src/content/titles';
+import { translationReviewSchema, type TranslationReview } from '../src/content/translations';
 
 // The real content in content/: 24k records, loaded once (about a second).
 let content: ContentBundle;
@@ -284,9 +285,17 @@ describe('Ukrainian translations (content/translations/uk)', () => {
   it('serve only approved rows in Ukrainian', () => {
     for (const row of rows) {
       const reasons = content.questions.find((q) => q.record.id === row.id)!.exclusions.uk;
-      expect(reasons.includes('translation_awaiting_review'), row.id).toBe(row.status === 'draft');
+      expect(reasons.includes('translation_awaiting_review'), row.id).toBe(
+        row.status !== 'approved',
+      );
       expect(reasons, row.id).not.toContain('machine_translation_unreviewed');
     }
+  });
+
+  it('are checked or approved only with an independent review of every row', () => {
+    const reviewed = new Map(reviews().flatMap((r) => r.rows.map((row) => [row.id, row.verdict])));
+    const unreviewed = rows.filter((r) => r.status !== 'draft' && !reviewed.has(r.id));
+    expect(unreviewed.map((r) => r.id)).toEqual([]);
   });
 
   it('are written in Ukrainian, with distinct options', () => {
@@ -303,6 +312,15 @@ describe('Ukrainian translations (content/translations/uk)', () => {
     expect(problems).toEqual([]);
   });
 
+  // A name misspelled in the English archive may be corrected (the review records it), but only
+  // by a spelling fix, never by a different text.
+  const fixedByReview = new Set(
+    reviews()
+      .flatMap((r) => r.rows)
+      .filter((r) => r.verdict === 'fixed')
+      .map((r) => r.id),
+  );
+
   // content/original_name_policy.json: names of bands, songs, albums and artists stay as they are.
   it('keep original names: an option the English and Polish share stays as it is or is translated into Ukrainian', () => {
     const changed = rows.flatMap((row) => {
@@ -311,7 +329,10 @@ describe('Ukrainian translations (content/translations/uk)', () => {
       return en.options!.flatMap((o) => {
         const polish = pl.options!.find((p) => p.id === o.id)!.text;
         const ukrainian = uk.options!.find((u) => u.id === o.id)!.text;
-        const kept = ukrainian === o.text || /[а-щьюяєіїґ]/i.test(ukrainian);
+        const kept =
+          ukrainian === o.text ||
+          /[а-щьюяєіїґ]/i.test(ukrainian) ||
+          (fixedByReview.has(row.id) && spellingFix(o.text, ukrainian));
         return polish === o.text && !kept ? [`${row.id}: ${o.text} → ${ukrainian}`] : [];
       });
     });
@@ -325,6 +346,7 @@ describe('Ukrainian translations (content/translations/uk)', () => {
         .map((m) => m[1]!.replace(/[,.?!]+$/, ''))
         .filter((title) => norm(pl.prompt).includes(norm(title)))
         .filter((title) => !norm(uk.prompt).includes(norm(title)))
+        .filter((title) => !uk.prompt.includes(LOCALIZED_TITLES[title] ?? '\u0000'))
         .map((title) => `${row.id}: ${title}`);
     });
     expect(missing).toEqual([]);
@@ -354,8 +376,8 @@ describe('film, series and book titles (content/titles)', () => {
     }
   });
 
-  it('give a reason for every title that needs a check', () => {
-    for (const e of entries.filter((e) => e.status !== 'found')) {
+  it('give a reason for every title still awaiting a decision', () => {
+    for (const e of entries.filter((e) => e.review === 'draft')) {
       expect(e.notes.length, e.title).toBeGreaterThan(0);
     }
   });
@@ -372,6 +394,40 @@ describe('film, series and book titles (content/titles)', () => {
     expect(latin.map((e) => e.title)).toEqual([]);
   });
 });
+
+/** Classical works with an established Ukrainian title, used instead of the original. */
+const LOCALIZED_TITLES: Record<string, string> = { Aida: 'Аїда' };
+
+/** Letters-only edit distance small enough to be a spelling fix ("Creedance" → "Creedence"). */
+function spellingFix(original: string, fixed: string): boolean {
+  const letters = (s: string) =>
+    s
+      .normalize('NFD')
+      .replace(/[^\p{L}\p{N}]/gu, '')
+      .toLowerCase();
+  const a = letters(original);
+  const b = letters(fixed);
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array<number>(b.length).fill(0)]);
+  for (let j = 1; j <= b.length; j++) d[0]![j] = j;
+  for (let i = 1; i <= a.length; i++) {
+    for (let j = 1; j <= b.length; j++) {
+      d[i]![j] = Math.min(
+        d[i - 1]![j]! + 1,
+        d[i]![j - 1]! + 1,
+        d[i - 1]![j - 1]! + (a[i - 1] === b[j - 1] ? 0 : 1),
+      );
+    }
+  }
+  return d[a.length]![b.length]! <= Math.max(2, Math.floor(a.length / 5));
+}
+
+/** The independent reviews in content/review/translations/. */
+function reviews(): TranslationReview[] {
+  const dir = join(DEFAULT_CONTENT_DIR, 'review', 'translations');
+  return readdirSync(dir)
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => translationReviewSchema.parse(JSON.parse(readFileSync(join(dir, f), 'utf8'))));
+}
 
 function translationRows(): TranslationOverride[] {
   const dir = join(DEFAULT_CONTENT_DIR, 'translations', 'uk');

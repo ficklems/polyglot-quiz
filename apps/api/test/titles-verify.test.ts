@@ -34,6 +34,17 @@ describe('normalizeLocalTitle', () => {
     expect(normalizeLocalTitle('Титанік (фільм, 1997)')).toBe('титанік');
   });
 
+  it('treats Ukrainian у/в, і/та and з/із alternations as the same title', () => {
+    expect(normalizeLocalTitle('Утікач', 'uk')).toBe(normalizeLocalTitle('Втікач', 'uk'));
+    expect(normalizeLocalTitle('Ліло і Стіч', 'uk')).toBe(
+      normalizeLocalTitle('Ліло та Стіч', 'uk'),
+    );
+    expect(normalizeLocalTitle('В пошуках Форрестера', 'uk')).toBe(
+      normalizeLocalTitle('У пошуках Форрестера', 'uk'),
+    );
+    expect(normalizeLocalTitle('Втікач')).not.toBe(normalizeLocalTitle('Утікач'));
+  });
+
   it('keeps different words different', () => {
     expect(normalizeLocalTitle('Звіяні вітром')).not.toBe(normalizeLocalTitle('Віднесені вітром'));
   });
@@ -137,6 +148,11 @@ describe('checkEntry', () => {
     expect(result.review).toBe('draft');
     expect(result.decidedBy).toBeUndefined();
     expect(result.notes).toEqual(['UA: only Wikipedia gives a title']);
+  });
+
+  it('says when the only Ukrainian title is in Latin letters', () => {
+    const result = checkEntry(entry({ uk: { article: 'Left Behind' }, pl: {} }));
+    expect(result.notes).toEqual(['UA: title in Latin letters']);
   });
 
   it('sends namesakes and works found by another name to the reviewer', () => {
