@@ -259,6 +259,15 @@ export function smallSubcategory(lang: Language): {
   return { topicId, subId, ids: found[1] };
 }
 
+/** The explanation of the question on screen (identified by prompt and options), or null. */
+export function explanationOnScreen(
+  prompt: string,
+  optionTexts: string[],
+  lang: Language,
+): string | null {
+  return findOnScreen(prompt, optionTexts, lang).localizations[lang].explanation?.trim() || null;
+}
+
 /** A question's explanation in a language, or null when it has none. */
 export function explanationOf(questionId: string, lang: Language): string | null {
   const record = content.questions.find((q) => q.record.id === questionId)?.record;
