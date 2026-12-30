@@ -166,6 +166,43 @@ describe('migration from the v2 database', () => {
   });
 });
 
+describe('migration from the v3 database', () => {
+  // v3 = today's layout without rounds.mode: build it by dropping the column again.
+  function v3Database(): string {
+    dir = mkdtempSync(join(tmpdir(), 'pq-migration-'));
+    const path = join(dir, 'quiz.db');
+    const db = openDatabase(path, content);
+    db.exec(`
+      INSERT INTO rounds (id, topic_id, lang, score, created_at) VALUES ('r3', 'music', 'pl', 200, 1);
+      ALTER TABLE rounds DROP COLUMN mode;
+      PRAGMA user_version = 3;
+    `);
+    db.close();
+    return path;
+  }
+
+  it('adds the game mode, with every existing round counted as classic', () => {
+    const db = openDatabase(v3Database(), content);
+
+    expect(db.prepare('PRAGMA user_version').get()).toEqual({ user_version: SCHEMA_VERSION });
+    expect(db.prepare('SELECT id, mode, score FROM rounds').all()).toEqual([
+      { id: 'r3', mode: 'classic', score: 200 },
+    ]);
+    db.close();
+  });
+
+  it('is idempotent: opening it again changes nothing', () => {
+    const path = v3Database();
+    openDatabase(path, content).close();
+    const db = openDatabase(path, content);
+
+    expect(db.prepare('SELECT id, mode FROM rounds').all()).toEqual([
+      { id: 'r3', mode: 'classic' },
+    ]);
+    db.close();
+  });
+});
+
 describe('content sync', () => {
   it('marks a question that left the content as no longer served instead of deleting it', () => {
     const path = v1Database();

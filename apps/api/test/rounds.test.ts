@@ -371,6 +371,7 @@ describe('GET /api/rounds/:roundId', () => {
       topicId: 'general',
       collectionId: null,
       ranked: true,
+      mode: 'classic',
       lang: 'en',
       score: POINTS_PER_CORRECT,
       correctCount: 1,
