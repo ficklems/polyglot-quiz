@@ -34,7 +34,12 @@
       "OPEN-1fa2fa6a8f459e63f7d0",
       "OPEN-225f096b87c076f30d8d",
       "OPEN-2414dbf5dbfb01abcae2"
-    ]
+    ],
+    "result": {
+      "errors": [],
+      "accepted": true,
+      "decidedAt": "2026-12-31"
+    }
   },
   {
     "id": "S-002",
@@ -71,6 +76,11 @@
       "Under Capricorn",
       "Watchmen",
       "WKRP in Cincinnati"
-    ]
+    ],
+    "result": {
+      "errors": [],
+      "accepted": true,
+      "decidedAt": "2026-12-31"
+    }
   }
 ]
