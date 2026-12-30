@@ -19,5 +19,6 @@ describe('isSourceMode', () => {
     expect(isSourceMode('classic')).toBe(true);
     expect(isSourceMode('learning')).toBe(true);
     expect(isSourceMode('random_mix')).toBe(false);
+    expect(isSourceMode('review_mistakes')).toBe(false);
   });
 });
