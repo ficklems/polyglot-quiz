@@ -1,5 +1,5 @@
 import { beforeAll, describe, expect, it } from 'vitest';
-import { LANGUAGES, QUESTIONS_PER_ROUND, PLAYABLE_TYPES } from '@pq/shared';
+import { LANGUAGES, QUESTIONS_PER_ROUND, PLAYABLE_TYPES, type Language } from '@pq/shared';
 import { loadContent, type ContentBundle } from '../src/content/load-content';
 import { collectionPlan, matchesCollection } from '../src/content/selection';
 
@@ -11,6 +11,9 @@ beforeAll(() => {
 
 const served = (lang: (typeof LANGUAGES)[number]) =>
   content.questions.filter((q) => q.exclusions[lang].length === 0);
+
+/** content/questions/music-taylor-swift.jsonl, written for the project in phase 7c. */
+const TAYLOR_SWIFT_QUESTIONS = 47;
 
 describe('content dataset', () => {
   it('has no invalid records, structural problems or repeated ids', () => {
@@ -24,8 +27,8 @@ describe('content dataset', () => {
     expect(new Set(content.categories.map((c) => c.id)).size).toBe(31);
   });
 
-  it('imported the whole dataset plus the 45 legacy questions', () => {
-    expect(content.report.recordsRead).toBe(24_256 + 45);
+  it('imported the whole dataset, the 45 legacy questions and the questions written later', () => {
+    expect(content.report.recordsRead).toBe(24_256 + 45 + TAYLOR_SWIFT_QUESTIONS);
     expect(content.report.legacyMerge).toEqual({ legacyRecords: 45, retiredByMap: 15 });
   });
 
@@ -83,8 +86,9 @@ describe('content dataset', () => {
     }
   });
 
-  it('has 20 themed quizzes and a name for every subcategory in all three languages', () => {
-    expect(content.collections).toHaveLength(20);
+  it('has 21 themed quizzes and a name for every subcategory in all three languages', () => {
+    // The archive's 20 plus Taylor Swift (phase 7c).
+    expect(content.collections).toHaveLength(21);
     const used = new Set(content.categories.flatMap((c) => c.subcategories));
     for (const sub of used) {
       for (const lang of LANGUAGES) {
@@ -106,5 +110,77 @@ describe('content dataset', () => {
         expect(count, `${collection.id} ${lang}`).toBeGreaterThanOrEqual(plan.count);
       }
     }
+  });
+});
+
+describe('Taylor Swift questions (written for the project)', () => {
+  const written = () => content.questions.filter((q) => q.record.id.startsWith('MUSIC-TS-'));
+
+  it('are all loaded and served in every language', () => {
+    expect(written()).toHaveLength(TAYLOR_SWIFT_QUESTIONS);
+    for (const { record, exclusions } of written()) {
+      expect(exclusions, record.id).toEqual({ uk: [], en: [], pl: [] });
+    }
+  });
+
+  it('cite at least one source and stay drafts until reviewed', () => {
+    for (const { record } of written()) {
+      expect(record.sources.length, record.id).toBeGreaterThan(0);
+      expect(record.reviewStatus, record.id).toBe('draft');
+    }
+  });
+
+  it.each(LANGUAGES)('explain the answer in %s instead of only repeating it', (lang) => {
+    for (const { record } of written()) {
+      const explanation = record.localizations[lang].explanation ?? '';
+      expect(explanation.length, record.id).toBeGreaterThan(30);
+      expect(explanation, record.id).not.toMatch(
+        /^(Correct answer|Правильна відповідь|Poprawna odpowiedź)/,
+      );
+    }
+  });
+
+  it('keep album titles unchanged in every language', () => {
+    // original_name_policy.json: album, song and artist names are never translated.
+    const albums = new Set([
+      'Taylor Swift',
+      'Fearless',
+      'Speak Now',
+      'Red',
+      '1989',
+      'Reputation',
+      'Lover',
+      'Folklore',
+      'Evermore',
+      'Midnights',
+      'The Tortured Poets Department',
+      'The Life of a Showgirl',
+    ]);
+    const texts = (record: (typeof content.questions)[number]['record'], lang: Language) => {
+      const loc = record.localizations[lang];
+      return [...(loc.options ?? []), ...(loc.leftItems ?? []), ...(loc.rightItems ?? [])].map(
+        (o) => o.text,
+      );
+    };
+    let checked = 0;
+    for (const { record } of written()) {
+      texts(record, 'en').forEach((text, i) => {
+        if (!albums.has(text)) return;
+        checked++;
+        expect(texts(record, 'uk')[i], record.id).toBe(text);
+        expect(texts(record, 'pl')[i], record.id).toBe(text);
+      });
+    }
+    expect(checked).toBeGreaterThanOrEqual(40);
+  });
+
+  it.each(LANGUAGES)('fill a 30-question Taylor Swift quiz in %s', (lang) => {
+    const quiz = content.collections.find((c) => c.id === 'taylor_swift')!;
+    const count = served(lang)
+      .map((q) => q.record)
+      .filter((q) => (PLAYABLE_TYPES as readonly string[]).includes(q.type))
+      .filter((q) => matchesCollection(q, quiz)).length;
+    expect(count).toBeGreaterThanOrEqual(quiz.minimumUniqueQuestions);
+    expect(quiz.minimumUniqueQuestions).toBe(30);
   });
 });
