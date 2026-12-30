@@ -11,6 +11,8 @@ import { ThemeToggle } from '../features/settings/components/ThemeToggle';
 import { useRoundSettings } from '../features/settings/use-round-settings';
 import { useTheme } from '../features/settings/use-theme';
 import { readRecent, rememberPlayed } from '../features/quiz/recent-questions';
+import { HttpError } from '../shared/api/http';
+import { forgetUnavailable, readMistakes, rememberAnswer } from '../features/modes/mistakes';
 import { HomePage } from './HomePage';
 
 type View =
@@ -28,6 +30,8 @@ type View =
       score: number;
       correctCount: number;
       total: number;
+      /** Wrong or skipped in this round, for "retry the missed ones". */
+      missedIds: string[];
     };
 
 export function App() {
@@ -39,7 +43,24 @@ export function App() {
 
   /** Throws on failure so the caller can show the error where the player clicked. */
   const start = async (source: RoundSource, title: string) => {
-    const round = await createRound(source, lang, settings, readRecent());
+    const resolved =
+      source.kind === 'review'
+        ? {
+            kind: 'review' as const,
+            questionIds: source.questionIds ?? readMistakes()[lang].map((m) => m.id),
+          }
+        : source;
+    let round: Round;
+    try {
+      round = await createRound(resolved, lang, settings, readRecent());
+    } catch (error) {
+      // 422 for a review means none of the sent questions can be played any more.
+      if (resolved.kind === 'review' && error instanceof HttpError && error.status === 422) {
+        forgetUnavailable(lang, resolved.questionIds);
+      }
+      throw error;
+    }
+    forgetUnavailable(lang, round.unavailableIds);
     rememberPlayed(round.questions.map((q) => q.id));
     setView({ name: 'quiz', round, source, title });
   };
@@ -84,6 +105,7 @@ export function App() {
             round={view.round}
             title={view.title}
             onQuit={() => setView({ name: 'home' })}
+            onAnswered={(questionId, result) => rememberAnswer(view.round.lang, questionId, result)}
             onFinish={(r) =>
               setView({
                 name: 'result',
@@ -107,7 +129,14 @@ export function App() {
             score={view.score}
             correctCount={view.correctCount}
             total={view.total}
+            missedCount={view.missedIds.length}
             onPlayAgain={() => void playAgain(view.source, view.title)}
+            onRetryMissed={() =>
+              void playAgain(
+                { kind: 'review', questionIds: view.missedIds },
+                t('modes.review_mistakes.name'),
+              )
+            }
             onHome={() => setView({ name: 'home' })}
           />
         )}

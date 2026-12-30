@@ -127,7 +127,10 @@
     "home": "Back to topics",
     "notRanked": "Custom mixes aren’t ranked, so there is nothing to save. Play a single category or a themed quiz to get on the leaderboard.",
     "notRankedLearning": "Learning rounds aren’t ranked, so there is nothing to save. Switch to Classic to get on the leaderboard.",
-    "notRankedRandom": "A random mix isn’t ranked, so there is nothing to save. Play a single category or a themed quiz in Classic to get on the leaderboard."
+    "notRankedRandom": "A random mix isn’t ranked, so there is nothing to save. Play a single category or a themed quiz in Classic to get on the leaderboard.",
+    "notRankedReview": "Reviews aren’t ranked. Questions you answered right are off your list.",
+    "retryMissed_one": "Retry {{count}} missed question",
+    "retryMissed_other": "Retry {{count}} missed questions"
   },
   "leaderboard": {
     "open": "Leaderboard",
@@ -223,7 +226,11 @@
       "hint": "Questions from every category in equal shares. One tap to start."
     },
     "noTimer": "no timer",
-    "noTimerLabel": "No time limit"
+    "noTimerLabel": "No time limit",
+    "review_mistakes": {
+      "name": "Review mistakes",
+      "hint": "Questions you answered wrong or skipped, saved in this browser. No timer; a right answer takes a question off the list."
+    }
   },
   "randomMix": {
     "available_one": "{{count}} question from {{categories}} categories",
@@ -232,5 +239,14 @@
     "tooFew_other": "Only {{count}} questions match your settings, a round needs {{needed}}.",
     "notRanked": "Just for fun: a random mix isn’t ranked.",
     "start": "Start random mix"
+  },
+  "review": {
+    "empty": "Nothing to review yet. Questions you answer wrong, skip or run out of time on will appear here.",
+    "pending_one": "{{count}} question to review",
+    "pending_other": "{{count}} questions to review",
+    "breakdown": "Wrong: {{wrong}} · skipped: {{skipped}}",
+    "roundSize_one": "This round: {{count}} question, no timer.",
+    "roundSize_other": "This round: {{count}} questions, no timer.",
+    "start": "Start review"
   }
 }

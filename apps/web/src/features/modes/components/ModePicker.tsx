@@ -7,10 +7,11 @@ type Props = {
 };
 
 const ICONS: Record<GameMode, string> = {
-  // Stopwatch, open book, shuffle arrows.
+  // Stopwatch, open book, shuffle arrows, "repeat" arrow.
   classic: 'M12 8v5l3 2M9 2h6M12 22a8 8 0 1 0 0-16 8 8 0 0 0 0 16z',
   learning: 'M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z',
   random_mix: 'M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5',
+  review_mistakes: 'M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5',
 };
 
 /** Spec §6 main menu. Buttons carry only the name; the chosen mode is explained below them. */

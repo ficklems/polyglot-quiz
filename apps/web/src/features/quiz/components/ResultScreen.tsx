@@ -11,6 +11,7 @@ const NOT_RANKED = {
   classic: 'result.notRanked',
   learning: 'result.notRankedLearning',
   random_mix: 'result.notRankedRandom',
+  review_mistakes: 'result.notRankedReview',
 } as const satisfies Record<GameMode, string>;
 
 type Props = {
@@ -22,7 +23,11 @@ type Props = {
   score: number;
   correctCount: number;
   total: number;
+  /** Wrong or skipped questions of this round. */
+  missedCount: number;
   onPlayAgain: () => void;
+  /** Starts a review of this round's missed questions. */
+  onRetryMissed: () => void;
   onHome: () => void;
 };
 
@@ -34,7 +39,9 @@ export function ResultScreen({
   score,
   correctCount,
   total,
+  missedCount,
   onPlayAgain,
+  onRetryMissed,
   onHome,
 }: Props) {
   const { t } = useTranslation();
@@ -61,9 +68,23 @@ export function ResultScreen({
         <SaveScoreForm roundId={roundId} onSaved={setSaved} />
       )}
 
-      <button type="button" className="primary-button" onClick={onPlayAgain}>
-        {t('result.playAgain')}
-      </button>
+      {/* A review is replayed through its missed questions, not a fresh copy of the list. */}
+      {mode !== 'review_mistakes' && (
+        <button type="button" className="primary-button" onClick={onPlayAgain}>
+          {t('result.playAgain')}
+        </button>
+      )}
+      {missedCount > 0 && (
+        <button
+          type="button"
+          className={
+            mode === 'review_mistakes' ? 'primary-button' : 'secondary-button result-retry'
+          }
+          onClick={onRetryMissed}
+        >
+          {t('result.retryMissed', { count: missedCount })}
+        </button>
+      )}
       <button type="button" className="secondary-button result-home" onClick={onHome}>
         {t('result.home')}
       </button>

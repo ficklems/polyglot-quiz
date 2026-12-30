@@ -16,15 +16,22 @@ type Props = {
   round: Round;
   /** Topic, themed quiz or "custom mix". */
   title: string;
-  onFinish: (result: { score: number; correctCount: number; total: number }) => void;
+  onFinish: (result: {
+    score: number;
+    correctCount: number;
+    total: number;
+    missedIds: string[];
+  }) => void;
   onQuit: () => void;
+  /** After every answer, so Review Mistakes can keep its list. */
+  onAnswered?: (questionId: string, result: AnswerResult) => void;
 };
 
 type Phase = 'answering' | 'submitting' | 'feedback' | 'error';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
-export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
+export function QuizScreen({ round, title, onFinish, onQuit, onAnswered }: Props) {
   const { t } = useTranslation();
   const [index, setIndex] = useState(0);
   const [phase, setPhase] = useState<Phase>('answering');
@@ -32,6 +39,7 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
   const [result, setResult] = useState<AnswerResult | null>(null);
   const [score, setScore] = useState(0);
   const [correctCount, setCorrectCount] = useState(0);
+  const [missedIds, setMissedIds] = useState<string[]>([]);
   const [confirmingQuit, setConfirmingQuit] = useState(false);
 
   const question = round.questions[index];
@@ -50,20 +58,22 @@ export function QuizScreen({ round, title, onFinish, onQuit }: Props) {
         setResult(res);
         setScore(res.score);
         if (res.correct) setCorrectCount((n) => n + 1);
+        else setMissedIds((ids) => [...ids, question.id]);
+        onAnswered?.(question.id, res);
         setPhase('feedback');
       } catch (error) {
         console.error(error);
         setPhase('error');
       }
     },
-    [question, phase, round.roundId],
+    [question, phase, round.roundId, onAnswered],
   );
 
   const onTimeUp = useCallback(() => void send({ optionId: null }), [send]);
 
   const goNext = async () => {
     if (isLast) {
-      onFinish({ score, correctCount, total });
+      onFinish({ score, correctCount, total, missedIds });
       return;
     }
     try {
