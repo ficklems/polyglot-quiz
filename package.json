@@ -26,7 +26,10 @@
     "test:report": "npm run allure:generate -w @pq/tests && npm run allure:open -w @pq/tests",
     "content:report": "npm run content:report -w @pq/api && prettier --write docs/CONTENT_REPORT.md",
     "content:review-sheet": "npm run content:review-sheet -w @pq/api --",
-    "content:approve-translations": "npm run content:approve-translations -w @pq/api --"
+    "content:approve-translations": "npm run content:approve-translations -w @pq/api --",
+    "content:titles-extract": "npm run content:titles-extract -w @pq/api",
+    "content:titles-lookup": "npm run content:titles-lookup -w @pq/api",
+    "content:titles-sheet": "npm run content:titles-sheet -w @pq/api && prettier --write docs/content-review/titles.md"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
