@@ -2,6 +2,8 @@ import { QUESTIONS_PER_ROUND, TIME_LIMIT_SECONDS } from '@pq/shared';
 import { text } from '../data/i18n';
 import { categoriesWithQuestions, topicName, totalCount } from '../data/questions';
 import { expect, test } from '../fixtures';
+import type { HomePage } from '../pages/HomePage';
+import type { QuizPage } from '../pages/QuizPage';
 
 // Choice questions only (checked in quiz.spec.ts), so answers and feedback are predictable.
 const TOPIC = topicName('general', 'en');
@@ -169,5 +171,129 @@ test.describe('Random mix', () => {
 
     await expect(resultPage.notRankedNoteFor('random_mix')).toBeVisible();
     await expect(resultPage.nicknameInput).toBeHidden();
+  });
+});
+
+/** Misses the first question of a classic round (wrong answer) and leaves. Returns its text. */
+async function missOneQuestion(homePage: HomePage, quizPage: QuizPage): Promise<string> {
+  await homePage.chooseMode('classic');
+  await homePage.startRound(TOPIC);
+  const prompt = await quizPage.questionText();
+  await quizPage.answerWrongly();
+  await quizPage.quit();
+  return prompt;
+}
+
+test.describe('Review mistakes', () => {
+  test.beforeEach(async ({ homePage }) => {
+    await homePage.goto();
+  });
+
+  test('shows an empty state before any mistake', async ({ homePage }) => {
+    await homePage.chooseMode('review_mistakes');
+
+    await expect(homePage.reviewStatus).toHaveText(text('en', 'review.empty'));
+    await expect(homePage.reviewStartButton).toBeHidden();
+  });
+
+  test('a wrong answer goes on the list; a right one in the review takes it off @smoke', async ({
+    homePage,
+    quizPage,
+    resultPage,
+  }) => {
+    const prompt = await missOneQuestion(homePage, quizPage);
+    await homePage.chooseMode('review_mistakes');
+
+    await expect(homePage.reviewStatus).toHaveText(
+      text('en', 'review.pending_one', { count: '1' }),
+    );
+    await expect(
+      homePage.reviewRegion.getByText(text('en', 'review.breakdown', { wrong: '1', skipped: '0' })),
+    ).toBeVisible();
+
+    await homePage.reviewStartButton.click();
+    await expect(quizPage.topicTitle).toHaveText(text('en', 'modes.review_mistakes.name'));
+    await expect(quizPage.noTimer).toBeVisible();
+    expect(await quizPage.questionText()).toBe(prompt);
+    await quizPage.answerCorrectly();
+    await quizPage.continue();
+
+    await expect(resultPage.notRankedNoteFor('review_mistakes')).toBeVisible();
+    await expect(resultPage.anyRetryMissedButton).toBeHidden();
+    await resultPage.homeButton.click();
+    await expect(homePage.reviewStatus).toHaveText(text('en', 'review.empty'));
+  });
+
+  test('running out of time counts as skipped', async ({ page, homePage, quizPage }) => {
+    // The clock must be installed before the page loads, hence the second goto.
+    await page.clock.install();
+    await homePage.goto();
+    await homePage.startRound(TOPIC);
+    await quizPage.questionText(); // the timer starts with the question, not with the click
+    await page.clock.runFor(TIME_LIMIT_SECONDS * 1000);
+    await expect(quizPage.nextButton).toBeVisible();
+    await quizPage.quit();
+
+    await homePage.chooseMode('review_mistakes');
+
+    await expect(
+      homePage.reviewRegion.getByText(text('en', 'review.breakdown', { wrong: '0', skipped: '1' })),
+    ).toBeVisible();
+  });
+
+  test('a wrong answer in the review keeps the question on the list', async ({
+    homePage,
+    quizPage,
+    resultPage,
+  }) => {
+    await missOneQuestion(homePage, quizPage);
+    await homePage.chooseMode('review_mistakes');
+    await homePage.reviewStartButton.click();
+
+    await quizPage.answerWrongly();
+    await quizPage.continue();
+
+    await expect(resultPage.retryMissedButton(1)).toBeVisible();
+    await expect(resultPage.playAgainButton).toBeHidden();
+    await resultPage.homeButton.click();
+    await expect(homePage.reviewStatus).toHaveText(
+      text('en', 'review.pending_one', { count: '1' }),
+    );
+  });
+
+  test('the list survives a reload and belongs to its language', async ({
+    page,
+    homePage,
+    quizPage,
+  }) => {
+    await missOneQuestion(homePage, quizPage);
+
+    await page.reload();
+    await homePage.chooseMode('review_mistakes');
+    await expect(homePage.reviewStatus).toHaveText(
+      text('en', 'review.pending_one', { count: '1' }),
+    );
+
+    await homePage.switchLanguage('pl');
+    await expect(
+      page
+        .getByRole('region', { name: text('pl', 'modes.review_mistakes.name') })
+        .getByRole('status'),
+    ).toHaveText(text('pl', 'review.empty'));
+  });
+
+  test('"Retry missed" on the result replays exactly the missed questions, untimed', async ({
+    homePage,
+    quizPage,
+    resultPage,
+  }) => {
+    await homePage.startRound(TOPIC);
+    await quizPage.playToTheEnd('wrong', QUESTIONS_PER_ROUND);
+
+    await resultPage.retryMissedButton(QUESTIONS_PER_ROUND).click();
+
+    await expect(quizPage.topicTitle).toHaveText(text('en', 'modes.review_mistakes.name'));
+    await expect(quizPage.progress).toHaveAttribute('aria-valuemax', String(QUESTIONS_PER_ROUND));
+    await expect(quizPage.noTimer).toBeVisible();
   });
 });

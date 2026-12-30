@@ -9,7 +9,7 @@ const FEATURES: Record<string, string> = {
   home: 'Home: categories and themed quizzes',
   'round-settings': 'Round settings: region, difficulty, length',
   quiz: 'Quiz round',
-  modes: 'Game modes: learning, random mix',
+  modes: 'Game modes: learning, random mix, review mistakes',
   leaderboard: 'Leaderboard',
   topics: 'Topics and health',
   catalog: 'Catalog',
