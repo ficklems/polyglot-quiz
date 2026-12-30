@@ -91,7 +91,8 @@
    {
     "wikidata": "Q386042",
     "year": 1997,
-    "links": 16
+    "links": 16,
+    "uk": "12 розгніваних чоловіків"
    }
   ]
  },
@@ -162,12 +163,15 @@
    {
     "wikidata": "Q664787",
     "year": 1956,
-    "links": 26
+    "links": 26,
+    "uk": "1984",
+    "pl": "1984"
    },
    {
     "wikidata": "Q123574470",
     "year": 2023,
-    "links": 9
+    "links": 9,
+    "uk": "1984"
    },
    {
     "wikidata": "Q30602434",
@@ -294,7 +298,8 @@
    {
     "wikidata": "Q247130",
     "year": 1957,
-    "links": 30
+    "links": 30,
+    "pl": "15:10 do Yumy"
    }
   ]
  },
@@ -365,7 +370,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Trzecia planeta od słońca» and Wikipedia article «Trzecia planeta od Słońca» differ"
   ],
   "wikidata": "Q870490",
   "uk": {
@@ -440,7 +445,8 @@
   "alternatives": [
    {
     "wikidata": "Q30890794",
-    "links": 6
+    "links": 6,
+    "uk": "60 хвилин"
    },
    {
     "wikidata": "Q4641672",
@@ -556,7 +562,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Різдвяна пісня в прозі, або різдвяне оповідання з привидами» and Wikipedia article «Різдвяна пісня в прозі, або Різдвяне оповідання з привидами» differ"
   ],
   "wikidata": "Q62879",
   "year": 1843,
@@ -614,7 +620,8 @@
    {
     "wikidata": "Q25340020",
     "year": 1972,
-    "links": 2
+    "links": 2,
+    "pl": "Wigilijna opowieść"
    },
    {
     "wikidata": "Q139856420",
@@ -660,10 +667,8 @@
    "OPEN-0caa7a3585feefe5e76d"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q181086",
   "year": 1971,
   "uk": {
@@ -680,7 +685,9 @@
    {
     "wikidata": "Q692557",
     "year": 1962,
-    "links": 52
+    "links": 52,
+    "uk": "Механічний апельсин",
+    "pl": "Mechaniczna pomarańcza"
    }
   ]
  },
@@ -851,7 +858,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Їх власна ліга» and Wikipedia article «Їхня власна ліга» differ"
   ],
   "wikidata": "Q1306472",
   "year": 1992,
@@ -987,7 +994,9 @@
    {
     "wikidata": "Q25340369",
     "year": 2017,
-    "links": 27
+    "links": 27,
+    "uk": "Низка злощасних подій",
+    "pl": "Seria niefortunnych zdarzeń"
    }
   ]
  },
@@ -1052,17 +1061,21 @@
    {
     "wikidata": "Q873186",
     "year": 1937,
-    "links": 40
+    "links": 40,
+    "uk": "Народження зірки",
+    "pl": "Narodziny gwiazdy"
    },
    {
     "wikidata": "Q1305622",
     "year": 1954,
-    "links": 36
+    "links": 36,
+    "pl": "Narodziny gwiazdy"
    },
    {
     "wikidata": "Q300568",
     "year": 1976,
-    "links": 30
+    "links": 30,
+    "pl": "Narodziny gwiazdy"
    }
   ]
  },
@@ -1279,7 +1292,8 @@
     "links": 1
    },
    {
-    "wikidata": "Q142443792",
+    "wikidata": "Q60664035",
+    "year": 1977,
     "links": 0
    }
   ]
@@ -1418,7 +1432,8 @@
    {
     "wikidata": "Q21197880",
     "year": 2016,
-    "links": 20
+    "links": 20,
+    "pl": "Nianie w akcji"
    }
   ]
  },
@@ -1524,7 +1539,8 @@
    {
     "wikidata": "Q9142883",
     "year": 1981,
-    "links": 1
+    "links": 1,
+    "pl": "Airport"
    }
   ]
  },
@@ -1619,9 +1635,8 @@
    "OPEN-2263dc6c3070f81ba187"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -1650,7 +1665,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Alf» and Wikipedia article «ALF» differ"
   ],
   "wikidata": "Q264221",
   "year": 1986,
@@ -1696,7 +1711,8 @@
    {
     "wikidata": "Q1771103",
     "year": 2009,
-    "links": 9
+    "links": 9,
+    "pl": "Alice"
    },
    {
     "wikidata": "Q3284310",
@@ -1733,10 +1749,9 @@
    "OPEN-f89810a371fada34ae0e"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
-   "UA label and Wikipedia article differ"
+   "UA label «Аліса в Країні чудес» and Wikipedia article «Аліса в Країні Чудес» differ"
   ],
   "wikidata": "Q189875",
   "year": 1951,
@@ -1754,17 +1769,22 @@
    {
     "wikidata": "Q174385",
     "year": 2010,
-    "links": 72
+    "links": 72,
+    "uk": "Аліса в Країні Чудес",
+    "pl": "Alicja w Krainie Czarów"
    },
    {
     "wikidata": "Q660237",
     "year": 1999,
-    "links": 23
+    "links": 23,
+    "uk": "Аліса у Дивокраї",
+    "pl": "Alicja w Krainie Czarów"
    },
    {
     "wikidata": "Q1120277",
     "year": 1933,
-    "links": 20
+    "links": 20,
+    "pl": "Alicja w Krainie Czarów"
    }
   ]
  },
@@ -1794,7 +1814,8 @@
    {
     "wikidata": "Q2096569",
     "year": 1972,
-    "links": 23
+    "links": 23,
+    "pl": "Przygody Alicji w Krainie Czarów"
    }
   ]
  },
@@ -1857,7 +1878,8 @@
    {
     "wikidata": "Q9355134",
     "year": 1998,
-    "links": 2
+    "links": 2,
+    "pl": "Taekwondo"
    },
    {
     "wikidata": "Q143039478",
@@ -1913,7 +1935,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Obcy - decydujące starcie» and Wikipedia article «Obcy – decydujące starcie» differ"
   ],
   "wikidata": "Q104814",
   "year": 1986,
@@ -2183,7 +2205,8 @@
   "alternatives": [
    {
     "wikidata": "Q451831",
-    "links": 19
+    "links": 19,
+    "pl": "Amadeusz"
    },
    {
     "wikidata": "Q125894924",
@@ -2201,7 +2224,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Амелi» and Wikipedia article «Амелі» differ"
   ],
   "wikidata": "Q484048",
   "year": 2001,
@@ -2252,8 +2275,8 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ",
-   "PL label and Wikipedia article differ"
+   "UA label «Топ-модель по-американськи» and Wikipedia article «Топмодель по-американськи» differ",
+   "PL label «America's Next Top Model» and Wikipedia article «America’s Next Top Model» differ"
   ],
   "wikidata": "Q31426",
   "uk": {
@@ -2314,7 +2337,7 @@
   "status": "found",
   "notes": [
    "Matched by an alternative English name",
-   "UA label and Wikipedia article differ"
+   "UA label «Американський тато» and Wikipedia article «Американський тато!» differ"
   ],
   "wikidata": "Q210311",
   "uk": {
@@ -2337,7 +2360,9 @@
   ],
   "review": "draft",
   "status": "found",
-  "notes": [],
+  "notes": [
+   "UA title is in Latin letters: check the release title"
+  ],
   "wikidata": "Q201052",
   "uk": {
    "title": "American Idol",
@@ -2392,10 +2417,8 @@
    "OPEN-a7bda58ebcb5b94fe478"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q220713",
   "year": 1999,
   "uk": {
@@ -2410,7 +2433,9 @@
   "alternatives": [
    {
     "wikidata": "Q115187",
-    "links": 30
+    "links": 30,
+    "uk": "Американський пиріг",
+    "pl": "American Pie"
    }
   ]
  },
@@ -2616,7 +2641,9 @@
    {
     "wikidata": "Q486591",
     "year": 1956,
-    "links": 32
+    "links": 32,
+    "uk": "Анастасія",
+    "pl": "Anastazja"
    },
    {
     "wikidata": "Q48672825",
@@ -2715,8 +2742,8 @@
   "status": "ambiguous",
   "notes": [
    "Several works with this title: check which one the questions mean",
-   "UA label and Wikipedia article differ",
-   "PL label and Wikipedia article differ"
+   "UA label «І не лишилось жодного» and Wikipedia article «Таємниця Індіанського острова» differ",
+   "PL label «Dziesięciu Murzynków» and Wikipedia article «I nie było już nikogo» differ"
   ],
   "wikidata": "Q214132",
   "year": 1939,
@@ -2734,11 +2761,13 @@
    {
     "wikidata": "Q2517672",
     "year": 1945,
-    "links": 27
+    "links": 27,
+    "uk": "І не лишилось жодного"
    },
    {
     "wikidata": "Q16154183",
-    "links": 24
+    "links": 24,
+    "uk": "І не лишилось жодного"
    },
    {
     "wikidata": "Q445795",
@@ -3253,7 +3282,9 @@
    {
     "wikidata": "Q224733",
     "year": 1965,
-    "links": 9
+    "links": 9,
+    "uk": "Арієль",
+    "pl": "Ariel"
    },
    {
     "wikidata": "Q121863673",
@@ -3262,7 +3293,8 @@
    {
     "wikidata": "Q2385110",
     "year": 1941,
-    "links": 9
+    "links": 9,
+    "uk": "Аріель"
    }
   ]
  },
@@ -3348,7 +3380,8 @@
    {
     "wikidata": "Q4069546",
     "year": 1962,
-    "links": 3
+    "links": 3,
+    "uk": "Армагеддон"
    },
    {
     "wikidata": "Q93737990",
@@ -3457,7 +3490,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Хребти Безумства» and Wikipedia article «У горах божевілля» differ"
   ],
   "wikidata": "Q786586",
   "year": 1936,
@@ -3524,7 +3557,8 @@
    {
     "wikidata": "Q4071918",
     "year": 1986,
-    "links": 9
+    "links": 9,
+    "uk": "Атака"
    },
    {
     "wikidata": "Q83615923",
@@ -3567,7 +3601,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Напад помідорів-вбивць!» and Wikipedia article «Напад помідорів-убивць» differ"
   ],
   "wikidata": "Q543365",
   "year": 1978,
@@ -3657,12 +3691,14 @@
    {
     "wikidata": "Q3630994",
     "year": 1916,
-    "links": 12
+    "links": 12,
+    "pl": "Avatar"
    },
    {
     "wikidata": "Q4055418",
     "year": 2004,
-    "links": 6
+    "links": 6,
+    "uk": "Кібервійни"
    },
    {
     "wikidata": "Q16529732",
@@ -3698,7 +3734,8 @@
   "alternatives": [
    {
     "wikidata": "Q109608844",
-    "links": 32
+    "links": 32,
+    "uk": "Аватар: Останній захисник"
    }
   ]
  },
@@ -4306,10 +4343,9 @@
    "OPEN-4108c764b0bee2e4f25f"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
-   "UA label and Wikipedia article differ"
+   "UA label «Battlestar Galactica» and Wikipedia article «Зоряний крейсер «Галактика»» differ"
   ],
   "wikidata": "Q237072",
   "uk": {
@@ -4325,7 +4361,9 @@
   "alternatives": [
    {
     "wikidata": "Q2367132",
-    "links": 26
+    "links": 26,
+    "uk": "Зоряний крейсер «Галактика»",
+    "pl": "Battlestar Galactica"
    },
    {
     "wikidata": "Q746240",
@@ -4450,10 +4488,8 @@
    "OPEN-9229b6f8e32293e8268a"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q179673",
   "year": 1991,
   "uk": {
@@ -4470,17 +4506,23 @@
    {
     "wikidata": "Q19946102",
     "year": 2017,
-    "links": 60
+    "links": 60,
+    "uk": "Красуня і Чудовисько",
+    "pl": "Piękna i Bestia"
    },
    {
     "wikidata": "Q927048",
     "year": 1946,
-    "links": 31
+    "links": 31,
+    "uk": "Красуня і чудовисько",
+    "pl": "Piękna i Bestia"
    },
    {
     "wikidata": "Q3206615",
     "year": 2014,
-    "links": 24
+    "links": 24,
+    "uk": "Красуня і чудовисько",
+    "pl": "Piękna i Bestia"
    }
   ]
  },
@@ -4550,8 +4592,8 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ",
-   "PL label and Wikipedia article differ"
+   "UA label «Бітлджус» and Wikipedia article «Бітлджюс» differ",
+   "PL label «Sok z Żuka» and Wikipedia article «Sok z żuka» differ"
   ],
   "wikidata": "Q320384",
   "year": 1988,
@@ -4650,7 +4692,8 @@
    {
     "wikidata": "Q250954",
     "year": 1998,
-    "links": 15
+    "links": 15,
+    "pl": "Pokochać"
    },
    {
     "wikidata": "Q16039606",
@@ -4660,7 +4703,8 @@
    {
     "wikidata": "Q4271476",
     "year": 1965,
-    "links": 4
+    "links": 4,
+    "uk": "Кохана"
    }
   ]
  },
@@ -4672,9 +4716,8 @@
    "OPEN-6884f31271754bfa3d5f"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -4796,7 +4839,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Поліцейський з Беверлі-Гіллз» and Wikipedia article «Поліцейський із Беверлі-Гіллз» differ"
   ],
   "wikidata": "Q722267",
   "year": 1984,
@@ -4842,8 +4885,8 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ",
-   "PL label and Wikipedia article differ"
+   "UA label «Район Беверлі-Гілз» and Wikipedia article «Район Беверлі-Гіллз» differ",
+   "PL label «Beverly Hills» and Wikipedia article «Beverly Hills, 90210» differ"
   ],
   "wikidata": "Q117590",
   "uk": {
@@ -5025,7 +5068,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Wielka Szóstka» and Wikipedia article «Wielka szóstka» differ"
   ],
   "wikidata": "Q13091172",
   "year": 2014,
@@ -5457,12 +5500,14 @@
    {
     "wikidata": "Q3213874",
     "year": 2004,
-    "links": 5
+    "links": 5,
+    "pl": "Gong wu"
    },
    {
     "wikidata": "Q4927563",
     "year": 2007,
-    "links": 5
+    "links": 5,
+    "pl": "Bracia krwi"
    },
    {
     "wikidata": "Q3790915",
@@ -5488,7 +5533,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Кривавий алмаз» and Wikipedia article «Кривавий діамант» differ"
   ],
   "wikidata": "Q74958",
   "year": 2006,
@@ -5939,7 +5984,9 @@
    {
     "wikidata": "Q1254404",
     "year": 1973,
-    "links": 10
+    "links": 10,
+    "uk": "Дракула Брема Стокера",
+    "pl": "Bram Stoker’s Dracula"
    }
   ]
  },
@@ -5955,7 +6002,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Merida waleczna» and Wikipedia article «Merida Waleczna» differ"
   ],
   "wikidata": "Q126796",
   "year": 2012,
@@ -5978,7 +6025,8 @@
    {
     "wikidata": "Q4958339",
     "year": 1994,
-    "links": 4
+    "links": 4,
+    "pl": "Brave, The Film"
    }
   ]
  },
@@ -5994,7 +6042,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Який чудесний світ новий!» and Wikipedia article «Прекрасний новий світ» differ"
   ],
   "wikidata": "Q191949",
   "year": 1932,
@@ -6058,7 +6106,8 @@
    {
     "wikidata": "Q3643943",
     "year": 1925,
-    "links": 8
+    "links": 8,
+    "uk": "Хоробре серце"
    }
   ]
  },
@@ -6119,7 +6168,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Śniadanie u Tiffany'ego» and Wikipedia article «Śniadanie u Tiffany’ego» differ"
   ],
   "wikidata": "Q193066",
   "year": 1961,
@@ -6146,7 +6195,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Сніданок для чемпіонів» and Wikipedia article «Сніданок чемпіонів» differ"
   ],
   "wikidata": "Q788777",
   "year": 1973,
@@ -6226,11 +6275,13 @@
    {
     "wikidata": "Q477296",
     "year": 1950,
-    "links": 25
+    "links": 25,
+    "pl": "Złamana strzała"
    },
    {
     "wikidata": "Q3209024",
-    "links": 3
+    "links": 3,
+    "pl": "Złamana strzała"
    }
   ]
  },
@@ -6585,7 +6636,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Рок табір» and Wikipedia article «Рок-табір» differ"
   ],
   "wikidata": "Q217250",
   "year": 2008,
@@ -6654,7 +6705,7 @@
   "status": "ambiguous",
   "notes": [
    "Several works with this title: check which one the questions mean",
-   "UA label and Wikipedia article differ"
+   "UA label «Мис Страху» and Wikipedia article «Мис страху» differ"
   ],
   "wikidata": "Q501995",
   "year": 1991,
@@ -6672,7 +6723,9 @@
    {
     "wikidata": "Q529106",
     "year": 1962,
-    "links": 40
+    "links": 40,
+    "uk": "Мис Страху",
+    "pl": "Przylądek strachu"
    },
    {
     "wikidata": "Q5748202",
@@ -6688,10 +6741,8 @@
    "OPEN-22a4189ad9aaa8e8000c"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q1425815",
   "year": 1935,
   "uk": {
@@ -6708,12 +6759,15 @@
    {
     "wikidata": "Q2621164",
     "year": 1922,
-    "links": 18
+    "links": 18,
+    "uk": "Одіссея капітана Блада",
+    "pl": "Kapitan Blood"
    },
    {
     "wikidata": "Q3220825",
     "year": 1960,
-    "links": 11
+    "links": 11,
+    "uk": "Капітан"
    },
    {
     "wikidata": "Q5036567",
@@ -6822,10 +6876,8 @@
    "OPEN-8fadbaaae53bbda774ea"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q162672",
   "year": 1976,
   "uk": {
@@ -6842,17 +6894,23 @@
    {
     "wikidata": "Q45384",
     "year": 2013,
-    "links": 36
+    "links": 36,
+    "uk": "Керрі",
+    "pl": "Carrie"
    },
    {
     "wikidata": "Q2530984",
     "year": 1952,
-    "links": 20
+    "links": 20,
+    "uk": "Керрі",
+    "pl": "Siostra Carrie"
    },
    {
     "wikidata": "Q1045023",
     "year": 2002,
-    "links": 19
+    "links": 19,
+    "uk": "Керрі",
+    "pl": "Carrie"
    }
   ]
  },
@@ -7015,7 +7073,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Спіймай мене, якщо зможеш» and Wikipedia article «Впіймай мене, якщо зможеш» differ"
   ],
   "wikidata": "Q208108",
   "year": 2002,
@@ -7044,7 +7102,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Пастка на дурнів» and Wikipedia article «Пастка-22» differ"
   ],
   "wikidata": "Q278208",
   "year": 1961,
@@ -7137,9 +7195,8 @@
    "OPEN-997777416bfaf16cf3df"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -7188,7 +7245,7 @@
   "status": "found",
   "notes": [
    "No UA title on Wikidata: keep the original or find the release title",
-   "PL label and Wikipedia article differ"
+   "PL label «Chappelle's Show» and Wikipedia article «Chappelle’s Show» differ"
   ],
   "wikidata": "Q1062804",
   "uk": {},
@@ -7215,7 +7272,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Чарлі і шоколадна фабрика» and Wikipedia article «Чарлі та шоколадна фабрика» differ"
   ],
   "wikidata": "Q218235",
   "year": 2005,
@@ -7270,7 +7327,8 @@
   "alternatives": [
    {
     "wikidata": "Q137737",
-    "links": 13
+    "links": 13,
+    "pl": "Aniołki Charliego"
    }
   ]
  },
@@ -7302,7 +7360,9 @@
   "alternatives": [
    {
     "wikidata": "Q53162693",
-    "links": 20
+    "links": 20,
+    "uk": "Чародійки",
+    "pl": "Charmed"
    }
   ]
  },
@@ -7423,7 +7483,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Паломництво Чайльд Гарольда» and Wikipedia article «Чайльд Гарольдова мандрівка» differ"
   ],
   "wikidata": "Q1072741",
   "year": 1812,
@@ -7597,10 +7657,8 @@
    "OPEN-a27e575e04e052f88b15"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q191753",
   "year": 1950,
   "uk": {
@@ -7617,17 +7675,23 @@
    {
     "wikidata": "Q15046091",
     "year": 2015,
-    "links": 55
+    "links": 55,
+    "uk": "Попелюшка",
+    "pl": "Kopciuszek"
    },
    {
     "wikidata": "Q83973483",
     "year": 2021,
-    "links": 26
+    "links": 26,
+    "uk": "Попелюшка",
+    "pl": "Kopciuszek"
    },
    {
     "wikidata": "Q620231",
     "year": 1947,
-    "links": 21
+    "links": 21,
+    "uk": "Попелюшка",
+    "pl": "Kopciuszek"
    }
   ]
  },
@@ -7712,20 +7776,19 @@
    "OPEN-74711e33102d587a9327"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
-  "wikidata": "Q125968472",
-  "year": 2023,
+  "wikidata": "Q5123660",
+  "year": 2001,
   "uk": {},
   "pl": {},
   "alternatives": [
    {
-    "wikidata": "Q5123660",
-    "year": 2001,
+    "wikidata": "Q125968472",
+    "year": 2023,
     "links": 2
    },
    {
@@ -7767,7 +7830,8 @@
    {
     "wikidata": "Q1100499",
     "year": 1999,
-    "links": 14
+    "links": 14,
+    "pl": "Kleopatra"
    }
   ]
  },
@@ -7858,7 +7922,8 @@
    {
     "wikidata": "Q3627717",
     "year": 2012,
-    "links": 15
+    "links": 15,
+    "pl": "Koktajl"
    },
    {
     "wikidata": "Q5139691",
@@ -7917,8 +7982,9 @@
   "status": "found",
   "notes": [
    "Matched by an alternative English name",
-   "UA label and Wikipedia article differ",
-   "PL label and Wikipedia article differ"
+   "UA label «Code Geass» and Wikipedia article «Code Geass: Lelouch of the Rebellion» differ",
+   "PL label «Code Geass» and Wikipedia article «Code Geass: Lelouch of the Rebellion» differ",
+   "UA title is in Latin letters: check the release title"
   ],
   "wikidata": "Q4384067",
   "uk": {
@@ -7941,7 +8007,9 @@
   ],
   "review": "draft",
   "status": "found",
-  "notes": [],
+  "notes": [
+   "UA title is in Latin letters: check the release title"
+  ],
   "wikidata": "Q738305",
   "uk": {
    "title": "Codename: Kids Next Door",
@@ -8195,10 +8263,8 @@
    "OPEN-8abecd4458ac00b4b664"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q309003",
   "year": 1982,
   "uk": {
@@ -8215,7 +8281,9 @@
    {
     "wikidata": "Q1123629",
     "year": 2011,
-    "links": 37
+    "links": 37,
+    "uk": "Конан-варвар",
+    "pl": "Conan Barbarzyńca"
    }
   ]
  },
@@ -8537,7 +8605,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Криміналісти: мислити як злочинець» and Wikipedia article «Криміналісти: Мислити як злочинець» differ"
   ],
   "wikidata": "Q202141",
   "uk": {
@@ -8672,7 +8740,8 @@
    {
     "wikidata": "Q5189900",
     "year": 2006,
-    "links": 2
+    "links": 2,
+    "pl": "Z niezwykłym okrucieństwem"
    }
   ]
  },
@@ -8684,9 +8753,8 @@
    "OPEN-bd7f9f567e8fcab8635a"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -8720,7 +8788,7 @@
   "status": "found",
   "notes": [
    "Matched by an alternative English name",
-   "UA label and Wikipedia article differ"
+   "UA label «C.S.I.: Місце злочину Маямі» and Wikipedia article «CSI: Місце злочину. Маямі» differ"
   ],
   "wikidata": "Q189411",
   "uk": {
@@ -8911,7 +8979,9 @@
   "alternatives": [
    {
     "wikidata": "Q726735",
-    "links": 21
+    "links": 21,
+    "uk": "Даллас",
+    "pl": "Dallas"
    }
   ]
  },
@@ -9099,11 +9169,12 @@
   "pl": {},
   "alternatives": [
    {
-    "wikidata": "Q5223536",
-    "links": 1
+    "wikidata": "Q30918820",
+    "links": 1,
+    "pl": "Dark of the Moon"
    },
    {
-    "wikidata": "Q30918820",
+    "wikidata": "Q5223536",
     "links": 1
    },
    {
@@ -9579,7 +9650,7 @@
   "status": "found",
   "notes": [
    "No UA title on Wikidata: keep the original or find the release title",
-   "PL label and Wikipedia article differ"
+   "PL label «Degrassi» and Wikipedia article «Degrassi: Nowe pokolenie» differ"
   ],
   "wikidata": "Q1182912",
   "uk": {},
@@ -9923,7 +9994,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Wirujacy seks» and Wikipedia article «Dirty Dancing» differ"
   ],
   "wikidata": "Q253978",
   "year": 1987,
@@ -9941,7 +10012,8 @@
    {
     "wikidata": "Q25352057",
     "year": 2017,
-    "links": 12
+    "links": 12,
+    "pl": "Dirty Dancing"
    },
    {
     "wikidata": "Q113414441",
@@ -10002,7 +10074,8 @@
    {
     "wikidata": "Q2712648",
     "year": 1971,
-    "links": 17
+    "links": 17,
+    "uk": "Брудний Гаррі"
    },
    {
     "wikidata": "Q123305573",
@@ -10029,7 +10102,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Плаский світ» and Wikipedia article «Дискосвіт» differ"
   ],
   "wikidata": "Q3257270",
   "year": 1983,
@@ -10253,7 +10326,9 @@
    {
     "wikidata": "Q518901",
     "year": 1957,
-    "links": 22
+    "links": 22,
+    "uk": "Дон Кіхот",
+    "pl": "Don Kichot"
    },
    {
     "wikidata": "Q3415590",
@@ -10292,7 +10367,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Доні Браско» and Wikipedia article «Донні Браско» differ"
   ],
   "wikidata": "Q738456",
   "year": 1997,
@@ -10397,9 +10472,8 @@
    "OPEN-633e13838d940550a4a0"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -10534,7 +10608,9 @@
   ],
   "review": "draft",
   "status": "found",
-  "notes": [],
+  "notes": [
+   "UA title is in Latin letters: check the release title"
+  ],
   "wikidata": "Q239506",
   "uk": {
    "title": "Dragon Ball",
@@ -10637,7 +10713,7 @@
   "status": "ambiguous",
   "notes": [
    "Several works with this title: check which one the questions mean",
-   "UA label and Wikipedia article differ"
+   "UA label «Мрії» and Wikipedia article «Сни» differ"
   ],
   "wikidata": "Q418809",
   "year": 1990,
@@ -10655,7 +10731,9 @@
    {
     "wikidata": "Q265203",
     "year": 1955,
-    "links": 21
+    "links": 21,
+    "uk": "Жіночі мрії",
+    "pl": "Marzenia kobiet"
    },
    {
     "wikidata": "Q129759798",
@@ -10665,7 +10743,8 @@
    {
     "wikidata": "Q131109042",
     "year": 2025,
-    "links": 16
+    "links": 16,
+    "uk": "Мрії"
    }
   ]
  },
@@ -10814,7 +10893,9 @@
    {
     "wikidata": "Q24284798",
     "year": 2019,
-    "links": 47
+    "links": 47,
+    "uk": "Дамбо",
+    "pl": "Dumbo"
    }
   ]
  },
@@ -10828,10 +10909,8 @@
    "FILM_TV-EXT-00075"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q60834962",
   "year": 2021,
   "uk": {
@@ -10848,12 +10927,15 @@
    {
     "wikidata": "Q114819",
     "year": 1984,
-    "links": 60
+    "links": 60,
+    "uk": "Дюна",
+    "pl": "Diuna"
    },
    {
     "wikidata": "Q65212698",
     "year": 1989,
-    "links": 3
+    "links": 3,
+    "uk": "Бархан"
    }
   ]
  },
@@ -10987,7 +11069,8 @@
    {
     "wikidata": "Q26797463",
     "year": 2016,
-    "links": 18
+    "links": 18,
+    "uk": "Землетрус"
    }
   ]
  },
@@ -11143,10 +11226,8 @@
    "OPEN-a04a2978408266dded27"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q618617",
   "year": 1991,
   "uk": {
@@ -11163,7 +11244,9 @@
    {
     "wikidata": "Q195219",
     "year": 1594,
-    "links": 15
+    "links": 15,
+    "uk": "Едуард II",
+    "pl": "Edward II"
    }
   ]
  },
@@ -11241,12 +11324,14 @@
    {
     "wikidata": "Q623252",
     "year": 1988,
-    "links": 15
+    "links": 15,
+    "pl": "El Dorado"
    },
    {
     "wikidata": "Q1141075",
     "year": 1921,
-    "links": 13
+    "links": 13,
+    "uk": "Ельдорадо"
    },
    {
     "wikidata": "Q1324081",
@@ -11421,11 +11506,11 @@
     "links": 2
    },
    {
-    "wikidata": "Q5372710",
+    "wikidata": "Q123735705",
     "links": 1
    },
    {
-    "wikidata": "Q5372711",
+    "wikidata": "Q5372710",
     "links": 1
    }
   ]
@@ -11478,9 +11563,8 @@
    "OPEN-9ffe3ba0c60f89cd7b80"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -11494,12 +11578,12 @@
     "links": 2
    },
    {
-    "wikidata": "Q5375850",
-    "year": 1995,
+    "wikidata": "Q112739472",
     "links": 1
    },
    {
-    "wikidata": "Q112739472",
+    "wikidata": "Q5375850",
+    "year": 1995,
     "links": 1
    }
   ]
@@ -11552,7 +11636,8 @@
    {
     "wikidata": "Q5375873",
     "year": 2007,
-    "links": 5
+    "links": 5,
+    "pl": "End of the Line"
    }
   ]
  },
@@ -11664,7 +11749,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Послання до римлян» and Wikipedia article «Послання до Римлян» differ"
   ],
   "wikidata": "Q48203",
   "uk": {
@@ -12222,7 +12307,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Гріфіни» and Wikipedia article «Сім'янин» differ"
   ],
   "wikidata": "Q5930",
   "uk": {
@@ -12269,8 +12354,7 @@
     "links": 3
    },
    {
-    "wikidata": "Q16652021",
-    "year": 2012,
+    "wikidata": "Q115945787",
     "links": 2
    }
   ]
@@ -12315,7 +12399,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Фанні Гілл» and Wikipedia article «Фанні Хілл» differ"
   ],
   "wikidata": "Q1395765",
   "year": 1748,
@@ -12627,7 +12711,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Поле його мрії» and Wikipedia article «Поле чудес» differ"
   ],
   "wikidata": "Q517958",
   "year": 1989,
@@ -12777,7 +12861,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «1-е послання до коринтян» and Wikipedia article «1-ше послання до Коринтян» differ"
   ],
   "wikidata": "Q80355",
   "uk": {
@@ -12961,7 +13045,8 @@
   "alternatives": [
    {
     "wikidata": "Q5459720",
-    "links": 10
+    "links": 10,
+    "pl": "Nowe przygody Flippera"
    }
   ]
  },
@@ -13149,9 +13234,8 @@
    "OPEN-03ddd44c12ea5cc83d3b"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -13202,7 +13286,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «У прольоті» and Wikipedia article «В прольоті» differ"
   ],
   "wikidata": "Q201379",
   "year": 2008,
@@ -13235,7 +13319,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Форрест Гамп» and Wikipedia article «Форрест Ґамп» differ"
   ],
   "wikidata": "Q134773",
   "year": 1994,
@@ -13252,7 +13336,9 @@
    {
     "wikidata": "Q552213",
     "year": 1986,
-    "links": 25
+    "links": 25,
+    "uk": "Форрест Ґамп",
+    "pl": "Forrest Gump"
    }
   ]
  },
@@ -13358,17 +13444,23 @@
    {
     "wikidata": "Q124393045",
     "year": 2025,
-    "links": 41
+    "links": 41,
+    "uk": "Франкенштайн",
+    "pl": "Frankenstein"
    },
    {
     "wikidata": "Q833180",
     "year": 1994,
-    "links": 34
+    "links": 34,
+    "uk": "Франкенштейн Мері Шеллі",
+    "pl": "Frankenstein"
    },
    {
     "wikidata": "Q1757429",
     "year": 1992,
-    "links": 11
+    "links": 11,
+    "uk": "Франкенштейн",
+    "pl": "Frankenstein"
    }
   ]
  },
@@ -13563,7 +13655,8 @@
    {
     "wikidata": "Q29015042",
     "year": 2016,
-    "links": 5
+    "links": 5,
+    "uk": "П'ятниця"
    },
    {
     "wikidata": "Q5503477",
@@ -13589,10 +13682,9 @@
    "OPEN-9f901d24a17219cebbb4"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
-   "UA label and Wikipedia article differ"
+   "UA label «П'ятниця 13-е» and Wikipedia article «П'ятниця, 13-те» differ"
   ],
   "wikidata": "Q1243029",
   "year": 1980,
@@ -13610,7 +13702,9 @@
    {
     "wikidata": "Q1454815",
     "year": 2009,
-    "links": 39
+    "links": 39,
+    "uk": "П'ятниця, 13-те",
+    "pl": "Piątek, trzynastego"
    },
    {
     "wikidata": "Q59733171",
@@ -13673,7 +13767,8 @@
    {
     "wikidata": "Q5504143",
     "year": 2012,
-    "links": 5
+    "links": 5,
+    "pl": "Przyjaciółki"
    },
    {
     "wikidata": "Q105712867",
@@ -13781,7 +13876,9 @@
    {
     "wikidata": "Q887961",
     "year": 2010,
-    "links": 22
+    "links": 22,
+    "uk": "Замерзлі",
+    "pl": "Frozen"
    },
    {
     "wikidata": "Q3089291",
@@ -13881,7 +13978,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Суцільнометалева оболонка» and Wikipedia article «Цілісно-металева оболонка» differ"
   ],
   "wikidata": "Q243439",
   "year": 1987,
@@ -13923,7 +14020,9 @@
    {
     "wikidata": "Q2505015",
     "year": 1977,
-    "links": 16
+    "links": 16,
+    "uk": "Аферисти Дік та Джейн розважаються",
+    "pl": "Dick i Jane"
    }
   ]
  },
@@ -14041,8 +14140,8 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ",
-   "PL label and Wikipedia article differ"
+   "UA label «Загальна лікарня» and Wikipedia article «Головний госпіталь» differ",
+   "PL label «General Hospital» and Wikipedia article «Szpital miejski» differ"
   ],
   "wikidata": "Q1136370",
   "uk": {
@@ -14078,7 +14177,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Джордж з джунглів» and Wikipedia article «Джордж із джунглів» differ"
   ],
   "wikidata": "Q225260",
   "year": 1997,
@@ -14360,7 +14459,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Та, що говорить із привидами» and Wikipedia article «Та, що говорить з привидами» differ"
   ],
   "wikidata": "Q318649",
   "uk": {
@@ -14429,7 +14528,9 @@
    {
     "wikidata": "Q20120108",
     "year": 2016,
-    "links": 44
+    "links": 44,
+    "uk": "Мисливці на привидів",
+    "pl": "Ghostbusters: Pogromcy duchów"
    },
    {
     "wikidata": "Q118174925",
@@ -14524,7 +14625,7 @@
   "status": "found",
   "notes": [
    "No UA title on Wikidata: keep the original or find the release title",
-   "PL label and Wikipedia article differ"
+   "PL label «Wyspa Giligana» and Wikipedia article «Wyspa Gilligana» differ"
   ],
   "wikidata": "Q1141741",
   "uk": {},
@@ -14585,9 +14686,8 @@
    "OPEN-257e0f6f324f69e48736"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -14670,7 +14770,8 @@
    {
     "wikidata": "Q1479218",
     "year": 1992,
-    "links": 15
+    "links": 15,
+    "pl": "Gladiator"
    },
    {
     "wikidata": "Q140371749",
@@ -14692,10 +14793,8 @@
    "OPEN-2a050b4521782e233093"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q7731172",
   "year": 2014,
   "uk": {
@@ -14712,12 +14811,16 @@
    {
     "wikidata": "Q24075",
     "year": 1998,
-    "links": 49
+    "links": 49,
+    "uk": "Ґодзілла",
+    "pl": "Godzilla"
    },
    {
     "wikidata": "Q860461",
     "year": 1954,
-    "links": 48
+    "links": 48,
+    "uk": "Ґодзілла",
+    "pl": "Godzilla"
    }
   ]
  },
@@ -14812,7 +14915,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Звіяні вітром» and Wikipedia article «Віднесені вітром» differ"
   ],
   "wikidata": "Q2875",
   "year": 1939,
@@ -14859,7 +14962,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Доброго ранку» and Wikipedia article «Доброго ранку, В'єтнаме» differ"
   ],
   "wikidata": "Q741878",
   "year": 1987,
@@ -14914,7 +15017,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Розумник Вілл Хантінг» and Wikipedia article «Розумник Вілл Гантінг» differ"
   ],
   "wikidata": "Q193835",
   "year": 1997,
@@ -15427,7 +15530,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Gunsmoke» and Wikipedia article «Strzały w Dodge City» differ"
   ],
   "wikidata": "Q29641",
   "uk": {
@@ -15510,10 +15613,9 @@
    "OPEN-8bcb59d8f2e3ec59d64b"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
-   "UA label and Wikipedia article differ"
+   "UA label «Геловін» and Wikipedia article «Хелловін» differ"
   ],
   "wikidata": "Q221103",
   "year": 1978,
@@ -15531,16 +15633,22 @@
    {
     "wikidata": "Q909063",
     "year": 2007,
-    "links": 35
+    "links": 35,
+    "uk": "Хелловін",
+    "pl": "Halloween"
    },
    {
     "wikidata": "Q20666646",
     "year": 2018,
-    "links": 34
+    "links": 34,
+    "uk": "Хелловін",
+    "pl": "Halloween"
    },
    {
     "wikidata": "Q1364022",
-    "links": 22
+    "links": 22,
+    "uk": "Хелловін",
+    "pl": "Halloween"
    }
   ]
  },
@@ -15627,7 +15735,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Умілець Менні» and Wikipedia article «Майстер Менні» differ"
   ],
   "wikidata": "Q1068815",
   "uk": {
@@ -15670,7 +15778,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Ганна та її сестри» and Wikipedia article «Ханна та її сестри» differ"
   ],
   "wikidata": "Q845057",
   "year": 1986,
@@ -15701,7 +15809,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Ганна Монтана» and Wikipedia article «Ханна Монтана» differ"
   ],
   "wikidata": "Q126631",
   "year": 2006,
@@ -15915,10 +16023,8 @@
    "OPEN-6d5e124945b90a65e7ee"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q47209",
   "year": 1998,
   "uk": {
@@ -15935,7 +16041,9 @@
    {
     "wikidata": "Q102244",
     "year": 2002,
-    "links": 94
+    "links": 94,
+    "uk": "Гаррі Поттер і таємна кімната",
+    "pl": "Harry Potter i Komnata Tajemnic"
    }
   ]
  },
@@ -16158,9 +16266,8 @@
    "OPEN-3195708309664942b88b"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title"
   ],
   "wikidata": "Q696870",
@@ -16173,7 +16280,8 @@
   "alternatives": [
    {
     "wikidata": "Q2345633",
-    "links": 14
+    "links": 14,
+    "pl": "He-Man i władcy wszechświata"
    },
    {
     "wikidata": "Q108549399",
@@ -16223,7 +16331,8 @@
    {
     "wikidata": "Q4417246",
     "year": 1993,
-    "links": 7
+    "links": 7,
+    "pl": "Jądro ciemności"
    },
    {
     "wikidata": "Q5824483",
@@ -16233,7 +16342,8 @@
    {
     "wikidata": "Q9335417",
     "year": 1998,
-    "links": 1
+    "links": 1,
+    "pl": "Serce Mroku"
    }
   ]
  },
@@ -16247,9 +16357,8 @@
    "OPEN-20861d423431ce6fe59e"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title"
   ],
   "wikidata": "Q637180",
@@ -16264,7 +16373,8 @@
    {
     "wikidata": "Q1305546",
     "year": 1943,
-    "links": 27
+    "links": 27,
+    "pl": "Niebiosa mogą zaczekać"
    },
    {
     "wikidata": "Q123705300",
@@ -16318,7 +16428,7 @@
   "status": "found",
   "notes": [
    "No UA title on Wikidata: keep the original or find the release title",
-   "PL label and Wikipedia article differ"
+   "PL label «Hell's Kitchen» and Wikipedia article «Hell’s Kitchen» differ"
   ],
   "wikidata": "Q1012139",
   "uk": {},
@@ -16542,7 +16652,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Рівно ополудні» and Wikipedia article «Рівно опівдні» differ"
   ],
   "wikidata": "Q245208",
   "year": 1952,
@@ -16560,12 +16670,14 @@
    {
     "wikidata": "Q3505057",
     "year": 2009,
-    "links": 5
+    "links": 5,
+    "pl": "W samo południe"
    },
    {
     "wikidata": "Q20092609",
     "year": 2000,
-    "links": 3
+    "links": 3,
+    "uk": "Рівно опівдні"
    },
    {
     "wikidata": "Q14756867",
@@ -16608,7 +16720,8 @@
    {
     "wikidata": "Q577646",
     "year": 2006,
-    "links": 16
+    "links": 16,
+    "pl": "High School Musical"
    }
   ]
  },
@@ -16741,8 +16854,8 @@
   "notes": [
    "Matched by an alternative English name",
    "Several works with this title: check which one the questions mean",
-   "UA label and Wikipedia article differ",
-   "PL label and Wikipedia article differ"
+   "UA label «Путівник Галактикою» and Wikipedia article «Путівник по Галактиці» differ",
+   "PL label «Autostopem przez galaktykę» and Wikipedia article «Autostopem przez Galaktykę» differ"
   ],
   "wikidata": "Q25169",
   "year": 1979,
@@ -16760,7 +16873,9 @@
    {
     "wikidata": "Q3107329",
     "year": 1979,
-    "links": 46
+    "links": 46,
+    "uk": "Путівник по Галактиці для космотуристів",
+    "pl": "Autostopem przez Galaktykę"
    }
   ]
  },
@@ -16822,7 +16937,9 @@
   "alternatives": [
    {
     "wikidata": "Q3627883",
-    "links": 22
+    "links": 22,
+    "uk": "Сам удома",
+    "pl": "Sam w domu"
    }
   ]
  },
@@ -17042,8 +17159,8 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ",
-   "PL label and Wikipedia article differ"
+   "UA label «Накурені у дим» and Wikipedia article «Накурені в дим» differ",
+   "PL label «Super zioło» and Wikipedia article «Superzioło» differ"
   ],
   "wikidata": "Q1541605",
   "year": 2001,
@@ -17825,12 +17942,12 @@
   "pl": {},
   "alternatives": [
    {
-    "wikidata": "Q124542006",
-    "year": 2023,
+    "wikidata": "Q142500330",
     "links": 0
    },
    {
-    "wikidata": "Q142500330",
+    "wikidata": "Q124542006",
+    "year": 2023,
     "links": 0
    }
   ]
@@ -17994,7 +18111,8 @@
    {
     "wikidata": "Q826943",
     "year": 1975,
-    "links": 6
+    "links": 6,
+    "pl": "Skarb Hitlera"
    },
    {
     "wikidata": "Q543799",
@@ -18230,10 +18348,8 @@
    "OPEN-30568f57efeb9243a9ce"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q25136484",
   "year": 2017,
   "uk": {
@@ -18250,17 +18366,22 @@
    {
     "wikidata": "Q602288",
     "year": 1986,
-    "links": 49
+    "links": 49,
+    "uk": "Воно",
+    "pl": "To"
    },
    {
     "wikidata": "Q1131225",
     "year": 1990,
-    "links": 40
+    "links": 40,
+    "uk": "Воно",
+    "pl": "To"
    },
    {
     "wikidata": "Q2439201",
     "year": 1927,
-    "links": 23
+    "links": 23,
+    "uk": "Це"
    }
   ]
  },
@@ -18390,15 +18511,15 @@
   "pl": {},
   "alternatives": [
    {
-    "wikidata": "Q138570429",
-    "links": 0
-   },
-   {
     "wikidata": "Q139741202",
     "links": 0
    },
    {
     "wikidata": "Q140269025",
+    "links": 0
+   },
+   {
+    "wikidata": "Q138570429",
     "links": 0
    }
   ]
@@ -18577,7 +18698,8 @@
    {
     "wikidata": "Q6166233",
     "year": 1975,
-    "links": 8
+    "links": 8,
+    "uk": "Щелепи"
    }
   ]
  },
@@ -18644,7 +18766,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Джеррі Магуайер» and Wikipedia article «Джеррі Магвайр» differ"
   ],
   "wikidata": "Q329131",
   "year": 1996,
@@ -18687,7 +18809,8 @@
    {
     "wikidata": "Q11695672",
     "year": 1992,
-    "links": 5
+    "links": 5,
+    "pl": "Dziewczyna z Jersey"
    }
   ]
  },
@@ -18958,17 +19081,21 @@
    {
     "wikidata": "Q1215745",
     "year": 1959,
-    "links": 29
+    "links": 29,
+    "uk": "Подорож до центру Землі",
+    "pl": "Podróż do wnętrza Ziemi"
    },
    {
     "wikidata": "Q2478003",
     "year": 2008,
-    "links": 8
+    "links": 8,
+    "uk": "Подорож до центру Землі"
    },
    {
     "wikidata": "Q6296477",
     "year": 1989,
-    "links": 7
+    "links": 7,
+    "uk": "Подорож до центру Землі"
    }
   ]
  },
@@ -19046,9 +19173,8 @@
    "OPEN-b9f7763af2c95bbb6d84"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -19311,9 +19437,8 @@
    "OPEN-27d625aa5c05e8eba23e"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -19501,7 +19626,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Mordercze klowny z kosmosu» and Wikipedia article «Krwiożercze klauny z kosmosu» differ"
   ],
   "wikidata": "Q2171744",
   "year": 1988,
@@ -19555,9 +19680,8 @@
    "OPEN-72cd09c1d0d18f4e7427"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -19673,7 +19797,8 @@
   "alternatives": [
    {
     "wikidata": "Q140660842",
-    "links": 6
+    "links": 6,
+    "uk": "Бетмен: Падіння лицаря"
    },
    {
     "wikidata": "Q139980195",
@@ -19693,7 +19818,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Трошки вагітна» and Wikipedia article «Трішки вагітна» differ"
   ],
   "wikidata": "Q222800",
   "year": 2007,
@@ -19978,7 +20103,9 @@
    {
     "wikidata": "Q56596746",
     "year": 2019,
-    "links": 36
+    "links": 36,
+    "uk": "Леді та Блудько",
+    "pl": "Zakochany kundel"
    }
   ]
  },
@@ -19992,8 +20119,8 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ",
-   "PL label and Wikipedia article differ"
+   "UA label «Коханець леді Чатерлей» and Wikipedia article «Коханець леді Чаттерлей» differ",
+   "PL label «Kochanek Lady Chatterley» and Wikipedia article «Kochanek lady Chatterley» differ"
   ],
   "wikidata": "Q750670",
   "year": 1928,
@@ -20011,17 +20138,20 @@
    {
     "wikidata": "Q113482264",
     "year": 2022,
-    "links": 20
+    "links": 20,
+    "uk": "Коханець леді Чаттерлей"
    },
    {
     "wikidata": "Q652215",
     "year": 1981,
-    "links": 16
+    "links": 16,
+    "uk": "Коханець леді Чаттерлей"
    },
    {
     "wikidata": "Q20899485",
     "year": 2015,
-    "links": 12
+    "links": 12,
+    "uk": "Коханець леді Чаттерлей"
    }
   ]
  },
@@ -20127,11 +20257,13 @@
    {
     "wikidata": "Q17632428",
     "year": 2013,
-    "links": 8
+    "links": 8,
+    "pl": "Lassie i przyjaciele"
    },
    {
     "wikidata": "Q299372",
-    "links": 7
+    "links": 7,
+    "uk": "Лессі"
    },
    {
     "wikidata": "Q140331734",
@@ -20445,7 +20577,9 @@
   ],
   "review": "draft",
   "status": "found",
-  "notes": [],
+  "notes": [
+   "UA title is in Latin letters: check the release title"
+  ],
   "wikidata": "Q1027525",
   "uk": {
    "title": "Left Behind",
@@ -20460,7 +20594,8 @@
    {
     "wikidata": "Q2307461",
     "year": 1995,
-    "links": 5
+    "links": 5,
+    "pl": "Dzień zagłady"
    },
    {
     "wikidata": "Q131516835",
@@ -20621,7 +20756,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Життя, Всесвіт і все інше» and Wikipedia article «Життя, Всесвіт та все інше» differ"
   ],
   "wikidata": "Q721",
   "year": 1982,
@@ -20916,12 +21051,14 @@
   "alternatives": [
    {
     "wikidata": "Q132521516",
-    "links": 12
+    "links": 12,
+    "uk": "Будиночок у прерії"
    },
    {
     "wikidata": "Q3134470",
     "year": 2007,
-    "links": 6
+    "links": 6,
+    "pl": "Domek na prerii"
    }
   ]
  },
@@ -20936,7 +21073,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Mała Miss» and Wikipedia article «Mała miss» differ"
   ],
   "wikidata": "Q192073",
   "year": 2006,
@@ -20963,9 +21100,8 @@
    "OPEN-fe91d3e87e617ad9abea"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -20980,7 +21116,8 @@
    },
    {
     "wikidata": "Q1622572",
-    "links": 7
+    "links": 7,
+    "pl": "Małe kobietki"
    },
    {
     "wikidata": "Q47000761",
@@ -21120,7 +21257,8 @@
   "alternatives": [
    {
     "wikidata": "Q2547946",
-    "links": 9
+    "links": 9,
+    "pl": "Na południe od Brazos"
    }
   ]
  },
@@ -21138,7 +21276,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Дивись» and Wikipedia article «Дивись, хто говорить» differ"
   ],
   "wikidata": "Q1324330",
   "year": 1989,
@@ -21207,7 +21345,9 @@
    {
     "wikidata": "Q1194122",
     "year": 1990,
-    "links": 15
+    "links": 15,
+    "uk": "Зрушення по фазі",
+    "pl": "Zwariowani detektywi"
    }
   ]
  },
@@ -21254,7 +21394,9 @@
    {
     "wikidata": "Q378913",
     "year": 1978,
-    "links": 39
+    "links": 39,
+    "uk": "Володар перснів",
+    "pl": "Władca Pierścieni"
    }
   ]
  },
@@ -21329,7 +21471,8 @@
    {
     "wikidata": "Q1199794",
     "year": 1933,
-    "links": 22
+    "links": 22,
+    "uk": "Загублений горизонт"
    },
    {
     "wikidata": "Q2649324",
@@ -21372,7 +21515,8 @@
   "alternatives": [
    {
     "wikidata": "Q536137",
-    "links": 22
+    "links": 22,
+    "pl": "Zagubieni w kosmosie"
    }
   ]
  },
@@ -21612,7 +21756,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «M*A*S*H» and Wikipedia article «Польовий шпиталь» differ"
   ],
   "wikidata": "Q494244",
   "uk": {
@@ -21694,7 +21838,8 @@
   "alternatives": [
    {
     "wikidata": "Q25397002",
-    "links": 29
+    "links": 29,
+    "pl": "MacGyver"
    }
   ]
  },
@@ -21951,7 +22096,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Малкольм у центрі уваги» and Wikipedia article «Малькольм у центрі уваги» differ"
   ],
   "wikidata": "Q242596",
   "uk": {
@@ -22044,7 +22189,8 @@
    {
     "wikidata": "Q870551",
     "year": 1929,
-    "links": 30
+    "links": 30,
+    "pl": "Sokół maltański"
    },
    {
     "wikidata": "Q74315",
@@ -22220,7 +22366,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Marley i Ja» and Wikipedia article «Marley i ja» differ"
   ],
   "wikidata": "Q1129290",
   "year": 2008,
@@ -22286,7 +22432,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «M*A*S*H» and Wikipedia article «Польовий шпиталь» differ"
   ],
   "wikidata": "Q494085",
   "year": 1970,
@@ -23005,10 +23151,8 @@
    "OPEN-0c9c78c9118599cdcbee"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q725552",
   "year": 1990,
   "uk": {
@@ -23025,7 +23169,9 @@
    {
     "wikidata": "Q596874",
     "year": 1987,
-    "links": 38
+    "links": 38,
+    "uk": "Мізері",
+    "pl": "Misery"
    },
    {
     "wikidata": "Q3539674",
@@ -23106,7 +23252,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Vaiana: Skarb Oceanu» and Wikipedia article «Vaiana: Skarb oceanu» differ"
   ],
   "wikidata": "Q18647981",
   "year": 2016,
@@ -23124,12 +23270,15 @@
    {
     "wikidata": "Q118996994",
     "year": 2026,
-    "links": 33
+    "links": 33,
+    "uk": "Ваяна",
+    "pl": "Vaiana"
    },
    {
     "wikidata": "Q1941360",
     "year": 1926,
-    "links": 17
+    "links": 17,
+    "pl": "Moana"
    },
    {
     "wikidata": "Q3859712",
@@ -23248,7 +23397,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Усмішка Мони Лізи» and Wikipedia article «Посмішка Мони Лізи» differ"
   ],
   "wikidata": "Q642546",
   "year": 2003,
@@ -23322,10 +23471,8 @@
    "OPEN-1ba1e1feebf979882120"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q459057",
   "year": 2003,
   "uk": {
@@ -23342,12 +23489,15 @@
    {
     "wikidata": "Q116687945",
     "year": 2023,
-    "links": 26
+    "links": 26,
+    "uk": "Монстр",
+    "pl": "Monster"
    },
    {
     "wikidata": "Q47321771",
     "year": 2018,
-    "links": 9
+    "links": 9,
+    "pl": "Potwór"
    },
    {
     "wikidata": "Q15982937",
@@ -23463,7 +23613,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Літаючий Цирк Монті Пайтона» and Wikipedia article «Літаючий цирк Монті Пайтона» differ"
   ],
   "wikidata": "Q16401",
   "uk": {
@@ -23547,11 +23697,14 @@
    {
     "wikidata": "Q63862159",
     "year": 2021,
-    "links": 42
+    "links": 42,
+    "uk": "Мортал Комбат",
+    "pl": "Mortal Kombat"
    },
    {
     "wikidata": "Q55623810",
-    "links": 5
+    "links": 5,
+    "uk": "Mortal Kombat"
    }
   ]
  },
@@ -23695,7 +23848,7 @@
   "status": "found",
   "notes": [
    "No UA title on Wikidata: keep the original or find the release title",
-   "PL label and Wikipedia article differ"
+   "PL label «Murderball - gra o życie» and Wikipedia article «Murderball – gra o życie» differ"
   ],
   "wikidata": "Q4385060",
   "year": 2005,
@@ -23925,7 +24078,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Na imię mi Earl» and Wikipedia article «Mam na imię Earl» differ"
   ],
   "wikidata": "Q34659",
   "uk": {
@@ -24216,7 +24369,8 @@
    {
     "wikidata": "Q112135851",
     "year": 1990,
-    "links": 0
+    "links": 0,
+    "uk": "Наутілус"
    },
    {
     "wikidata": "Q139958221",
@@ -24258,9 +24412,8 @@
    "OPEN-2ad8912bf1e6b5adf397"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -24293,9 +24446,8 @@
    "OPEN-e5c2e55c47e7b8bbcc85"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -24500,9 +24652,8 @@
    "OPEN-bbfe4a82b7c2e637b7ac"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -24616,8 +24767,8 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ",
-   "PL label and Wikipedia article differ"
+   "UA label «Більше, ніж секс» and Wikipedia article «Більше ніж секс» differ",
+   "PL label «Sex Story» and Wikipedia article «Sex story» differ"
   ],
   "wikidata": "Q474087",
   "year": 2011,
@@ -24673,7 +24824,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Заціпка Норбіта» and Wikipedia article «Норбіт» differ"
   ],
   "wikidata": "Q1129534",
   "year": 2007,
@@ -24741,7 +24892,8 @@
    {
     "wikidata": "Q1809958",
     "year": 2009,
-    "links": 17
+    "links": 17,
+    "pl": "Notorious"
    },
    {
     "wikidata": "Q14757058",
@@ -25013,7 +25165,7 @@
   "status": "ambiguous",
   "notes": [
    "Several works with this title: check which one the questions mean",
-   "UA label and Wikipedia article differ"
+   "UA label «У дорозі» and Wikipedia article «В дорозі» differ"
   ],
   "wikidata": "Q743180",
   "year": 1957,
@@ -25031,16 +25183,19 @@
    {
     "wikidata": "Q938858",
     "year": 2012,
-    "links": 33
-   },
-   {
-    "wikidata": "Q3053673",
-    "year": 1887,
-    "links": 7
+    "links": 33,
+    "uk": "На дорозі",
+    "pl": "W drodze"
    },
    {
     "wikidata": "Q135686753",
     "year": 2025,
+    "links": 7,
+    "pl": "W drodze"
+   },
+   {
+    "wikidata": "Q3053673",
+    "year": 1887,
     "links": 7
    }
   ]
@@ -25141,7 +25296,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Політ над гніздом зозулі» and Wikipedia article «Над зозулиним гніздом» differ"
   ],
   "wikidata": "Q857313",
   "year": 1962,
@@ -25226,7 +25381,7 @@
   "status": "found",
   "notes": [
    "No UA title on Wikidata: keep the original or find the release title",
-   "PL label and Wikipedia article differ"
+   "PL label «One Life to Live» and Wikipedia article «Tylko jedno życie» differ"
   ],
   "wikidata": "Q624611",
   "uk": {},
@@ -25246,7 +25401,8 @@
   "review": "draft",
   "status": "ambiguous",
   "notes": [
-   "Several works with this title: check which one the questions mean"
+   "Several works with this title: check which one the questions mean",
+   "UA title is in Latin letters: check the release title"
   ],
   "wikidata": "Q109526557",
   "uk": {
@@ -25311,7 +25467,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Відкрий очі» and Wikipedia article «Розплющ очі» differ"
   ],
   "wikidata": "Q1136400",
   "year": 1997,
@@ -25432,7 +25588,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Zwyczajni ludzie» and Wikipedia article «Zwykli ludzie» differ"
   ],
   "wikidata": "Q503313",
   "year": 1980,
@@ -25509,10 +25665,8 @@
    "OPEN-6e790b750a257908b829"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q1620244",
   "year": 1940,
   "uk": {
@@ -25529,7 +25683,9 @@
    {
     "wikidata": "Q1755219",
     "year": 1938,
-    "links": 19
+    "links": 19,
+    "uk": "Наше містечко",
+    "pl": "Nasze miasto"
    },
    {
     "wikidata": "Q18156426",
@@ -25664,10 +25820,8 @@
    "LITERATURE-00011"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q1339346",
   "year": 1834,
   "uk": {
@@ -25684,12 +25838,16 @@
    {
     "wikidata": "Q938510",
     "year": 1999,
-    "links": 20
+    "links": 20,
+    "uk": "Пан Тадеуш",
+    "pl": "Pan Tadeusz"
    },
    {
     "wikidata": "Q7129684",
     "year": 1928,
-    "links": 9
+    "links": 9,
+    "uk": "Пан Тадеуш",
+    "pl": "Pan Tadeusz"
    }
   ]
  },
@@ -25703,7 +25861,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Втрачений рай» and Wikipedia article «Утрачений рай» differ"
   ],
   "wikidata": "Q28754",
   "year": 1667,
@@ -25721,7 +25879,8 @@
    {
     "wikidata": "Q14623562",
     "year": 2014,
-    "links": 17
+    "links": 17,
+    "uk": "Ескобар: Втрачений рай"
    },
    {
     "wikidata": "Q140936452",
@@ -25763,12 +25922,14 @@
    {
     "wikidata": "Q1194793",
     "year": 1982,
-    "links": 10
+    "links": 10,
+    "uk": "Паразит"
    },
    {
     "wikidata": "Q11291444",
     "year": 2004,
-    "links": 2
+    "links": 2,
+    "pl": "Pasożyt"
    }
   ]
  },
@@ -26105,10 +26266,8 @@
    "OPEN-a27e575e04e052f88b15"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q270470",
   "year": 1953,
   "uk": {
@@ -26125,12 +26284,16 @@
    {
     "wikidata": "Q1364029",
     "year": 2003,
-    "links": 38
+    "links": 38,
+    "uk": "Пітер Пен",
+    "pl": "Piotruś Pan"
    },
    {
     "wikidata": "Q1537132",
     "year": 1924,
-    "links": 26
+    "links": 26,
+    "uk": "Пітер Пен",
+    "pl": "Piotruś Pan"
    },
    {
     "wikidata": "Q3376796",
@@ -26165,7 +26328,8 @@
   "alternatives": [
    {
     "wikidata": "Q7176506",
-    "links": 10
+    "links": 10,
+    "pl": "Piotruś Królik"
    },
    {
     "wikidata": "Q71631579",
@@ -26542,7 +26706,8 @@
    {
     "wikidata": "Q7206259",
     "year": 1994,
-    "links": 2
+    "links": 2,
+    "uk": "Покахонтас"
    },
    {
     "wikidata": "Q17615920",
@@ -26586,7 +26751,9 @@
    {
     "wikidata": "Q17410299",
     "year": 2015,
-    "links": 28
+    "links": 28,
+    "uk": "На гребені хвилі",
+    "pl": "Point Break - na fali"
    }
   ]
  },
@@ -26614,7 +26781,8 @@
   "alternatives": [
    {
     "wikidata": "Q846649",
-    "links": 9
+    "links": 9,
+    "pl": "Pokémon"
    },
    {
     "wikidata": "Q97138261",
@@ -27095,7 +27263,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Program ochrony Księżniczek» and Wikipedia article «Program ochrony księżniczek» differ"
   ],
   "wikidata": "Q549859",
   "year": 2009,
@@ -27173,7 +27341,7 @@
   "status": "found",
   "notes": [
    "No UA title on Wikidata: keep the original or find the release title",
-   "PL label and Wikipedia article differ"
+   "PL label «Projekt Runway» and Wikipedia article «Project Runway» differ"
   ],
   "wikidata": "Q1122661",
   "uk": {},
@@ -27253,7 +27421,9 @@
    {
     "wikidata": "Q979196",
     "year": 1998,
-    "links": 30
+    "links": 30,
+    "uk": "Психо",
+    "pl": "Psychol"
    },
    {
     "wikidata": "Q56561533",
@@ -27444,7 +27614,8 @@
   "alternatives": [
    {
     "wikidata": "Q113903645",
-    "links": 11
+    "links": 11,
+    "uk": "Квантовий стрибок"
    }
   ]
  },
@@ -27472,7 +27643,9 @@
    {
     "wikidata": "Q2392914",
     "year": 1985,
-    "links": 10
+    "links": 10,
+    "uk": "Квір",
+    "pl": "Pedał"
    },
    {
     "wikidata": "Q140584009",
@@ -27712,7 +27885,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Wściekły byk» and Wikipedia article «Wściekły Byk» differ"
   ],
   "wikidata": "Q220780",
   "year": 1980,
@@ -27835,7 +28008,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Виховуючи Арізону» and Wikipedia article «Виховуючи Аризону» differ"
   ],
   "wikidata": "Q670439",
   "year": 1987,
@@ -27908,7 +28081,8 @@
    {
     "wikidata": "Q4128977",
     "year": 1986,
-    "links": 2
+    "links": 2,
+    "uk": "Викуп"
    }
   ]
  },
@@ -28108,7 +28282,9 @@
    {
     "wikidata": "Q65091288",
     "year": 2020,
-    "links": 23
+    "links": 23,
+    "uk": "Ребекка",
+    "pl": "Rebeka"
    },
    {
     "wikidata": "Q8906087",
@@ -28180,7 +28356,8 @@
    {
     "wikidata": "Q553920",
     "year": 2012,
-    "links": 30
+    "links": 30,
+    "pl": "Czerwony świt"
    }
   ]
  },
@@ -28328,15 +28505,16 @@
    {
     "wikidata": "Q48780736",
     "year": 1948,
-    "links": 4
+    "links": 4,
+    "uk": "Чудовисько",
+    "pl": "Potwór"
    },
    {
     "wikidata": "Q90169506",
     "links": 2
    },
    {
-    "wikidata": "Q759598",
-    "year": 1996,
+    "wikidata": "Q19096859",
     "links": 1
    }
   ]
@@ -28647,10 +28825,8 @@
    "ANIMATION-EXT-00022"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q19090",
   "year": 1973,
   "uk": {
@@ -28666,17 +28842,23 @@
    {
     "wikidata": "Q223559",
     "year": 2010,
-    "links": 59
+    "links": 59,
+    "uk": "Робін Гуд",
+    "pl": "Robin Hood"
    },
    {
     "wikidata": "Q28811584",
     "year": 2018,
-    "links": 38
+    "links": 38,
+    "uk": "Робін Гуд",
+    "pl": "Robin Hood: Początek"
    },
    {
     "wikidata": "Q689658",
     "year": 1991,
-    "links": 22
+    "links": 22,
+    "uk": "Робін Гуд",
+    "pl": "Robin Hood"
    }
   ]
  },
@@ -28715,7 +28897,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Robin Hood - książę złodziei» and Wikipedia article «Robin Hood: Książę złodziei» differ"
   ],
   "wikidata": "Q486822",
   "year": 1991,
@@ -28772,10 +28954,8 @@
    "OPEN-230d294b81eb9937eda2"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q372514",
   "year": 1987,
   "uk": {
@@ -28792,7 +28972,9 @@
    {
     "wikidata": "Q864518",
     "year": 2014,
-    "links": 43
+    "links": 43,
+    "uk": "Робокоп",
+    "pl": "RoboCop"
    },
    {
     "wikidata": "Q16673014",
@@ -28855,7 +29037,9 @@
    {
     "wikidata": "Q1078084",
     "year": 1976,
-    "links": 31
+    "links": 31,
+    "uk": "Роккі",
+    "pl": "Rocky"
    },
    {
     "wikidata": "Q7355720",
@@ -29044,7 +29228,8 @@
    {
     "wikidata": "Q7366275",
     "year": 2012,
-    "links": 4
+    "links": 4,
+    "pl": "Miejsce na górze"
    }
   ]
  },
@@ -29177,7 +29362,7 @@
   "status": "found",
   "notes": [
    "No UA title on Wikidata: keep the original or find the release title",
-   "PL label and Wikipedia article differ"
+   "PL label «Rudolph, the Red-Nosed Reindeer» and Wikipedia article «Rudolf – renifer z czerwonym noskiem» differ"
   ],
   "wikidata": "Q726898",
   "year": 1964,
@@ -29222,7 +29407,8 @@
   "alternatives": [
    {
     "wikidata": "Q97357676",
-    "links": 16
+    "links": 16,
+    "pl": "Pełzaki"
    }
   ]
  },
@@ -29261,9 +29447,8 @@
    "OPEN-419d9a844f8d4912b719"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -29383,9 +29568,8 @@
    "OPEN-555dc3415df198786e59"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -29411,7 +29595,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Сабріна — маленька відьмочка» and Wikipedia article «Сабріна — юна відьма» differ"
   ],
   "wikidata": "Q383104",
   "uk": {
@@ -29461,12 +29645,15 @@
    {
     "wikidata": "Q28233477",
     "year": 2017,
-    "links": 25
+    "links": 25,
+    "uk": "Сахара"
    },
    {
     "wikidata": "Q769280",
     "year": 1943,
-    "links": 23
+    "links": 23,
+    "uk": "Сахара",
+    "pl": "Sahara"
    },
    {
     "wikidata": "Q1573413",
@@ -29746,7 +29933,9 @@
   "alternatives": [
    {
     "wikidata": "Q1145690",
-    "links": 38
+    "links": 38,
+    "uk": "Пила",
+    "pl": "Piła"
    }
   ]
  },
@@ -29803,10 +29992,8 @@
    "OPEN-c5b67f212f280eae80e7"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q47075",
   "year": 1983,
   "uk": {
@@ -29823,7 +30010,9 @@
    {
     "wikidata": "Q471306",
     "year": 1932,
-    "links": 39
+    "links": 39,
+    "uk": "Обличчя зі шрамом",
+    "pl": "Człowiek z blizną"
    }
   ]
  },
@@ -29855,11 +30044,13 @@
    {
     "wikidata": "Q131450198",
     "year": 2026,
-    "links": 29
+    "links": 29,
+    "uk": "Дуже страшне кіно"
    },
    {
     "wikidata": "Q82269",
-    "links": 13
+    "links": 13,
+    "uk": "Дуже страшне кіно"
    }
   ]
  },
@@ -29941,7 +30132,8 @@
    {
     "wikidata": "Q128504",
     "year": 1974,
-    "links": 28
+    "links": 28,
+    "uk": "Запах жінки"
    }
   ]
  },
@@ -29990,10 +30182,8 @@
    "OPEN-f2858a70b90c82c798c6"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q27411",
   "year": 1996,
   "uk": {
@@ -30010,7 +30200,9 @@
    {
     "wikidata": "Q88563268",
     "year": 2022,
-    "links": 40
+    "links": 40,
+    "uk": "Крик",
+    "pl": "Krzyk"
    },
    {
     "wikidata": "Q7438875",
@@ -30608,7 +30800,7 @@
   "notes": [
    "Matched by an alternative English name",
    "Several works with this title: check which one the questions mean",
-   "UA label and Wikipedia article differ"
+   "UA label «Сьоґун» and Wikipedia article «Шьоґун» differ"
   ],
   "wikidata": "Q56276181",
   "uk": {
@@ -30624,7 +30816,9 @@
   "alternatives": [
    {
     "wikidata": "Q1778567",
-    "links": 18
+    "links": 18,
+    "uk": "Сьоґун",
+    "pl": "Szogun"
    }
   ]
  },
@@ -30835,9 +31029,8 @@
    "OPEN-cdd192f4eda9145a8ce3"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -30947,12 +31140,14 @@
    {
     "wikidata": "Q1630067",
     "year": 2008,
-    "links": 13
+    "links": 13,
+    "pl": "Skóra"
    },
    {
     "wikidata": "Q931122",
     "year": 2008,
-    "links": 7
+    "links": 7,
+    "uk": "Скін"
    },
    {
     "wikidata": "Q950686",
@@ -30986,7 +31181,8 @@
    {
     "wikidata": "Q113297020",
     "year": 2022,
-    "links": 5
+    "links": 5,
+    "uk": "З моєї шкіри"
    },
    {
     "wikidata": "Q3820007",
@@ -31112,7 +31308,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Несплячі в Сіетлі» and Wikipedia article «Несплячі в Сієтлі» differ"
   ],
   "wikidata": "Q107167",
   "year": 1993,
@@ -31277,7 +31473,8 @@
   "alternatives": [
    {
     "wikidata": "Q9395699",
-    "links": 1
+    "links": 1,
+    "pl": "Śnieg"
    },
    {
     "wikidata": "Q7548155",
@@ -31410,10 +31607,8 @@
    "LITERATURE-00014"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q125772",
   "year": 1972,
   "uk": {
@@ -31430,17 +31625,23 @@
    {
     "wikidata": "Q261281",
     "year": 1961,
-    "links": 53
+    "links": 53,
+    "uk": "Соляріс",
+    "pl": "Solaris"
    },
    {
     "wikidata": "Q673195",
     "year": 2002,
-    "links": 36
+    "links": 36,
+    "uk": "Соляріс",
+    "pl": "Solaris"
    },
    {
     "wikidata": "Q125672",
     "year": 1968,
-    "links": 16
+    "links": 16,
+    "uk": "Соляріс",
+    "pl": "Solaris"
    }
   ]
  },
@@ -31452,9 +31653,8 @@
    "OPEN-d20add0a00174a00e7e1"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -31972,7 +32172,8 @@
    {
     "wikidata": "Q28135875",
     "year": 1978,
-    "links": 11
+    "links": 11,
+    "uk": "Людина-павук"
    },
    {
     "wikidata": "Q25136670",
@@ -31982,7 +32183,8 @@
    {
     "wikidata": "Q99600913",
     "year": 2017,
-    "links": 1
+    "links": 1,
+    "uk": "Людина-павук"
    }
   ]
  },
@@ -32230,9 +32432,8 @@
    "OPEN-21ecf28dc5dcb136a022"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -32299,7 +32500,8 @@
    {
     "wikidata": "Q1102217",
     "year": 1979,
-    "links": 12
+    "links": 12,
+    "uk": "Зоряний шлях"
    },
    {
     "wikidata": "Q7601035",
@@ -32352,7 +32554,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Зоряний шлях: Вояжер» and Wikipedia article «Зоряний шлях: Вояджер» differ"
   ],
   "wikidata": "Q156329",
   "uk": {
@@ -32386,9 +32588,8 @@
    "OPEN-f61dc9c093874657cc5c"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -32406,7 +32607,8 @@
     "links": 1
    },
    {
-    "wikidata": "Q22092344",
+    "wikidata": "Q123372684",
+    "year": 1979,
     "links": 0
    }
   ]
@@ -32439,7 +32641,7 @@
   "status": "found",
   "notes": [
    "Matched by an alternative English name",
-   "UA label and Wikipedia article differ"
+   "UA label «Зоряні війни: Епізод IV — Нова надія» and Wikipedia article «Зоряні війни: Нова надія» differ"
   ],
   "wikidata": "Q17738",
   "year": 1977,
@@ -32649,7 +32851,9 @@
    {
     "wikidata": "Q4439295",
     "year": 2012,
-    "links": 5
+    "links": 5,
+    "uk": "Сталеві магнолії",
+    "pl": "Stalowe magnolie"
    }
   ]
  },
@@ -32901,10 +33105,8 @@
    "OPEN-5b83d4e8f1c8a335af0f"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q213053",
   "year": 1978,
   "uk": {
@@ -32920,7 +33122,9 @@
    {
     "wikidata": "Q116547790",
     "year": 2025,
-    "links": 53
+    "links": 53,
+    "uk": "Супермен",
+    "pl": "Superman"
    },
    {
     "wikidata": "Q2405659",
@@ -33019,7 +33223,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Picasso - twórca i niszczyciel» and Wikipedia article «Picasso – twórca i niszczyciel» differ"
   ],
   "wikidata": "Q1680069",
   "year": 1996,
@@ -33063,12 +33267,13 @@
     "links": 3
    },
    {
-    "wikidata": "Q7647267",
+    "wikidata": "Q108131444",
     "links": 2
    },
    {
-    "wikidata": "Q108131444",
-    "links": 2
+    "wikidata": "Q7647267",
+    "links": 2,
+    "pl": "Survivor"
    }
   ]
  },
@@ -33129,7 +33334,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Стильна штучка» and Wikipedia article «Милий дім Алабама» differ"
   ],
   "wikidata": "Q749688",
   "year": 2002,
@@ -33201,9 +33406,8 @@
    "OPEN-35fa5be16f7199fce28e"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -33441,7 +33645,9 @@
    {
     "wikidata": "Q8954081",
     "year": 2013,
-    "links": 19
+    "links": 19,
+    "uk": "Тарзан",
+    "pl": "Tarzan: Król dżungli"
    }
   ]
  },
@@ -33500,11 +33706,11 @@
     "links": 2
    },
    {
-    "wikidata": "Q6139347",
+    "wikidata": "Q111459159",
     "links": 1
    },
    {
-    "wikidata": "Q12005287",
+    "wikidata": "Q6139347",
     "links": 1
    }
   ]
@@ -33619,11 +33825,14 @@
    {
     "wikidata": "Q1229070",
     "year": 2004,
-    "links": 14
+    "links": 14,
+    "uk": "Улюбленець учителя",
+    "pl": "Pupilek"
    },
    {
     "wikidata": "Q1229047",
-    "links": 8
+    "links": 8,
+    "pl": "Pupilek"
    },
    {
     "wikidata": "Q137836704",
@@ -33727,16 +33936,22 @@
    {
     "wikidata": "Q9653404",
     "year": 2014,
-    "links": 41
+    "links": 41,
+    "uk": "Підлітки-мутанти черепашки-ніндзя",
+    "pl": "Wojownicze Żółwie Ninja"
    },
    {
     "wikidata": "Q19842746",
     "year": 2016,
-    "links": 39
+    "links": 39,
+    "uk": "Підлітки-мутанти черепашки-ніндзя 2",
+    "pl": "Wojownicze żółwie ninja: Wyjście z cienia"
    },
    {
     "wikidata": "Q249056",
-    "links": 38
+    "links": 38,
+    "uk": "Підлітки-мутанти Черепашки-ніндзя",
+    "pl": "Wojownicze Żółwie Ninja"
    }
   ]
  },
@@ -33986,7 +34201,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Дякую вам за паління» and Wikipedia article «Дякую вам за куріння» differ"
   ],
   "wikidata": "Q840872",
   "year": 2005,
@@ -34088,7 +34303,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Команда «А»» and Wikipedia article «Команда А» differ"
   ],
   "wikidata": "Q464123",
   "uk": {
@@ -34149,11 +34364,13 @@
   "alternatives": [
    {
     "wikidata": "Q929840",
-    "links": 15
+    "links": 15,
+    "pl": "Rodzina Addamsów"
    },
    {
     "wikidata": "Q1849702",
-    "links": 9
+    "links": 9,
+    "pl": "Przygody rodziny Addamsów"
    }
   ]
  },
@@ -34351,7 +34568,8 @@
    {
     "wikidata": "Q626745",
     "year": 2004,
-    "links": 27
+    "links": 27,
+    "uk": "Форт Аламо"
    }
   ]
  },
@@ -34430,7 +34648,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ",
+   "UA label «Янтарне скло» and Wikipedia article «Янтарний телескоп» differ",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
   "wikidata": "Q129929",
@@ -34534,25 +34752,31 @@
   "status": "ambiguous",
   "notes": [
    "Several works with this title: check which one the questions mean",
-   "No UA title on Wikidata: keep the original or find the release title"
+   "UA label «Учень» and Wikipedia article «Учень. Історія Трампа» differ"
   ],
-  "wikidata": "Q863122",
-  "uk": {},
+  "wikidata": "Q123582987",
+  "year": 2024,
+  "uk": {
+   "title": "Учень. Історія Трампа",
+   "label": "Учень",
+   "article": "Учень. Історія Трампа"
+  },
   "pl": {
-   "title": "The Apprentice",
-   "label": "The Apprentice",
-   "article": "The Apprentice"
+   "title": "Wybraniec",
+   "label": "Wybraniec",
+   "article": "Wybraniec"
   },
   "alternatives": [
    {
-    "wikidata": "Q123582987",
-    "year": 2024,
-    "links": 31
+    "wikidata": "Q863122",
+    "links": 31,
+    "pl": "The Apprentice"
    },
    {
     "wikidata": "Q1195764",
     "year": 2002,
-    "links": 5
+    "links": 5,
+    "uk": "Асистент"
    },
    {
     "wikidata": "Q7714064",
@@ -34893,7 +35117,7 @@
   "status": "found",
   "notes": [
    "No UA title on Wikidata: keep the original or find the release title",
-   "PL label and Wikipedia article differ"
+   "PL label «The Beverly Hillbilles» and Wikipedia article «The Beverly Hillbillies» differ"
   ],
   "wikidata": "Q941737",
   "uk": {},
@@ -35156,7 +35380,8 @@
    {
     "wikidata": "Q1424385",
     "year": 1940,
-    "links": 13
+    "links": 13,
+    "uk": "Синій птах"
    },
    {
     "wikidata": "Q3204460",
@@ -35166,7 +35391,8 @@
    {
     "wikidata": "Q4420648",
     "year": 1970,
-    "links": 10
+    "links": 10,
+    "pl": "Błękitny ptak"
    }
   ]
  },
@@ -35289,7 +35515,8 @@
    {
     "wikidata": "Q4454259",
     "year": 1979,
-    "links": 7
+    "links": 7,
+    "uk": "Охоронець"
    }
   ]
  },
@@ -35416,7 +35643,7 @@
   "status": "found",
   "notes": [
    "No UA title on Wikidata: keep the original or find the release title",
-   "PL label and Wikipedia article differ"
+   "PL label «Tożsamość Bourne'a» and Wikipedia article «Tożsamość Bourne’a» differ"
   ],
   "wikidata": "Q592078",
   "year": 1980,
@@ -35440,7 +35667,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Krucjata Bourne'a» and Wikipedia article «Krucjata Bourne’a» differ"
   ],
   "wikidata": "Q156608",
   "year": 2004,
@@ -35486,7 +35713,8 @@
    {
     "wikidata": "Q9176470",
     "year": 2012,
-    "links": 1
+    "links": 1,
+    "pl": "Bokser"
    },
    {
     "wikidata": "Q130597877",
@@ -35714,12 +35942,15 @@
    {
     "wikidata": "Q1211800",
     "year": 1969,
-    "links": 26
+    "links": 26,
+    "uk": "Брати Карамазови",
+    "pl": "Bracia Karamazow"
    },
    {
     "wikidata": "Q369028",
     "year": 1958,
-    "links": 22
+    "links": 22,
+    "pl": "Bracia Karamazow"
    },
    {
     "wikidata": "Q14949854",
@@ -35875,7 +36106,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Поклик пращурів» and Wikipedia article «Поклик предків» differ"
   ],
   "wikidata": "Q476871",
   "year": 1903,
@@ -35900,7 +36131,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Кентерберійські оповідання» and Wikipedia article «Кентерберійські оповіді» differ"
   ],
   "wikidata": "Q191663",
   "year": 1387,
@@ -35918,7 +36149,9 @@
    {
     "wikidata": "Q858047",
     "year": 1972,
-    "links": 27
+    "links": 27,
+    "uk": "Кентерберійські оповідання",
+    "pl": "Opowieści kanterberyjskie"
    },
    {
     "wikidata": "Q7721220",
@@ -36078,7 +36311,8 @@
   "alternatives": [
    {
     "wikidata": "Q462013",
-    "links": 7
+    "links": 7,
+    "uk": "Хроніки Нарнії"
    }
   ]
  },
@@ -36182,7 +36416,8 @@
    },
    {
     "wikidata": "Q5222467",
-    "links": 5
+    "links": 5,
+    "pl": "City"
    },
    {
     "wikidata": "Q2777377",
@@ -36249,7 +36484,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Кольори пурпура» and Wikipedia article «Барва пурпурова» differ"
   ],
   "wikidata": "Q223299",
   "year": 1985,
@@ -36349,7 +36584,8 @@
    {
     "wikidata": "Q1249425",
     "year": 2001,
-    "links": 14
+    "links": 14,
+    "pl": "Wierny ogrodnik"
    }
   ]
  },
@@ -36407,7 +36643,7 @@
   "status": "found",
   "notes": [
    "No UA title on Wikidata: keep the original or find the release title",
-   "PL label and Wikipedia article differ"
+   "PL label «The Cosby Show» and Wikipedia article «Bill Cosby Show» differ"
   ],
   "wikidata": "Q463999",
   "uk": {},
@@ -36569,7 +36805,8 @@
    {
     "wikidata": "Q113300899",
     "year": 2024,
-    "links": 27
+    "links": 27,
+    "uk": "Ворон"
    }
   ]
  },
@@ -36671,7 +36908,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Mroczny rycerz» and Wikipedia article «Mroczny Rycerz» differ"
   ],
   "wikidata": "Q163872",
   "year": 2008,
@@ -36882,11 +37119,14 @@
    {
     "wikidata": "Q720159",
     "year": 1971,
-    "links": 36
+    "links": 36,
+    "uk": "Декамерон",
+    "pl": "Dekameron"
    },
    {
     "wikidata": "Q124968476",
-    "links": 10
+    "links": 10,
+    "uk": "Декамерон"
    }
   ]
  },
@@ -37015,7 +37255,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Диявол носить Прада» and Wikipedia article «Диявол носить «Прада»» differ"
   ],
   "wikidata": "Q223316",
   "year": 2006,
@@ -37044,7 +37284,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Адвокат диявола» and Wikipedia article «Адвокат Диявола» differ"
   ],
   "wikidata": "Q224647",
   "year": 1997,
@@ -37161,12 +37401,14 @@
    {
     "wikidata": "Q21986478",
     "year": 2016,
-    "links": 8
+    "links": 8,
+    "uk": "Щоденник Анни Франк"
    },
    {
     "wikidata": "Q821121",
     "year": 1980,
-    "links": 6
+    "links": 6,
+    "pl": "Pamiętnik Anny Frank"
    },
    {
     "wikidata": "Q1170501",
@@ -37259,17 +37501,21 @@
    {
     "wikidata": "Q151596",
     "year": 1919,
-    "links": 14
+    "links": 14,
+    "pl": "Lalka"
    },
    {
     "wikidata": "Q2069873",
     "year": 1968,
-    "links": 10
+    "links": 10,
+    "pl": "Lalka"
    },
    {
     "wikidata": "Q25569081",
     "year": 2015,
-    "links": 5
+    "links": 5,
+    "uk": "Лялька",
+    "pl": "Kukulla"
    }
   ]
  },
@@ -37423,7 +37669,7 @@
   "status": "ambiguous",
   "notes": [
    "Several works with this title: check which one the questions mean",
-   "UA label and Wikipedia article differ"
+   "UA label «Данвічський жах» and Wikipedia article «Жахіття Данвіча» differ"
   ],
   "wikidata": "Q2468877",
   "year": 1929,
@@ -37441,12 +37687,14 @@
    {
     "wikidata": "Q2034542",
     "year": 1970,
-    "links": 10
+    "links": 10,
+    "pl": "Horror w Dunwich"
    },
    {
     "wikidata": "Q6068640",
     "year": 2009,
-    "links": 6
+    "links": 6,
+    "uk": "Жах у Данвичі"
    }
   ]
  },
@@ -37589,7 +37837,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Дивакуваті родичі» and Wikipedia article «Феї-хрещені» differ"
   ],
   "wikidata": "Q39037",
   "uk": {
@@ -37840,10 +38088,8 @@
    "OPEN-522b93a1eae4b6e5d690"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q468700",
   "year": 1986,
   "uk": {
@@ -37860,7 +38106,9 @@
    {
     "wikidata": "Q1212494",
     "year": 1958,
-    "links": 26
+    "links": 26,
+    "uk": "Муха",
+    "pl": "Mucha"
    },
    {
     "wikidata": "Q21869357",
@@ -37916,7 +38164,8 @@
    {
     "wikidata": "Q20081811",
     "year": 1976,
-    "links": 2
+    "links": 2,
+    "uk": "Лісова пісня"
    }
   ]
  },
@@ -37981,7 +38230,9 @@
    {
     "wikidata": "Q1114432",
     "year": 1939,
-    "links": 20
+    "links": 20,
+    "uk": "Чотири пера",
+    "pl": "Cztery pióra"
    },
    {
     "wikidata": "Q3829010",
@@ -38075,7 +38326,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Принц з Беверлі-Гіллз» and Wikipedia article «Принц із Беверлі-Гіллз» differ"
   ],
   "wikidata": "Q309063",
   "uk": {
@@ -38215,7 +38466,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Дівчина, що кохала Тома Гордона» and Wikipedia article «Дівчинка, яка любила Тома Ґордона» differ"
   ],
   "wikidata": "Q930666",
   "year": 1999,
@@ -38573,10 +38824,8 @@
    "OPEN-aaf6ac0743f2a131e792"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q215983",
   "year": 1939,
   "uk": {
@@ -38593,7 +38842,9 @@
    {
     "wikidata": "Q676039",
     "year": 1940,
-    "links": 49
+    "links": 49,
+    "uk": "Грона гніву",
+    "pl": "Grona gniewu"
    },
    {
     "wikidata": "Q7737556",
@@ -38914,12 +39165,15 @@
    {
     "wikidata": "Q865987",
     "year": 1963,
-    "links": 28
+    "links": 28,
+    "uk": "Будинок із привидами",
+    "pl": "Nawiedzony dom"
    },
    {
     "wikidata": "Q9372250",
     "year": 2009,
-    "links": 2
+    "links": 2,
+    "pl": "Wezwani"
    }
   ]
  },
@@ -38931,9 +39185,8 @@
    "OPEN-29f6bd77cab07f2f70ec"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -38979,7 +39232,8 @@
    {
     "wikidata": "Q461303",
     "year": 2009,
-    "links": 27
+    "links": 27,
+    "uk": "Прислуга"
    }
   ]
  },
@@ -39058,7 +39312,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Гобіт, або Туди і Звідти» and Wikipedia article «Гобіт, або Туди і звідти» differ"
   ],
   "wikidata": "Q74287",
   "year": 1937,
@@ -39076,12 +39330,15 @@
    {
     "wikidata": "Q74229",
     "year": 1977,
-    "links": 16
+    "links": 16,
+    "uk": "Гобіт",
+    "pl": "Hobbit"
    },
    {
     "wikidata": "Q1187415",
     "year": 1985,
-    "links": 8
+    "links": 8,
+    "uk": "Казкова подорож містера Більбо Беггінса, гобіта"
    }
   ]
  },
@@ -39208,7 +39465,9 @@
    {
     "wikidata": "Q488222",
     "year": 2006,
-    "links": 32
+    "links": 32,
+    "uk": "Вторгнення динозавра",
+    "pl": "The Host: Potwór"
    },
    {
     "wikidata": "Q101542255",
@@ -39269,17 +39528,22 @@
    {
     "wikidata": "Q288425",
     "year": 1923,
-    "links": 30
+    "links": 30,
+    "uk": "Горбань із Нотр-Дама",
+    "pl": "Dzwonnik z Notre Dame"
    },
    {
     "wikidata": "Q1193924",
     "year": 1939,
-    "links": 28
+    "links": 28,
+    "pl": "Dzwonnik z Notre Dame"
    },
    {
     "wikidata": "Q1193923",
     "year": 1956,
-    "links": 24
+    "links": 24,
+    "uk": "Собор Паризької Богоматері",
+    "pl": "Dzwonnik z Notre Dame"
    }
   ]
  },
@@ -39316,17 +39580,21 @@
    {
     "wikidata": "Q11678",
     "year": 2008,
-    "links": 55
+    "links": 55,
+    "uk": "Голодні ігри",
+    "pl": "Igrzyska śmierci"
    },
    {
     "wikidata": "Q11679",
     "year": 2008,
-    "links": 48
+    "links": 48,
+    "uk": "Голодні ігри"
    },
    {
     "wikidata": "Q11885031",
     "year": 2012,
-    "links": 25
+    "links": 25,
+    "uk": "Голодні ігри"
    }
   ]
  },
@@ -39375,7 +39643,9 @@
    {
     "wikidata": "Q5255573",
     "year": 1984,
-    "links": 23
+    "links": 23,
+    "uk": "Полювання за «Червоним Жовтнем»",
+    "pl": "Polowanie na Czerwony Październik"
    }
   ]
  },
@@ -39441,17 +39711,20 @@
   },
   "alternatives": [
    {
-    "wikidata": "Q670579",
-    "year": 1977,
-    "links": 18
+    "wikidata": "Q2282514",
+    "links": 18,
+    "pl": "Incredible Hulk"
    },
    {
-    "wikidata": "Q2282514",
-    "links": 18
+    "wikidata": "Q670579",
+    "year": 1977,
+    "links": 18,
+    "pl": "The Incredible Hulk"
    },
    {
     "wikidata": "Q1421795",
-    "links": 8
+    "links": 8,
+    "pl": "The Incredible Hulk"
    }
   ]
  },
@@ -39712,9 +39985,8 @@
    "OPEN-adae8ca377a7456447f2"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -39747,10 +40019,8 @@
    "OPEN-f89810a371fada34ae0e"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q199839",
   "year": 1967,
   "uk": {
@@ -39767,7 +40037,9 @@
    {
     "wikidata": "Q16857406",
     "year": 2016,
-    "links": 63
+    "links": 63,
+    "uk": "Книга джунглів",
+    "pl": "Księga dżungli"
    },
    {
     "wikidata": "Q125724879",
@@ -39816,7 +40088,9 @@
    {
     "wikidata": "Q55635334",
     "year": 2019,
-    "links": 18
+    "links": 18,
+    "uk": "Біллі Кід",
+    "pl": "The Kid"
    },
    {
     "wikidata": "Q3078966",
@@ -39851,17 +40125,17 @@
   "pl": {},
   "alternatives": [
    {
+    "wikidata": "Q7744315",
+    "year": 1970,
+    "links": 1
+   },
+   {
     "wikidata": "Q105730370",
     "links": 1
    },
    {
     "wikidata": "Q137399940",
     "year": 1947,
-    "links": 1
-   },
-   {
-    "wikidata": "Q7744315",
-    "year": 1970,
     "links": 1
    }
   ]
@@ -39950,7 +40224,8 @@
    {
     "wikidata": "Q3521492",
     "year": 1988,
-    "links": 7
+    "links": 7,
+    "pl": "Pocałunek"
    },
    {
     "wikidata": "Q17639893",
@@ -40042,7 +40317,8 @@
   "alternatives": [
    {
     "wikidata": "Q1066743",
-    "links": 13
+    "links": 13,
+    "pl": "Pradawny ląd"
    },
    {
     "wikidata": "Q105102611",
@@ -40100,9 +40376,8 @@
    "OPEN-22a7cf395e11c0ee2f21"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -40141,9 +40416,8 @@
    "OPEN-97cb358a26dfb3839129"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -40160,7 +40434,8 @@
    {
     "wikidata": "Q3038807",
     "year": 2004,
-    "links": 5
+    "links": 5,
+    "uk": "Останній дракон"
    },
    {
     "wikidata": "Q138570435",
@@ -40342,7 +40617,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Легенда сонного виярку» and Wikipedia article «Легенда про Сонну Балку» differ"
   ],
   "wikidata": "Q72309",
   "year": 1820,
@@ -40385,7 +40660,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Химерне Сяйво» and Wikipedia article «Химерне сяйво» differ"
   ],
   "wikidata": "Q469969",
   "year": 1986,
@@ -40493,7 +40768,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Лев, Біла Відьма і шафа» and Wikipedia article «Лев, Біла Відьма та шафа» differ"
   ],
   "wikidata": "Q485093",
   "year": 1950,
@@ -40511,7 +40786,9 @@
    {
     "wikidata": "Q647369",
     "year": 1979,
-    "links": 10
+    "links": 10,
+    "uk": "Лев, відьма та суконна шафа",
+    "pl": "Lew, czarownica i stara szafa"
    },
    {
     "wikidata": "Q18389959",
@@ -40560,7 +40837,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Mała syrenka» and Wikipedia article «Mała Syrenka» differ"
   ],
   "wikidata": "Q190135",
   "year": 1989,
@@ -40601,16 +40878,20 @@
    {
     "wikidata": "Q16386722",
     "year": 2015,
-    "links": 41
+    "links": 41,
+    "uk": "Маленький принц",
+    "pl": "Mały Książę"
    },
    {
     "wikidata": "Q1199280",
     "year": 1974,
-    "links": 19
+    "links": 19,
+    "pl": "Mały Książę"
    },
    {
     "wikidata": "Q3225511",
-    "links": 15
+    "links": 15,
+    "pl": "Mały Książę"
    }
   ]
  },
@@ -40800,7 +41081,8 @@
    {
     "wikidata": "Q1218665",
     "year": 1974,
-    "links": 24
+    "links": 24,
+    "pl": "Najdłuższy jard"
    }
   ]
  },
@@ -40891,7 +41173,8 @@
    {
     "wikidata": "Q115707175",
     "year": 2023,
-    "links": 7
+    "links": 7,
+    "uk": "Втрачений рай"
    },
    {
     "wikidata": "Q7748553",
@@ -40932,9 +41215,8 @@
    "OPEN-960f7d37bd396af43219"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -41062,10 +41344,8 @@
    "OPEN-c9dc4c225317f64e80ca"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q19069",
   "year": 1960,
   "uk": {
@@ -41082,11 +41362,14 @@
    {
     "wikidata": "Q19983487",
     "year": 2016,
-    "links": 38
+    "links": 38,
+    "uk": "Чудова сімка",
+    "pl": "Siedmiu wspaniałych"
    },
    {
     "wikidata": "Q1218408",
-    "links": 7
+    "links": 7,
+    "pl": "Siedmiu wspaniałych"
    },
    {
     "wikidata": "Q140171778",
@@ -41179,7 +41462,8 @@
    {
     "wikidata": "Q1129936",
     "year": 1888,
-    "links": 15
+    "links": 15,
+    "pl": "O człowieku, który chciał być królem"
    }
   ]
  },
@@ -41311,7 +41595,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Марсіанин» and Wikipedia article «Марсіянин» differ"
   ],
   "wikidata": "Q18547944",
   "year": 2015,
@@ -41793,7 +42077,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Niekończąca się historia» and Wikipedia article «Nie kończąca się historia» differ"
   ],
   "wikidata": "Q463108",
   "year": 1979,
@@ -41879,7 +42163,9 @@
    {
     "wikidata": "Q15106179",
     "year": 2013,
-    "links": 18
+    "links": 18,
+    "uk": "Товстий зошит",
+    "pl": "Duży zeszyt"
    },
    {
     "wikidata": "Q134244683",
@@ -41918,7 +42204,8 @@
    {
     "wikidata": "Q32228",
     "year": 1963,
-    "links": 29
+    "links": 29,
+    "pl": "Zwariowany profesor"
    },
    {
     "wikidata": "Q7754534",
@@ -41966,7 +42253,8 @@
   "alternatives": [
    {
     "wikidata": "Q17109871",
-    "links": 11
+    "links": 11,
+    "pl": "Dziwna para"
    }
   ]
  },
@@ -41999,10 +42287,8 @@
    "OPEN-f7076b259833d57ee285"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q23831",
   "uk": {
    "title": "Офіс",
@@ -42017,11 +42303,14 @@
   "alternatives": [
    {
     "wikidata": "Q23829",
-    "links": 42
+    "links": 42,
+    "uk": "Офіс",
+    "pl": "Biuro"
    },
    {
     "wikidata": "Q130441989",
-    "links": 3
+    "links": 3,
+    "uk": "Офіс"
    },
    {
     "wikidata": "Q3220664",
@@ -42056,17 +42345,21 @@
    {
     "wikidata": "Q1198269",
     "year": 1958,
-    "links": 32
+    "links": 32,
+    "uk": "Старий і море",
+    "pl": "Stary człowiek i morze"
    },
    {
     "wikidata": "Q177145",
     "year": 1999,
-    "links": 17
+    "links": 17,
+    "pl": "Stary człowiek i morze"
    },
    {
     "wikidata": "Q7754883",
     "year": 1990,
-    "links": 5
+    "links": 5,
+    "pl": "Stary człowiek i morze"
    }
   ]
  },
@@ -42155,7 +42448,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Rodzina Osbourne'ów» and Wikipedia article «The Osbournes» differ"
   ],
   "wikidata": "Q1145002",
   "uk": {
@@ -42612,7 +42905,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Tragedia \"Posejdona\"» and Wikipedia article «Tragedia „Posejdona”» differ"
   ],
   "wikidata": "Q874496",
   "year": 1972,
@@ -42630,7 +42923,8 @@
    {
     "wikidata": "Q1196252",
     "year": 2005,
-    "links": 11
+    "links": 11,
+    "uk": "Пригоди «Посейдона»"
    }
   ]
  },
@@ -42644,7 +42938,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Круті дівчиська» and Wikipedia article «Суперкрихітки» differ"
   ],
   "wikidata": "Q1236206",
   "year": 1998,
@@ -42661,7 +42955,8 @@
   "alternatives": [
    {
     "wikidata": "Q20107431",
-    "links": 26
+    "links": 26,
+    "pl": "Atomówki"
    }
   ]
  },
@@ -42885,7 +43180,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Пурпурова троянда Каїру» and Wikipedia article «Пурпурова троянда Каїра» differ"
   ],
   "wikidata": "Q912729",
   "year": 1985,
@@ -42997,7 +43292,8 @@
    {
     "wikidata": "Q7759080",
     "year": 1987,
-    "links": 5
+    "links": 5,
+    "pl": "Dziki i wolny"
    },
    {
     "wikidata": "Q25344346",
@@ -43278,7 +43574,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Ресторан «На Краю Всесвіту»» and Wikipedia article «Ресторан «Кінець світу»» differ"
   ],
   "wikidata": "Q578895",
   "year": 1980,
@@ -43323,7 +43619,8 @@
    {
     "wikidata": "Q119053379",
     "year": 2024,
-    "links": 16
+    "links": 16,
+    "uk": "Повернення"
    },
    {
     "wikidata": "Q7760368",
@@ -43617,7 +43914,8 @@
    {
     "wikidata": "Q125449414",
     "year": 2025,
-    "links": 26
+    "links": 26,
+    "uk": "Людина, що біжить"
    },
    {
     "wikidata": "Q3222253",
@@ -43677,7 +43975,8 @@
    {
     "wikidata": "Q15286443",
     "year": 1994,
-    "links": 4
+    "links": 4,
+    "pl": "Śnięty Mikołaj"
    }
   ]
  },
@@ -43743,15 +44042,15 @@
    {
     "wikidata": "Q2870291",
     "year": 1985,
-    "links": 3
-   },
-   {
-    "wikidata": "Q7762387",
-    "year": 1985,
-    "links": 1
+    "links": 3,
+    "uk": "Усе для людожерів"
    },
    {
     "wikidata": "Q19098631",
+    "links": 1
+   },
+   {
+    "wikidata": "Q19098629",
     "links": 1
    }
   ]
@@ -43814,9 +44113,8 @@
    "OPEN-880935b026201e2061ee"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -43912,7 +44210,8 @@
    {
     "wikidata": "Q29994438",
     "year": 1987,
-    "links": 0
+    "links": 0,
+    "pl": "Tajemny gość"
    }
   ]
  },
@@ -44655,7 +44954,8 @@
    {
     "wikidata": "Q764639",
     "year": 1975,
-    "links": 23
+    "links": 23,
+    "pl": "Żony ze Stepford"
    }
   ]
  },
@@ -44750,7 +45050,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Nie ma to jak statek» and Wikipedia article «Suite Life: Nie ma to jak statek» differ"
   ],
   "wikidata": "Q139849",
   "uk": {
@@ -44802,7 +45102,8 @@
    {
     "wikidata": "Q1056892",
     "year": 1929,
-    "links": 11
+    "links": 11,
+    "uk": "Приборкання норовливої"
    },
    {
     "wikidata": "Q3821463",
@@ -44812,7 +45113,8 @@
    {
     "wikidata": "Q4470713",
     "year": 1961,
-    "links": 3
+    "links": 3,
+    "uk": "Приборкання норовливої"
    }
   ]
  },
@@ -44950,9 +45252,8 @@
    "OPEN-64cb24e4ec39895a3bd5"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -45134,7 +45435,8 @@
    {
     "wikidata": "Q1779032",
     "year": 1993,
-    "links": 12
+    "links": 12,
+    "uk": "Томмінокери"
    }
   ]
  },
@@ -45317,7 +45619,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Шоу Трумана» and Wikipedia article «Шоу Трумена» differ"
   ],
   "wikidata": "Q214801",
   "year": 1998,
@@ -45380,7 +45682,8 @@
   "alternatives": [
    {
     "wikidata": "Q559270",
-    "links": 18
+    "links": 18,
+    "uk": "Сутінкова зона"
    },
    {
     "wikidata": "Q1581244",
@@ -45388,7 +45691,9 @@
    },
    {
     "wikidata": "Q57270033",
-    "links": 13
+    "links": 13,
+    "uk": "Сутінкова зона",
+    "pl": "The Twilight Zone"
    }
   ]
  },
@@ -46005,7 +46310,8 @@
    {
     "wikidata": "Q1213440",
     "year": 1984,
-    "links": 7
+    "links": 7,
+    "uk": "Іствікські відьми"
    }
   ]
  },
@@ -46050,7 +46356,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Жінка у чорному» and Wikipedia article «Жінка в чорному» differ"
   ],
   "wikidata": "Q841274",
   "year": 2012,
@@ -46068,7 +46374,8 @@
    {
     "wikidata": "Q3490770",
     "year": 1989,
-    "links": 6
+    "links": 6,
+    "pl": "Kobieta w czerni"
    },
    {
     "wikidata": "Q65044097",
@@ -46181,7 +46488,8 @@
   "review": "draft",
   "status": "ambiguous",
   "notes": [
-   "Several works with this title: check which one the questions mean"
+   "Several works with this title: check which one the questions mean",
+   "UA title is in Latin letters: check the release title"
   ],
   "wikidata": "Q4431988",
   "uk": {
@@ -46197,7 +46505,9 @@
   "alternatives": [
    {
     "wikidata": "Q5453652",
-    "links": 30
+    "links": 30,
+    "uk": "X Factor",
+    "pl": "The X Factor"
    },
    {
     "wikidata": "Q940089",
@@ -46385,9 +46695,8 @@
    "OPEN-ebae861b2deb9bd8fd4f"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -46481,7 +46790,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Three's Company» and Wikipedia article «Three’s Company» differ"
   ],
   "wikidata": "Q245996",
   "uk": {
@@ -46534,10 +46843,8 @@
    "OPEN-7376269e5615c0af01c3"
   ],
   "review": "draft",
-  "status": "ambiguous",
-  "notes": [
-   "Several works with this title: check which one the questions mean"
-  ],
+  "status": "found",
+  "notes": [],
   "wikidata": "Q699655",
   "uk": {
    "title": "Громові коти",
@@ -46551,7 +46858,9 @@
   "alternatives": [
    {
     "wikidata": "Q138678",
-    "links": 17
+    "links": 17,
+    "uk": "Громові коти",
+    "pl": "ThunderCats"
    }
   ]
  },
@@ -46641,7 +46950,8 @@
    {
     "wikidata": "Q1426605",
     "year": 1996,
-    "links": 19
+    "links": 19,
+    "pl": "Titanic"
    },
    {
     "wikidata": "Q123374212",
@@ -46836,7 +47146,7 @@
   "status": "ambiguous",
   "notes": [
    "Several works with this title: check which one the questions mean",
-   "UA label and Wikipedia article differ",
+   "UA label «Том Сойєр» and Wikipedia article «Том Соєр» differ",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
   "wikidata": "Q635380",
@@ -46856,7 +47166,9 @@
    {
     "wikidata": "Q2405363",
     "year": 1930,
-    "links": 12
+    "links": 12,
+    "uk": "Том Соєр",
+    "pl": "Przygody Tomka Sawyera"
    },
    {
     "wikidata": "Q2388653",
@@ -47301,7 +47613,9 @@
    {
     "wikidata": "Q2073466",
     "year": 2007,
-    "links": 31
+    "links": 31,
+    "uk": "Трансформери",
+    "pl": "Transformers"
    }
   ]
  },
@@ -47699,7 +48013,9 @@
    {
     "wikidata": "Q44523",
     "year": 2005,
-    "links": 57
+    "links": 57,
+    "uk": "Сутінкова сага",
+    "pl": "Zmierzch"
    },
    {
     "wikidata": "Q7857973",
@@ -47868,7 +48184,8 @@
    {
     "wikidata": "Q2499206",
     "year": 1833,
-    "links": 16
+    "links": 16,
+    "pl": "Ulisses"
    },
    {
     "wikidata": "Q104854805",
@@ -47909,9 +48226,8 @@
    "OPEN-29f6bd77cab07f2f70ec"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -47942,7 +48258,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Під знаком козерога» and Wikipedia article «Під знаком Козерога» differ"
   ],
   "wikidata": "Q221842",
   "year": 1949,
@@ -48344,7 +48660,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «ВОЛЛ-І» and Wikipedia article «ВОЛЛ·І» differ"
   ],
   "wikidata": "Q104905",
   "year": 2008,
@@ -48483,11 +48799,15 @@
    {
     "wikidata": "Q128444",
     "year": 1986,
-    "links": 54
+    "links": 54,
+    "uk": "Вартові",
+    "pl": "Strażnicy"
    },
    {
     "wikidata": "Q56153643",
-    "links": 30
+    "links": 30,
+    "uk": "Вартові",
+    "pl": "Watchmen"
    }
   ]
  },
@@ -48583,9 +48903,8 @@
    "OPEN-8bc99bd55d7d0ce95c66"
   ],
   "review": "draft",
-  "status": "ambiguous",
+  "status": "found",
   "notes": [
-   "Several works with this title: check which one the questions mean",
    "No UA title on Wikidata: keep the original or find the release title",
    "No PL title on Wikidata: keep the original or find the release title"
   ],
@@ -48615,7 +48934,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Dziewczyna z Komputera» and Wikipedia article «Dziewczyna z komputera» differ"
   ],
   "wikidata": "Q785031",
   "year": 1985,
@@ -49147,8 +49466,8 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ",
-   "PL label and Wikipedia article differ"
+   "UA label «Уайльд» and Wikipedia article «Вайлд» differ",
+   "PL label «Wilde» and Wikipedia article «Wilde. Historia pisarza» differ"
   ],
   "wikidata": "Q839825",
   "year": 1997,
@@ -49516,7 +49835,9 @@
   "alternatives": [
    {
     "wikidata": "Q1247495",
-    "links": 29
+    "links": 29,
+    "uk": "Диво-жінка",
+    "pl": "Wonder Woman"
    },
    {
     "wikidata": "Q609436",
@@ -49643,11 +49964,14 @@
    {
     "wikidata": "Q2006869",
     "year": 2000,
-    "links": 48
+    "links": 48,
+    "uk": "Люди Ікс",
+    "pl": "Uniwersum X-Men"
    },
    {
     "wikidata": "Q1340065",
-    "links": 33
+    "links": 33,
+    "pl": "X-Men"
    },
    {
     "wikidata": "Q4021197",
@@ -49746,7 +50070,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "PL label and Wikipedia article differ"
+   "PL label «Yellow Submarine» and Wikipedia article «Żółta łódź podwodna» differ"
   ],
   "wikidata": "Q1131791",
   "year": 1968,
@@ -49802,7 +50126,7 @@
   "review": "draft",
   "status": "found",
   "notes": [
-   "UA label and Wikipedia article differ"
+   "UA label «Тілоохоронець» and Wikipedia article «Охоронець» differ"
   ],
   "wikidata": "Q20475",
   "year": 1961,
