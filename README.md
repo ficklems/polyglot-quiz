@@ -15,7 +15,7 @@ period can take up to a minute while the server wakes up)
 
 > **Status: expansion phase 4 of 10.** A dataset of 24k trilingual draft questions in 31
 > categories is imported and validated. Players search and combine categories and
-> subcategories or pick one of 20 themed quizzes; rounds, timer, server-side scoring and
+> subcategories or pick one of 21 themed quizzes; rounds, timer, server-side scoring and
 > top-10 leaderboards per topic and per themed quiz work. Next: regions, difficulty, all
 > eight question formats and five game modes ([plan](docs/EXPANSION_PLAN.md), [dev log](docs/DEVLOG.md)). Progress: [`docs/DEVLOG.md`](docs/DEVLOG.md).
 
@@ -28,7 +28,7 @@ period can take up to a minute while the server wakes up)
    the list). For Classic and
    Learning, either build your own quiz (search the 31
    categories, select one or more, or open a category and pick subcategories) or start one
-   of the **20 themed quizzes** (Back to the 80s, Millionaire Challenge, Pub Quiz, …).
+   of the **21 themed quizzes** (Back to the 80s, Millionaire Challenge, Pub Quiz, Taylor Swift, …).
 2. Round settings (kept between visits): **region** (by language, worldwide, international
    only, Ukraine, Poland, Central Europe, English-speaking countries: a region means about a
    third of the questions are about it, the rest international), **difficulty** (Mixed,
@@ -105,13 +105,13 @@ Errors always have the shape `{ statusCode, error, message, details? }`.
 
 ## Content
 
-|                            |                                                                                         |
-| -------------------------- | --------------------------------------------------------------------------------------- |
-| Records                    | 24,256 imported + 45 authored for this project (15 retired as duplicates)               |
-| Categories                 | 31 (e.g. Music, History & Events, Movies & TV, Geography, Memes)                        |
-| Served in English / Polish | 23,951 each                                                                             |
-| Served in Ukrainian        | 2,866 (records with reviewed Ukrainian text; the rest is unrevised machine translation) |
-| Verification               | **All drafts.** 499 answers externally confirmed, 22,571 still pending                  |
+|                            |                                                                                                                |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Records                    | 24,256 imported + 92 written for this project (45 early ones, 15 retired as duplicates; 47 about Taylor Swift) |
+| Categories                 | 31 (e.g. Music, History & Events, Movies & TV, Geography, Memes)                                               |
+| Served in English / Polish | 23,998 each                                                                                                    |
+| Served in Ukrainian        | 2,913 (records with reviewed Ukrainian text; the rest is unrevised machine translation)                        |
+| Verification               | **All drafts.** 499 answers externally confirmed, 22,571 still pending                                         |
 
 Full counts per category and language, and why records are withheld:
 [`docs/CONTENT_REPORT.md`](docs/CONTENT_REPORT.md) (generated with `npm run content:report`).
@@ -121,7 +121,12 @@ key ↔ options, same options in every language, exact duplicates); review files
 language what is served. Withheld records are reported, never silently shown.
 
 **Adding or fixing questions:** edit the category file in `content/questions/` (gzip JSONL,
-schema in `packages/shared/src/content.ts`), run `npm run content:report` and the tests.
+schema in `packages/shared/src/content.ts`), run `npm run content:report` and the tests. New
+questions written for the project go in their own plain JSONL file there (readable in a pull
+request, e.g. `music-taylor-swift.jsonl`), each with sources and a real explanation in all
+three languages. `npm run content:review-sheet -- <file> <sheet.md>` turns a file into a
+side-by-side review sheet with the right answers marked and a checklist per question
+([example](docs/content-review/taylor-swift.md)).
 
 ### Sources and licenses
 
