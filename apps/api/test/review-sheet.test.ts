@@ -1,6 +1,6 @@
 import type { QuestionRecord } from '@pq/shared';
 import { describe, expect, it } from 'vitest';
-import { reviewSheet } from '../src/content/review-sheet';
+import { recordsWithWrittenExplanations, reviewSheet } from '../src/content/review-sheet';
 import { FIXTURE } from './helpers';
 
 const byType = (type: string) =>
@@ -54,5 +54,45 @@ describe('reviewSheet', () => {
     expect(sheet).toContain('- [ ] Facts\n- [ ] UA text\n- [ ] EN text\n- [ ] PL text');
     expect(sheet).toContain('Is A \\| B a pipe?');
     expect(sheet.startsWith('# Sheet\n\n1 questions.')).toBe(true);
+  });
+});
+
+describe('recordsWithWrittenExplanations', () => {
+  it('puts the written text and its sources on the question it belongs to', () => {
+    const records = FIXTURE.questions.map((q) => q.record);
+    const [record] = recordsWithWrittenExplanations(
+      [
+        {
+          id: 'general-01',
+          explanation: {
+            uk: 'Пояснення укр.',
+            en: 'English explanation.',
+            pl: 'Polskie wyjaśnienie.',
+          },
+          sources: [{ url: 'https://example.org/x', kind: 'reference' }],
+        },
+      ],
+      records,
+    );
+
+    expect(record!.id).toBe('general-01');
+    expect(record!.localizations.pl.explanation).toBe('Polskie wyjaśnienie.');
+    expect(record!.sources).toEqual([{ url: 'https://example.org/x', kind: 'reference' }]);
+    expect(reviewSheet([record!], 'Sheet')).toContain('English explanation.');
+  });
+
+  it('fails loudly for an id that is not in the content', () => {
+    expect(() =>
+      recordsWithWrittenExplanations(
+        [
+          {
+            id: 'NOPE-404',
+            explanation: { uk: 'x'.repeat(10), en: 'x'.repeat(10), pl: 'x'.repeat(10) },
+            sources: [{ url: 'https://example.org', kind: 'reference' }],
+          },
+        ],
+        [],
+      ),
+    ).toThrow('No question with id NOPE-404');
   });
 });

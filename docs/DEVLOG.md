@@ -4,6 +4,64 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-30 · Phase 7c, part 2: explanations (branch `feat/explanations`)
+
+### Done
+
+- **The real picture first** (the count in the previous entry was wrong): of the 24,256
+  archive records, 485 had an explanation that only repeats the answer ("Correct answer: …",
+  in all three languages), 21,347 have none at all (almost all imported OpenTriviaQA records,
+  served in English and Polish only), the rest have real ones. In Ukrainian 483 of 2,913
+  served questions showed "Why: Correct answer: …".
+- **Answer-only texts are no longer served.** The loader drops an explanation that starts
+  with "Correct answer" / "Правильна відповідь" / "Poprawna odpowiedź" (the feedback line
+  already names the answer), so the "Why" line simply doesn't appear. Counted in the content
+  report.
+- **Written explanations without touching the archive:** `content/explanations/*.jsonl`
+  (id, text in UA/EN/PL, sources) replace a record's explanation when loaded. Plain text, so
+  pull requests show them; unknown ids and invalid or repeated rows are reported.
+- **100 written explanations:** all 30 served questions of milestones 0–2 (music, history of
+  Ukraine and Poland, general knowledge), the 52 Olympic host-city questions (host city,
+  country, and a "first" where there is one: first modern Games, first in Asia, first
+  Winter Games …), 6 capitals, 6 map questions and 6 Eurovision questions.
+- **Review sheets for explanation files:** `content:review-sheet` now also takes a
+  `content/explanations` file and shows each question with its new explanation
+  (`docs/content-review/explanations-*.md`).
+
+### Decisions
+
+- An overlay instead of editing the gzip archive: reviewable diffs, archive stays as
+  supplied, one place to see what was written for the project.
+- Hide rather than keep answer-only texts: "Why: Correct answer: Paris" under "Wrong. The
+  correct answer is: Paris" only adds noise.
+- No explanation gives away another question of the same subcategory: e.g. the Olympic ones
+  don't mention a city's other Games ("London hosted again in 1948 and 2012" would answer two
+  other questions), the Eurovision ones don't name songs asked about in the music category.
+- The 21,347 imported records without explanations stay as they are for now (nothing is
+  shown); writing them is out of scope for one pass.
+
+### Verified
+
+- `content:report`: 100 written explanations applied, 0 unknown ids, 0 invalid rows;
+  Ukrainian questions with an explanation 2,400 → 2,500; answer-only texts not served: 415
+  (the 485 minus the 70 rewritten).
+- Vitest: answer-only detection in three languages, overlay applied/trimmed/precedence,
+  loader reports unknown/invalid/repeated rows, API sends the written text and nothing for an
+  answer-only one (via a review round of exactly those questions); full content: no served
+  answer-only text in any language, all 30 milestone questions explained, every Olympic
+  explanation names the host city as shown in that language.
+- Playwright: UA round of Olympic hosts shows the written explanation (3 questions, @i18n);
+  API in UA/EN/PL returns the content's explanation, and never an answer-only text in Polish
+  music, Ukrainian music and national dishes. `--repeat-each=5` (40 passed); full Chromium +
+  API run 171 passed.
+
+### Next
+
+- Owner: review the three explanation sheets. More explanations in batches (385 answer-only
+  questions left, now hidden), then "guess the film from its plot".
+
+---
+
 ## 2026-12-30 · Phase 7c, part 1: Taylor Swift themed quiz (branch `feat/taylor-swift-quiz`)
 
 ### Done
@@ -41,10 +99,9 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ### Found
 
-- 21,832 of the 24,256 archive records have an "explanation" that only repeats the answer
-  ("Correct answer: John Lennon."). The game shows it as "Why: Correct answer: …", which
-  adds nothing. Planned for part 3: hide answer-only explanations and write real ones for the
-  most played categories.
+- Records whose explanation only repeats the answer ("Correct answer: John Lennon."), shown as
+  "Why: Correct answer: …". _Corrected in the next entry: the first count (21,832) wrongly
+  included records with no explanation at all; 485 records repeat the answer._
 
 ### Verified
 

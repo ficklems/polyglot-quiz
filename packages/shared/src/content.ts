@@ -93,6 +93,21 @@ export const questionRecordSchema = z.object({
 });
 export type QuestionRecord = z.infer<typeof questionRecordSchema>;
 
+/**
+ * A written explanation for an existing record (content/explanations/*.jsonl): replaces the
+ * record's own explanation in all three languages, without touching the archive files.
+ */
+export const explanationOverrideSchema = z.strictObject({
+  id: z.string().regex(/^[A-Za-z0-9_-]{3,64}$/),
+  explanation: z.strictObject({
+    uk: z.string().trim().min(10),
+    en: z.string().trim().min(10),
+    pl: z.string().trim().min(10),
+  }),
+  sources: z.array(z.object({ url: z.url(), kind: z.string() })).min(1),
+});
+export type ExplanationOverride = z.infer<typeof explanationOverrideSchema>;
+
 export const categorySchema = z.object({
   id: z.string().regex(/^[a-z0-9]+(?:_[a-z0-9]+)*$/),
   name: z.object({ uk: z.string().min(1), en: z.string().min(1), pl: z.string().min(1) }),

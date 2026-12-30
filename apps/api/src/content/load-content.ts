@@ -7,17 +7,20 @@ import {
   categorySchema,
   collectionSchema,
   EXCLUSION_REASONS,
+  explanationOverrideSchema,
   LANGUAGES,
   questionRecordSchema,
   subcategoryNamesSchema,
   type Category,
   type Collection,
   type ExclusionReason,
+  type ExplanationOverride,
   type Language,
   type QuestionRecord,
   type Servability,
 } from '@pq/shared';
 import { computeExclusions, emptyFlags, type ReviewFlags } from './exclusions';
+import { withExplanations } from './explanations';
 import { exactDuplicateKey, structuralProblems } from './validate';
 
 export const DEFAULT_CONTENT_DIR = resolve(
@@ -41,6 +44,15 @@ export type ContentReport = {
   legacyMerge: { legacyRecords: number; retiredByMap: number };
   servableByLanguage: Record<Language, number>;
   exclusionsByReason: Record<Language, Partial<Record<ExclusionReason, number>>>;
+  explanations: {
+    /** Rows in content/explanations that replaced a record's explanation. */
+    written: number;
+    /** Answer-only explanations ("Correct answer: …") not served, per language. */
+    hiddenAnswerOnly: Record<Language, number>;
+    /** Rows for ids that are not in the content (typo, or the record was removed). */
+    unknownIds: string[];
+    invalidRows: { file: string; line: number; problem: string }[];
+  };
 };
 
 export type ContentBundle = {
@@ -77,6 +89,38 @@ function readJsonl(path: string, hash: ReturnType<typeof createHash>): unknown[]
 function jsonlPath(dir: string, name: string): string {
   const plain = join(dir, `${name}.jsonl`);
   return existsSync(plain) ? plain : `${plain}.gz`;
+}
+
+/** content/explanations/*.jsonl: written explanations for existing records, by id. */
+function loadExplanationOverrides(
+  dir: string,
+  hash: ReturnType<typeof createHash>,
+  report: ContentReport,
+): Map<string, ExplanationOverride> {
+  const overrides = new Map<string, ExplanationOverride>();
+  const folder = join(dir, 'explanations');
+  if (!existsSync(folder)) return overrides;
+  for (const name of readdirSync(folder).sort()) {
+    if (!/\.jsonl$/.test(name)) continue;
+    readJsonl(join(folder, name), hash).forEach((raw, index) => {
+      const parsed = explanationOverrideSchema.safeParse(raw);
+      const where = { file: `explanations/${name}`, line: index + 1 };
+      if (!parsed.success) {
+        report.explanations.invalidRows.push({
+          ...where,
+          problem: parsed.error.issues[0]?.message ?? 'invalid',
+        });
+      } else if (overrides.has(parsed.data.id)) {
+        report.explanations.invalidRows.push({
+          ...where,
+          problem: `repeated id ${parsed.data.id}`,
+        });
+      } else {
+        overrides.set(parsed.data.id, parsed.data);
+      }
+    });
+  }
+  return overrides;
 }
 
 function idsOf(rows: unknown[], pick: (row: Record<string, unknown>) => unknown = (r) => r.id) {
@@ -169,7 +213,14 @@ export function loadContent(dir = DEFAULT_CONTENT_DIR): ContentBundle {
     legacyMerge: { legacyRecords: 0, retiredByMap: 0 },
     servableByLanguage: emptyByLanguage(() => 0),
     exclusionsByReason: emptyByLanguage(() => ({})),
+    explanations: {
+      written: 0,
+      hiddenAnswerOnly: emptyByLanguage(() => 0),
+      unknownIds: [],
+      invalidRows: [],
+    },
   };
+  const overrides = loadExplanationOverrides(dir, hash, report);
 
   const sources: { path: string; origin: PreparedQuestion['origin'] }[] = [];
   const questionDir = join(dir, 'questions');
@@ -201,7 +252,10 @@ export function loadContent(dir = DEFAULT_CONTENT_DIR): ContentBundle {
         });
         return;
       }
-      const record = parsed.data;
+      const explained = withExplanations(parsed.data, overrides.get(parsed.data.id)?.explanation);
+      const record = explained.record;
+      if (explained.written) report.explanations.written++;
+      for (const lang of explained.hidden) report.explanations.hiddenAnswerOnly[lang]++;
       if (seenIds.has(record.id)) {
         report.duplicateIds.push(record.id);
         return;
@@ -235,6 +289,8 @@ export function loadContent(dir = DEFAULT_CONTENT_DIR): ContentBundle {
       questions.push({ record, origin, exclusions });
     });
   }
+
+  report.explanations.unknownIds = [...overrides.keys()].filter((id) => !seenIds.has(id));
 
   for (const q of questions) {
     for (const lang of LANGUAGES) {

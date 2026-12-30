@@ -9,6 +9,11 @@
   Official Charts and others), by the authoring AI assistant, not independently. No lyrics are
   reproduced. Ukrainian and Polish were written directly, not machine-translated; native-speaker
   review is pending (`docs/content-review/taylor-swift.md`).
+- Written for polyglot-quiz (phase 7c, 2026-12-30): `explanations/*.jsonl`, 100 explanations
+  in three languages for existing records (the 30 questions of milestones 0–2, Olympic host
+  cities, some capitals, map and Eurovision questions), with reference links per row
+  (Wikipedia, NASA, IOC). Written by the AI assistant from well-established facts, not
+  independently checked; review sheets in `docs/content-review/explanations-*.md`.
 
 - CountryInfo, installed 0.1.2, https://github.com/porimol/countryinfo — MIT project license, Copyright (c) Porimol Chandro. Geographic fact snapshot, not up-to-date population data. CountryInfo-derived facts plus manually corrected coordinates are included in structured_facts.json. Upstream data provenance may vary; review source-specific notices before external publication.
 - Babel / Unicode CLDR, https://cldr.unicode.org/ and https://www.unicode.org/license.txt — localized country, language and currency data; Unicode data license. Babel package uses BSD license.
