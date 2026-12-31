@@ -26,7 +26,10 @@
     },
     {
       "id": "OPEN-0165869ac49df2fe7098",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "note": "After the Hunspell check: «Спін-офом якого телесеріалу він є?» → «Це спін-оф якого телесеріалу?».",
+      "severity": "minor",
+      "problems": ["Non-standard word: «Спін-офом якого телесеріалу він є?»."]
     },
     {
       "id": "OPEN-0174c0cb944ef0c04296",
@@ -1532,7 +1535,8 @@
       "severity": "minor",
       "problems": [
         "o4: «спуститися зовнішньою стіною вежі» reads awkwardly; «по зовнішній стіні вежі» is the natural construction."
-      ]
+      ],
+      "note": "After the Hunspell check: «страусине яйце» → «страусове яйце»."
     },
     {
       "id": "OPEN-30961af8c9a676b01d89",
@@ -1568,7 +1572,8 @@
       "severity": "minor",
       "problems": [
         "«компрометуюче» is an active participle in -уюч-, a Russian-style form; «компрометаційне» or «викривальне» is preferred in modern Ukrainian."
-      ]
+      ],
+      "note": "After the Hunspell check: «компрометаційне минуле» → «темне минуле»."
     },
     {
       "id": "OPEN-321c1272a6dc31d38e60",
