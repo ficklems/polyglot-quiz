@@ -104,6 +104,41 @@ independent reviewer:
 | `OPEN-be2bd8c0d6314fa8e68b` | False fact in the prompt: Modugno won Sanremo four times (1958, 1959, 1962, 1966), a record shared with Claudio Villa (Guinness World Records 'Most wi   |
 | `OPEN-eb04fcadfa11ae2729e8` | Two right answers: Czech Jezisek is right, but in Costa Rica el Nino Dios brings the presents on Christmas Eve (Tico Times 20 Dec 2015 'Holidays in Co   |
 
+### Found in the pop-001 batch (2026-12-31)
+
+Flagged by translators and confirmed by an independent fact check, or found by the independent
+reviewer and confirmed by the coordinator:
+
+| Record                      | Problem                                                                                                                                                |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `OPEN-0822c9b1c30f005b1753` | Wrong answer key: No option is right. Vin Diesel's mother Delora Sinclair is of English, German and Scottish ancestry; he never met his biological fat |
+| `OPEN-0c6e5476057fd5e3ffcb` | Wrong answer key: The Hollywood/broadcast blacklist came from HUAC hearings and from studios/networks (Red Channels). Senator McCarthy's Senate subcom |
+| `OPEN-117ed1fc4cd79a4c66cd` | False fact in the prompt: Victor Herbert was born in Dublin, Ireland, 1 Feb 1859, and was raised and trained in Germany (Stuttgart). 'German-born' is  |
+| `OPEN-12a82d092982c240f06b` | Wrong answer key: The sheep statement is outdated. The flock is now about 75-79 million (ABS Australian Agriculture: Livestock 2023-24/2024-25; MLA Sh |
+| `OPEN-151b35471788331cc731` | False fact in the prompt: Mikal Gilmore's «Shot in the Heart» was published in 1994, not 1995. Found by the independent reviewer, confirmed by the coo |
+| `OPEN-2180852835343e73064a` | False fact in the prompt: Minnillo did not begin on Entertainment Tonight. She was Miss Teen USA 1998 and an MTV TRL VJ from 2003, and became an ET co |
+| `OPEN-2a0fa05c2d885b17b960` | Wrong answer key: The Joker first appeared in Batman #1 (spring 1940), which is option o4. Detective Comics #168 (Feb 1951) is 'The Man Behind the Red |
+| `OPEN-2ae4d3707312e895c58c` | Wrong answer key: Lenny Bruce's only marriage was to the stripper Honey Harlow (married 1951, divorced 1957). So o2 is true and the key o1 ('married a |
+| `OPEN-2da93b65f7af7daa6a8e` | Two right answers: Ritter entered USC majoring in psychology (minor in architecture), then switched to theatre/drama and graduated in 1971 with a BFA  |
+| `OPEN-2e041a830428e65baa95` | Wrong answer key: No option is right. Hank Williams Jr.'s first wife was Gwen Yeargain (m. 1971), mother of Shelton/Hank III (b. 1972). Later wives: B |
+| `OPEN-33e588558ff3d5d34239` | Wrong answer key: Matthew Broderick's parents were the actor James Broderick and the playwright/painter Patricia Biow. 'Vaudeville performers' (and op |
+| `OPEN-36a7a00187eb42f36a36` | False fact in the prompt: Ric Flair wrestled after 31 March 2008 (TNA 2010–2012, a last match in 2022). Found by the independent reviewer, confirmed b |
+| `OPEN-3b11fc1f00f4f374074f` | Wrong answer key: So Little Time (2001-02) starred Mary-Kate and Ashley Olsen, and the twin whose name starts with M is Mary-Kate. Mary-Kate is not an |
+| `OPEN-3ecacdadf388ce166244` | Wrong answer key: Taylor campaigned across Virginia for Warner in 1978; she famously choked on a chicken bone at a campaign stop in Big Stone Gap. The |
+| `OPEN-436da0f9f0cf891f736a` | Options do not answer the question: The prompt asks for a character, but all options are Pfeiffer film titles; o1 even repeats the film named in the p |
+| `OPEN-4f77cef22d0189403b12` | Wrong answer key: No option is right. The 1924 Theatre Guild production of They Knew What They Wanted (Garrick Theatre), where the young Meisner was a |
+| `OPEN-53158d76b85b73e4cca5` | Wrong answer key: Brown was sentenced on 15 Dec 1988 to six years and paroled on 27 Feb 1991. '26 months' is roughly the time served, not the sentence |
+| `OPEN-54c9d2b15fcd69fa8efe` | Two right answers: Peck had five biological children: Jonathan, Stephen and Carey with Greta Kukkonen, and Anthony and Cecilia with Véronique Passani. |
+| `OPEN-690bc17352244bc4a91e` | False fact in the prompt: Pacino's HB Studio mentor was the acting teacher Charlie Laughton. Wikipedia says explicitly not to confuse him with the Bri |
+| `OPEN-6c5eb2916707dabf8960` | False fact in the prompt: Robert Mitchum's sons are James and Christopher; there is no actor son Michael. Christopher played 'Michael McCandles' in Bi |
+| `OPEN-7437b226053da593e529` | Wrong answer key: In calendar year 2007 Gosling got a SAG nomination (Half Nelson, announced Jan 2007), a Golden Globe nomination (Lars and the Real G |
+| `OPEN-7a3a008b4e9600b0bf1a` | Wrong answer key: Jeff and Matt Hardy are the Hardy Boyz, one of WWE's best-known tag teams, with multiple WWF/WWE tag team titles (incl. 2017 Raw and |
+| `OPEN-7fb0b31a251671c07928` | False fact in the prompt: Justin Timberlake has no twin sister. His half-sister Laura Katherine, from his father's second marriage, died shortly after |
+| `OPEN-8af8c5efa6f2b3c4211b` | Wrong answer key: Swee'Pea is the baby left in a box on Popeye's doorstep (Thimble Theatre, July 1933) and raised by Popeye as his ward/adopted son. S |
+| `OPEN-908fd2c1877ee2ac46de` | Options do not answer the question: The prompt says 'he' but names no person, so it cannot be answered on its own. It probably means Tom Cruise (about |
+| `OPEN-925646c882e0a3211b67` | Two right answers: Three options fit. Ben Affleck: Casey. Tom Hanks: younger brother Jim Hanks (b. 1961), an actor and the voice of Woody in games and |
+| `OPEN-96180fc3c11b20519474` | False fact in the prompt: Shean's partner was Ed Gallagher (Edward Gallagher), not 'Al Gallagher'. The key Al Shean (the Marx Brothers' maternal uncle |
+
 ## Evidence
 
 Reviewer findings with the reasoning: `content/review/translations/music-001.json`
