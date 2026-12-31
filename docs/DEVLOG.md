@@ -4,6 +4,84 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · Spelling fixes of the English archive (branch `feat/en-spelling`)
+
+### Done
+
+- **30 English questions get spelling fixes** (`content/edits/en/spelling-001.jsonl`,
+  `reason: spelling`, status `checked`): names of artists, bands, songs and albums the archive
+  misspelled ("Jimmie Rogers" → "Jimmie Rodgers", "Mind, Body Soul" → "Mind, Body & Soul",
+  "Isnt it a Pity" → "Isn't It a Pity"). The reviewers of the music-001 translations found them.
+- **Second independent check** of every fix (`content/review/edits/spelling-en-001.json`): 24
+  ok, 6 incomplete. In those 6, another option of the same question was still misspelled. One
+  fix would have left the correct option as the only clean title, which is a giveaway. The
+  fuller fixes were applied ("The O'Jays", "Guns N' Roses", "Buckner & Garcia", "Napoleon XIV").
+- Sample **S-006** (25 of 30) waits for the owner. Until she accepts it, players see the old
+  text.
+
+### Decisions and why
+
+- **Fix every misspelled option of a question, not just one.** A single clean option among
+  misspelled ones gives the answer away.
+
+### Next
+
+- Owner: S-006. More fixes can come from the next translation batches; they go into a new file.
+
+---
+
+## 2026-12-31 · First film and TV questions in Ukrainian (branch `feat/film-001`)
+
+### Done
+
+- **482 film/TV questions translated** (`content/translations/uk/film-001.jsonl`) by three
+  translator agents, using only approved titles from `content/titles` (or the original where
+  the approved title belongs to another work or would give the answer away; each case noted).
+  28 rows skipped (film quotes, audio, suspected source errors).
+- **Independent review:** 440 ok, 38 fixed (nested quotes «Клуб „Сніданок“», calques, «й/і»,
+  name spellings, a wrong plural), 4 source errors that the translator had also noted.
+- **Fact check:** the 12 questions translators called wrong were confirmed by an independent
+  check with web search (4 wrong keys, 6 false statements, 2 whose options don't answer the
+  question). All 16 quarantined (BUG-002). Sample S-005 (25 of 478) waits for the owner.
+
+### Decisions and why
+
+- **Approved titles only.** «Зоряні війни» was reverted to «Star Wars»: the title list matched
+  another work for "Star Wars", so no Ukrainian title is approved yet.
+
+### Next
+
+- Titles: reviewers found titles the extraction missed (titles in options: Mary Poppins, Munich,
+  The Pianist; E.T., Top Gun, The King and I) and a few wrong matches (Star Wars, Stand By Me):
+  extract titles from all options of film questions and re-run the lookup.
+
+---
+
+## 2026-12-31 · Rounds without giveaways (branch `feat/round-giveaways`)
+
+### Done
+
+- **Problem:** in one round, a question could name the answer of another ("…voiced by Eddie
+  Murphy in Shrek" next to "Who voiced Donkey?"). Across the archive there are about 14,000
+  such pairs inside the same subcategory: too many to rewrite, so the round avoids them.
+- **Fix:** after the balanced pick, `avoidGiveaways` swaps a question whose prompt names the
+  answer of a question already in the round (or the reverse) for another one from the same pool,
+  same category first; order and length stay. Short or trivial answers (years, true/false,
+  yes/no) don't count. Prompts and answers per language come from the loaded content.
+- **Measured:** 400 rounds (film, music, animation, literature, EN, seeds 1–100): 31 had a
+  giveaway pair before, 0 after.
+
+### Verified
+
+- Vitest: 7 unit tests (detection, both directions, word boundaries, trivial answers,
+  replacement order and category, no replacement); all API tests (388) pass.
+
+### Next
+
+- The same check for review-mistakes rounds (they take the player's own list).
+
+---
+
 ## 2026-12-31 · 449 more music questions in Ukrainian (branch `feat/music-002`)
 
 ### Done
