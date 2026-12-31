@@ -84,6 +84,55 @@ describe('titleCandidates', () => {
     ]);
   });
 
+  it.each([
+    ['In what movie did Tom Cruise play Brian Flanagan?', ['film']],
+    ['Which 1977 sci-fi classic did Spielberg write and direct?', []],
+    ['Harrison Ford was cast for a role in which film, though his scene was cut?', ['film']],
+    ['From which Disney movie are these lines?', ['film']],
+  ])('takes the options when the question asks for a work later on: %s', (prompt, kinds) => {
+    const found = titleCandidates([question('Q1', prompt, ['Cocktail', 'Top Gun'])]);
+
+    expect(found.map((c) => [c.title, c.kinds])).toEqual([
+      ['Cocktail', kinds],
+      ['Top Gun', kinds],
+    ]);
+  });
+
+  it('keeps options that would not pass as quoted titles', () => {
+    const found = titleCandidates([
+      question('Q1', 'Which film features a boy and an alien?', [
+        'E.T. the Extra-Terrestrial',
+        'The King and I',
+      ]),
+    ]);
+
+    expect(found.map((c) => c.title)).toEqual(['E.T. the Extra-Terrestrial', 'The King and I']);
+  });
+
+  it.each([
+    'In the film "Walk the Line", what instrument did Reese Witherspoon play?',
+    'In "Saved by the Bell", which movie star shows up at Bayside High?',
+    'Which action film character used a car to destroy a helicopter?',
+    'William Daniels portrayed which President in the film version of "1776"?',
+    'Who wrote the novel, which was first published in book form in 1915?',
+    'What classic line does Fudge say?',
+  ])('does not take the options when the answer is not a work: %s', (prompt) => {
+    const found = titleCandidates([question('Q1', prompt, ['Guitar', 'Tom Cruise'])]);
+
+    expect(found.map((c) => c.title)).not.toContain('Guitar');
+    expect(found.map((c) => c.title)).not.toContain('Tom Cruise');
+  });
+
+  it('takes the options of generic comparisons only in film and animation', () => {
+    const film = titleCandidates([question('Q1', 'Which came first?', ['Jaws', 'Up'])]);
+    const books = titleCandidates([
+      question('Q2', 'Which came first?', ['Dickens', 'Austen'], 'literature'),
+    ]);
+
+    expect(film.map((c) => c.title)).toEqual(['Jaws', 'Up']);
+    expect(books).toEqual([]);
+  });
+
   it('only reads film, literature and pop culture categories', () => {
     expect(titleCandidates([question('Q1', 'The film "Up"?', ['A'], 'science')])).toEqual([]);
   });
