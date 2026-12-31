@@ -42,17 +42,23 @@ const normalizeTitle = (s: string) =>
     .trim();
 
 /**
- * A span that reads like a title: short and starting with a capital or digit. A quoted span
- * must also hold no sentence and no "I"/"you" (lines of dialogue); an option of a question that
- * asks for a work is a title already ("E.T. the Extra-Terrestrial", "The King and I").
+ * A span that reads like a title: short and starting with a capital or digit ("iCarly" too). A
+ * quoted span must also hold no sentence and no "I"/"you" (lines of dialogue), unless it is
+ * written in title case ("I Dream of Jeannie"); dots of abbreviations ("St. Elsewhere",
+ * "Magnum, P.I.") don't end a sentence. An option of a question that asks for a work is a
+ * title already ("E.T. the Extra-Terrestrial", "The King and I").
  */
 function looksLikeTitle(span: string, option = false): boolean {
   const words = span.split(' ');
+  const long = words.filter((w) => w.replace(/\W/g, '').length > 3);
+  const titleCase =
+    words.length >= 2 && long.length > 0 && long.every((w) => /^[\p{Lu}\p{N}]/u.test(w));
+  const prose = span.replace(/\b(St|Mr|Mrs|Ms|Dr|Jr|Sr|Mt|Ft|vs|P\.I|U\.S|D\.C)\.(?=\s)/g, '$1');
   return (
     words.length <= 8 &&
     span.length >= 2 &&
-    /^[\p{Lu}\p{N}]/u.test(span) &&
-    (option || (!/[.!?]\s/.test(span) && !/\b(I|you|we|my|your)\b/.test(span)))
+    /^([\p{Lu}\p{N}]|\p{Ll}\p{Lu})/u.test(span) &&
+    (option || (!/[.!?]\s/.test(prose) && (titleCase || !/\b(I|you|we|my|your)\b/.test(span))))
   );
 }
 

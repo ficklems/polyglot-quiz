@@ -4,6 +4,34 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · Film, series and book titles in Ukrainian (branch `feat/titles-ukrainian`)
+
+### Done
+
+- **1,236 titles got a Ukrainian title** (owner's rule: titles are always Ukrainian). Four
+  agents found the official title (Ukrainian Wikipedia, kino-teatr.ua, Megogo, Apple TV,
+  publishers) or translated faithfully. Four independent reviewers checked every one, with 48
+  fixes: titles that would stand out among the options, Russian release titles, «ґ» outside
+  names. The coordinator decided the 32 unsure ones, and each decision is noted. 143 entries are
+  not works (people, characters, songs, albums, games) and stay as they are.
+- **Extraction** now also keeps abbreviations, «iCarly» and title-case titles with «I»: 25 more
+  titles (St. Elsewhere, I Love Lucy, Mrs. Dalloway).
+- **film-001:** 169 questions now use the Ukrainian titles. An independent review found 4 fixes:
+  - one question quarantined (BUG-002), because its correct option is the film's own title;
+  - «Джонні Д.» (Public Enemies) would name the answer Johnny Depp, so that prompt leaves the
+    title out.
+- Titles approved earlier that had no Ukrainian title are `checked` again. The pending titles
+  sample S-007 was redrawn from the new list (25 of 1,067). The S-005 sheet was re-rendered with
+  the new text.
+- content-full accepts checked titles (they reach the game only with the translations that use
+  them, after the owner's sample).
+
+### Next
+
+- The same rule for traditions-001 (#32), then Pop Culture translations.
+
+---
+
 ## 2026-12-31 · Names: leftovers in Cyrillic, rappers and DJs in the original (branch `feat/names-002`)
 
 ### Done

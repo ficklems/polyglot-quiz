@@ -1,8 +1,8 @@
 {
   "imdb": {
     "dataset": "https://datasets.imdbws.com/title.akas.tsv.gz",
-    "works": 1702,
-    "withLocalTitles": 1473
+    "works": 1717,
+    "withLocalTitles": 1487
   },
   "kinoteatr": {
     "pages": 79,
