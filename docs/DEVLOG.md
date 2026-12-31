@@ -4,6 +4,36 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · 449 more music questions in Ukrainian (branch `feat/music-002`)
+
+### Done
+
+- **Translation by agents, review by others.** Three translator agents followed
+  `TRANSLATION_GUIDE.md` (people's names in Cyrillic, bands/songs/albums in the original,
+  approved titles) for 510 music questions: 449 translated, 61 skipped (lyrics, audio, missing
+  context, suspected source errors). Three independent reviewers: 413 ok, 33 fixed, 5
+  «Ґреммі» findings dismissed (kept for consistency with music-001), 3 suspected source errors.
+  Hunspell found 13 unknown words, all real (allowlisted). Sample S-004 waits for the owner.
+- **Fact check.** The 16 questions a translator or reviewer called factually wrong went to an
+  independent fact checker with web search: 15 confirmed (4 wrong keys, 3 with two right answers,
+  8 false statements in the prompt) and quarantined (BUG-002); one was fine.
+
+### Decisions and why
+
+- **Two agents must agree before quarantine:** a flag alone is a suspicion; the fact checker
+  confirms with sources, and the evidence is stored with the quarantine entry.
+
+### Verified
+
+- content-full checks now accept approved film titles and punctuation-only fixes of shared
+  options; Spelling workflow green; Vitest, lint, typecheck, Prettier.
+
+### Next
+
+- Owner: S-004. Film questions (film-001) are translated and go through the same review next.
+
+---
+
 ## 2026-12-31 · People's names in Ukrainian Cyrillic (branch `feat/names-cyrillic`)
 
 ### Done
