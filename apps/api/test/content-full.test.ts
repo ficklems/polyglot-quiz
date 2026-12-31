@@ -276,6 +276,9 @@ describe('explanations (content/explanations)', () => {
 describe('Ukrainian translations (content/translations/uk)', () => {
   const rows = translationRows();
   const recordOf = (id: string) => content.questions.find((q) => q.record.id === id)!.record;
+  // A quarantined record is never served, so its translation is not checked for titles.
+  const quarantined = (id: string) =>
+    content.questions.find((q) => q.record.id === id)!.exclusions.uk.includes('quarantined');
   // Apostrophes and quotes differ between the English source and Ukrainian typography.
   const norm = (s: string) => s.replace(/[’‘`]/g, "'");
 
@@ -350,14 +353,14 @@ describe('Ukrainian translations (content/translations/uk)', () => {
 
   it('keep the titles the English and Polish both quote unchanged', () => {
     const missing = rows.flatMap((row) => {
-      if (TITLE_LEFT_OUT.has(row.id)) return [];
+      if (TITLE_LEFT_OUT.has(row.id) || quarantined(row.id)) return [];
       const { en, pl, uk } = recordOf(row.id).localizations;
       return [...en.prompt.matchAll(/"([^"]{2,60})"/g)]
         .map((m) => m[1]!.replace(/[,.?!]+$/, ''))
         .filter((title) => norm(pl.prompt).includes(norm(title)))
         .filter((title) => !norm(uk.prompt).includes(norm(title)))
         .filter((title) => !uk.prompt.includes(LOCALIZED_TITLES[title] ?? '\u0000'))
-        .filter((title) => !loose(uk.prompt).includes(loose(approvedTitles.get(title) ?? '\u0000')))
+        .filter((title) => !titleIn(uk.prompt, approvedTitles.get(title)))
         .map((title) => `${row.id}: ${title}`);
     });
     expect(missing).toEqual([]);
@@ -483,6 +486,24 @@ const LOCALIZED_TITLES: Record<string, string> = {
   'Urn of Fate': 'урна долі',
   // The second part of an episode title quoted on its own.
   'Part 2': 'частина 2',
+  // Nicknames, a duo, a pageant and a theatre (not works).
+  'The Rock': 'Скеля',
+  'Laurel and Hardy': 'Лорел і Гарді',
+  Duke: 'Дюк',
+  'Hulk Hogan': 'Галк Гоган',
+  Clown: 'Клоун',
+  'Miss America': 'Міс Америка',
+  'Apollo Theater': 'Аполло',
+  // Works pop-001 translated that the title list does not hold yet (the Polish does not quote
+  // them the same way, so the extraction misses them).
+  'Survivor: Pearl Islands': 'Вцілілий: Перлинні острови',
+  'City of Angels': 'Місто янголів',
+  'Me, Myself & Irene': 'Я, знову я та Ірен',
+  Boomerang: 'Бумеранг',
+  Catwoman: 'Жінка-кішка',
+  "America's Most Talented Kid": 'Найталановитіша дитина Америки',
+  'Over the Edge': 'За межею',
+  Glitter: 'Блиск',
 };
 
 /**
@@ -498,6 +519,22 @@ const approvedTitles = new Map(
     .filter((e) => (e.review === 'approved' || e.review === 'checked') && e.uk?.title)
     .map((e) => [e.title, e.uk!.title!]),
 );
+
+/**
+ * The Ukrainian title is in the text, also declined without a generic noun before it
+ * («у «Вулиці Сезам»», «фанатом «Зоряного шляху»»): every word of four letters or more
+ * appears with its ending changed at most.
+ */
+function titleIn(text: string, title: string | undefined): boolean {
+  if (!title) return false;
+  if (loose(text).includes(loose(title))) return true;
+  const words = loose(text).split(/[^\p{L}\p{N}']+/u);
+  const stems = loose(title)
+    .split(/[^\p{L}\p{N}']+/u)
+    .filter((w) => w.length >= 4)
+    .map((w) => w.slice(0, Math.max(3, w.length - 2)));
+  return stems.length > 0 && stems.every((stem) => words.some((w) => w.startsWith(stem)));
+}
 
 /** Apostrophes and nested quotes vary with typography («Клуб „Сніданок“», П’ятниця). */
 function loose(s: string): string {
