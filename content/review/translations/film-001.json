@@ -1034,7 +1034,8 @@
     },
     {
       "id": "OPEN-21ecf28dc5dcb136a022",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Owner's decision of 2026-12-31: «Stand By Me» → «Залишся зі мною»."
     },
     {
       "id": "OPEN-2207009ecb7d3aba0f0c",
@@ -1120,7 +1121,7 @@
       "problems": [
         "«Star Wars» is kept in English because content/titles matched it to an unrelated Wikidata item (Q63570640, no Ukrainian title), not the franchise; the franchise is «Зоряні війни» in Ukrainian (the Polish uses «Gwiezdne wojny»). Fix the title entry; use the suggestion once that title is approved."
       ],
-      "note": "After review: «Зоряні війни» reverted to «Star Wars»: the title is not approved yet (content/titles matched another work)."
+      "note": "After review: «Зоряні війни» reverted to «Star Wars»: the title is not approved yet (content/titles matched another work). Owner's decision of 2026-12-31: «Star Wars» → «Зоряні війни»."
     },
     {
       "id": "OPEN-2523a6603acb5fbda1dc",
@@ -1661,7 +1662,8 @@
     },
     {
       "id": "OPEN-341e4f7f96820d9c43cf",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Owner's decision of 2026-12-31: «Stand by Me» → «Залишся зі мною»."
     },
     {
       "id": "OPEN-3429ce99cf4369b5308b",

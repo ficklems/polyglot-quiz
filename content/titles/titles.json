@@ -63775,17 +63775,21 @@
   ],
   "review": "approved",
   "status": "found",
-  "notes": [],
+  "notes": [
+   "Owner's decision of 2026-12-31: titles of films, series and cartoons are translated; the lookup had matched another work. The 1986 film (Rob Reiner); Ukrainian title as in IMDb/cinematerial akas, Polish as on Filmweb."
+  ],
   "wikidata": "Q85885088",
   "year": 2019,
   "ids": {
    "imdb": "tt11082644"
   },
   "uk": {
-   "agreeing": []
+   "agreeing": [],
+   "title": "Залишся зі мною"
   },
   "pl": {
-   "agreeing": []
+   "agreeing": [],
+   "title": "Stań przy mnie"
   },
   "alternatives": [
    {
@@ -63794,7 +63798,7 @@
     "links": 1
    }
   ],
-  "decidedBy": "sources"
+  "decidedBy": "owner"
  },
  {
   "title": "Star Island",
@@ -63983,16 +63987,20 @@
   ],
   "review": "approved",
   "status": "found",
-  "notes": [],
+  "notes": [
+   "Owner's decision of 2026-12-31: titles of films, series and cartoons are translated; the lookup had matched another work. Sources: the Ukrainian and Polish titles of the franchise and the 1977 film."
+  ],
   "wikidata": "Q63570640",
   "ids": {
    "imdb": "tt1604402"
   },
   "uk": {
-   "agreeing": []
+   "agreeing": [],
+   "title": "Зоряні війни"
   },
   "pl": {
-   "agreeing": []
+   "agreeing": [],
+   "title": "Gwiezdne wojny"
   },
   "alternatives": [
    {
@@ -64010,7 +64018,7 @@
     "links": 0
    }
   ],
-  "decidedBy": "sources"
+  "decidedBy": "owner"
  },
  {
   "title": "Star Wars (1977)",
@@ -85062,7 +85070,9 @@
   ],
   "review": "approved",
   "status": "found",
-  "notes": [],
+  "notes": [
+   "Owner's decision of 2026-12-31: titles of films, series and cartoons are translated; the lookup had matched another work. Hawthorne's novel (Ukrainian edition: Фабула, 2017, transl. В. Меренкова); the 1926 film is its adaptation."
+  ],
   "wikidata": "Q384408",
   "year": 1926,
   "ids": {
@@ -85070,7 +85080,8 @@
    "filmweb": "38247"
   },
   "uk": {
-   "agreeing": []
+   "agreeing": [],
+   "title": "Червона літера"
   },
   "pl": {
    "label": "Szkarłatna litera",
@@ -85081,7 +85092,7 @@
    "agreeing": [],
    "title": "Szkarłatna litera"
   },
-  "decidedBy": "sources"
+  "decidedBy": "owner"
  },
  {
   "title": "The Scarlet Plague",
@@ -85349,14 +85360,18 @@
   ],
   "review": "approved",
   "status": "found",
-  "notes": [],
+  "notes": [
+   "Owner's decision of 2026-12-31: titles of films, series and cartoons are translated; the lookup had matched another work. Wilde's tale; Ukrainian title as in Ukrainian school materials (naurok.com.ua)."
+  ],
   "wikidata": "Q1199626",
   "year": 1888,
   "uk": {
-   "agreeing": []
+   "agreeing": [],
+   "title": "Хлопчик і Велетень"
   },
   "pl": {
-   "agreeing": []
+   "agreeing": [],
+   "title": "Samolubny olbrzym"
   },
   "alternatives": [
    {
@@ -85364,7 +85379,7 @@
     "links": 1
    }
   ],
-  "decidedBy": "sources"
+  "decidedBy": "owner"
  },
  {
   "title": "The Serpent and the Rainbow",

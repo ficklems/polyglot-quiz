@@ -269,9 +269,11 @@ draft`, sources per record, a real explanation (not "Correct answer: …") in al
   (the sandbox can't reach them), settles what the sources agree on (`content:titles-check`) and
   commits `titles.json`, `sources.json` and `docs/content-review/titles.md` to the branch: pull
   before the next commit. Undecided titles go to an independent reviewer; decisions live in
-  `decisions.json` and survive new lookups. Translations use only approved titles; with no
-  Ukrainian or Polish release title the original stays. Never invent or literally translate a
-  title.
+  `decisions.json` and survive new lookups. Ukrainian translations always give film, series,
+  cartoon and book titles in Ukrainian (owner's decision of 2026-12-31): the official Ukrainian
+  title when one exists (Ukrainian Wikipedia, kino-teatr.ua, streaming services, publishers),
+  otherwise a faithful translation of the title, marked in the decision note. Only band, song and
+  album titles stay in the original. Translations use approved titles.
 - No question may give away another one through its explanation when both can appear in one
   round (e.g. don't name an album's lead single in the explanation of a different question).
   `content-full.test.ts` checks the same subcategory automatically; across a category check by hand:
