@@ -1,0 +1,2111 @@
+{
+  "file": "content/translations/uk/film-001.jsonl",
+  "reviewer": "Independent Claude agents (fresh context), three parts",
+  "checklist": "docs/content-review/TRANSLATION_REVIEW_CHECKLIST.md (+ approved titles from content/titles)",
+  "reviewedAt": "2026-12-31",
+  "rows": [
+    {
+      "id": "OPEN-005daf3f934528aeafb5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-008ae1806ed5ea6bd1ef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00cb1a7bdcb7cd56b40b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-010f8f9e86612932c40c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0133d389d10689d98d83",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0165869ac49df2fe7098",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0174c0cb944ef0c04296",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0176113ccc1c71f4cfb7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-018a0987ec55bfdced1d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-019691c5d6caf5401be9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01ebf28fd362b54832ab",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01f32510b463868d186b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0219d723b126a159ac95",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-024f060e9b264d721860",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02841080a18650d319ca",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0291c22e4dad87fadc8e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02a4b05060e10677948f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02ee53aa083767e10ed3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03560a2d92bd9fc3ee61",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03577f2b418b53e5d66e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-036c24c81def68d56944",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03818373cb9219666093",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Euphony: after a vowel before a consonant the conjunction should be «й»: «Генрі й Мел»."
+      ]
+    },
+    {
+      "id": "OPEN-0399ec44857d47ef570e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03e487cf31b6085ab87b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03e87bae636abb204f42",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-040022fea43f3708abaf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04730e6eb53b20750549",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04905efecd566383f736",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-049b03cd2a8d7802d6c1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04e753a9774fe49d9db5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04f79cc2eb0aeab75378",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4 euphony: after a vowel and before a consonant use «й»: «багатою й глузувала»."
+      ]
+    },
+    {
+      "id": "OPEN-056c475816efaef8b81a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-057a23356b901b3b3575",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-058747f417dde9fcfe67",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-05c4db25fb9fddee2e76",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-05cc03fe9eafa6f78d9d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-05e59e5989ab5c26b250",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-05ee6a4b7d0fbb7f089d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-06622877a96eed218f49",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-06cb8be42eaa00ae4345",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the prompt says Chaplin signed the $1,000,000 contract shortly after arriving in the US in 1910; he signed it with First National in 1917, seven years later (the translator's note says the same). The false timeline is in the English, not the translation."
+      ],
+      "note": "The translator noted the same problem: quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-06e64620a1ff301cc53d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«загинув ... за спробу пограбувати» reads as 'died for (a cause)'; the English says he was killed (murdered) as punishment for the robbery: «був убитий» / «його вбили»."
+      ]
+    },
+    {
+      "id": "OPEN-0733f52776a67a541e0b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-074278e71a371f05435d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0824f994d639fea415c5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-083057f4d542b2315fcb",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o3 euphony: after a vowel and before a consonant use «й»: «волоцюга й секретарка»."
+      ]
+    },
+    {
+      "id": "OPEN-083484af52c1e2c274e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-085c252656fe227464cb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-086c158ea1d6be6c6f8d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-087752076b4104830ddb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-08d08baf9faf5aeabd25",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-08d6da43df72b0a264f5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0948a2f636b23c1ef313",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-095f2e999ce4eeccb407",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-096a6eb8fb84fba8148f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09822e356532940e8e89",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-099c921acbb2fe055128",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09c26c381c6082c00a93",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a43849d74a16f81ab97",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a45e7276beed2378911",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a492edb83ba96e46c8e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a537210df9cf20fc669",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0aa809d7c49b89637892",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ac033b410b61325d9d4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ac634df0639343620ff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0acef87c2f065c091ac5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ad033792b4bc9ee48a5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0afbd6dd57fcb639fe3b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0afdba4e822f4772dcf9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b07a17ac436b6b3be26",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b3c002e418b95f8f4e7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b6f77b6e95c41907d21",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ba1975b7a63d9bd75e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0bbad1822e68fd3bb2c7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0bc1d1742244461f6920",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0bd8ef13b37f639357a4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0bd9122e981e3dd2d8d2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0bf16d573a066d2fb9b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0bf7b02062cee3d2e0bb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c150a395b13e5913845",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c52ee3839ad31672f73",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c63472c9aaf1753748f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0cba456a7320b4635794",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0cf53327a7fd6b80fdc5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0d4231112c92f18d2a06",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0d8b40b2259cdbbefa72",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0df5d765ad4ff71ef189",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e582fbeeb80185d7eb4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e6826bcccd545382807",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e702d4746e7bab9be76",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e9311bf59717568bdae",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e9503f21bd1b0d5c2b6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e9f877a82c7b53e0e87",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ea7c078d20743d7594a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ee142a3da5e316fc8ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ef2bcb47a9d78484acc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ef77fa46a3735f96934",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f00a3af31e05b5659a4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f10b5c6eccb785c8812",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f558c82500bc38e61ae",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f5626eda8a3fcdf9d7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f57f4fde48d4151321c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f6bf705762ed2f52601",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f751f1ab00adfda4b9f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f8f25d8cec6532d1d95",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f92ccaf3acf0a01b55d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f9682c8d833d51d81a7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f9c607fe7cbeb1ba193",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-100d93ef963d4f8752bb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-100fd51b5897e30e8a86",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["Euphony: after a vowel and before a consonant use «й»: «Моніка й Джої»."]
+    },
+    {
+      "id": "OPEN-101584853d0d2a0519e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-101fcfee76296f09da75",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-10261dbaa66b0d520812",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-10403a8a8ef681837641",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-105286f81aee255bed4b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-107f86c96ebaeff489c1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-10deb6e0790cf725bc31",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1104d6e24dfc3176889d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Як Ініціатива «недружньо» називала демонів» says the Initiative called demons in an unfriendly manner; the English puts \"unfriendly\" on the name itself (what 'unfriendly' name)."
+      ]
+    },
+    {
+      "id": "OPEN-11100d2b6772a78d5b97",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-114086e8b669ae565455",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-116356f28cf334d73f6b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-117e79afc36435a91c4b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11917249e40fa69380d2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11a54afd51f02fce733a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11f0ee7e3f9b4071cd77",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-123e0a051b53dd24c67f",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "o4: wrong genitive plural; «підкова» → «підків» (as «корова» → «корів»), not «підков»."
+      ]
+    },
+    {
+      "id": "OPEN-12741267532ed5b0c11a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-129073aef55b968a6e76",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12a8ea744816c06e5282",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12cf8c56e6daabbaa14f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12db17506c8f6d7cf3e9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12de4353b1c7b4ccbfc6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1314d0a3a1020ab52d31",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-132389d725c8987d97c6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-132ae18b7b8fdde6c579",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1373bb25f7513284c12c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13920cab0b10e888790f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13ac1312d92f6d71b50a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13b9ac52a65d425acaf8",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4: Ukrainian Wikipedia and Ukrainian media write Gene Hackman as «Джин Гекмен», not «Гекман»."
+      ]
+    },
+    {
+      "id": "OPEN-143b3f1ea354a7d62334",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-146cfe99cd30032df2b9",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Moses Malone played 21 professional seasons, only 19 of them in the NBA (2 in the ABA). The '21 seasons in the NBA' clue actually fits distractor Robert Parish (21 NBA seasons, and also Rick Barry's teammate at Golden State 1976-78), so the English clue points to a wrong option. The translator's note saw the first half of this."
+      ],
+      "note": "The translator noted the same problem: quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-14a05a43cd525b3e8744",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-14b1f62b60e104b0cfd6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-14b376fd6f10aed6bc05",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-14c4c70dc7b96723164d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-150c8af0ecf852800985",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-152684b7391101f340e9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-152eea29c0fb63aa2f79",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-15645871e951be41c99f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-15666ee8eab9b88ba0c0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-15a56c36897e96ee27cd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-15d7df438c37f5c43e14",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-15febeb135438d1153c5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-160a17d2c67155e697db",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-164862c52d94a2954c5d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-16574c0f71208f0c4cee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1658c5a11846e9968f47",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-166ca8fb04f9d4891e24",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1687c899a09a123f86b8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-168d044c11d91cf45206",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o1: Ukrainian Wikipedia writes Sylvester Stallone as «Сильвестр Сталлоне» (Ukrainian form of the first name), not «Сільвестр»."
+      ]
+    },
+    {
+      "id": "OPEN-16b8d9d930f4569ad23a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-16cf0e6206004dfed375",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1715862ede38064a656a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-174351d8a42719e7f10e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-177bb68f986b3554cff1",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Adds «коміксу», which is not in the English: «Watchmen» is also a film and a TV series (this is a film/TV question), so keep it neutral."
+      ]
+    },
+    {
+      "id": "OPEN-1784dde13ea31f8ae071",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17fd2a9f76b94cb576f7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-182f056ba802b34432f4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18518611ee53dacabfb8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-187155e17d1257cf5821",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18754f98b03f4e1ee84e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1899329bca2985a47aaa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-189dc08e309946e85aae",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18a5b791fa9e051c57fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18b5ea3b67f9b2232c48",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18c381e3fd96fa0f2d01",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18d83799120e8c65b2cc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-192a737a94431510496b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-192b35c6640b301f165c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-195dd7311ef7934fb06a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-19783ef8d310de6827fe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-198ccfd46ef8041c4335",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-19b24a3dad5c9b49cc71",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-19bd8340bbdb49b37fb9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-19d3bf9836f3609729fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-19f7117d9173a8383d9e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a024f8d69cba7f74212",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a749449199b5698debc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a7b3ffe5007bc92a2cb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a92a02d64408a2fb5e6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1ad16239d0f703eaf718",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1ae7c6bc717024c7a03a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1af25f7b08ec8a0aa7b0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1af2b491b938d948f337",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1b78e9981d2281021716",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the English places the decommissioning in the \"Star Trek\" television series, but the Enterprise NCC-1701 is decommissioned (and destroyed) in 2285 in the film \"Star Trek III: The Search for Spock\", not in the TV series; the prompt's premise is false (the translator flagged the same). The Ukrainian translation itself is faithful."
+      ],
+      "note": "The translator noted the same problem: quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-1b94ee86ef717053a542",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1ba1e1feebf979882120",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c1b4bedbc45d02b687b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c31ae138de7eea95024",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c5556b80e4eb1582d74",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1cb2ca9b7354c96ba45f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1cc0e4d9f380c8f000bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1cff668117d672fa46d8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d01afa852a2939ad1e0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d1ac8fe67fe5394911d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d3a928fa8548e4df3a2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d4d856cb0cc9ce013e6",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«…серіалу «Баффі — винищувачка вампірів» під назвою «When She Was Bad»» reads as if the series itself were called «When She Was Bad»; and «у першій серії … минуло тихе літо» is slightly illogical (the episode reveals that the summer was quiet). Put the episode title next to «серії»."
+      ]
+    },
+    {
+      "id": "OPEN-1d5a1071655a19c1df7d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1dad07d489130ccb692d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The approved title already contains quotes; nested quotes must be „…“ inside «…» (as done in OPEN-1715862ede38064a656a), not «Пригоди «Посейдона»» with a doubled closing »»."
+      ]
+    },
+    {
+      "id": "OPEN-1dbbadf2cecadf5e9a4a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1dd8d3cd9486c8808e67",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1de9b8f7e37dea483933",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e3f84de2f27f24d28f9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e68cee3f21e6b98041c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e86379a488893c258c8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1ecfd9a1f218cb6f0693",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1f3bacfff26a7c4d8aeb",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Title kept in English as the titles list says (no source found), which is correct by the rules, but Wilde's fairy tale has a long-established Ukrainian title, «Велетень-егоїст» (the Polish row also uses the translated title «Samolubny olbrzym»). Suggest revisiting the title decision in content/titles; use the suggestion below only once that title is approved."
+      ]
+    },
+    {
+      "id": "OPEN-1f4bda295b338b36f96b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1f6189b5bafaa958d4e4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1f689f2ef0ae8250b24e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1f7fb64c6db2f586fdec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1f9499a178535ad582fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1fcce08d44d14362a47d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20226af0212d0448508a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2036e52c457011880c91",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-209ab2c661b493d12fc7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-209e441ffaeb684698ae",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20df2ae148bc673bab13",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20fe05612e86ede902e0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-212700998ce1625d7bb6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-212acaae873fbacc5aca",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-212c0119cbde4f7cc9fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-215070e1ec45ef754098",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The four film titles in the options («The Pianist», «Gangs of New York», «Adaptation», «About Schmidt») are not in this row's titles list (titles is empty), so they were never looked up; all four had Ukrainian releases (the Polish row gives Polish titles). Add them to content/titles and use the approved titles; the suggestion below is what the lookup is expected to confirm, not to be applied before approval."
+      ]
+    },
+    {
+      "id": "OPEN-2179875652ff70d12441",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2188195fe07f28f2c4ec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-218a1cc3a301a8cf1f34",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-218d634f9093bdad75db",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-21c3fff678a3a85df5ed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-21d384f8706f4550d15f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-21e4355858a082146cfc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-21ecf28dc5dcb136a022",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2207009ecb7d3aba0f0c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22243962b38627b0211a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2233b7f633abf25700e8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2257d9c99a77ac64114e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-226497adeeb2fffbb228",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-227d82e00aeb36b06a7b",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The film titles in the options («The Legend of the Lone Ranger», «Heaven's Gate», «Rollover», «Tarzan, the Ape Man») are not in this row's titles list (titles is empty), so they were never looked up and stay in English; at least «Heaven's Gate» and «Tarzan, the Ape Man» were released under Ukrainian/Polish titles. Add them to content/titles and use the approved titles."
+      ]
+    },
+    {
+      "id": "OPEN-22a2ab5345caf199799a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22a4189ad9aaa8e8000c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22a7cf395e11c0ee2f21",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22e7597eba8f8463724f",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The four film titles in the options are not in this row's titles list (titles is empty), so they were never looked up; all are well-known films with Ukrainian titles (the Polish gives Polish ones), and «Mary Poppins» in Latin reads oddly in a Ukrainian quiz. Add them to content/titles and use the approved titles; the suggestion is what the lookup is expected to confirm, not to be applied before approval."
+      ]
+    },
+    {
+      "id": "OPEN-241469e167034ac30563",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The four film titles in the options are not in this row's titles list (titles is empty), so they were never looked up; all had Ukrainian releases (e.g. «Мюнхен», «Страх і відраза в Лас-Вегасі»). Add them to content/titles and use the approved titles.",
+        "«заснований на операції» is a calque of «based on»; «в основу якого лягла операція» / «що розповідає про операцію» is more natural."
+      ]
+    },
+    {
+      "id": "OPEN-2414c1a37c4d7ed65063",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-241749b5c9d9c9ed9ac5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2427986295f6c1c5f56b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-243232142188c33e36f4",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The titles list holds a mis-extracted string («Philadelphia - John Cusack, Morgan Freeman») and none of the four films, so their titles were never looked up and stay in English next to Cyrillic actor names; all four had Ukrainian releases (e.g. «Філадельфія», «Банди Нью-Йорка», «Страх і відраза в Лас-Вегасі»). Add the four films to content/titles and use the approved titles."
+      ]
+    },
+    {
+      "id": "OPEN-248b869004bb17282654",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Star Wars» is kept in English because content/titles matched it to an unrelated Wikidata item (Q63570640, no Ukrainian title), not the franchise; the franchise is «Зоряні війни» in Ukrainian (the Polish uses «Gwiezdne wojny»). Fix the title entry; use the suggestion once that title is approved."
+      ],
+      "note": "After review: «Зоряні війни» reverted to «Star Wars»: the title is not approved yet (content/titles matched another work)."
+    },
+    {
+      "id": "OPEN-2523a6603acb5fbda1dc",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Двірник» means a yard/street sweeper; the character is the hospital janitor, usually «Прибиральник» in Ukrainian."
+      ]
+    },
+    {
+      "id": "OPEN-253e43a2a691cba6027d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Хто з відомих сценаристів і романістів» (one of the screenwriters and novelists) weakens the English clue that one person is both a screenwriter and a novelist; translate it directly.",
+        "«I Dream of Jeannie» is quoted in the English but missing from this row's titles list, so it was never looked up; add it to content/titles."
+      ]
+    },
+    {
+      "id": "OPEN-254b86c35511577c4694",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2551cc786dd618cc19c7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-257aefaa4f92804aeb95",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the English names no show or film, so «Frank» is undefined and the question cannot be answered or checked (the translator noted the same); it needs the source context or quarantine. The Ukrainian translation itself is faithful."
+      ],
+      "note": "The translator noted the same problem: quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-257e0f6f324f69e48736",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-26022311e5771ce13fba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-262437fee3658546f7bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-264ca365b72ae3cafbdc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2654cb60f62f5dfb4642",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-268917e42e58f0be8a7e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-268e17d7208d5af01567",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-269e9225f2ba22fe8c9d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«The Scarlet Letter» is kept in English because content/titles matched only the 1926 film (no Ukrainian release title). But the prompt names the work adapted, Hawthorne's novel, which has an established Ukrainian title, «Червона літера» (the Polish uses «Szkarłatna litera»; compare «Іліада» in OPEN-27f50d949e3e58141004). Suggest revisiting the title decision; use the suggestion only once that title is approved."
+      ]
+    },
+    {
+      "id": "OPEN-26b51e474054b29a75c6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-26b6d02f5f7c33eddf82",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-26e9435bf9935fcda506",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-27d2a8c4ec8aaad56561",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-27d625aa5c05e8eba23e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-27e772eb88f401a622b6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-27e9164b07615338f244",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-27f504ada4a511a92cc3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-27f50d949e3e58141004",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2802a89809a53d436992",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-28548773ba8f0507d99c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-286ebadef0fb9a24402a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-28d3b4349b89593848a3",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "«лікар до нього домагався» is non-standard government: «домагатися» in this sense takes the genitive without «до» («домагався його»). Also «як заявив Пітер» drops the accusation (the English says Peter accused his doctor)."
+      ]
+    },
+    {
+      "id": "OPEN-2901f20c20dce65319cb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-290b5e443b1136ee6685",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-290e8604a72ef86a23cc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-294c1c99a942d45f0acc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-29bf7b3e892240c59814",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-29f83c984ed824f1e5f6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a3cff24237ccb1bc839",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The film titles in the options («The Wizard of Oz», «Singin' in the Rain», «South Pacific», «West Side Story», «Gigi») are not in this row's titles list (titles is empty), so they were never looked up; most are classics with established Ukrainian titles (e.g. «Чарівник країни Оз», «Співаючи під дощем», «Вестсайдська історія»). Add them to content/titles and use the approved titles."
+      ]
+    },
+    {
+      "id": "OPEN-2a50e367fc676c0b29bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a5447ad304718cae4c8",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The film titles in the options are not in this row's titles list (titles is empty), so they were never looked up; «Star Wars Episode IV: A New Hope» in particular has an established Ukrainian title («Зоряні війни. Епізод IV: Нова надія»). Add them to content/titles and use the approved titles («THX 1138» stays as is)."
+      ]
+    },
+    {
+      "id": "OPEN-2a647ae7443d2fb59822",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a7357da3f1ffcecbde4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a738a5b7d8c944d708d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a785d8fd38b8ac3d2db",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a79da0f2b5466216178",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a7f61842e6470dffd75",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a80080cb153a5c140b9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a8bf728e7debe69399f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ad349984c17b3ee4964",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ada8d8998e2dad48b9c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2aea38a374fba4ef9c9f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2aff10c525332f059997",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b0805fdda6ddb277bce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b10cc2f63f69a787587",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b39b1d3d644baae108a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b9909f4a0e121937ff2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ba3889beaf38e1ce598",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2bc6128c0b7bdb565cd4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2bf2eab5a071d5d17bd0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2bfe1a12d23329b79838",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2c22a614618f7f307023",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2c547812193c969f08f7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2c5a67dfdaa6e3b14922",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«X-Men» (the film trilogy) is not in this row's titles list (titles is empty), so it was never looked up; the films were released in Ukraine as «Люди Ікс». Add it to content/titles; use the suggestion once that title is approved."
+      ]
+    },
+    {
+      "id": "OPEN-2c8380dc9997451fdb29",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Only o3 uses a Ukrainian title (borrowed from other rows); «The Munsters», «Roswell» and «Miami Vice» are not in this row's titles list and were never looked up, so the options mix scripts. Add all four series to content/titles and use the approved titles consistently (all Ukrainian where they exist, or all original).",
+        "«дивилися по телевізору» is a Russian-style construction; naming what they watched reads more naturally (all four options are TV series, so this gives nothing away)."
+      ]
+    },
+    {
+      "id": "OPEN-2cdb9bcb447d30e43136",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2cdd061e7a27999eab35",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The film titles in the options are not in this row's titles list (titles is empty), so they were never looked up; the three Bergman films had Ukrainian/Polish releases (the Polish gives «Źródło», «Szepty i krzyki», «Tam, gdzie rosną poziomki»). Caution for the lookup: the correct answer «A Good Marriage» is not a real Bergman film and will have no Ukrainian title, so if only the three distractors get Ukrainian titles the Latin option would give the answer away (rule 6). Either keep all four in the original, or translate all four consistently."
+      ]
+    },
+    {
+      "id": "OPEN-2d0c3f3e6ced0535a5ab",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d4e4a1aeaf4679f6990",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d612747d328a47f8389",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d9ce0705b372a27c3d8",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The film titles in the options are not in this row's titles list (titles is empty), so they were never looked up; «National Treasure», «The Great Escape» and «Independence Day» all had Ukrainian releases (e.g. «Скарб нації», «Велика втеча», «День незалежності»). Add them to content/titles and use the approved titles."
+      ]
+    },
+    {
+      "id": "OPEN-2dbf79c781d8112b2332",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The four film titles in the options are not in this row's titles list (titles is empty), so they were never looked up; all four are well-known Spielberg films with Ukrainian titles (the Polish gives Polish ones). Add them to content/titles and use the approved titles; the suggestion is what the lookup is expected to confirm, not to be applied before approval."
+      ]
+    },
+    {
+      "id": "OPEN-2de02b7c2b3d03df4ba3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2dfa9f4c803b19735036",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Nested quotes use the same «» glyphs («Зоряний крейсер «Галактика»»); Ukrainian typography uses „…“ for quotes inside «…»."
+      ]
+    },
+    {
+      "id": "OPEN-2e0fd6a5b459f042ab7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e5282287fc83b00d261",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e94821eeab2ae34c6bc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ea199bbb6dff84bb068",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ebd3ba7c344b5094558",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ec194e70fc41711d86a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ed5dcdc253c44687d1d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f0f0831520d559277df",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f37ab078241ad9b2512",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f9b6e4017e106893968",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2faa2219402daab3e2f7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2fadc6bbbfb27d826d26",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2fbc8c04da75b7c13964",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2fee688e1bcae8576948",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2fff2ecb10f6731d3475",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3050de6d01503b92b029",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3068f41636d79a25a07f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-306c4aaf6c5782932ca6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-307325fce089658903e8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-308d32a1cb9e8c71d79d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3095ab13a8714b336811",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4: «спуститися зовнішньою стіною вежі» reads awkwardly; «по зовнішній стіні вежі» is the natural construction."
+      ]
+    },
+    {
+      "id": "OPEN-30961af8c9a676b01d89",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-30a9836ea3ea60dd3218",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-313b51940140ba10ce1c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3189d88af0dbc81a6cb0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3195708309664942b88b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31b6b9ed20169833845b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31b80f7129695a54a199",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32006859a776fe6e634d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«компрометуюче» is an active participle in -уюч-, a Russian-style form; «компрометаційне» or «викривальне» is preferred in modern Ukrainian."
+      ]
+    },
+    {
+      "id": "OPEN-321c1272a6dc31d38e60",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-324c57850b29f2574515",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-325af3b83f2bfa351509",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-327f17e208fc04d8f5d1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-328786d7c3e8feae7dc9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-329c71a3ef25a5e252b5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32a3b39136a1deb45420",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32d42bd3e63f6d9a2b49",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32f2c257090102f963b5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-332cc354ba2e36c9d04d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3343626fd0ede527e3c3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3343e91276c612f24ab6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-335fe51879f6fee3f395",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33a0d0f5c8573feb0d98",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33a70afe172207e9649f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33c811f2f2d4cbeccf72",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33d47cff047fbbb8baf2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33fd2ea8935dbf1398e3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-340046ac8328971ad633",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-340be914ad5dac71997c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34100c2621655f74a86c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-341e4f7f96820d9c43cf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3429ce99cf4369b5308b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-349d0f263f087ba8c1bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34b3714e32a80c4ab615",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34beb7026635fee0a41e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34d22fa1650eac10c57c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3523b04885b3bc475888",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o3: Ukrainian Wikipedia writes «Гвінет Пелтроу» (with Г, not Ґ).",
+        "o1: «школа «Карвер Гай»» transliterates \"High\" (= high school) as part of the name and nests «» inside «»; render the school name naturally."
+      ]
+    },
+    {
+      "id": "OPEN-35488134e8775ddc64c9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-354edd6bb7e3bc0bdc03",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-355c28c54b6bc1eca701",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35c8299331c85fe6d5c1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35cb249d6449d2f59277",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35cc658e8d4247d0d7f9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35d6505ff1e2e87c9458",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35f6d74acdfcb22b7a62",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35fa5be16f7199fce28e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-362cb29f3490e2b26807",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-363a0bf50529d55fd1b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3646b0ee08ee43003648",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-36c57885a400a00ddf80",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-36d610515c7efb843999",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-36df0b07316d6daaae1c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-36ff64b004b8bc991bd9",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Nested quotes use the same «» glyphs («Круті часи в «Ріджмонт Хай»»); Ukrainian typography uses „…“ for quotes inside «…»."
+      ]
+    },
+    {
+      "id": "OPEN-370cae414238c4c143a0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-370cdc716c6a20675214",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37123af27c63643b37da",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37432a92909c2f90bf81",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37d5e8b39fb913973ea0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-384a770b0aaf8cbb0a70",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38bae15a4c2481c0dc07",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-391a74035d1a7f366a6c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3925a9d22214ecf69c18",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-392f913f19c57065bdd3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-393ce9a667b9a34ac6e1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-396f95cc6262191df8c8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-398a5831612e3df72ce4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39a11aeab84e00beda23",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39c1711c05918f2796f5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39e8eedfea0867464ee2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3a190bc18491653244b8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3a1fe8acb107b7546042",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3a27b0ce7376a50fe3d9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3a2c0d5acb3fde192e7b",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o2: «Криббс» is inconsistent with standard Ukrainian transliteration of English names (cf. «Кріс» in other rows); write «Кріббс»."
+      ]
+    },
+    {
+      "id": "OPEN-3a4d769e8ede5f80bed6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3aed5215df363ebad934",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3af63ddd030d982146a7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b19d3bb0a59ba2a38e0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b1fecaedb73a7954d3b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b3e137c2187eb07c6eb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b41543eeec955d76f68",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b604eacb2aec81bd7a7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b7d7b4dfa8a0ee1e89b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b94d998a84317392e63",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b958e325a6d96c56b8b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b9eff2a73fa5ddb3baa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bab76aa9c52283ce952",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bb531acb6669b36bd64",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bcaae3445933f943e1a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bccc7412c750e8013c2",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«пробувався на роль» is a calque of Russian «пробоваться на роль»; standard Ukrainian is «проходив проби на роль»."
+      ]
+    },
+    {
+      "id": "OPEN-3bf0623c7a67d3f05679",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bf16d17695a2d1dceba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c4c47729a5c5bd923d7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c66b64ef38b0775752f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c935fb638ac9f009d25",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3cb49e962a9d3731dd32",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3cd41689d8b55c8c180a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3cdd40e06e5fb8419991",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3cf766097658a5641871",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d2ab7aa452413aff45b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d3f064360948e42fa08",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d52574b1a5c9032bb67",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3e43a9a7784c81a24db7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3e702431c6daf4fc5c2e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3e845ad345e502f23e73",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3eb2741d22f6b1fc877d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3ed4e94341db714dadc5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3eff21d25194519a4592",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3f204fc50840e5754e35",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3f2b258d025af374613b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3f3aa8dafc3fc1ccbc91",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3f3bbba60891dfe6ddba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3f3f2cb7cf9be434890b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3f50a863c53ecac7211f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3f59cf74b00dc6300a83",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3f6b5601b3954e137223",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3f6e3cd767d32a6c56c9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3f8b945f10f9d3498d13",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3fb50fa00229a000bb39",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3ff31b6863404cabb5bd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3ffd4c02ca9500257c93",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-404d254c32ea7ff28d7a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4074939d03ab631da934",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-407a11ea718f581c7f0e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-407b749ee1aee98e567f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-407de0f11e91922970d5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-409a46bd191b5e156951",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-40b8bb08b7dace9c177e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-40e2999d34d526e6ce09",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4108c764b0bee2e4f25f",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Nested quotes use the same «» glyphs («Зоряний крейсер «Галактика»»); Ukrainian typography uses „…“ for quotes inside «…»."
+      ]
+    },
+    {
+      "id": "OPEN-411317a309cada037319",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4131c1bf6fd9a29ace2d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-41774c607b957a18860e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-41b148074631d9a86cbe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-41c5b9bd649b9d7a149c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-41fcbb992e1997ad935c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4220379fb5e17ec1101d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-424b797f197a8f92c597",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-425971b96f02c9c47329",
+      "verdict": "ok"
+    }
+  ]
+}
