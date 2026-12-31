@@ -1,5 +1,13 @@
 [
  {
+  "title": "10 Things I Hate About You",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-2a288a69ffb341c7df6c"
+  ]
+ },
+ {
   "title": "10,00 Men Named George",
   "kinds": [
    "film"
@@ -60,6 +68,14 @@
    "OPEN-1d5a1071655a19c1df7d",
    "OPEN-d2d462e2c44bd51758ad",
    "OPEN-d3a6d7272d936474e596"
+  ]
+ },
+ {
+  "title": "133",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f5fb80d87936df9bd322"
   ]
  },
  {
@@ -234,6 +250,7 @@
   ],
   "years": [],
   "questionIds": [
+   "OPEN-589f3efefadaeea152c0",
    "OPEN-ccdedfb76b0dc1fd5ab7"
   ]
  },
@@ -512,7 +529,8 @@
   "questionIds": [
    "OPEN-1f174b7425df69aa0720",
    "OPEN-4f7ed4287a8e81b3a8d9",
-   "OPEN-ae55b0814f7d4158ed22"
+   "OPEN-ae55b0814f7d4158ed22",
+   "OPEN-4b5f8ff697b773489bb9"
   ]
  },
  {
@@ -630,6 +648,16 @@
   "years": [],
   "questionIds": [
    "OPEN-ca990dc34650c16c015c"
+  ]
+ },
+ {
+  "title": "A Matter of Life and Death",
+  "kinds": [],
+  "years": [
+   2006
+  ],
+  "questionIds": [
+   "OPEN-d5995353f4f3dadfc030"
   ]
  },
  {
@@ -860,6 +888,14 @@
   ]
  },
  {
+  "title": "ABC Comedy Hour",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-d447149a69560ea0e89d"
+  ]
+ },
+ {
   "title": "Abhijnanashakuntala",
   "kinds": [],
   "years": [],
@@ -990,6 +1026,15 @@
   ],
   "questionIds": [
    "OPEN-0ef2bcb47a9d78484acc"
+  ]
+ },
+ {
+  "title": "Age of Apocalypse",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-7f449a7c8d9ac3486afc",
+   "OPEN-bfe672e3e5ea2453de0f"
   ]
  },
  {
@@ -1444,7 +1489,8 @@
    "OPEN-ee7461d8d33223b7dec4",
    "OPEN-313b51940140ba10ce1c",
    "OPEN-9eaff3ad2d698949abfe",
-   "OPEN-72d5982e4ccab7c1560b"
+   "OPEN-72d5982e4ccab7c1560b",
+   "OPEN-7dd4461a9be88a9b2e70"
   ]
  },
  {
@@ -1462,7 +1508,10 @@
   "kinds": [],
   "years": [],
   "questionIds": [
-   "OPEN-a092f83082b7c94525ef"
+   "OPEN-a092f83082b7c94525ef",
+   "OPEN-1a2b2a476efab3ae1401",
+   "OPEN-65673cb7aca14a892201",
+   "OPEN-8acd8f4a1972c5bca001"
   ]
  },
  {
@@ -1673,6 +1722,16 @@
   "years": [],
   "questionIds": [
    "OPEN-c277cccdd30948126484"
+  ]
+ },
+ {
+  "title": "Andy Capp",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-6c6b7f87ed0f967b64b3",
+   "OPEN-e09b151e30cd0ae97940",
+   "OPEN-e49cab98112e4b2f5df8"
   ]
  },
  {
@@ -2137,6 +2196,14 @@
   ]
  },
  {
+  "title": "Astaire",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ee592ac693a21e26293e"
+  ]
+ },
+ {
   "title": "Aston Martin DB6",
   "kinds": [],
   "years": [],
@@ -2464,6 +2531,16 @@
   ]
  },
  {
+  "title": "Bandolero",
+  "kinds": [],
+  "years": [
+   1968
+  ],
+  "questionIds": [
+   "OPEN-84095db7a32d90a549a6"
+  ]
+ },
+ {
   "title": "Bang the Drum Slowly",
   "kinds": [
    "book"
@@ -2568,7 +2645,8 @@
   "years": [],
   "questionIds": [
    "OPEN-beec790b94d524a84128",
-   "OPEN-d22430fe2a3cd26b3de7"
+   "OPEN-d22430fe2a3cd26b3de7",
+   "OPEN-8003ecad9bf6d2c74d84"
   ]
  },
  {
@@ -2796,6 +2874,14 @@
   ]
  },
  {
+  "title": "Bed-In for Peace",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ddae082a2ae3c974f607"
+  ]
+ },
+ {
   "title": "Bedtime Stories",
   "kinds": [
    "film"
@@ -2958,6 +3044,16 @@
   "years": [],
   "questionIds": [
    "OPEN-2840a0f87f70649db6fd"
+  ]
+ },
+ {
+  "title": "Best Friends",
+  "kinds": [],
+  "years": [
+   2006
+  ],
+  "questionIds": [
+   "OPEN-e827468c7708160d64bf"
   ]
  },
  {
@@ -3172,6 +3268,14 @@
   "years": [],
   "questionIds": [
    "OPEN-6119e8cf4e3fff9741e2"
+  ]
+ },
+ {
+  "title": "Biker Boyz",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-4a968591daa51f3eac16"
   ]
  },
  {
@@ -3512,8 +3616,11 @@
   "years": [],
   "questionIds": [
    "OPEN-57e9ae487f0b8fa47e3a",
+   "OPEN-b0c8d3e2fc49f9f0120f",
    "OPEN-bce95a15bef4452dc98a",
-   "OPEN-db4d5092dff6cf40b884"
+   "OPEN-db4d5092dff6cf40b884",
+   "OPEN-e5c2e55c47e7b8bbcc85",
+   "OPEN-fe5d8d3209b08d722fb6"
   ]
  },
  {
@@ -3546,6 +3653,14 @@
   "years": [],
   "questionIds": [
    "OPEN-cf4095e4352111f37687"
+  ]
+ },
+ {
+  "title": "Blue Collar Comedy Tour",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-677f9e8fe78393e3e565"
   ]
  },
  {
@@ -4095,6 +4210,14 @@
   ]
  },
  {
+  "title": "Buster",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-37e3ca32f3ef53bb51de"
+  ]
+ },
+ {
   "title": "Butch Cassidy and the Sundance Kid",
   "kinds": [
    "film"
@@ -4113,6 +4236,14 @@
   ],
   "questionIds": [
    "OPEN-e635126dd6c7b8b20b10"
+  ]
+ },
+ {
+  "title": "Bye Bye Birdie",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-c18e547dc4286129430e"
   ]
  },
  {
@@ -4286,6 +4417,14 @@
    "OPEN-14c4c70dc7b96723164d",
    "OPEN-84f5e73fe2a07026fc4d",
    "OPEN-a89122e770778f5a35ef"
+  ]
+ },
+ {
+  "title": "Captain America Comics",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-83f9cb6fa948e81031ed"
   ]
  },
  {
@@ -4470,6 +4609,14 @@
   ]
  },
  {
+  "title": "Cash for Gold",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ba3552a0947ceee7832a"
+  ]
+ },
+ {
   "title": "Cashmere Mafia",
   "kinds": [
    "series"
@@ -4586,7 +4733,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-48b233a95fc8f808b033"
+   "OPEN-48b233a95fc8f808b033",
+   "OPEN-8d7564c4795fb72bf70e"
   ]
  },
  {
@@ -4647,6 +4795,14 @@
   "years": [],
   "questionIds": [
    "OPEN-d17ddff6c070940732d2"
+  ]
+ },
+ {
+  "title": "Charlie & Co",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-8638982439efebdfb363"
   ]
  },
  {
@@ -5076,6 +5232,14 @@
   ]
  },
  {
+  "title": "Clown",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-58f4d333c40ea3786c7a"
+  ]
+ },
+ {
   "title": "Clueless",
   "kinds": [
    "film"
@@ -5097,6 +5261,14 @@
    "OPEN-63eecf7651d46ebe0272",
    "OPEN-78de96061526aaf617a0",
    "OPEN-c2b0dc4be38f7fbe1864"
+  ]
+ },
+ {
+  "title": "Coal Miner's Daughter",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-c3f4b14b98c042eb2c06"
   ]
  },
  {
@@ -5138,6 +5310,14 @@
   "years": [],
   "questionIds": [
    "OPEN-c982555fe4a87f2abfa8"
+  ]
+ },
+ {
+  "title": "Codebreaker",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-373c5da7032982a54977"
   ]
  },
  {
@@ -6202,6 +6382,14 @@
   "years": [],
   "questionIds": [
    "OPEN-d643a86432f7ca93bcd3"
+  ]
+ },
+ {
+  "title": "Detective Comics",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-4ab2121798a1bb22f038"
   ]
  },
  {
@@ -7357,6 +7545,14 @@
   ]
  },
  {
+  "title": "Emmy",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "POP_CULTURE-00004"
+  ]
+ },
+ {
   "title": "Empress Carlotta's Necklace",
   "kinds": [
    "series"
@@ -7958,7 +8154,8 @@
    "OPEN-6d885c2a66fb410dcef6",
    "OPEN-84da4198c8d0e2c132ad",
    "OPEN-91e9105b24d1462f7ea3",
-   "OPEN-b5cfc28793337be202e2"
+   "OPEN-b5cfc28793337be202e2",
+   "OPEN-b2036d5d6e425264e2c3"
   ]
  },
  {
@@ -8264,6 +8461,14 @@
   ]
  },
  {
+  "title": "Flaming Star",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-edcfebd0af3f6e221e72"
+  ]
+ },
+ {
   "title": "Flavor of Love",
   "kinds": [
    "series"
@@ -8434,6 +8639,14 @@
   ]
  },
  {
+  "title": "For What It's Worth",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-c57e6f632dd042539ab5"
+  ]
+ },
+ {
   "title": "For Whom the Bell Tolls",
   "kinds": [
    "book"
@@ -8555,6 +8768,14 @@
   ]
  },
  {
+  "title": "Foxfire",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-524171d13be2668a708c"
+  ]
+ },
+ {
   "title": "FoxTrot",
   "kinds": [
    "book"
@@ -8668,6 +8889,16 @@
    "OPEN-040022fea43f3708abaf",
    "OPEN-bfc2301202d356f3d77a",
    "OPEN-dae5ff44b8596c0c235c"
+  ]
+ },
+ {
+  "title": "Freejack",
+  "kinds": [],
+  "years": [
+   1992
+  ],
+  "questionIds": [
+   "OPEN-d42f699356ed14af57a2"
   ]
  },
  {
@@ -8846,6 +9077,14 @@
   ]
  },
  {
+  "title": "FU",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-fadb8d573ffb71979b7f"
+  ]
+ },
+ {
   "title": "Full Frontal",
   "kinds": [
    "film"
@@ -8890,7 +9129,8 @@
   "questionIds": [
    "OPEN-0c8a7e11119088ae7f82",
    "OPEN-4ccd61d622f562d74f3c",
-   "OPEN-d464e513ce9b49af2df5"
+   "OPEN-d464e513ce9b49af2df5",
+   "OPEN-16653c37d7e8a5e97f4c"
   ]
  },
  {
@@ -9624,6 +9864,14 @@
   ]
  },
  {
+  "title": "Grammy",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "POP_CULTURE-00002"
+  ]
+ },
+ {
   "title": "Grande Illusions II",
   "kinds": [
    "book"
@@ -9920,7 +10168,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-819fc026fb85c9decf56"
+   "OPEN-819fc026fb85c9decf56",
+   "OPEN-a9f2084dfabc61bbecb4"
   ]
  },
  {
@@ -10190,6 +10439,7 @@
    "OPEN-801b7edac089ba9e2ce9",
    "OPEN-806ae538d34f22f8a9da",
    "OPEN-82fd5d0b5a265bc42989",
+   "OPEN-4285f18a3baed075ad17",
    "OPEN-e4cf2fef6b357828fdb9"
   ]
  },
@@ -10287,6 +10537,14 @@
   "years": [],
   "questionIds": [
    "OPEN-7eaba52470b2b177efc2"
+  ]
+ },
+ {
+  "title": "Hatari",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-24247b7d54ad959e6b80"
   ]
  },
  {
@@ -10782,7 +11040,8 @@
   "questionIds": [
    "OPEN-402fceb833063c262299",
    "OPEN-5a0bce5d93e4b103bc0e",
-   "OPEN-a142fc5cfc6650310586"
+   "OPEN-a142fc5cfc6650310586",
+   "OPEN-acdfe0f28707336bc80f"
   ]
  },
  {
@@ -10853,6 +11112,14 @@
   "years": [],
   "questionIds": [
    "OPEN-21eca8bde5595b01c365"
+  ]
+ },
+ {
+  "title": "Horror Effects: Hosted by Tom Savini",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f9f69724b1c152abc8ef"
   ]
  },
  {
@@ -11049,6 +11316,14 @@
   ]
  },
  {
+  "title": "Hulk Hogan",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-505c7062bf2193580d96"
+  ]
+ },
+ {
   "title": "Human Nature",
   "kinds": [],
   "years": [],
@@ -11123,7 +11398,8 @@
    "OPEN-6ae829ad6ef36fe216ce",
    "OPEN-7004b4ed60dacafa57ce",
    "OPEN-95241fd2c8c76058ed05",
-   "OPEN-e1e7a5b76bb5872b0838"
+   "OPEN-e1e7a5b76bb5872b0838",
+   "OPEN-34f8913f9832205d4302"
   ]
  },
  {
@@ -11810,6 +12086,14 @@
   ]
  },
  {
+  "title": "Jake in Progress",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-fb7d1424b29a0bef59da"
+  ]
+ },
+ {
   "title": "James and the Giant Peach",
   "kinds": [
    "film"
@@ -12119,7 +12403,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-5af283cec3f9fad8e7c0"
+   "OPEN-5af283cec3f9fad8e7c0",
+   "OPEN-f8fc837ea446848fa7ac"
   ]
  },
  {
@@ -12201,6 +12486,14 @@
   ],
   "questionIds": [
    "OPEN-8b9885cb287d24680e67"
+  ]
+ },
+ {
+  "title": "Junkies",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-9b22d19cf6e80e431861"
   ]
  },
  {
@@ -12298,6 +12591,14 @@
   "years": [],
   "questionIds": [
    "OPEN-02841080a18650d319ca"
+  ]
+ },
+ {
+  "title": "Justified/Stripped",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-160f1f310b0239322150"
   ]
  },
  {
@@ -12427,6 +12728,14 @@
   ]
  },
  {
+  "title": "Kids With a Cause",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-dfbf215ea6881cd3da50"
+  ]
+ },
+ {
   "title": "Kiler",
   "kinds": [
    "film"
@@ -12437,6 +12746,14 @@
   ]
  },
  {
+  "title": "Kill Bill",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-bbe2a31e7bc65ece4cb0"
+  ]
+ },
+ {
   "title": "Killer Klowns from Outer Space",
   "kinds": [
    "film"
@@ -12444,6 +12761,14 @@
   "years": [],
   "questionIds": [
    "OPEN-dfcd119b26a00d064b48"
+  ]
+ },
+ {
+  "title": "Killing Them Softly",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-c57e6f632dd042539ab5"
   ]
  },
  {
@@ -12897,11 +13222,20 @@
   ]
  },
  {
+  "title": "Late Night with David Letterman",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f9c9806741f7c00b9b31"
+  ]
+ },
+ {
   "title": "Late Show with David Letterman",
   "kinds": [],
   "years": [],
   "questionIds": [
-   "OPEN-a2b323e7aecd2dc77b1c"
+   "OPEN-a2b323e7aecd2dc77b1c",
+   "OPEN-e4686cfad5192bb75e7c"
   ]
  },
  {
@@ -12941,7 +13275,8 @@
   "years": [],
   "questionIds": [
    "OPEN-188977d98122200a1997",
-   "OPEN-4ac721ca3cdc47407e00"
+   "OPEN-4ac721ca3cdc47407e00",
+   "OPEN-b8d4fd71fd3d21a83148"
   ]
  },
  {
@@ -13063,6 +13398,14 @@
   ]
  },
  {
+  "title": "Led Zeppelin",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-1f7e22057968f6aa0328"
+  ]
+ },
+ {
   "title": "Left Behind",
   "kinds": [
    "book"
@@ -13100,6 +13443,14 @@
   "years": [],
   "questionIds": [
    "OPEN-9229b6f8e32293e8268a"
+  ]
+ },
+ {
+  "title": "Let's get cracking",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-8d7564c4795fb72bf70e"
   ]
  },
  {
@@ -13229,6 +13580,14 @@
   ]
  },
  {
+  "title": "Like Mike",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-e1c2f4e0b735dd86351a"
+  ]
+ },
+ {
   "title": "Like Water for Chocolate",
   "kinds": [
    "book"
@@ -13331,6 +13690,16 @@
   "questionIds": [
    "OPEN-683810df3cbb945f64dd",
    "OPEN-b7fc27836565d5717ba4"
+  ]
+ },
+ {
+  "title": "Little Girl Lost",
+  "kinds": [],
+  "years": [
+   1990
+  ],
+  "questionIds": [
+   "OPEN-c4510f6f5a7de3d99068"
   ]
  },
  {
@@ -13676,6 +14045,14 @@
   "years": [],
   "questionIds": [
    "OPEN-dc49e150a4e98cf4fa95"
+  ]
+ },
+ {
+  "title": "Love",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ccc3ce072f1dc6773517"
   ]
  },
  {
@@ -14029,6 +14406,16 @@
   ]
  },
  {
+  "title": "Maid in Manhattan",
+  "kinds": [],
+  "years": [
+   2002
+  ],
+  "questionIds": [
+   "OPEN-5dc3ca833b2e2e98b33a"
+  ]
+ },
+ {
   "title": "Major League",
   "kinds": [
    "film"
@@ -14190,6 +14577,14 @@
   "years": [],
   "questionIds": [
    "OPEN-9b9e3a7a295a6722398a"
+  ]
+ },
+ {
+  "title": "Manic Hedgehog",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-40e2e4562ff7598d181c"
   ]
  },
  {
@@ -14473,6 +14868,14 @@
   "questionIds": [
    "OPEN-0cf53327a7fd6b80fdc5",
    "OPEN-c2fcd7af479551b35878"
+  ]
+ },
+ {
+  "title": "Men in Black II",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-fcb1dbcd0f6e25040db6"
   ]
  },
  {
@@ -15018,6 +15421,7 @@
   ],
   "years": [],
   "questionIds": [
+   "OPEN-55697ee62b2950c22484",
    "OPEN-af2deb747e040aaedd8b"
   ]
  },
@@ -15640,6 +16044,14 @@
   ]
  },
  {
+  "title": "Naughty Marietta",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-117ed1fc4cd79a4c66cd"
+  ]
+ },
+ {
   "title": "Nautilus",
   "kinds": [],
   "years": [],
@@ -15810,6 +16222,10 @@
    "OPEN-7cba10022bbf97b802fe",
    "OPEN-9c8bda75815f3bca1fb2",
    "OPEN-56f61dfcbe668926d3b0",
+   "OPEN-59750556713997fa098d",
+   "OPEN-655279ffff40fcc1edd5",
+   "OPEN-a776f44c8f4b87847d3e",
+   "OPEN-a87c7e4b8691246b216c",
    "OPEN-30f63bd57c0cd0b646d5"
   ]
  },
@@ -16571,6 +16987,14 @@
   ]
  },
  {
+  "title": "Oscar",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "POP_CULTURE-00001"
+  ]
+ },
+ {
   "title": "Othello",
   "kinds": [
    "book",
@@ -16599,6 +17023,14 @@
   "years": [],
   "questionIds": [
    "OPEN-dc49e150a4e98cf4fa95"
+  ]
+ },
+ {
+  "title": "Our Gang",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-7c1dfcfb58c6142c139b"
   ]
  },
  {
@@ -16875,6 +17307,14 @@
   ]
  },
  {
+  "title": "Pedigree",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-b8781cadf4dacd762770"
+  ]
+ },
+ {
   "title": "Peggy Sue Got Married",
   "kinds": [],
   "years": [],
@@ -16977,6 +17417,14 @@
   "questionIds": [
    "OPEN-21e92910235c27f63607",
    "OPEN-58885421f83dffae7aef"
+  ]
+ },
+ {
+  "title": "Peter, Paul and Mary",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-47f8e69b068fad1f2aaa"
   ]
  },
  {
@@ -17305,6 +17753,14 @@
    "OPEN-1614bf3f4ff6bd698852",
    "OPEN-726eba7bebab7b452d91",
    "OPEN-7a2bf61fe1d9f162ab1b"
+  ]
+ },
+ {
+  "title": "Pong",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-4322fa4076d8648cf1b9"
   ]
  },
  {
@@ -17686,7 +18142,8 @@
    "FILM_TV-EXT-00094",
    "OPEN-4524cb03118f4e43cde3",
    "OPEN-7beb7dc2167a2b7e4141",
-   "OPEN-acf87a494fbd5e621339"
+   "OPEN-acf87a494fbd5e621339",
+   "OPEN-cede434bebc7cddfded6"
   ]
  },
  {
@@ -18098,7 +18555,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-7df6e3be44d0906c395c"
+   "OPEN-7df6e3be44d0906c395c",
+   "OPEN-f8fc837ea446848fa7ac"
   ]
  },
  {
@@ -18164,7 +18622,8 @@
   "kinds": [],
   "years": [],
   "questionIds": [
-   "OPEN-ae443ee5142aeaaec043"
+   "OPEN-ae443ee5142aeaaec043",
+   "OPEN-1885b35a3e6234fec701"
   ]
  },
  {
@@ -18440,6 +18899,14 @@
   ]
  },
  {
+  "title": "Road to",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-4367dd4ec2de6bf9cb83"
+  ]
+ },
+ {
   "title": "Robin and Marian",
   "kinds": [
    "film"
@@ -18575,7 +19042,8 @@
    "OPEN-7b052df65892a52396e1",
    "OPEN-8eb642bf0c6d7f238dd9",
    "OPEN-9d1ff69a488f7a162ddd",
-   "OPEN-e61ad39e82f2b171260d"
+   "OPEN-e61ad39e82f2b171260d",
+   "OPEN-688dcc4e56499f3ba8da"
   ]
  },
  {
@@ -19026,6 +19494,7 @@
    "OPEN-e53c7fd45b6bcb53a90b",
    "OPEN-03a571bc04b48d21f787",
    "OPEN-1de8847309ee08ea2839",
+   "OPEN-7c1dfcfb58c6142c139b",
    "OPEN-c1d8011f73dd452b92c6"
   ]
  },
@@ -19074,7 +19543,12 @@
    "OPEN-92f0a12e35bf5e87e83a",
    "OPEN-9ee446334040c00e159f",
    "OPEN-d4ad0bc635b12baf6e2e",
-   "OPEN-2692056a446e029d2d5d"
+   "OPEN-1c8cda531955e8fd1fb5",
+   "OPEN-2692056a446e029d2d5d",
+   "OPEN-49d85adf5301a885bed5",
+   "OPEN-76a0fa90f3347bc34d8b",
+   "OPEN-9f0fbaa4f4620215fa17",
+   "OPEN-acf340a4f857b43ad69e"
   ]
  },
  {
@@ -19429,7 +19903,9 @@
    "OPEN-58e70de334ba0e50fb88",
    "OPEN-0619e4621c3af490d3ab",
    "OPEN-4109106ae73aeced9304",
-   "OPEN-5d041a129c53c8ac4ba8"
+   "OPEN-5d041a129c53c8ac4ba8",
+   "OPEN-cd438d7e1650375e64e5",
+   "OPEN-e2fc220523821252df28"
   ]
  },
  {
@@ -19502,6 +19978,14 @@
   "years": [],
   "questionIds": [
    "OPEN-606dcf79cb0988faa707"
+  ]
+ },
+ {
+  "title": "Sex and the City",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-6b5b33a06d5fbe937036"
   ]
  },
  {
@@ -19611,6 +20095,14 @@
    "OPEN-2b0b77fdbb37bdf63613",
    "OPEN-941a553a80b45069f4a9",
    "OPEN-61d88fd2d5c02a80fba8"
+  ]
+ },
+ {
+  "title": "Shaternian",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-c6bff21b1120030e54d6"
   ]
  },
  {
@@ -20073,6 +20565,14 @@
   ]
  },
  {
+  "title": "Slowhand",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-298d3e42f6654ef0442c"
+  ]
+ },
+ {
   "title": "Smallville",
   "kinds": [
    "series"
@@ -20463,6 +20963,14 @@
   ]
  },
  {
+  "title": "Special Delivery",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-6a0fef4b6a42177dfb32"
+  ]
+ },
+ {
   "title": "Special Travelling Correspondent of the Alta",
   "kinds": [
    "book"
@@ -20776,7 +21284,10 @@
    "OPEN-a2fecd36ac63366aa706",
    "OPEN-bf88469633708c060129",
    "OPEN-e354c9472379203c4524",
-   "OPEN-e71925399e65c184efbd"
+   "OPEN-e71925399e65c184efbd",
+   "OPEN-08708cb6f01b37f1a933",
+   "OPEN-0cc62f7dbfdaf383fd7c",
+   "OPEN-c3073a35eb245e13ab19"
   ]
  },
  {
@@ -21266,6 +21777,14 @@
   ]
  },
  {
+  "title": "Swanton Bomb",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f09f4b89e32a8004743b"
+  ]
+ },
+ {
   "title": "Sweeney Todd",
   "kinds": [],
   "years": [],
@@ -21324,7 +21843,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-f0cbfb7e63f0381db480"
+   "OPEN-f0cbfb7e63f0381db480",
+   "OPEN-8af8c5efa6f2b3c4211b"
   ]
  },
  {
@@ -21642,6 +22162,14 @@
   ]
  },
  {
+  "title": "Teen Titans",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-3a4de882c1036f2660a8"
+  ]
+ },
+ {
   "title": "Teenage Mutant Ninja Turtles",
   "kinds": [],
   "years": [],
@@ -21827,6 +22355,7 @@
   ],
   "years": [],
   "questionIds": [
+   "OPEN-5e101a50e5100ed0a910",
    "OPEN-86ead3a444a940cd62cf"
   ]
  },
@@ -22253,6 +22782,14 @@
   ]
  },
  {
+  "title": "The Bad Haircut Party",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-62fae09be6bce3adadc3"
+  ]
+ },
+ {
   "title": "The Bad News Bears",
   "kinds": [
    "book",
@@ -22610,9 +23147,12 @@
    "OPEN-8a189986f83966a15f2b",
    "OPEN-18c381e3fd96fa0f2d01",
    "OPEN-3f78c22f091839ddd4be",
+   "OPEN-464a8d56c34c8be3459c",
    "OPEN-56f61dfcbe668926d3b0",
+   "OPEN-5ef61e82b18c13eb0e36",
    "OPEN-a7360adb4a2b095d8b5c",
-   "OPEN-aa47605c7cb3be4b62d8"
+   "OPEN-aa47605c7cb3be4b62d8",
+   "OPEN-af87ea3c45bb6d35185a"
   ]
  },
  {
@@ -22756,7 +23296,8 @@
    "OPEN-c549576c608d148c8a7c",
    "OPEN-c5518943655eb3248d11",
    "OPEN-c57d0cebcdcfdc3bc6c3",
-   "OPEN-d9f89d8e0e9351a4ab25"
+   "OPEN-d9f89d8e0e9351a4ab25",
+   "OPEN-b723ee116bd787bf3c2e"
   ]
  },
  {
@@ -22965,6 +23506,14 @@
   ]
  },
  {
+  "title": "The Caribe Cannibal",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-bace0a823cc465ccfc10"
+  ]
+ },
+ {
   "title": "The Carpetbaggers",
   "kinds": [
    "book"
@@ -23128,6 +23677,14 @@
   "years": [],
   "questionIds": [
    "OPEN-9e63a6fe7c54903b2940"
+  ]
+ },
+ {
+  "title": "The Clique",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-324ff4f822c3008a1738"
   ]
  },
  {
@@ -23329,6 +23886,22 @@
   ]
  },
  {
+  "title": "The Daily Show",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-a321fb39322d932e2a14"
+  ]
+ },
+ {
+  "title": "The Dakota Fanning Show",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-1254cba863effa7d86f2"
+  ]
+ },
+ {
   "title": "The Damnation Game",
   "kinds": [
    "book"
@@ -23372,7 +23945,8 @@
    "FILM_TV-EXT-00109",
    "FILM_TV-EXT-00128",
    "FILM_TV-EXT-00131",
-   "OPEN-adae8ca377a7456447f2"
+   "OPEN-adae8ca377a7456447f2",
+   "OPEN-28be96efe84e293c7288"
   ]
  },
  {
@@ -23461,6 +24035,14 @@
   "years": [],
   "questionIds": [
    "OPEN-0e89def2abf57c93fd5c"
+  ]
+ },
+ {
+  "title": "The Dean Martin Show",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-69494faccfadea1a7580"
   ]
  },
  {
@@ -23733,6 +24315,14 @@
   "years": [],
   "questionIds": [
    "OPEN-29d13911ad07ab384778"
+  ]
+ },
+ {
+  "title": "The Donald",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-8e6e1b4d3a046e5b12d5"
   ]
  },
  {
@@ -24141,6 +24731,7 @@
   ],
   "years": [],
   "questionIds": [
+   "OPEN-2911720bc00956144f3e",
    "OPEN-2cfb88e2dbfe30421866"
   ]
  },
@@ -25376,6 +25967,15 @@
   ]
  },
  {
+  "title": "The Junkies",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-b1296437ce5651e2cf29",
+   "OPEN-bfdd57f26714a542a326"
+  ]
+ },
+ {
   "title": "The Juror",
   "kinds": [
    "film"
@@ -25631,6 +26231,14 @@
   "years": [],
   "questionIds": [
    "OPEN-cc9be1c63d913e10b594"
+  ]
+ },
+ {
+  "title": "The Latin Donkey",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-d2ce6938b35f2739d841"
   ]
  },
  {
@@ -26179,6 +26787,14 @@
   ]
  },
  {
+  "title": "The Marrying Man",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-c699784e5b3f7d0deed6"
+  ]
+ },
+ {
   "title": "The Martian",
   "kinds": [
    "film"
@@ -26494,6 +27110,14 @@
   ]
  },
  {
+  "title": "The New Batman Adventures",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-7e215f9c4b1a5744db37"
+  ]
+ },
+ {
   "title": "The Night Circus — Erin Morgenstern",
   "kinds": [
    "book"
@@ -26686,7 +27310,8 @@
    "OPEN-8599e879a82d4b1019c8",
    "OPEN-b37ac68189cc412a7b62",
    "OPEN-d05ffd1a9f44a4aee2d0",
-   "OPEN-d9d4082827f3053b05ab"
+   "OPEN-d9d4082827f3053b05ab",
+   "OPEN-92137d241a32dc994bbb"
   ]
  },
  {
@@ -27339,6 +27964,14 @@
   ],
   "questionIds": [
    "OPEN-c5d6a095f9596c417f78"
+  ]
+ },
+ {
+  "title": "The Red Skelton Show",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-0a9aeddc00e2713a4716"
   ]
  },
  {
@@ -28087,6 +28720,14 @@
   ]
  },
  {
+  "title": "The Sports Junkies",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-d2ce6938b35f2739d841"
+  ]
+ },
+ {
   "title": "The Spy Who Came in From the Cold",
   "kinds": [],
   "years": [],
@@ -28268,6 +28909,15 @@
   "questionIds": [
    "OPEN-ae55b0814f7d4158ed22",
    "OPEN-97a5cd84291c857afbb9"
+  ]
+ },
+ {
+  "title": "The Surreal Life",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-881a52dbb90c98c0a998",
+   "OPEN-c464463f454afb02f420"
   ]
  },
  {
@@ -28514,6 +29164,24 @@
   "questionIds": [
    "OPEN-1d5a1071655a19c1df7d",
    "OPEN-6af32166c4509952f135"
+  ]
+ },
+ {
+  "title": "The Tonight Show",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-41c20ed98e90396f7c0a",
+   "OPEN-c73bacfadcb86a642b9c",
+   "OPEN-ddc1e1a037225120d6c6"
+  ]
+ },
+ {
+  "title": "The Tonight Show Starring Johnny Carson",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ff1abe0abc0050aa614e"
   ]
  },
  {
@@ -28767,7 +29435,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-498bbf390954266c15ed"
+   "OPEN-498bbf390954266c15ed",
+   "OPEN-e827468c7708160d64bf"
   ]
  },
  {
@@ -28825,6 +29494,14 @@
   ]
  },
  {
+  "title": "The War Wagon",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-b4ff0294afb29e76531a"
+  ]
+ },
+ {
   "title": "The Warlords",
   "kinds": [
    "film"
@@ -28832,6 +29509,14 @@
   "years": [],
   "questionIds": [
    "OPEN-aac53edbbefbc7a0b661"
+  ]
+ },
+ {
+  "title": "The Washington Post",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-7f1b81a9570b349b6ef9"
   ]
  },
  {
@@ -29471,7 +30156,8 @@
    "OPEN-8de5d1af0dc535a25f91",
    "OPEN-9bf5fb3c75811b340f82",
    "OPEN-a5f806950390642ac0a6",
-   "OPEN-e124a36c26d0e475d291"
+   "OPEN-e124a36c26d0e475d291",
+   "OPEN-2560bed8b14ad6bb3462"
   ]
  },
  {
@@ -29642,6 +30328,14 @@
   ]
  },
  {
+  "title": "Tony",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "POP_CULTURE-00003"
+  ]
+ },
+ {
   "title": "Tony Orlando and Dawn",
   "kinds": [
    "series"
@@ -29732,6 +30426,14 @@
   ]
  },
  {
+  "title": "Top Thrill Dragster",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-43c810684269d0e10ec8"
+  ]
+ },
+ {
   "title": "Topaz",
   "kinds": [
    "film"
@@ -29757,6 +30459,14 @@
   "years": [],
   "questionIds": [
    "OPEN-41b3e581fa058dd3be7d"
+  ]
+ },
+ {
+  "title": "Torque",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-4a968591daa51f3eac16"
   ]
  },
  {
@@ -30099,6 +30809,14 @@
   ],
   "questionIds": [
    "OPEN-e68f42d5b756b8ed92f3"
+  ]
+ },
+ {
+  "title": "Twist of Fate",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f09f4b89e32a8004743b"
   ]
  },
  {
@@ -30661,6 +31379,14 @@
   ]
  },
  {
+  "title": "Warcraft III: The Frozen Throne",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ee335233af6638000d50"
+  ]
+ },
+ {
   "title": "Warlord",
   "kinds": [
    "film"
@@ -30761,6 +31487,14 @@
   "years": [],
   "questionIds": [
    "OPEN-8bc99bd55d7d0ce95c66"
+  ]
+ },
+ {
+  "title": "Weekend Update",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-acf340a4f857b43ad69e"
   ]
  },
  {
@@ -31212,6 +31946,14 @@
   ]
  },
  {
+  "title": "Wild Arctic",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-28351a9aac06b44a5b1f"
+  ]
+ },
+ {
   "title": "Wild in the Country",
   "kinds": [
    "film"
@@ -31291,7 +32033,8 @@
   "years": [],
   "questionIds": [
    "OPEN-470874d8abaf21c52ba1",
-   "OPEN-6100c2550b6b9c27514b"
+   "OPEN-6100c2550b6b9c27514b",
+   "OPEN-f5868db60143024aaf3f"
   ]
  },
  {
@@ -31523,7 +32266,10 @@
   "questionIds": [
    "OPEN-568f824e797095198135",
    "OPEN-12741267532ed5b0c11a",
-   "OPEN-bee9b19aaf6613a51f6e"
+   "OPEN-bee9b19aaf6613a51f6e",
+   "OPEN-32272ef084493798936d",
+   "OPEN-4d910baeeebc67b46780",
+   "OPEN-b9995e57959a8521cc09"
   ]
  },
  {
