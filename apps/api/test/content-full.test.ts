@@ -340,6 +340,7 @@ describe('Ukrainian translations (content/translations/uk)', () => {
         const kept =
           ukrainian === o.text ||
           /[а-щьюяєіїґ]/i.test(ukrainian) ||
+          sameLetters(o.text, ukrainian) ||
           (fixedByReview.has(row.id) && spellingFix(o.text, ukrainian));
         return polish === o.text && !kept ? [`${row.id}: ${o.text} → ${ukrainian}`] : [];
       });
@@ -355,6 +356,7 @@ describe('Ukrainian translations (content/translations/uk)', () => {
         .filter((title) => norm(pl.prompt).includes(norm(title)))
         .filter((title) => !norm(uk.prompt).includes(norm(title)))
         .filter((title) => !uk.prompt.includes(LOCALIZED_TITLES[title] ?? '\u0000'))
+        .filter((title) => !uk.prompt.includes(approvedTitles.get(title) ?? '\u0000'))
         .map((title) => `${row.id}: ${title}`);
     });
     expect(missing).toEqual([]);
@@ -453,8 +455,37 @@ describe('text edits (content/edits)', () => {
   });
 });
 
-/** Classical works with an established Ukrainian title, used instead of the original. */
-const LOCALIZED_TITLES: Record<string, string> = { Aida: 'Аїда' };
+/**
+ * Quoted names with an established Ukrainian form, used instead of the original: classical
+ * works, events, music terms, and people's nicknames (people's names are Cyrillic).
+ */
+const LOCALIZED_TITLES: Record<string, string> = {
+  Aida: 'Аїда',
+  'Monterey Pop Festival': 'Монтерейському поп-фестивалі',
+  andante: 'анданте',
+  Mike: 'Майк',
+};
+
+/** Approved Ukrainian titles of films, series and books (content/titles), by English title. */
+const approvedTitles = new Map(
+  (
+    JSON.parse(
+      readFileSync(join(DEFAULT_CONTENT_DIR, 'titles', 'titles.json'), 'utf8'),
+    ) as TitleEntry[]
+  )
+    .filter((e) => e.review === 'approved' && e.uk?.title)
+    .map((e) => [e.title, e.uk!.title!]),
+);
+
+/** Only punctuation differs (apostrophes restored, "&" added): not a translation. */
+function sameLetters(original: string, fixed: string): boolean {
+  const letters = (s: string) =>
+    s
+      .normalize('NFD')
+      .replace(/[^\p{L}\p{N}]/gu, '')
+      .toLowerCase();
+  return letters(original) === letters(fixed);
+}
 
 /** Letters-only edit distance small enough to be a spelling fix ("Creedance" → "Creedence"). */
 function spellingFix(original: string, fixed: string): boolean {
