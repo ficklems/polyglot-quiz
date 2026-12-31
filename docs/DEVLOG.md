@@ -4,6 +4,33 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · First film and TV questions in Ukrainian (branch `feat/film-001`)
+
+### Done
+
+- **482 film/TV questions translated** (`content/translations/uk/film-001.jsonl`) by three
+  translator agents, using only approved titles from `content/titles` (or the original where
+  the approved title belongs to another work or would give the answer away; each case noted).
+  28 rows skipped (film quotes, audio, suspected source errors).
+- **Independent review:** 440 ok, 38 fixed (nested quotes «Клуб „Сніданок“», calques, «й/і»,
+  name spellings, a wrong plural), 4 source errors that the translator had also noted.
+- **Fact check:** the 12 questions translators called wrong were confirmed by an independent
+  check with web search (4 wrong keys, 6 false statements, 2 whose options don't answer the
+  question). All 16 quarantined (BUG-002). Sample S-005 (25 of 478) waits for the owner.
+
+### Decisions and why
+
+- **Approved titles only.** «Зоряні війни» was reverted to «Star Wars»: the title list matched
+  another work for "Star Wars", so no Ukrainian title is approved yet.
+
+### Next
+
+- Titles: reviewers found titles the extraction missed (titles in options: Mary Poppins, Munich,
+  The Pianist; E.T., Top Gun, The King and I) and a few wrong matches (Star Wars, Stand By Me):
+  extract titles from all options of film questions and re-run the lookup.
+
+---
+
 ## 2026-12-31 · 449 more music questions in Ukrainian (branch `feat/music-002`)
 
 ### Done
