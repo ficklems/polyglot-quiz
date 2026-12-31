@@ -254,7 +254,8 @@ draft`, sources per record, a real explanation (not "Correct answer: …") in al
   for the owner and `content:accept-sample` records her verdict (approved with ≤1 error).
   Translators follow `docs/content-review/TRANSLATION_GUIDE.md`. People's names are written in
   Ukrainian Cyrillic as Ukrainian Wikipedia writes them and declined (owner's decision of
-  2026-12-31); bands, songs, albums and brands stay in the original (spelling errors of the
+  2026-12-31), except rappers and DJs, whose stage and real names stay as in the original
+  (owner's decision of 2026-12-31, 13:11); bands, songs, albums and brands stay in the original (spelling errors of the
   archive may be fixed); place names and generic words are translated; wording must not hint at
   the answer (e.g. a feminine noun when options include men).
 - Text changes to served records (e.g. people's names in Cyrillic, spelling fixes in English):
@@ -269,9 +270,11 @@ draft`, sources per record, a real explanation (not "Correct answer: …") in al
   (the sandbox can't reach them), settles what the sources agree on (`content:titles-check`) and
   commits `titles.json`, `sources.json` and `docs/content-review/titles.md` to the branch: pull
   before the next commit. Undecided titles go to an independent reviewer; decisions live in
-  `decisions.json` and survive new lookups. Translations use only approved titles; with no
-  Ukrainian or Polish release title the original stays. Never invent or literally translate a
-  title.
+  `decisions.json` and survive new lookups. Ukrainian translations always give film, series,
+  cartoon and book titles in Ukrainian (owner's decision of 2026-12-31): the official Ukrainian
+  title when one exists (Ukrainian Wikipedia, kino-teatr.ua, streaming services, publishers),
+  otherwise a faithful translation of the title, marked in the decision note. Only band, song and
+  album titles stay in the original. Translations use approved titles.
 - No question may give away another one through its explanation when both can appear in one
   round (e.g. don't name an album's lead single in the explanation of a different question).
   `content-full.test.ts` checks the same subcategory automatically; across a category check by hand:

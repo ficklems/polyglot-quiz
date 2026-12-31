@@ -4,6 +4,82 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · Film, series and book titles in Ukrainian (branch `feat/titles-ukrainian`)
+
+### Done
+
+- **1,236 titles got a Ukrainian title** (owner's rule: titles are always Ukrainian). Four
+  agents found the official title (Ukrainian Wikipedia, kino-teatr.ua, Megogo, Apple TV,
+  publishers) or translated faithfully. Four independent reviewers checked every one, with 48
+  fixes: titles that would stand out among the options, Russian release titles, «ґ» outside
+  names. The coordinator decided the 32 unsure ones, and each decision is noted. 143 entries are
+  not works (people, characters, songs, albums, games) and stay as they are.
+- **Extraction** now also keeps abbreviations, «iCarly» and title-case titles with «I»: 25 more
+  titles (St. Elsewhere, I Love Lucy, Mrs. Dalloway).
+- **film-001:** 169 questions now use the Ukrainian titles. An independent review found 4 fixes:
+  - one question quarantined (BUG-002), because its correct option is the film's own title;
+  - «Джонні Д.» (Public Enemies) would name the answer Johnny Depp, so that prompt leaves the
+    title out.
+- Titles approved earlier that had no Ukrainian title are `checked` again. The pending titles
+  sample S-007 was redrawn from the new list (25 of 1,067). The S-005 sheet was re-rendered with
+  the new text.
+- content-full accepts checked titles (they reach the game only with the translations that use
+  them, after the owner's sample).
+
+### Next
+
+- The same rule for traditions-001 (#32), then Pop Culture translations.
+
+---
+
+## 2026-12-31 · Names: leftovers in Cyrillic, rappers and DJs in the original (branch `feat/names-002`)
+
+### Done
+
+- **People's names left in Latin are now in Cyrillic** (26 questions: wrestlers «Галк Гоган»,
+  «Родді Пайпер», «Залізний Шейх»; «Ферґі», «Бі Джей Томас», «Літл Річард», Spice Girls
+  nicknames). They were found by two agents and checked by an independent reviewer (3 fixes).
+  Rows already in `names-001` were updated there; 14 new rows are in `names-002`.
+- **Rappers and DJs keep their original names (owner's decision):** stage and real names stay
+  in Latin, not declined (Eminem, Snoop Dogg, Kanye West, Lauryn Hill, Mike Shinoda, Joe Hahn,
+  DJ Screw, Moby, dancehall deejays). Ukrainian rappers keep their Ukrainian names. Agents found
+  39 such names among option texts and fixed 35 questions (prompts, options and two
+  explanations). Rule written into CLAUDE.md, the guide, both checklists and the name policy.
+- **No hints:** where the correct answer would be the only option in its script, the question's
+  other people's options are in Latin too (5 questions, e.g. Lauryn Hill among Diana Ross and
+  Whitney Houston).
+- Small fixes: city options of a Bow Wow question translated; «(First Lady of Song)» gloss
+  removed; «Джо Ган» (h → г).
+
+### Next
+
+- Owner: S-003 (names) now includes these changes; the new `names-002` rows join the next sample.
+
+---
+
+## 2026-12-31 · «Греммі» and titles always in Ukrainian (branch `fix/titles-and-grammy`)
+
+### Done
+
+- **«Греммі», not «Ґреммі»**, everywhere: translations, name edits, explanations, guide. Правопис
+  2019, § 122: foreign [g] is written «г» (Гренландія, Чикаго); «ґ» is allowed only in people's
+  names. The award is not a person. Media use both spellings.
+- **Four approved titles fixed** (the lookup had matched another work): Star Wars → «Зоряні війни»
+  / «Gwiezdne wojny»; Stand By Me (1986) → «Залишся зі мною» / «Stań przy mnie»; The Scarlet
+  Letter → «Червона літера»; The Selfish Giant → «Хлопчик і Велетень» / «Samolubny olbrzym».
+  The three film-001 rows that quote them now use them.
+- **New rule (owner's decision):** film, series, cartoon and book titles are always Ukrainian:
+  the official title, or a faithful translation when there is none. Only band, song and album
+  titles stay original. Written into CLAUDE.md, the translation guide, the title checklist and
+  `original_name_policy.json`.
+
+### Next
+
+- 1,340 listed titles have no Ukrainian title yet: find the official one or translate, review,
+  then update film-001 (before the owner checks S-005).
+
+---
+
 ## 2026-12-31 · Holidays and world records in Ukrainian, parked (branch `feat/traditions-001`)
 
 ### Done

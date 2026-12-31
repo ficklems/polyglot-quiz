@@ -350,6 +350,7 @@ describe('Ukrainian translations (content/translations/uk)', () => {
 
   it('keep the titles the English and Polish both quote unchanged', () => {
     const missing = rows.flatMap((row) => {
+      if (TITLE_LEFT_OUT.has(row.id)) return [];
       const { en, pl, uk } = recordOf(row.id).localizations;
       return [...en.prompt.matchAll(/"([^"]{2,60})"/g)]
         .map((m) => m[1]!.replace(/[,.?!]+$/, ''))
@@ -459,6 +460,11 @@ describe('text edits (content/edits)', () => {
  * Quoted names with an established Ukrainian form, used instead of the original: classical
  * works, events, music terms, and people's nicknames (people's names are Cyrillic).
  */
+/** Rows whose Ukrainian prompt leaves the title out on purpose: it would give the answer away. */
+const TITLE_LEFT_OUT = new Set([
+  'OPEN-407a11ea718f581c7f0e', // Public Enemies is «Джонні Д.» in Ukrainian; the answer is Johnny Depp
+]);
+
 const LOCALIZED_TITLES: Record<string, string> = {
   Aida: 'Аїда',
   'Monterey Pop Festival': 'Монтерейському поп-фестивалі',
@@ -475,16 +481,21 @@ const LOCALIZED_TITLES: Record<string, string> = {
   'Sundance Film Festival': 'Санденс',
   'La Tomatina': 'Томатіна',
   'Urn of Fate': 'урна долі',
+  // The second part of an episode title quoted on its own.
+  'Part 2': 'частина 2',
 };
 
-/** Approved Ukrainian titles of films, series and books (content/titles), by English title. */
+/**
+ * Reviewed Ukrainian titles of films, series and books (content/titles), by English title:
+ * approved, or checked and waiting for the owner's sample like the translations that use them.
+ */
 const approvedTitles = new Map(
   (
     JSON.parse(
       readFileSync(join(DEFAULT_CONTENT_DIR, 'titles', 'titles.json'), 'utf8'),
     ) as TitleEntry[]
   )
-    .filter((e) => e.review === 'approved' && e.uk?.title)
+    .filter((e) => (e.review === 'approved' || e.review === 'checked') && e.uk?.title)
     .map((e) => [e.title, e.uk!.title!]),
 );
 

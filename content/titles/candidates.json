@@ -776,6 +776,16 @@
   ]
  },
  {
+  "title": "A Visit from St. Nicholas",
+  "kinds": [
+   "book"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-44ecbb5387d27ed00966"
+  ]
+ },
+ {
   "title": "A Woman of Paris",
   "kinds": [
    "film"
@@ -1306,6 +1316,16 @@
   "years": [],
   "questionIds": [
    "OPEN-e747eb2daa0be9576d4a"
+  ]
+ },
+ {
+  "title": "Am I Cool or Not",
+  "kinds": [
+   "book"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-77bc684e994f4d9ffeb2"
   ]
  },
  {
@@ -2024,6 +2044,16 @@
   "questionIds": [
    "OPEN-d3de3b1fd2afbbf23150",
    "OPEN-d74d7627685b64a6d150"
+  ]
+ },
+ {
+  "title": "As I Lay Dying",
+  "kinds": [
+   "book"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-d37890336165d8fcedae"
   ]
  },
  {
@@ -6512,11 +6542,35 @@
  {
   "title": "Dr. No",
   "kinds": [
+   "book",
    "film"
   ],
   "years": [],
   "questionIds": [
+   "OPEN-5b883ea11df6cd772433",
+   "OPEN-5d1c1e6b7fac19cda963",
+   "OPEN-dfe704d9bb7613c1fb53",
    "OPEN-f8306c02ec37e842f0cc"
+  ]
+ },
+ {
+  "title": "Dr. Seuss",
+  "kinds": [
+   "book"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-3f28b58ba4a93231a06f"
+  ]
+ },
+ {
+  "title": "Dr. Strangelove",
+  "kinds": [],
+  "years": [
+   1983
+  ],
+  "questionIds": [
+   "OPEN-64d404a0dc28acfb83d3"
   ]
  },
  {
@@ -8347,6 +8401,16 @@
   ]
  },
  {
+  "title": "Freddy vs. Jason",
+  "kinds": [
+   "film"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-614e071b1d0d3f33ebf7"
+  ]
+ },
+ {
   "title": "Freedom",
   "kinds": [],
   "years": [],
@@ -9038,6 +9102,26 @@
   "years": [],
   "questionIds": [
    "OPEN-deacc4aeda1bab763c1e"
+  ]
+ },
+ {
+  "title": "Godzilla vs. Destoroyah",
+  "kinds": [
+   "film"
+  ],
+  "years": [
+   1995
+  ],
+  "questionIds": [
+   "OPEN-deacc4aeda1bab763c1e"
+  ]
+ },
+ {
+  "title": "Godzilla vs. Hedorah",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-cc1655d5293bbaa6fb94"
   ]
  },
  {
@@ -10336,6 +10420,14 @@
   ]
  },
  {
+  "title": "Homer vs. Patty and Selma",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-629aa64129aca6ec9b24"
+  ]
+ },
+ {
   "title": "Homestar Runner",
   "kinds": [
    "series"
@@ -10618,6 +10710,84 @@
   "years": [],
   "questionIds": [
    "OPEN-e939bc57e44d78ad7f0e"
+  ]
+ },
+ {
+  "title": "I Am Legend",
+  "kinds": [
+   "film"
+  ],
+  "years": [
+   2006
+  ],
+  "questionIds": [
+   "OPEN-b5c49fb6006dd5e48cbf"
+  ]
+ },
+ {
+  "title": "I Dream of Jeannie",
+  "kinds": [
+   "series"
+  ],
+  "years": [
+   1966
+  ],
+  "questionIds": [
+   "OPEN-02ee53aa083767e10ed3",
+   "OPEN-1852d7f571c696b4e93e",
+   "OPEN-253e43a2a691cba6027d",
+   "OPEN-4af16f21b21f3ebcdd39",
+   "OPEN-4fb25193c8addf2c0a7c",
+   "OPEN-77c9ab77a37456e11c3e",
+   "OPEN-79362d1cd8e6e214fbbe",
+   "OPEN-b44f532c59197dfeabb9"
+  ]
+ },
+ {
+  "title": "I Love Lucy",
+  "kinds": [
+   "series"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-6ae829ad6ef36fe216ce",
+   "OPEN-7004b4ed60dacafa57ce",
+   "OPEN-95241fd2c8c76058ed05",
+   "OPEN-e1e7a5b76bb5872b0838"
+  ]
+ },
+ {
+  "title": "I Married a Witch",
+  "kinds": [
+   "film"
+  ],
+  "years": [
+   1942
+  ],
+  "questionIds": [
+   "OPEN-ae2a53dbc8582003fa34"
+  ]
+ },
+ {
+  "title": "I Only Have Eyes for You",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-c91ccb6f38c5cd589d8f"
+  ]
+ },
+ {
+  "title": "iCarly",
+  "kinds": [
+   "series"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-3b1fecaedb73a7954d3b",
+   "OPEN-7f87479905200798a3d1",
+   "OPEN-8e47d72e21571d743e85",
+   "OPEN-a9c841997682f158fd59",
+   "OPEN-d37980348cb68123b138"
   ]
  },
  {
@@ -13422,6 +13592,19 @@
   ]
  },
  {
+  "title": "Magnum, P.I",
+  "kinds": [
+   "series"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-0ea7c078d20743d7594a",
+   "OPEN-687cb833271e5013fd57",
+   "OPEN-b8637d299233061ae6c2",
+   "OPEN-c2bff24613d5a28ec2fc"
+  ]
+ },
+ {
   "title": "Major League",
   "kinds": [
    "film"
@@ -14420,6 +14603,15 @@
   ]
  },
  {
+  "title": "Mr. Bean",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-1af25f7b08ec8a0aa7b0",
+   "OPEN-71415c42181db05b3e38"
+  ]
+ },
+ {
   "title": "Mr. Belvedere",
   "kinds": [
    "series"
@@ -14437,6 +14629,26 @@
   "years": [],
   "questionIds": [
    "OPEN-a82af2fa2e4a85026a22"
+  ]
+ },
+ {
+  "title": "Mr. Green Jeans",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-b666f9762658eabaf908"
+  ]
+ },
+ {
+  "title": "Mr. Holland's Opus",
+  "kinds": [
+   "film"
+  ],
+  "years": [
+   1995
+  ],
+  "questionIds": [
+   "OPEN-af715cac9796fd784bc7"
   ]
  },
  {
@@ -14459,6 +14671,14 @@
   "questionIds": [
    "OPEN-61ddc4ad9c0178fcb85d",
    "OPEN-f269618499aa849df858"
+  ]
+ },
+ {
+  "title": "Mr. Moose",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-9c5cc9d6c6d1b6205ecc"
   ]
  },
  {
@@ -14492,6 +14712,14 @@
   ]
  },
  {
+  "title": "Mr. Sunshine",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-98ef8dc422adc0127ed4"
+  ]
+ },
+ {
   "title": "Mr. T and Tina",
   "kinds": [
    "series"
@@ -14499,6 +14727,14 @@
   "years": [],
   "questionIds": [
    "OPEN-c8714e957d6cf41ce843"
+  ]
+ },
+ {
+  "title": "Mrs. Dalloway",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-8047600b69a53720949d"
   ]
  },
  {
@@ -19861,6 +20097,35 @@
   "years": [],
   "questionIds": [
    "OPEN-52cfd5c6ec8e5f526374"
+  ]
+ },
+ {
+  "title": "St. Elmo's Fire",
+  "kinds": [
+   "film"
+  ],
+  "years": [
+   1985
+  ],
+  "questionIds": [
+   "OPEN-3c935fb638ac9f009d25",
+   "OPEN-51ab1021b3d476811f51",
+   "OPEN-7e44ab90b9c31920c698",
+   "OPEN-a54f293df08b0e0995d3"
+  ]
+ },
+ {
+  "title": "St. Elsewhere",
+  "kinds": [
+   "series"
+  ],
+  "years": [
+   1986
+  ],
+  "questionIds": [
+   "OPEN-0bf7b02062cee3d2e0bb",
+   "OPEN-3b94d998a84317392e63",
+   "OPEN-4eaf389e6ad8cdc6226e"
   ]
  },
  {
@@ -29116,6 +29381,14 @@
   "years": [],
   "questionIds": [
    "OPEN-e81c8bb0e50236feb49e"
+  ]
+ },
+ {
+  "title": "U.S. Marshals",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-883b934cacc81035af96"
   ]
  },
  {

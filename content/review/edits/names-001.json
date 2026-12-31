@@ -1024,7 +1024,8 @@
     },
     {
       "id": "MUSIC-TS-028",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "MUSIC-TS-029",
@@ -1072,7 +1073,8 @@
     },
     {
       "id": "MUSIC-TS-041",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "MUSIC-TS-042",
@@ -1204,7 +1206,8 @@
     },
     {
       "id": "OPEN-01cac920513df3c2d475",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Names left in Latin converted after the first review (names-002 pass); checked again by a separate independent reviewer: o2 «Лі-Енн» adds a hyphen that the one-word original «LeeAnn» does not have; uk.wiki writes the same name as one word: «Ліенн Раймс» (LeAnn Rimes). Rest is fine: «Літл» as in «Літл Річард», all four Cyrillic, answer does not stand out.."
     },
     {
       "id": "OPEN-021842b84b1b050067bc",
@@ -1361,7 +1364,8 @@
     },
     {
       "id": "OPEN-05b5895bfd0ef06fc435",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-05da04d036b7e7a6c7db",
@@ -1409,7 +1413,8 @@
     },
     {
       "id": "OPEN-07092adff2412791176f",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Names left in Latin converted after the first review (names-002 pass); checked again by a separate independent reviewer: ok. Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-070c6f5ebde5f0448662",
@@ -1429,7 +1434,8 @@
     },
     {
       "id": "OPEN-07c16e4cda83e6d01f13",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Names left in Latin converted after the first review (names-002 pass); checked again by a separate independent reviewer: ok. Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-07e3f3163130c4426955",
@@ -1470,7 +1476,8 @@
       "problems": [
         "Only Bob Marley was converted; the correct answer 'Elephant Man' (stage name of a real Jamaican deejay, a solo performer) stayed in Latin, so the options now mix Latin and Cyrillic people's names and «Боб Марлі» stands out by script (rule 5).",
         "Convert Elephant Man too (no Ukrainian Wikipedia article known; standard transliteration), in the option and in answerFeedback."
-      ]
+      ],
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-098260e03453704f3da7",
@@ -1670,7 +1677,8 @@
     },
     {
       "id": "OPEN-0fef0b9029ec0b201b41",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-0ff56125b94f2943c56e",
@@ -1678,7 +1686,8 @@
     },
     {
       "id": "OPEN-1028a859efb46cfa4a3c",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Names left in Latin converted after the first review (names-002 pass); checked again by a separate independent reviewer: ok."
     },
     {
       "id": "OPEN-107720c2fd6a429ff017",
@@ -1802,7 +1811,8 @@
     },
     {
       "id": "OPEN-14d5007cb5e8e1c6fcac",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Names left in Latin converted after the first review (names-002 pass); checked again by a separate independent reviewer: ok."
     },
     {
       "id": "OPEN-1503f41aa319f11ffc4a",
@@ -1830,7 +1840,8 @@
     },
     {
       "id": "OPEN-15dbfd1847ab814b4005",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Names left in Latin converted after the first review (names-002 pass); checked again by a separate independent reviewer: Option o1 «Джо Ган» is right (uk.wiki «Джозеф Ган»), but the existing row in content/edits/uk/names-001.jsonl also has answerFeedback «Правильна відповідь: Джо Хан.»; that text would then contradict the option (it is not served to players, but it is shown in the owner's sample). Update it together with the option.. Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-15e5d1c38508d6f9bbab",
@@ -1914,7 +1925,8 @@
     },
     {
       "id": "OPEN-18aa3e0ceb59c8b23438",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Names left in Latin converted after the first review (names-002 pass); checked again by a separate independent reviewer: ok. Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-18b660f3d843cf15a89c",
@@ -2010,7 +2022,8 @@
     },
     {
       "id": "OPEN-1b09e12c3b092747ad27",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-1b1fade148bf0f6da8ac",
@@ -2122,11 +2135,13 @@
     },
     {
       "id": "OPEN-1e05f5bb09e6494c4b10",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Names left in Latin converted after the first review (names-002 pass); checked again by a separate independent reviewer: ok. Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-1e075940acf07e47c5e3",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-1e40f49226098d86bccd",
@@ -2134,7 +2149,8 @@
     },
     {
       "id": "OPEN-1e491257e59dc7a22c47",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Names left in Latin converted after the first review (names-002 pass); checked again by a separate independent reviewer: ok."
     },
     {
       "id": "OPEN-1e51476b3a07a914d11e",
@@ -2174,7 +2190,8 @@
     },
     {
       "id": "OPEN-205014731bd1fd161ab8",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-205abf054f93e7115f59",
@@ -2194,11 +2211,13 @@
     },
     {
       "id": "OPEN-20b1e16b28d762eaf74e",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Names left in Latin converted after the first review (names-002 pass); checked again by a separate independent reviewer: ok. Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-20b25bb767d438707599",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-210479421db72897a734",
@@ -2242,7 +2261,8 @@
     },
     {
       "id": "OPEN-21d8249b47e9093dcfdc",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Names left in Latin converted after the first review (names-002 pass); checked again by a separate independent reviewer: ok."
     },
     {
       "id": "OPEN-21f2f06ee9d1d36ef4ac",
@@ -2294,7 +2314,8 @@
     },
     {
       "id": "OPEN-23b7317fc4ed1c3238a5",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-23bbfb8275753e65fa9b",
@@ -2314,7 +2335,8 @@
       "severity": "minor",
       "problems": [
         "Option o3 «Дайана Росс» is inconsistent with the rest of the batch and Ukrainian Wikipedia, which write «Даяна Росс» (same person, same spelling)."
-      ]
+      ],
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-242644de7ebfa27d4ee4",
@@ -2374,7 +2396,8 @@
     },
     {
       "id": "OPEN-257c288ecd6cc8645c9b",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-257fdee53cd8c1889d19",
@@ -2394,7 +2417,8 @@
     },
     {
       "id": "OPEN-25ceb46d8611bc6f6d9e",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-25e61b67adc3d65bf78f",
@@ -2402,7 +2426,8 @@
     },
     {
       "id": "OPEN-25f17e558f59c02b51e3",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Names left in Latin converted after the first review (names-002 pass); checked again by a separate independent reviewer: ok."
     },
     {
       "id": "OPEN-25f80dc2eb3fbd82934a",
