@@ -11,6 +11,7 @@ import {
 } from '@pq/shared';
 import type { Database } from '../db/database';
 import { PLAYABLE_TYPES_SQL, SERVE_COLUMN } from '../routes/topics/service';
+import { textIndex, type QuestionTexts } from './giveaways';
 import type { ContentBundle } from './load-content';
 import {
   collectionPlan,
@@ -31,12 +32,21 @@ export class QuestionPool {
   private readonly byLang = new Map<Language, QuestionMeta[]>();
   private readonly catalogs = new Map<string, CatalogResponse>();
   private readonly collectionById: Map<string, Collection>;
+  private texts?: Map<Language, Map<string, QuestionTexts>>;
 
   constructor(
     private readonly db: Database,
-    private readonly content: Pick<ContentBundle, 'collections' | 'subcategoryNames'>,
+    private readonly content: Pick<ContentBundle, 'collections' | 'subcategoryNames'> &
+      Partial<Pick<ContentBundle, 'questions'>>,
   ) {
     this.collectionById = new Map(content.collections.map((c) => [c.id, c]));
+  }
+
+  /** Prompt and answer text of a question in one language, to keep giveaways out of a round. */
+  textsOf(lang: Language): (id: string) => QuestionTexts | undefined {
+    this.texts ??= textIndex({ questions: this.content.questions ?? [] });
+    const byId = this.texts.get(lang);
+    return (id) => byId?.get(id);
   }
 
   questions(lang: Language): QuestionMeta[] {

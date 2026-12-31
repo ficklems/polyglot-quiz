@@ -15,6 +15,7 @@ import {
   type RoundSummary,
   type Selection,
 } from '@pq/shared';
+import { avoidGiveaways } from '../../content/giveaways';
 import type { QuestionPool } from '../../content/question-pool';
 import {
   collectionPlan,
@@ -233,7 +234,10 @@ function chooseQuestions(
   // and say how many were repeated.
   const avoid = new Set(request.avoidIds);
   const fresh = eligible.filter((q) => !avoid.has(q.id));
-  let questions = pickQuestions(fresh, source.plan, rng);
+  // Two questions of one round must not answer each other (one prompt naming the other's
+  // answer); a clashing question is swapped for another one from the same pool.
+  const texts = pool.textsOf(request.lang);
+  let questions = avoidGiveaways(pickQuestions(fresh, source.plan, rng), fresh, texts);
   let repeatedCount = 0;
   if (questions.length < source.plan.count) {
     const seen = eligible.filter((q) => avoid.has(q.id));
