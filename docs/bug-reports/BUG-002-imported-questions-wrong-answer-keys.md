@@ -80,8 +80,8 @@ independent reviewer:
 
 ### Found in the film-001 title update (2026-12-31)
 
-| Record | Problem |
-| --- | --- |
+| Record                      | Problem                                                                                                                                                 |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `OPEN-3646b0ee08ee43003648` | The correct option is "The Gunfighter", the film's own title, not a character (Gregory Peck plays Jimmy Ringo); the other options mix titles and names. |
 
 ## Evidence
