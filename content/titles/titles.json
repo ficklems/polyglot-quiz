@@ -1,5 +1,56 @@
 [
  {
+  "title": "10 Things I Hate About You",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-2a288a69ffb341c7df6c"
+  ],
+  "status": "found",
+  "notes": [
+   "UA: sources disagree"
+  ],
+  "wikidata": "Q169082",
+  "year": 1999,
+  "ids": {
+   "imdb": "tt0147800",
+   "filmweb": "721"
+  },
+  "uk": {
+   "label": "10 речей, які я в тобі ненавиджу",
+   "article": "10 речей, які я в тобі ненавиджу",
+   "imdb": [
+    "10 причин моєї ненависті"
+   ],
+   "check": "conflict",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "10 речей, які я в тобі ненавиджу"
+  },
+  "pl": {
+   "label": "Zakochana złośnica",
+   "article": "Zakochana złośnica",
+   "imdb": [
+    "Zakochana złośnica"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Zakochana złośnica"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q169074",
+    "links": 20,
+    "pl": "Zakochana złośnica"
+   }
+  ],
+  "review": "draft"
+ },
+ {
   "title": "10,00 Men Named George",
   "kinds": [
    "film"
@@ -168,6 +219,20 @@
     "links": 16,
     "uk": "12 розгніваних чоловіків"
    }
+  ],
+  "decidedBy": "sources"
+ },
+ {
+  "title": "133",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f5fb80d87936df9bd322"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
   ],
   "decidedBy": "sources"
  },
@@ -737,6 +802,7 @@
   ],
   "years": [],
   "questionIds": [
+   "OPEN-589f3efefadaeea152c0",
    "OPEN-ccdedfb76b0dc1fd5ab7"
   ],
   "review": "approved",
@@ -1309,14 +1375,14 @@
   "notes": [
    "official (owner's rule of 2026-12-31): 1965 Peanuts animated TV special; official: uk Wikipedia «Різдво Чарлі Брауна»; same as the reviewed question"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": [],
    "title": "Різдво Чарлі Брауна"
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "A Christmas Carol",
@@ -1597,18 +1663,17 @@
   "questionIds": [
    "OPEN-ed71aa951ca0fa40baa7"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "translated (owner's rule of 2026-12-31): Mark Twain short story (1903); no Ukrainian edition found; translated; same as the reviewed question"
   ],
   "wikidata": "Q4656534",
   "uk": {
-   "check": "none",
    "agreeing": [],
    "title": "Розповідь собаки"
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
   "alternatives": [
@@ -1622,7 +1687,6 @@
     "links": 0
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -1634,7 +1698,8 @@
   "questionIds": [
    "OPEN-1f174b7425df69aa0720",
    "OPEN-4f7ed4287a8e81b3a8d9",
-   "OPEN-ae55b0814f7d4158ed22"
+   "OPEN-ae55b0814f7d4158ed22",
+   "OPEN-4b5f8ff697b773489bb9"
   ],
   "status": "found",
   "notes": [],
@@ -2075,6 +2140,66 @@
   ],
   "review": "checked",
   "decidedBy": "sources"
+ },
+ {
+  "title": "A Matter of Life and Death",
+  "kinds": [],
+  "years": [
+   2006
+  ],
+  "questionIds": [
+   "OPEN-d5995353f4f3dadfc030"
+  ],
+  "status": "found",
+  "notes": [
+   "The question says 2006, the work matched is from 1946: check the work",
+   "UA: only IMDb gives a title"
+  ],
+  "wikidata": "Q1546792",
+  "year": 1946,
+  "ids": {
+   "imdb": "tt0038733",
+   "filmweb": "3604"
+  },
+  "uk": {
+   "imdb": [
+    "Питання життя і смерті"
+   ],
+   "check": "single",
+   "agreeing": [
+    "IMDb"
+   ],
+   "title": "Питання життя і смерті"
+  },
+  "pl": {
+   "label": "Sprawa życia i śmierci",
+   "article": "Sprawa życia i śmierci",
+   "imdb": [
+    "Sprawa życia i śmierci"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Sprawa życia i śmierci"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q137554595",
+    "links": 2
+   },
+   {
+    "wikidata": "Q4658156",
+    "links": 1
+   },
+   {
+    "wikidata": "Q18245222",
+    "year": 1986,
+    "links": 1
+   }
+  ],
+  "review": "draft"
  },
  {
   "title": "A Midsummer Nights Dream",
@@ -2795,13 +2920,13 @@
   "notes": [
    "Not a work: Cheyenne New Year greeting"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Abarembo Shogun",
@@ -2825,6 +2950,20 @@
    "agreeing": []
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "ABC Comedy Hour",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-d447149a69560ea0e89d"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
  },
  {
   "title": "Abhijnanashakuntala",
@@ -2888,6 +3027,7 @@
   "questionIds": [
    "OPEN-3fb10f7ca9b8e85c40b8"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "official (owner's rule of 2026-12-31): 2002 film (Jack Nicholson); official: uk Wikipedia «Про Шмідта»; same as the reviewed question"
@@ -2904,7 +3044,6 @@
    "imdb": [
     "Про Шмідта"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Про Шмідта"
   },
@@ -2914,11 +3053,9 @@
    "imdb": [
     "Schmidt"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Schmidt"
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -3299,6 +3436,21 @@
    "title": "Agata"
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Age of Apocalypse",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-7f449a7c8d9ac3486afc",
+   "OPEN-bfe672e3e5ea2453de0f"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
  },
  {
   "title": "Air Force",
@@ -4101,6 +4253,7 @@
   "questionIds": [
    "OPEN-2c769d4ebe2ac116eb76"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: Bob Dylan song (Hendrix cover); song stays original"
@@ -4110,17 +4263,14 @@
    "imdb": "tt0190170"
   },
   "uk": {
-   "check": "none",
    "agreeing": []
   },
   "pl": {
    "imdb": [
     "Od początku wieża wartownicza"
    ],
-   "check": "single",
    "agreeing": []
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -4637,8 +4787,8 @@
     "Амелі",
     "Неймовірна доля Амелі Пулен"
    ],
-   "agreeing": [],
    "kinoteatr": "Амелі",
+   "agreeing": [],
    "title": "Амелі"
   },
   "pl": {
@@ -4778,7 +4928,8 @@
    "OPEN-ee7461d8d33223b7dec4",
    "OPEN-313b51940140ba10ce1c",
    "OPEN-9eaff3ad2d698949abfe",
-   "OPEN-72d5982e4ccab7c1560b"
+   "OPEN-72d5982e4ccab7c1560b",
+   "OPEN-7dd4461a9be88a9b2e70"
   ],
   "review": "approved",
   "status": "found",
@@ -4838,7 +4989,10 @@
   "kinds": [],
   "years": [],
   "questionIds": [
-   "OPEN-a092f83082b7c94525ef"
+   "OPEN-a092f83082b7c94525ef",
+   "OPEN-1a2b2a476efab3ae1401",
+   "OPEN-65673cb7aca14a892201",
+   "OPEN-8acd8f4a1972c5bca001"
   ],
   "review": "checked",
   "status": "found",
@@ -5594,6 +5748,32 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "Andy Capp",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-6c6b7f87ed0f967b64b3",
+   "OPEN-e09b151e30cd0ae97940",
+   "OPEN-e49cab98112e4b2f5df8"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q4760493",
+  "ids": {
+   "imdb": "tt0094417"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "check": "none",
+   "agreeing": []
+  },
+  "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
   "title": "Angel",
   "kinds": [
    "series"
@@ -5756,8 +5936,8 @@
    "imdb": [
     "Янголи та Демони"
    ],
-   "agreeing": [],
    "kinoteatr": "Янголи та демони",
+   "agreeing": [],
    "title": "Янголи та демони"
   },
   "pl": {
@@ -7044,6 +7224,7 @@
   "questionIds": [
    "OPEN-8b0dd20c33524fc46e64"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: Native American ceremonial drink"
@@ -7056,14 +7237,11 @@
   "uk": {
    "label": "Асі",
    "article": "Асі",
-   "check": "single",
    "agreeing": []
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -7078,13 +7256,27 @@
   "notes": [
    "Not a work: Christian holiday"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
+ },
+ {
+  "title": "Astaire",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ee592ac693a21e26293e"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
  },
  {
   "title": "Aston Martin DB6",
@@ -7098,13 +7290,13 @@
   "notes": [
    "Not a work: car model (product)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "At the Mountains of Madness",
@@ -7368,6 +7560,7 @@
   "questionIds": [
    "OPEN-0fcba02bfabbd4fa476e"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: song (Burns poem set to a traditional tune), sung at Hogmanay; song stays original"
@@ -7378,11 +7571,9 @@
    "imdb": "tt0007657"
   },
   "uk": {
-   "check": "none",
    "agreeing": []
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
   "alternatives": [
@@ -7397,7 +7588,6 @@
     "links": 1
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -7466,8 +7656,8 @@
    "imdb": [
     "Аватар"
    ],
-   "agreeing": [],
    "kinoteatr": "Аватар",
+   "agreeing": [],
    "title": "Аватар"
   },
   "pl": {
@@ -7802,8 +7992,8 @@
    "imdb": [
     "Назад у майбутнє"
    ],
-   "agreeing": [],
    "kinoteatr": "Назад у майбутнє",
+   "agreeing": [],
    "title": "Назад у майбутнє"
   },
   "pl": {
@@ -7872,8 +8062,8 @@
    "imdb": [
     "Назад у майбутнє 2"
    ],
-   "agreeing": [],
    "kinoteatr": "Назад у майбутнє. Частина друга",
+   "agreeing": [],
    "title": "Назад у майбутнє 2"
   },
   "pl": {
@@ -8075,13 +8265,13 @@
   "notes": [
    "Not a work: Tatar phrase, etymology of Baikal"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Bambi",
@@ -8204,6 +8394,32 @@
     "links": 1
    }
   ],
+  "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
+  "title": "Bandolero",
+  "kinds": [],
+  "years": [
+   1968
+  ],
+  "questionIds": [
+   "OPEN-84095db7a32d90a549a6"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q112612743",
+  "ids": {
+   "imdb": "tt2158626"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "check": "none",
+   "agreeing": []
+  },
   "review": "checked",
   "decidedBy": "sources"
  },
@@ -8535,7 +8751,8 @@
   "years": [],
   "questionIds": [
    "OPEN-beec790b94d524a84128",
-   "OPEN-d22430fe2a3cd26b3de7"
+   "OPEN-d22430fe2a3cd26b3de7",
+   "OPEN-8003ecad9bf6d2c74d84"
   ],
   "review": "approved",
   "status": "found",
@@ -9207,8 +9424,8 @@
    "imdb": [
     "Красуня і чудовисько"
    ],
-   "agreeing": [],
    "kinoteatr": "Красуня і чудовисько 3D",
+   "agreeing": [],
    "title": "Красуня і Чудовисько"
   },
   "pl": {
@@ -9291,6 +9508,20 @@
    "title": "Salon piękności"
   },
   "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
+  "title": "Bed-In for Peace",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ddae082a2ae3c974f607"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
   "decidedBy": "sources"
  },
  {
@@ -9680,13 +9911,13 @@
   "notes": [
    "Not a work: Lucian Freud painting (1995); paintings are not in the work list. If paintings get Ukrainian titles: uk Wikipedia «Соціальна працівниця спить»"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Benji",
@@ -9901,6 +10132,45 @@
    }
   ],
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Best Friends",
+  "kinds": [],
+  "years": [
+   2006
+  ],
+  "questionIds": [
+   "OPEN-e827468c7708160d64bf"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q1498112",
+  "year": 2005,
+  "ids": {
+   "imdb": "tt0471094"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "check": "none",
+   "agreeing": []
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q3614238",
+    "year": 2004,
+    "links": 2
+   },
+   {
+    "wikidata": "Q19571021",
+    "year": 2007,
+    "links": 1
+   }
+  ],
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "Better Than Chocolate",
@@ -10587,6 +10857,46 @@
     "IMDb"
    ],
    "title": "Wielka draka w chińskiej dzielnicy"
+  },
+  "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
+  "title": "Biker Boyz",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-4a968591daa51f3eac16"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q860053",
+  "year": 2003,
+  "ids": {
+   "imdb": "tt0326769",
+   "filmweb": "37517"
+  },
+  "uk": {
+   "label": "Байкери",
+   "article": "Байкери",
+   "imdb": [
+    "Байкери"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Байкери"
+  },
+  "pl": {
+   "label": "Pokonaj najszybszego",
+   "article": "Pokonaj najszybszego",
+   "check": "single",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "Pokonaj najszybszego"
   },
   "review": "checked",
   "decidedBy": "sources"
@@ -11560,13 +11870,13 @@
   "notes": [
    "Not a work: Scottish Gaelic New Year greeting"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Blood Brothers",
@@ -11735,8 +12045,11 @@
   "years": [],
   "questionIds": [
    "OPEN-57e9ae487f0b8fa47e3a",
+   "OPEN-b0c8d3e2fc49f9f0120f",
    "OPEN-bce95a15bef4452dc98a",
-   "OPEN-db4d5092dff6cf40b884"
+   "OPEN-db4d5092dff6cf40b884",
+   "OPEN-e5c2e55c47e7b8bbcc85",
+   "OPEN-fe5d8d3209b08d722fb6"
   ],
   "review": "checked",
   "status": "not_found",
@@ -11840,6 +12153,20 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "Blue Collar Comedy Tour",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-677f9e8fe78393e3e565"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Blue Hawaii",
   "kinds": [],
   "years": [],
@@ -11878,6 +12205,7 @@
   "questionIds": [
    "OPEN-7a6bf86bc9214727a474"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: Irving Berlin song; song stays original"
@@ -11889,13 +12217,11 @@
    "filmweb": "110394"
   },
   "uk": {
-   "check": "none",
    "agreeing": []
   },
   "pl": {
    "label": "Blue Skies",
    "article": "Blue Skies",
-   "check": "single",
    "agreeing": []
   },
   "alternatives": [
@@ -11913,7 +12239,6 @@
     "links": 1
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -12301,6 +12626,7 @@
   "questionIds": [
    "OPEN-e4839d775eb4650dfe98"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: French New Year greeting"
@@ -12315,18 +12641,15 @@
    "imdb": [
     "З Новим роком"
    ],
-   "check": "single",
    "agreeing": []
   },
   "pl": {
    "imdb": [
     "Szczęśliwego Nowego Roku"
    ],
-   "check": "single",
    "agreeing": []
   },
   "matchedBy": "alias",
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -12876,8 +13199,8 @@
    "imdb": [
     "Відважна"
    ],
-   "agreeing": [],
    "kinoteatr": "Відважна",
+   "agreeing": [],
    "title": "Відважна"
   },
   "pl": {
@@ -13040,8 +13363,8 @@
    "imdb": [
     "Бразилія"
    ],
-   "agreeing": [],
    "kinoteatr": "Бразилія",
+   "agreeing": [],
    "title": "Бразилія"
   },
   "pl": {
@@ -13485,8 +13808,8 @@
    "imdb": [
     "Братство вовка"
    ],
-   "agreeing": [],
    "kinoteatr": "Братство Вовка",
+   "agreeing": [],
    "title": "Братство вовка"
   },
   "pl": {
@@ -13725,6 +14048,49 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Buster",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-37e3ca32f3ef53bb51de"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q852300",
+  "year": 1988,
+  "ids": {
+   "imdb": "tt0094819",
+   "filmweb": "30553"
+  },
+  "uk": {
+   "label": "Бастер",
+   "article": "Бастер",
+   "check": "single",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "Бастер"
+  },
+  "pl": {
+   "label": "Buster",
+   "article": "Buster",
+   "check": "single",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "Buster"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q106595928",
+    "year": 2021,
+    "links": 2
+   }
+  ],
+  "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
   "title": "Butch Cassidy and the Sundance Kid",
   "kinds": [
    "film"
@@ -13794,6 +14160,39 @@
    "title": "Motyl"
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Bye Bye Birdie",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-c18e547dc4286129430e"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q1018487",
+  "year": 1963,
+  "ids": {
+   "imdb": "tt0056891",
+   "filmweb": "95318"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "check": "none",
+   "agreeing": []
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q2929145",
+    "year": 1995,
+    "links": 3
+   }
+  ],
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "C47",
@@ -14413,6 +14812,20 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "Captain America Comics",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-83f9cb6fa948e81031ed"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Captain America Comics #1",
   "kinds": [
    "book"
@@ -14809,13 +15222,13 @@
   "notes": [
    "Not a work: town's self-proclaimed nickname (slogan)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Cars",
@@ -14917,6 +15330,20 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Cash for Gold",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ba3552a0947ceee7832a"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Cashmere Mafia",
   "kinds": [
    "series"
@@ -14977,13 +15404,13 @@
    "imdb": [
     "Казино"
    ],
+   "kinoteatr": "Казино",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
-   "kinoteatr": "Казино",
    "title": "Казино"
   },
   "pl": {
@@ -15001,13 +15428,13 @@
   },
   "alternatives": [
    {
-    "wikidata": "Q55606722",
-    "year": 1980,
+    "wikidata": "Q75329806",
+    "year": 2023,
     "links": 2
    },
    {
-    "wikidata": "Q75329806",
-    "year": 2023,
+    "wikidata": "Q55606722",
+    "year": 1980,
     "links": 2
    },
    {
@@ -15274,7 +15701,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-48b233a95fc8f808b033"
+   "OPEN-48b233a95fc8f808b033",
+   "OPEN-8d7564c4795fb72bf70e"
   ],
   "review": "checked",
   "status": "found",
@@ -15478,6 +15906,20 @@
    "agreeing": []
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Charlie & Co",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-8638982439efebdfb363"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
  },
  {
   "title": "Charlie and the Chocolate Factory",
@@ -15838,8 +16280,8 @@
    "imdb": [
     "Чикаго"
    ],
-   "agreeing": [],
    "kinoteatr": "Чикаґо",
+   "agreeing": [],
    "title": "Чикаго"
   },
   "pl": {
@@ -16253,6 +16695,7 @@
   "questionIds": [
    "OPEN-e1035144a339e9eda0ac"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: clue word in a password game"
@@ -16263,14 +16706,12 @@
    "imdb": "tt1410207"
   },
   "uk": {
-   "check": "none",
    "agreeing": []
   },
   "pl": {
    "imdb": [
     "Narodzenie"
    ],
-   "check": "single",
    "agreeing": []
   },
   "alternatives": [
@@ -16289,7 +16730,6 @@
     "links": 1
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -16304,13 +16744,13 @@
   "notes": [
    "Not a work: slang verb ('to Christmas tree a test')"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Chrono Cross",
@@ -16896,6 +17336,54 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Clown",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-58f4d333c40ea3786c7a"
+  ],
+  "status": "found",
+  "notes": [
+   "PL: only IMDb gives a title"
+  ],
+  "wikidata": "Q2979760",
+  "year": 2014,
+  "ids": {
+   "imdb": "tt1780798"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "imdb": [
+    "Klaun"
+   ],
+   "check": "single",
+   "agreeing": [
+    "IMDb"
+   ],
+   "title": "Klaun"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q115948058",
+    "year": 2019,
+    "links": 1
+   },
+   {
+    "wikidata": "Q118187318",
+    "links": 1
+   },
+   {
+    "wikidata": "Q135495220",
+    "year": 1995,
+    "links": 1
+   }
+  ],
+  "review": "draft"
+ },
+ {
   "title": "Clueless",
   "kinds": [
    "film"
@@ -16975,6 +17463,48 @@
    "title": "Świat pana trenera"
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Coal Miner's Daughter",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-c3f4b14b98c042eb2c06"
+  ],
+  "status": "found",
+  "notes": [
+   "UA: only IMDb gives a title"
+  ],
+  "wikidata": "Q1285467",
+  "year": 1980,
+  "ids": {
+   "imdb": "tt0080549",
+   "filmweb": "4689"
+  },
+  "uk": {
+   "imdb": [
+    "Дочка шахтаря"
+   ],
+   "check": "single",
+   "agreeing": [
+    "IMDb"
+   ],
+   "title": "Дочка шахтаря"
+  },
+  "pl": {
+   "label": "Córka górnika",
+   "article": "Córka górnika",
+   "imdb": [
+    "Córka górnika"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Córka górnika"
+  },
+  "review": "draft"
  },
  {
   "title": "Cocktail",
@@ -17127,6 +17657,38 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "Codebreaker",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-373c5da7032982a54977"
+  ],
+  "status": "found",
+  "notes": [
+   "UA: only IMDb gives a title"
+  ],
+  "wikidata": "Q5140116",
+  "year": 2011,
+  "ids": {
+   "imdb": "tt2119396"
+  },
+  "uk": {
+   "imdb": [
+    "Дешифрувальник"
+   ],
+   "check": "single",
+   "agreeing": [
+    "IMDb"
+   ],
+   "title": "Дешифрувальник"
+  },
+  "pl": {
+   "check": "none",
+   "agreeing": []
+  },
+  "review": "draft"
+ },
+ {
   "title": "Codename: Kids Next Door",
   "kinds": [],
   "years": [],
@@ -17264,13 +17826,13 @@
    "imdb": [
     "Холодна гора"
    ],
+   "kinoteatr": "Холодна гора",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
-   "kinoteatr": "Холодна гора",
    "title": "Холодна гора"
   },
   "pl": {
@@ -17989,6 +18551,7 @@
   "questionIds": [
    "OPEN-3fb10f7ca9b8e85c40b8"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "official (owner's rule of 2026-12-31): 1995 thriller (Sigourney Weaver, Holly Hunter); official: uk Wikipedia «Імітатор (фільм, 1995)»; same as the reviewed question"
@@ -18005,7 +18568,6 @@
    "imdb": [
     "Імітатор"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Імітатор"
   },
@@ -18015,7 +18577,6 @@
    "imdb": [
     "Psychopata"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Psychopata"
   },
@@ -18025,7 +18586,6 @@
     "links": 1
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -18114,6 +18674,7 @@
   "questionIds": [
    "OPEN-3af1c175c40b542cd086"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: Christian holiday"
@@ -18130,7 +18691,6 @@
    "imdb": [
     "Тіло Христове"
    ],
-   "check": "confirmed",
    "agreeing": []
   },
   "pl": {
@@ -18139,7 +18699,6 @@
    "imdb": [
     "Boże Ciało"
    ],
-   "check": "confirmed",
    "agreeing": []
   },
   "alternatives": [
@@ -18157,7 +18716,6 @@
     "links": 1
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -19566,8 +20124,8 @@
    "imdb": [
     "Шибайголова"
    ],
-   "agreeing": [],
    "kinoteatr": "Шабайголова",
+   "agreeing": [],
    "title": "Шибайголова"
   },
   "pl": {
@@ -20931,6 +21489,20 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Detective Comics",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-4ab2121798a1bb22f038"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Detective Comics #168",
   "kinds": [
    "book"
@@ -21083,13 +21655,13 @@
   "notes": [
    "Not a work: Mexican holiday"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Dial M for Murder",
@@ -22251,6 +22823,7 @@
   "questionIds": [
    "OPEN-48f677a601c0e8abac21"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "translated (owner's rule of 2026-12-31): 1963 John Ford film (John Wayne); no Ukrainian release found; translated (literal); same as the reviewed question"
@@ -22262,7 +22835,6 @@
    "filmweb": "32187"
   },
   "uk": {
-   "check": "none",
    "agreeing": [],
    "title": "Риф Донована"
   },
@@ -22270,11 +22842,9 @@
    "imdb": [
     "Rafa Donovana"
    ],
-   "check": "single",
    "agreeing": [],
    "title": "Rafa Donovana"
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -23503,13 +24073,13 @@
     "links": 5
    },
    {
-    "wikidata": "Q60850604",
-    "year": 2017,
+    "wikidata": "Q107273300",
+    "year": 2011,
     "links": 1
    },
    {
-    "wikidata": "Q107273300",
-    "year": 2011,
+    "wikidata": "Q60850604",
+    "year": 2017,
     "links": 1
    }
   ],
@@ -23800,6 +24370,7 @@
   "questionIds": [
    "OPEN-8f46f285839761932ff5"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "translated (owner's rule of 2026-12-31): 1948 musical film (Fred Astaire, Judy Garland); no Ukrainian release found; translated; same as the reviewed question"
@@ -23811,7 +24382,6 @@
    "filmweb": "31696"
   },
   "uk": {
-   "check": "none",
    "agreeing": [],
    "title": "Великодній парад"
   },
@@ -23821,11 +24391,9 @@
    "imdb": [
     "Parada wielkanocna"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Parada wielkanocna"
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -23899,8 +24467,8 @@
     "uk": "Легкі гроші"
    },
    {
-    "wikidata": "Q56322673",
-    "year": 1917,
+    "wikidata": "Q3046626",
+    "year": 1948,
     "links": 4
    }
   ],
@@ -24701,6 +25269,31 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Emmy",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "POP_CULTURE-00004"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q5373612",
+  "year": 1934,
+  "ids": {
+   "imdb": "tt0025082"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "check": "none",
+   "agreeing": []
+  },
+  "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
   "title": "Empress Carlotta's Necklace",
   "kinds": [
    "series"
@@ -25400,13 +25993,13 @@
    "imdb": [
     "Ерін Брокович"
    ],
+   "kinoteatr": "Ерін Брокович",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
-   "kinoteatr": "Ерін Брокович",
    "title": "Ерін Брокович"
   },
   "pl": {
@@ -25481,13 +26074,13 @@
   "notes": [
    "Not a work: clue word in a password game"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Evan Almighty",
@@ -25516,8 +26109,8 @@
    "imdb": [
     "Еван Всемогутній"
    ],
-   "agreeing": [],
    "kinoteatr": "Еван Всемогутній",
+   "agreeing": [],
    "title": "Еван Всемогутній"
   },
   "pl": {
@@ -25755,8 +26348,8 @@
    "imdb": [
     "Усе завжди і водночас"
    ],
-   "agreeing": [],
    "kinoteatr": "Все завжди і водночас",
+   "agreeing": [],
    "title": "Все завжди і водночас"
   },
   "pl": {
@@ -26707,7 +27300,8 @@
    "OPEN-6d885c2a66fb410dcef6",
    "OPEN-84da4198c8d0e2c132ad",
    "OPEN-91e9105b24d1462f7ea3",
-   "OPEN-b5cfc28793337be202e2"
+   "OPEN-b5cfc28793337be202e2",
+   "OPEN-b2036d5d6e425264e2c3"
   ],
   "review": "approved",
   "status": "found",
@@ -27009,13 +27603,13 @@
   "notes": [
    "Not a work: Esperanto New Year greeting"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Felix",
@@ -27617,6 +28211,41 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Flaming Star",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-edcfebd0af3f6e221e72"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q250252",
+  "year": 1960,
+  "ids": {
+   "imdb": "tt0053825",
+   "filmweb": "32933"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "label": "Płonąca Gwiazda",
+   "article": "Płonąca gwiazda",
+   "imdb": [
+    "Płonąca gwiazda"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Płonąca gwiazda"
+  },
+  "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
   "title": "Flavor of Love",
   "kinds": [
    "series"
@@ -28006,13 +28635,13 @@
   "notes": [
    "Not a work: Christmas tradition (gift drops to lighthouses)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "For All Time",
@@ -28138,6 +28767,34 @@
    "title": "Gra o miłość"
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "For What It's Worth",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-c57e6f632dd042539ab5"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q5466923",
+  "year": 2012,
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "check": "none",
+   "agreeing": []
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q21998198",
+    "links": 1
+   }
+  ],
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "For Whom the Bell Tolls",
@@ -28328,8 +28985,8 @@
    "imdb": [
     "В прольоті"
    ],
-   "agreeing": [],
    "kinoteatr": "У прольоті",
+   "agreeing": [],
    "title": "В прольоті"
   },
   "pl": {
@@ -28506,13 +29163,13 @@
    "imdb": [
     "Кров за кров"
    ],
+   "kinoteatr": "Кров за кров",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
-   "kinoteatr": "Кров за кров",
    "title": "Кров за кров"
   },
   "pl": {
@@ -28533,6 +29190,60 @@
   },
   "review": "checked",
   "decidedBy": "sources"
+ },
+ {
+  "title": "Foxfire",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-524171d13be2668a708c"
+  ],
+  "status": "found",
+  "notes": [
+   "PL: only IMDb gives a title"
+  ],
+  "wikidata": "Q1440232",
+  "year": 1996,
+  "ids": {
+   "imdb": "tt0116353",
+   "filmweb": "5700"
+  },
+  "uk": {
+   "label": "Помилковий вогонь",
+   "article": "Помилковий вогонь",
+   "check": "single",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "Помилковий вогонь"
+  },
+  "pl": {
+   "imdb": [
+    "Wtajemniczenie"
+   ],
+   "check": "single",
+   "agreeing": [
+    "IMDb"
+   ],
+   "title": "Wtajemniczenie"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q3210913",
+    "year": 1955,
+    "links": 4
+   },
+   {
+    "wikidata": "Q5477137",
+    "year": 1987,
+    "links": 2
+   },
+   {
+    "wikidata": "Q96378249",
+    "links": 1
+   }
+  ],
+  "review": "draft"
  },
  {
   "title": "FoxTrot",
@@ -28753,13 +29464,13 @@
   "notes": [
    "Not a work: portmanteau term (Roosevelt's Thanksgiving)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Frasier",
@@ -28877,13 +29588,13 @@
     "links": 6
    },
    {
-    "wikidata": "Q5500447",
-    "year": 2001,
+    "wikidata": "Q64850488",
+    "year": 2016,
     "links": 5
    },
    {
-    "wikidata": "Q64850488",
-    "year": 2016,
+    "wikidata": "Q5500447",
+    "year": 2001,
     "links": 5
    }
   ],
@@ -28951,6 +29662,43 @@
    "title": "Wolność słowa"
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Freejack",
+  "kinds": [],
+  "years": [
+   1992
+  ],
+  "questionIds": [
+   "OPEN-d42f699356ed14af57a2"
+  ],
+  "status": "found",
+  "notes": [
+   "UA: sources disagree"
+  ],
+  "wikidata": "Q1188857",
+  "year": 1992,
+  "ids": {
+   "imdb": "tt0104299",
+   "filmweb": "5730"
+  },
+  "uk": {
+   "label": "Корпорація «Безсмертя»",
+   "article": "Корпорація «Безсмертя»",
+   "imdb": [
+    "Утікач із того світу"
+   ],
+   "check": "conflict",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "Корпорація «Безсмертя»"
+  },
+  "pl": {
+   "check": "none",
+   "agreeing": []
+  },
+  "review": "draft"
  },
  {
   "title": "Frenzy",
@@ -29214,13 +29962,13 @@
    "imdb": [
     "Друзі по сексу"
    ],
+   "kinoteatr": "Друзі по сексу",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
-   "kinoteatr": "Друзі по сексу",
    "title": "Друзі по сексу"
   },
   "pl": {
@@ -29292,13 +30040,13 @@
   "notes": [
    "Not a work: German Christmas greeting"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "From Dusk Till Dawn",
@@ -29549,6 +30297,20 @@
   "decidedBy": "sources"
  },
  {
+  "title": "FU",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-fadb8d573ffb71979b7f"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Full Frontal",
   "kinds": [
    "film"
@@ -29659,7 +30421,8 @@
   "questionIds": [
    "OPEN-0c8a7e11119088ae7f82",
    "OPEN-4ccd61d622f562d74f3c",
-   "OPEN-d464e513ce9b49af2df5"
+   "OPEN-d464e513ce9b49af2df5",
+   "OPEN-16653c37d7e8a5e97f4c"
   ],
   "review": "approved",
   "status": "found",
@@ -30050,13 +30813,13 @@
    "imdb": [
     "Ґаттака"
    ],
+   "kinoteatr": "Ґаттака",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
-   "kinoteatr": "Ґаттака",
    "title": "Гаттака"
   },
   "pl": {
@@ -30090,13 +30853,13 @@
   "notes": [
    "Not a work: Afrikaans New Year greeting"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "General Hospital",
@@ -30256,8 +31019,8 @@
    "imdb": [
     "Пастка"
    ],
-   "agreeing": [],
    "kinoteatr": "Пастка",
+   "agreeing": [],
    "title": "Пастка"
   },
   "pl": {
@@ -30562,8 +31325,8 @@
    "imdb": [
     "Примарний вершник"
    ],
-   "agreeing": [],
    "kinoteatr": "Примарний вершник",
+   "agreeing": [],
    "title": "Примарний вершник"
   },
   "pl": {
@@ -31150,13 +31913,13 @@
   "notes": [
    "Not a work: Old English Christmas greeting"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Glen or Glenda",
@@ -31167,6 +31930,7 @@
   "questionIds": [
    "OPEN-82b8ffb2164a01b1add6"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "official (owner's rule of 2026-12-31): 1953 Ed Wood film (distractor); official: uk Wikipedia «Глен або Гленда»; question not translated yet"
@@ -31180,7 +31944,6 @@
   "uk": {
    "label": "Ґлен або Ґленда",
    "article": "Глен або Гленда",
-   "check": "single",
    "agreeing": [],
    "title": "Глен або Гленда"
   },
@@ -31191,11 +31954,9 @@
     "Glen czy Glenda",
     "Glen czy Glenda?"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Glen czy Glenda"
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -31264,8 +32025,8 @@
    "imdb": [
     "Ґодзилла"
    ],
-   "agreeing": [],
    "kinoteatr": "Ґодзілла",
+   "agreeing": [],
    "title": "Ґодзілла"
   },
   "pl": {
@@ -32078,6 +32839,20 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "Grammy",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "POP_CULTURE-00002"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Grande Illusions II",
   "kinds": [
    "book"
@@ -32180,16 +32955,16 @@
   },
   "alternatives": [
    {
-    "wikidata": "Q139814989",
-    "links": 0
-   },
-   {
     "wikidata": "Q133867524",
     "year": 2024,
     "links": 0
    },
    {
     "wikidata": "Q139044276",
+    "links": 0
+   },
+   {
+    "wikidata": "Q139814989",
     "links": 0
    }
   ],
@@ -32223,8 +32998,8 @@
    "imdb": [
     "Гравітація"
    ],
-   "agreeing": [],
    "kinoteatr": "Гравітація",
+   "agreeing": [],
    "title": "Гравітація"
   },
   "pl": {
@@ -32721,14 +33496,14 @@
   "notes": [
    "official (owner's rule of 2026-12-31): the annual reference book (Guinness World Records); official: uk Wikipedia «Книга рекордів Гіннеса»; the reviewed question uses it declined («Книги рекордів Гіннеса»)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": [],
    "title": "Книга рекордів Гіннеса"
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Guinness Book of World Records",
@@ -32737,6 +33512,7 @@
   "questionIds": [
    "OPEN-96dd01ecc9bba5cd3271"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "official (owner's rule of 2026-12-31): the annual reference book (Guinness World Records); official: uk Wikipedia «Книга рекордів Гіннеса»; question not translated yet"
@@ -32746,19 +33522,16 @@
   "uk": {
    "label": "Книга рекордів Гіннеса",
    "article": "Книга рекордів Гіннеса",
-   "check": "single",
    "agreeing": [],
    "title": "Книга рекордів Гіннеса"
   },
   "pl": {
    "label": "Księga rekordów Guinnessa",
    "article": "Księga rekordów Guinnessa",
-   "check": "single",
    "agreeing": [],
    "title": "Księga rekordów Guinnessa"
   },
   "matchedBy": "alias",
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -33003,7 +33776,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-819fc026fb85c9decf56"
+   "OPEN-819fc026fb85c9decf56",
+   "OPEN-a9f2084dfabc61bbecb4"
   ],
   "review": "checked",
   "status": "not_found",
@@ -33153,13 +33927,13 @@
   "notes": [
    "Not a work: Anoka's self-proclaimed nickname (slogan)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Hamburger Hill",
@@ -33617,6 +34391,7 @@
   "questionIds": [
    "OPEN-f292734e53913b454f00"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: English greeting (question asks the Portuguese one)"
@@ -33627,11 +34402,9 @@
    "imdb": "tt2461132"
   },
   "uk": {
-   "check": "none",
    "agreeing": []
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
   "alternatives": [
@@ -33652,7 +34425,6 @@
     "links": 4
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -33873,6 +34645,7 @@
    "OPEN-801b7edac089ba9e2ce9",
    "OPEN-806ae538d34f22f8a9da",
    "OPEN-82fd5d0b5a265bc42989",
+   "OPEN-4285f18a3baed075ad17",
    "OPEN-e4cf2fef6b357828fdb9"
   ],
   "review": "approved",
@@ -34161,6 +34934,20 @@
   },
   "matchedBy": "alias",
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Hatari",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-24247b7d54ad959e6b80"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
  },
  {
   "title": "Have Gun – Will Travel",
@@ -34557,8 +35344,7 @@
     "links": 3
    },
    {
-    "wikidata": "Q63804099",
-    "year": 1999,
+    "wikidata": "Q113801375",
     "links": 2
    }
   ],
@@ -34630,13 +35416,13 @@
   "notes": [
    "Not a work: morning glory cultivar name (plant)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Heavens Gate",
@@ -34652,14 +35438,14 @@
   "notes": [
    "official (owner's rule of 2026-12-31): Heaven's Gate, 1980 Michael Cimino western (archive drops the apostrophe); official: uk Wikipedia «Брама небесна», also the Ukrainian dub title (toloka.to); question not translated yet"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": [],
    "title": "Брама небесна"
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Heavens Prisoners",
@@ -35143,7 +35929,7 @@
     "links": 3
    },
    {
-    "wikidata": "Q128601784",
+    "wikidata": "Q68531086",
     "links": 1
    }
   ],
@@ -35614,13 +36400,13 @@
   "notes": [
    "Not a work: orchestral piece (David Rose); music stays original"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Home Alone",
@@ -35690,6 +36476,7 @@
   "questionIds": [
    "OPEN-6e8761313163a9da27a5"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "translated (owner's rule of 2026-12-31): 1995 Jodie Foster film (Holly Hunter); faithful translation, also the title of Ukrainian-dub listings (lavakino) but no official UA release confirmed; question not translated yet"
@@ -35701,7 +36488,6 @@
    "filmweb": "6190"
   },
   "uk": {
-   "check": "none",
    "agreeing": [],
    "title": "Додому на свята"
   },
@@ -35711,7 +36497,6 @@
    "imdb": [
     "Wakacje w domu"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Wakacje w domu"
   },
@@ -35723,7 +36508,6 @@
     "pl": "Home for the Holidays"
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -35814,7 +36598,8 @@
   "questionIds": [
    "OPEN-402fceb833063c262299",
    "OPEN-5a0bce5d93e4b103bc0e",
-   "OPEN-a142fc5cfc6650310586"
+   "OPEN-a142fc5cfc6650310586",
+   "OPEN-acdfe0f28707336bc80f"
   ],
   "review": "checked",
   "status": "found",
@@ -35875,6 +36660,7 @@
   "questionIds": [
    "OPEN-f7e744a7c575787376da"
   ],
+  "review": "checked",
   "status": "ambiguous",
   "notes": [
    "Not a work: word (etymology question)"
@@ -35888,14 +36674,12 @@
   "uk": {
    "label": "Медовий місяць",
    "article": "Медовий місяць",
-   "check": "single",
    "agreeing": []
   },
   "pl": {
    "imdb": [
     "Miesiąc miodowy"
    ],
-   "check": "single",
    "agreeing": []
   },
   "alternatives": [
@@ -35915,7 +36699,6 @@
     "links": 6
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -36063,6 +36846,20 @@
    "agreeing": []
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Horror Effects: Hosted by Tom Savini",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f9f69724b1c152abc8ef"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
  },
  {
   "title": "Hotel Rwanda",
@@ -36376,12 +37173,12 @@
    "imdb": [
     "Як вийти за мільйонера"
    ],
+   "kinoteatr": "Як вийти заміж за мільйонера",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "kino-teatr.ua"
    ],
-   "kinoteatr": "Як вийти заміж за мільйонера",
    "title": "Як вийти заміж за мільйонера"
   },
   "pl": {
@@ -36667,6 +37464,20 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "Hulk Hogan",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-505c7062bf2193580d96"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Human Nature",
   "kinds": [],
   "years": [],
@@ -36870,13 +37681,13 @@
   "notes": [
    "Not a work: Irving Berlin campaign song / slogan; stays original"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "I Love Lucy",
@@ -36888,7 +37699,8 @@
    "OPEN-6ae829ad6ef36fe216ce",
    "OPEN-7004b4ed60dacafa57ce",
    "OPEN-95241fd2c8c76058ed05",
-   "OPEN-e1e7a5b76bb5872b0838"
+   "OPEN-e1e7a5b76bb5872b0838",
+   "OPEN-34f8913f9832205d4302"
   ],
   "status": "found",
   "notes": [],
@@ -37156,8 +37968,8 @@
    "imdb": [
     "Іда"
    ],
-   "agreeing": [],
    "kinoteatr": "Іда",
+   "agreeing": [],
    "title": "Іда"
   },
   "pl": {
@@ -38418,8 +39230,8 @@
    "imdb": [
     "Інтерстеллар"
    ],
-   "agreeing": [],
    "kinoteatr": "Інтерстеллар",
+   "agreeing": [],
    "title": "Інтерстеллар"
   },
   "pl": {
@@ -38552,13 +39364,13 @@
   "notes": [
    "Not a work: festival (Milwaukee)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Iron Eagle",
@@ -38691,8 +39503,8 @@
    "imdb": [
     "Острів собак"
    ],
-   "agreeing": [],
    "kinoteatr": "Острів собак",
+   "agreeing": [],
    "title": "Острів собак"
   },
   "pl": {
@@ -39148,6 +39960,30 @@
    "agreeing": []
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Jake in Progress",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-fb7d1424b29a0bef59da"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q6125105",
+  "ids": {
+   "imdb": "tt0415456"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "check": "none",
+   "agreeing": []
+  },
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "James and the Giant Peach",
@@ -40089,7 +40925,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-5af283cec3f9fad8e7c0"
+   "OPEN-5af283cec3f9fad8e7c0",
+   "OPEN-f8fc837ea446848fa7ac"
   ],
   "review": "approved",
   "status": "found",
@@ -40395,6 +41232,20 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Junkies",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-9b22d19cf6e80e431861"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Juno",
   "kinds": [],
   "years": [],
@@ -40418,8 +41269,8 @@
    "imdb": [
     "Джуно"
    ],
-   "agreeing": [],
    "kinoteatr": "Джуно",
+   "agreeing": [],
    "title": "Джуно"
   },
   "pl": {
@@ -40634,6 +41485,20 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "Justified/Stripped",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-160f1f310b0239322150"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Kalí hroniá",
   "kinds": [],
   "years": [],
@@ -40645,13 +41510,13 @@
   "notes": [
    "Not a work: Greek New Year greeting"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Kamichama Karin",
@@ -40727,6 +41592,7 @@
   "questionIds": [
    "OPEN-5941ee7e1bd7e6d63ecd"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "translated (owner's rule of 2026-12-31): 1972 roller-derby film (Raquel Welch), distractor; no Ukrainian release found (Russian «Сенсация Канзас-Сити» not used); translated; same as the reviewed question"
@@ -40737,15 +41603,12 @@
    "imdb": "tt0068795"
   },
   "uk": {
-   "check": "none",
    "agreeing": [],
    "title": "Бомбардирниця з Канзас-Сіті"
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -40995,6 +41858,20 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "Kids With a Cause",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-dfbf215ea6881cd3da50"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Kiler",
   "kinds": [
    "film"
@@ -41033,6 +41910,20 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Kill Bill",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-bbe2a31e7bc65ece4cb0"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Killer Klowns from Outer Space",
   "kinds": [
    "film"
@@ -41068,6 +41959,56 @@
    "agreeing": [],
    "title": "Mordercze klowny z kosmosu"
   },
+  "decidedBy": "sources"
+ },
+ {
+  "title": "Killing Them Softly",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-c57e6f632dd042539ab5"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q136264",
+  "year": 2012,
+  "ids": {
+   "imdb": "tt1764234",
+   "kinoteatr": "21873",
+   "filmweb": "652571"
+  },
+  "uk": {
+   "label": "Пограбування казино",
+   "article": "Пограбування казино",
+   "imdb": [
+    "Пограбування казино"
+   ],
+   "kinoteatr": "Пограбування казино",
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb",
+    "kino-teatr.ua"
+   ],
+   "title": "Пограбування казино"
+  },
+  "pl": {
+   "label": "Zabić, jak to łatwo powiedzieć",
+   "article": "Zabić, jak to łatwo powiedzieć",
+   "imdb": [
+    "Zabić, jak to łatwo powiedzieć"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Zabić, jak to łatwo powiedzieć"
+  },
+  "kinoteatrPage": {
+   "h1": "Пограбування казино (2012)"
+  },
+  "review": "checked",
   "decidedBy": "sources"
  },
  {
@@ -41498,8 +42439,8 @@
     "Трішки вагітна",
     "Трошки вагітна"
    ],
-   "agreeing": [],
    "kinoteatr": "Трошки вагітна",
+   "agreeing": [],
    "title": "Трошки вагітна"
   },
   "pl": {
@@ -41851,13 +42792,13 @@
     "links": 13
    },
    {
-    "wikidata": "Q127788213",
-    "year": 2019,
+    "wikidata": "Q127788202",
+    "year": 2003,
     "links": 0
    },
    {
-    "wikidata": "Q127788202",
-    "year": 2003,
+    "wikidata": "Q127788213",
+    "year": 2019,
     "links": 0
    }
   ],
@@ -42045,8 +42986,8 @@
    "imdb": [
     "Ла Ла Ленд"
    ],
-   "agreeing": [],
    "kinoteatr": "Ла Ла Ленд",
+   "agreeing": [],
    "title": "Ла Ла Ленд"
   },
   "pl": {
@@ -42161,13 +43102,13 @@
   "notes": [
    "Not a work: festival (Buñol, Spain)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Labyrinth",
@@ -42589,11 +43530,41 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Late Night with David Letterman",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f9c9806741f7c00b9b31"
+  ],
+  "status": "found",
+  "notes": [
+   "PL: only Wikipedia gives a title"
+  ],
+  "wikidata": "Q1806831",
+  "ids": {
+   "imdb": "tt0083441"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "label": "Late Night with David Letterman",
+   "check": "single",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "Late Night with David Letterman"
+  },
+  "review": "draft"
+ },
+ {
   "title": "Late Show with David Letterman",
   "kinds": [],
   "years": [],
   "questionIds": [
-   "OPEN-a2b323e7aecd2dc77b1c"
+   "OPEN-a2b323e7aecd2dc77b1c",
+   "OPEN-e4686cfad5192bb75e7c"
   ],
   "review": "approved",
   "status": "found",
@@ -42708,7 +43679,8 @@
   "years": [],
   "questionIds": [
    "OPEN-188977d98122200a1997",
-   "OPEN-4ac721ca3cdc47407e00"
+   "OPEN-4ac721ca3cdc47407e00",
+   "OPEN-b8d4fd71fd3d21a83148"
   ],
   "review": "approved",
   "status": "found",
@@ -42893,8 +43865,8 @@
    "imdb": [
     "Лоуренс Аравійський"
    ],
-   "agreeing": [],
    "kinoteatr": "Лоуренс Аравійський",
+   "agreeing": [],
    "title": "Лоуренс Аравійський"
   },
   "pl": {
@@ -43096,6 +44068,20 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Led Zeppelin",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-1f7e22057968f6aa0328"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Left Behind",
   "kinds": [
    "book"
@@ -43210,6 +44196,20 @@
    "agreeing": [],
    "title": "Nędznicy"
   },
+  "decidedBy": "sources"
+ },
+ {
+  "title": "Let's get cracking",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-8d7564c4795fb72bf70e"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
   "decidedBy": "sources"
  },
  {
@@ -43622,6 +44622,50 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Like Mike",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-e1c2f4e0b735dd86351a"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q1752897",
+  "year": 2002,
+  "ids": {
+   "imdb": "tt0308506",
+   "filmweb": "32959"
+  },
+  "uk": {
+   "label": "Як Майк",
+   "article": "Як Майк",
+   "imdb": [
+    "Як Майк"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Як Майк"
+  },
+  "pl": {
+   "label": "Magiczne buty",
+   "article": "Magiczne buty",
+   "imdb": [
+    "Magiczne buty"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Magiczne buty"
+  },
+  "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
   "title": "Like Water for Chocolate",
   "kinds": [
    "book"
@@ -43979,6 +45023,53 @@
    "title": "Mali Einsteini"
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Little Girl Lost",
+  "kinds": [],
+  "years": [
+   1990
+  ],
+  "questionIds": [
+   "OPEN-c4510f6f5a7de3d99068"
+  ],
+  "status": "found",
+  "notes": [
+   "The question says 1990, the work matched is from 1987: check the work",
+   "PL: only IMDb gives a title"
+  ],
+  "wikidata": "Q6650164",
+  "year": 1987,
+  "ids": {
+   "imdb": "tt0095531"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "imdb": [
+    "Tella",
+    "Ukochana córeczka"
+   ],
+   "check": "single",
+   "agreeing": [
+    "IMDb"
+   ],
+   "title": "Tella"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q138047889",
+    "links": 0
+   },
+   {
+    "wikidata": "Q142166782",
+    "year": 2012,
+    "links": 0
+   }
+  ],
+  "review": "draft"
  },
  {
   "title": "Little House on the Prairie",
@@ -45069,13 +46160,13 @@
    "imdb": [
     "Труднощі перекладу"
    ],
+   "kinoteatr": "Труднощі перекладу",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
-   "kinoteatr": "Труднощі перекладу",
    "title": "Труднощі перекладу"
   },
   "pl": {
@@ -45150,6 +46241,72 @@
    "agreeing": []
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Love",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ccc3ce072f1dc6773517"
+  ],
+  "status": "ambiguous",
+  "notes": [
+   "Several works with this title and different UA/PL titles"
+  ],
+  "wikidata": "Q19829024",
+  "year": 2015,
+  "ids": {
+   "imdb": "tt3774694",
+   "filmweb": "738517"
+  },
+  "uk": {
+   "label": "Кохання",
+   "article": "Любов",
+   "imdb": [
+    "Любов"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Любов"
+  },
+  "pl": {
+   "label": "Love",
+   "article": "Love",
+   "imdb": [
+    "Love",
+    "Love 3D"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Love"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q18643718",
+    "links": 22,
+    "pl": "Love"
+   },
+   {
+    "wikidata": "Q561162",
+    "year": 1927,
+    "links": 18,
+    "uk": "Любов",
+    "pl": "Anna Karenina"
+   },
+   {
+    "wikidata": "Q909375",
+    "year": 1971,
+    "links": 13,
+    "pl": "Miłość"
+   }
+  ],
+  "review": "draft"
  },
  {
   "title": "Love and Death",
@@ -45510,8 +46667,8 @@
    "imdb": [
     "Щасливе число Слевіна"
    ],
-   "agreeing": [],
    "kinoteatr": "Щасливе число Слевіна",
+   "agreeing": [],
    "title": "Щасливе число Слевіна"
   },
   "pl": {
@@ -45713,13 +46870,13 @@
   "notes": [
    "Not a work: parade (event)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Macy's Thanksgiving Day Parade",
@@ -45734,13 +46891,13 @@
   "notes": [
    "Not a work: parade (event)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "MAD",
@@ -46175,6 +47332,52 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "Maid in Manhattan",
+  "kinds": [],
+  "years": [
+   2002
+  ],
+  "questionIds": [
+   "OPEN-5dc3ca833b2e2e98b33a"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q749661",
+  "year": 2002,
+  "ids": {
+   "imdb": "tt0252076",
+   "filmweb": "35129"
+  },
+  "uk": {
+   "label": "Покоївка з Мангеттену",
+   "article": "Покоївка з Мангеттену",
+   "imdb": [
+    "Покоївка з Мангеттену"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Покоївка з Мангеттену"
+  },
+  "pl": {
+   "label": "Pokojówka na Manhattanie",
+   "article": "Pokojówka na Manhattanie",
+   "imdb": [
+    "Pokojówka na Manhattanie"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Pokojówka na Manhattanie"
+  },
+  "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
   "title": "Major League",
   "kinds": [
    "film"
@@ -46401,13 +47604,13 @@
     "links": 2
    },
    {
-    "wikidata": "Q139671337",
-    "year": 2025,
+    "wikidata": "Q20946518",
+    "year": 2016,
     "links": 1
    },
    {
-    "wikidata": "Q20946518",
-    "year": 2016,
+    "wikidata": "Q139671337",
+    "year": 2025,
     "links": 1
    }
   ],
@@ -46601,8 +47804,8 @@
    "imdb": [
     "Лють"
    ],
-   "agreeing": [],
    "kinoteatr": "Гнів",
+   "agreeing": [],
    "title": "Лють"
   },
   "pl": {
@@ -46706,6 +47909,20 @@
    "agreeing": []
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Manic Hedgehog",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-40e2e4562ff7598d181c"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
  },
  {
   "title": "Mannix",
@@ -47371,6 +48588,7 @@
    "OPEN-5941ee7e1bd7e6d63ecd",
    "OPEN-f5c48f108b5886e2a8c0"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "official (owner's rule of 2026-12-31): 1944 musical film (Judy Garland); official: uk Wikipedia «Зустрінь мене в Сент-Луїсі»; same as both reviewed questions"
@@ -47387,7 +48605,6 @@
    "imdb": [
     "Зустрінь мене в Сент-Луїсі"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Зустрінь мене в Сент-Луїсі"
   },
@@ -47397,11 +48614,9 @@
    "imdb": [
     "Spotkamy się w St. Louis"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Spotkamy się w St. Louis"
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -47600,13 +48815,13 @@
   "notes": [
    "Not a work: Hawaiian holiday greeting"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Memento",
@@ -47660,6 +48875,57 @@
     "links": 2
    }
   ],
+  "decidedBy": "sources"
+ },
+ {
+  "title": "Men in Black II",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-fcb1dbcd0f6e25040db6"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q156597",
+  "year": 2002,
+  "ids": {
+   "imdb": "tt0120912",
+   "filmweb": "7664"
+  },
+  "uk": {
+   "label": "Люди в чорному 2",
+   "article": "Люди в чорному 2",
+   "imdb": [
+    "Люди в чорному 2"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Люди в чорному 2"
+  },
+  "pl": {
+   "label": "Faceci w czerni II",
+   "article": "Faceci w czerni II",
+   "imdb": [
+    "Faceci w czerni 2",
+    "Faceci w czerni II"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Faceci w czerni II"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q134618469",
+    "links": 0
+   }
+  ],
+  "review": "checked",
   "decidedBy": "sources"
  },
  {
@@ -48089,8 +49355,8 @@
    "imdb": [
     "Опівнічний експрес"
    ],
-   "agreeing": [],
    "kinoteatr": "Опівнічний експрес",
+   "agreeing": [],
    "title": "Опівнічний експрес"
   },
   "pl": {
@@ -48391,7 +49657,8 @@
     "links": 2
    },
    {
-    "wikidata": "Q113011899",
+    "wikidata": "Q12327338",
+    "year": 2000,
     "links": 1
    }
   ],
@@ -49044,8 +50311,8 @@
    "imdb": [
     "Посмішка Мони Лізи"
    ],
-   "agreeing": [],
    "kinoteatr": "Посмішка Мони Лізи",
+   "agreeing": [],
    "title": "Посмішка Мони Лізи"
   },
   "pl": {
@@ -49239,6 +50506,7 @@
   "questionIds": [
    "OPEN-0c9f169c2ea806b58ac9"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: song (Bobby 'Boris' Pickett); song stays original"
@@ -49249,11 +50517,9 @@
    "imdb": "tt0113105"
   },
   "uk": {
-   "check": "none",
    "agreeing": []
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
   "alternatives": [
@@ -49268,7 +50534,6 @@
     "links": 2
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -49553,6 +50818,7 @@
   ],
   "years": [],
   "questionIds": [
+   "OPEN-55697ee62b2950c22484",
    "OPEN-af2deb747e040aaedd8b"
   ],
   "review": "approved",
@@ -50155,13 +51421,13 @@
    "imdb": [
     "Місіс Даутфайр"
    ],
+   "kinoteatr": "Місіс Даутфайр",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
-   "kinoteatr": "Місіс Даутфайр",
    "title": "Місіс Даутфайр"
   },
   "pl": {
@@ -50566,6 +51832,7 @@
   "questionIds": [
    "OPEN-3fb10f7ca9b8e85c40b8"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "official (owner's rule of 2026-12-31): 1997 film (Julia Roberts, Dermot Mulroney); official: uk Wikipedia «Весілля найкращого друга»; same as the reviewed question"
@@ -50582,7 +51849,6 @@
    "imdb": [
     "Весілля найкращого друга"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Весілля найкращого друга"
   },
@@ -50592,7 +51858,6 @@
    "imdb": [
     "Mój chłopak się żeni"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Mój chłopak się żeni"
   },
@@ -50603,7 +51868,6 @@
     "links": 4
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -51626,13 +52890,13 @@
   "notes": [
    "Not a work: White House ceremony (event)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "National Treasure",
@@ -51715,6 +52979,47 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Naughty Marietta",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-117ed1fc4cd79a4c66cd"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q1246938",
+  "year": 1935,
+  "ids": {
+   "imdb": "tt0026768",
+   "filmweb": "39816"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "label": "Kapryśna Marietta",
+   "article": "Kapryśna Marietta",
+   "imdb": [
+    "Kapryśna Marietta"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Kapryśna Marietta"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q6981148",
+    "links": 1
+   }
+  ],
+  "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
   "title": "Nautilus",
   "kinds": [],
   "years": [],
@@ -51755,20 +53060,18 @@
   "questionIds": [
    "OPEN-1a0959929c308a05b29b"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: Spanish word for Christmas"
   ],
   "wikidata": "Q106272051",
   "uk": {
-   "check": "none",
    "agreeing": []
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -52159,11 +53462,11 @@
   },
   "alternatives": [
    {
-    "wikidata": "Q133527837",
+    "wikidata": "Q139973052",
     "links": 0
    },
    {
-    "wikidata": "Q139973052",
+    "wikidata": "Q133527837",
     "links": 0
    }
   ],
@@ -52303,6 +53606,10 @@
    "OPEN-7cba10022bbf97b802fe",
    "OPEN-9c8bda75815f3bca1fb2",
    "OPEN-56f61dfcbe668926d3b0",
+   "OPEN-59750556713997fa098d",
+   "OPEN-655279ffff40fcc1edd5",
+   "OPEN-a776f44c8f4b87847d3e",
+   "OPEN-a87c7e4b8691246b216c",
    "OPEN-30f63bd57c0cd0b646d5"
   ],
   "review": "checked",
@@ -52763,13 +54070,13 @@
   "notes": [
    "Not a work: informal holiday (event)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "No Strings Attached",
@@ -53326,8 +54633,8 @@
    "imdb": [
     "Одинадцять друзів Оушена"
    ],
-   "agreeing": [],
    "kinoteatr": "Одинадцять друзів Оушена",
+   "agreeing": [],
    "title": "Одинадцять друзів Оушена"
   },
   "pl": {
@@ -53369,8 +54676,8 @@
    "imdb": [
     "Дванадцять друзів Оушена"
    ],
-   "agreeing": [],
    "kinoteatr": "Дванадцять друзів Оушена",
+   "agreeing": [],
    "title": "Дванадцять друзів Оушена"
   },
   "pl": {
@@ -53876,15 +55183,15 @@
     "pl": "W drodze"
    },
    {
+    "wikidata": "Q3053673",
+    "year": 1887,
+    "links": 7
+   },
+   {
     "wikidata": "Q135686753",
     "year": 2025,
     "links": 7,
     "pl": "W drodze"
-   },
-   {
-    "wikidata": "Q3053673",
-    "year": 1887,
-    "links": 7
    }
   ],
   "decidedBy": "reviewer"
@@ -54085,6 +55392,7 @@
   "questionIds": [
    "OPEN-a6dc39b01f9c26d13566"
   ],
+  "review": "checked",
   "status": "ambiguous",
   "notes": [
    "translated (owner's rule of 2026-12-31): Jean Giraudoux's play Ondine (Broadway 1954, Audrey Hepburn); established Ukrainian form of the name, no Ukrainian edition confirmed; translated; same as the reviewed question"
@@ -54101,7 +55409,6 @@
    "imdb": [
     "Ундина"
    ],
-   "check": "conflict",
    "agreeing": [],
    "title": "Ундіна"
   },
@@ -54112,7 +55419,6 @@
     "Ondine",
     "Ondyna"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Ondine"
   },
@@ -54127,7 +55433,6 @@
     "links": 1
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -54139,6 +55444,7 @@
   "questionIds": [
    "OPEN-e52952d449403d626a6d"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "translated (owner's rule of 2026-12-31): 1994 TV film of Truman Capote's story, Katharine Hepburn's last film; no Ukrainian release found; translated; same as the reviewed question"
@@ -54149,7 +55455,6 @@
    "imdb": "tt0110732"
   },
   "uk": {
-   "check": "none",
    "agreeing": [],
    "title": "Одне Різдво"
   },
@@ -54157,11 +55462,9 @@
    "imdb": [
     "Tamta Gwiazdka"
    ],
-   "check": "single",
    "agreeing": [],
    "title": "Tamta Gwiazdka"
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -54912,6 +56215,71 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Oscar",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "POP_CULTURE-00001"
+  ],
+  "status": "ambiguous",
+  "notes": [
+   "Several works with this title and different UA/PL titles",
+   "PL: sources disagree"
+  ],
+  "wikidata": "Q302682",
+  "year": 1991,
+  "ids": {
+   "imdb": "tt0102603",
+   "filmweb": "8415"
+  },
+  "uk": {
+   "label": "Оскар",
+   "article": "Оскар",
+   "imdb": [
+    "Оскар"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Оскар"
+  },
+  "pl": {
+   "label": "Oskar, czyli 60 kłopotów na minutę",
+   "article": "Oskar, czyli 60 kłopotów na minutę",
+   "imdb": [
+    "Oskar",
+    "Oscar, czyli 60 kłopotów na minutę"
+   ],
+   "check": "conflict",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "Oskar, czyli 60 kłopotów na minutę"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q1754968",
+    "year": 1967,
+    "links": 21,
+    "uk": "Оскар",
+    "pl": "Oskar"
+   },
+   {
+    "wikidata": "Q7105837",
+    "links": 1,
+    "uk": "Оскар"
+   },
+   {
+    "wikidata": "Q53664164",
+    "year": 2016,
+    "links": 0
+   }
+  ],
+  "review": "draft"
+ },
+ {
   "title": "Othello",
   "kinds": [
    "book",
@@ -54987,13 +56355,13 @@
   "notes": [
    "Not a work: Dutch name for New Year's Eve"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Ouidas Signa",
@@ -55017,6 +56385,49 @@
    "agreeing": []
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Our Gang",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-7c1dfcfb58c6142c139b"
+  ],
+  "status": "found",
+  "notes": [
+   "PL: only IMDb gives a title"
+  ],
+  "wikidata": "Q1218784",
+  "ids": {
+   "imdb": "tt0278213"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "imdb": [
+    "Klan urwisów"
+   ],
+   "check": "single",
+   "agreeing": [
+    "IMDb"
+   ],
+   "title": "Klan urwisów"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q7110645",
+    "year": 1922,
+    "links": 5
+   },
+   {
+    "wikidata": "Q5557580",
+    "year": 1971,
+    "links": 4
+   }
+  ],
+  "review": "draft"
  },
  {
   "title": "Our Town",
@@ -55497,13 +56908,13 @@
   "notes": [
    "Not a work: Polish wedding dance/custom"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Paper Moon",
@@ -55622,8 +57033,8 @@
    "imdb": [
     "Паразити"
    ],
-   "agreeing": [],
    "kinoteatr": "Паразити",
+   "agreeing": [],
    "title": "Паразити"
   },
   "pl": {
@@ -55755,8 +57166,8 @@
    "imdb": [
     "Париж, Техас"
    ],
-   "agreeing": [],
    "kinoteatr": "Париж, Техас",
+   "agreeing": [],
    "title": "Париж, Техас"
   },
   "pl": {
@@ -56078,6 +57489,28 @@
    "agreeing": []
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Pedigree",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-b8781cadf4dacd762770"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q3373982",
+  "year": 1948,
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "check": "none",
+   "agreeing": []
+  },
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "Peggy Sue Got Married",
@@ -56409,6 +57842,20 @@
     "wikidata": "Q71631579",
     "links": 0
    }
+  ],
+  "decidedBy": "sources"
+ },
+ {
+  "title": "Peter, Paul and Mary",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-47f8e69b068fad1f2aaa"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
   ],
   "decidedBy": "sources"
  },
@@ -57102,13 +58549,13 @@
   "notes": [
    "Not a work: Leroy Anderson orchestral piece; music stays original"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Pocahontas",
@@ -57396,6 +58843,20 @@
    "agreeing": [],
    "title": "Duch"
   },
+  "decidedBy": "sources"
+ },
+ {
+  "title": "Pong",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-4322fa4076d8648cf1b9"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
   "decidedBy": "sources"
  },
  {
@@ -57977,8 +59438,8 @@
    "imdb": [
     "Красуня"
    ],
-   "agreeing": [],
    "kinoteatr": "Красуня",
+   "agreeing": [],
    "title": "Красуня"
   },
   "pl": {
@@ -58245,8 +59706,8 @@
    "imdb": [
     "Втеча з в'язниці"
    ],
-   "agreeing": [],
    "kinoteatr": "Втеча з в’язниці",
+   "agreeing": [],
    "title": "Втеча з в'язниці"
   },
   "pl": {
@@ -58550,7 +60011,8 @@
    "FILM_TV-EXT-00094",
    "OPEN-4524cb03118f4e43cde3",
    "OPEN-7beb7dc2167a2b7e4141",
-   "OPEN-acf87a494fbd5e621339"
+   "OPEN-acf87a494fbd5e621339",
+   "OPEN-cede434bebc7cddfded6"
   ],
   "review": "approved",
   "status": "found",
@@ -58568,8 +60030,8 @@
    "imdb": [
     "Кримінальне чтиво"
    ],
-   "agreeing": [],
    "kinoteatr": "Кримінальне чтиво",
+   "agreeing": [],
    "title": "Кримінальне чтиво"
   },
   "pl": {
@@ -59902,7 +61364,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-7df6e3be44d0906c395c"
+   "OPEN-7df6e3be44d0906c395c",
+   "OPEN-f8fc837ea446848fa7ac"
   ],
   "review": "checked",
   "status": "found",
@@ -60171,7 +61634,8 @@
   "kinds": [],
   "years": [],
   "questionIds": [
-   "OPEN-ae443ee5142aeaaec043"
+   "OPEN-ae443ee5142aeaaec043",
+   "OPEN-1885b35a3e6234fec701"
   ],
   "review": "checked",
   "status": "found",
@@ -60563,8 +62027,8 @@
     "links": 2
    },
    {
-    "wikidata": "Q31840154",
-    "year": 2003,
+    "wikidata": "Q759598",
+    "year": 1996,
     "links": 1
    }
   ],
@@ -61086,8 +62550,8 @@
    "filmweb": "31798"
   },
   "uk": {
-   "agreeing": [],
    "kinoteatr": "Ріка не тече назад",
+   "agreeing": [],
    "title": "Ріка без вороття"
   },
   "pl": {
@@ -61126,6 +62590,20 @@
    "agreeing": []
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Road to",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-4367dd4ec2de6bf9cb83"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
  },
  {
   "title": "Robin and Marian",
@@ -61462,6 +62940,7 @@
   "questionIds": [
    "OPEN-82b8ffb2164a01b1add6"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "official (owner's rule of 2026-12-31): 1953 Phil Tucker sci-fi film (distractor); official: uk Wikipedia «Робот-монстр»; question not translated yet"
@@ -61475,7 +62954,6 @@
   "uk": {
    "label": "Робот-монстр",
    "article": "Робот-монстр",
-   "check": "single",
    "agreeing": [],
    "title": "Робот-монстр"
   },
@@ -61487,11 +62965,9 @@
     "Przybysz z kosmosu",
     "Robot Monster: Przybysz z kosmosu"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Przybysz z kosmosu"
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -61589,7 +63065,8 @@
    "OPEN-7b052df65892a52396e1",
    "OPEN-8eb642bf0c6d7f238dd9",
    "OPEN-9d1ff69a488f7a162ddd",
-   "OPEN-e61ad39e82f2b171260d"
+   "OPEN-e61ad39e82f2b171260d",
+   "OPEN-688dcc4e56499f3ba8da"
   ],
   "review": "approved",
   "status": "found",
@@ -61852,6 +63329,7 @@
   "questionIds": [
    "OPEN-a6dc39b01f9c26d13566"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "official (owner's rule of 2026-12-31): 1953 film (Audrey Hepburn); official: uk Wikipedia «Римські канікули»; same as the reviewed question"
@@ -61868,7 +63346,6 @@
    "imdb": [
     "Римські канікули"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Римські канікули"
   },
@@ -61878,11 +63355,9 @@
    "imdb": [
     "Rzymskie wakacje"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Rzymskie wakacje"
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -62104,13 +63579,13 @@
   },
   "alternatives": [
    {
-    "wikidata": "Q30599586",
-    "year": 1959,
+    "wikidata": "Q18391113",
+    "year": 1957,
     "links": 1
    },
    {
-    "wikidata": "Q18391113",
-    "year": 1957,
+    "wikidata": "Q30599586",
+    "year": 1959,
     "links": 1
    },
    {
@@ -62995,8 +64470,8 @@
    "imdb": [
     "Сахара"
    ],
-   "agreeing": [],
    "kinoteatr": "Сахара",
+   "agreeing": [],
    "title": "Сахара"
   },
   "pl": {
@@ -63185,6 +64660,7 @@
    "OPEN-e53c7fd45b6bcb53a90b",
    "OPEN-03a571bc04b48d21f787",
    "OPEN-1de8847309ee08ea2839",
+   "OPEN-7c1dfcfb58c6142c139b",
    "OPEN-c1d8011f73dd452b92c6"
   ],
   "review": "checked",
@@ -63313,7 +64789,12 @@
    "OPEN-92f0a12e35bf5e87e83a",
    "OPEN-9ee446334040c00e159f",
    "OPEN-d4ad0bc635b12baf6e2e",
-   "OPEN-2692056a446e029d2d5d"
+   "OPEN-1c8cda531955e8fd1fb5",
+   "OPEN-2692056a446e029d2d5d",
+   "OPEN-49d85adf5301a885bed5",
+   "OPEN-76a0fa90f3347bc34d8b",
+   "OPEN-9f0fbaa4f4620215fa17",
+   "OPEN-acf340a4f857b43ad69e"
   ],
   "review": "approved",
   "status": "found",
@@ -63697,6 +65178,7 @@
   "questionIds": [
    "OPEN-cc7bcfcfd85b5efb9aa4"
   ],
+  "review": "checked",
   "status": "ambiguous",
   "notes": [
    "Not a work: St Petersburg celebration (event), not Grin's novella here"
@@ -63710,7 +65192,6 @@
   "uk": {
    "label": "Червоні вітрила",
    "article": "Пурпурові вітрила",
-   "check": "single",
    "agreeing": []
   },
   "pl": {
@@ -63719,7 +65200,6 @@
    "imdb": [
     "Szkarłatne żagle"
    ],
-   "check": "confirmed",
    "agreeing": []
   },
   "alternatives": [
@@ -63730,7 +65210,6 @@
     "uk": "Пурпурові вітрила"
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -64277,8 +65756,8 @@
    "imdb": [
     "Фаворит"
    ],
-   "agreeing": [],
    "kinoteatr": "Фаворит",
+   "agreeing": [],
    "title": "Фаворит"
   },
   "pl": {
@@ -64421,7 +65900,9 @@
    "OPEN-58e70de334ba0e50fb88",
    "OPEN-0619e4621c3af490d3ab",
    "OPEN-4109106ae73aeced9304",
-   "OPEN-5d041a129c53c8ac4ba8"
+   "OPEN-5d041a129c53c8ac4ba8",
+   "OPEN-cd438d7e1650375e64e5",
+   "OPEN-e2fc220523821252df28"
   ],
   "review": "approved",
   "status": "found",
@@ -64671,12 +66152,12 @@
   },
   "alternatives": [
    {
-    "wikidata": "Q108794381",
+    "wikidata": "Q18357238",
+    "year": 1979,
     "links": 4
    },
    {
-    "wikidata": "Q18357238",
-    "year": 1979,
+    "wikidata": "Q108794381",
     "links": 4
    }
   ],
@@ -64725,6 +66206,65 @@
     "links": 6
    }
   ],
+  "decidedBy": "sources"
+ },
+ {
+  "title": "Sex and the City",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-6b5b33a06d5fbe937036"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q35791",
+  "ids": {
+   "imdb": "tt0159206",
+   "filmweb": "38885"
+  },
+  "uk": {
+   "label": "Секс і Місто",
+   "article": "Секс і місто",
+   "imdb": [
+    "Секс і місто"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Секс і місто"
+  },
+  "pl": {
+   "label": "Seks w wielkim mieście",
+   "article": "Seks w wielkim mieście",
+   "imdb": [
+    "Jak upolować mężczyznę, czyli seks w wielkim mieście",
+    "Seks w wielkim mieście"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Seks w wielkim mieście"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q381751",
+    "year": 2008,
+    "links": 46,
+    "uk": "Секс і місто",
+    "pl": "Seks w wielkim mieście"
+   },
+   {
+    "wikidata": "Q2580862",
+    "year": 1997,
+    "links": 14,
+    "uk": "Секс і місто"
+   }
+  ],
+  "review": "checked",
   "decidedBy": "sources"
  },
  {
@@ -65167,6 +66707,20 @@
    "agreeing": [],
    "title": "Rybki z ferajny"
   },
+  "decidedBy": "sources"
+ },
+ {
+  "title": "Shaternian",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-c6bff21b1120030e54d6"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
   "decidedBy": "sources"
  },
  {
@@ -65705,6 +67259,7 @@
   "questionIds": [
    "OPEN-464c3103aa4371f2136a"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: Christmas carol (original German 'Stille Nacht'); song, no title decision"
@@ -65721,14 +67276,12 @@
    "imdb": [
     "Тиха ніч"
    ],
-   "check": "confirmed",
    "agreeing": []
   },
   "pl": {
    "imdb": [
     "Cicha noc"
    ],
-   "check": "single",
    "agreeing": []
   },
   "alternatives": [
@@ -65749,7 +67302,6 @@
     "links": 4
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -66625,13 +68177,13 @@
   "notes": [
    "Not a work: Leroy Anderson orchestral piece; music stays original"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Slices of Life",
@@ -66705,6 +68257,20 @@
    "title": "Przypadkowa dziewczyna"
   },
   "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
+  "title": "Slowhand",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-298d3e42f6654ef0442c"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
   "decidedBy": "sources"
  },
  {
@@ -67185,8 +68751,8 @@
   "uk": {
    "label": "Соляріс",
    "article": "Соляріс",
-   "agreeing": [],
    "kinoteatr": "Соляріс",
+   "agreeing": [],
    "title": "Соляріс"
   },
   "pl": {
@@ -67527,13 +69093,13 @@
   },
   "alternatives": [
    {
-    "wikidata": "Q33569734",
-    "year": 2006,
+    "wikidata": "Q69616303",
+    "year": 2015,
     "links": 1
    },
    {
-    "wikidata": "Q69616303",
-    "year": 2015,
+    "wikidata": "Q33569734",
+    "year": 2006,
     "links": 1
    },
    {
@@ -67981,6 +69547,65 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "Special Delivery",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-6a0fef4b6a42177dfb32"
+  ],
+  "status": "ambiguous",
+  "notes": [
+   "Several works with this title and different UA/PL titles",
+   "UA: only IMDb gives a title",
+   "PL: only IMDb gives a title"
+  ],
+  "wikidata": "Q97207066",
+  "year": 2022,
+  "ids": {
+   "imdb": "tt16529222"
+  },
+  "uk": {
+   "imdb": [
+    "Спеціальна доставка"
+   ],
+   "check": "single",
+   "agreeing": [
+    "IMDb"
+   ],
+   "title": "Спеціальна доставка"
+  },
+  "pl": {
+   "imdb": [
+    "Przesyłka specjalna"
+   ],
+   "check": "single",
+   "agreeing": [
+    "IMDb"
+   ],
+   "title": "Przesyłka specjalna"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q7574513",
+    "year": 1927,
+    "links": 6,
+    "uk": "Спеціальна доставка"
+   },
+   {
+    "wikidata": "Q3048252",
+    "year": 2008,
+    "links": 5,
+    "pl": "Przesyłka specjalna"
+   },
+   {
+    "wikidata": "Q48673967",
+    "year": 2002,
+    "links": 4
+   }
+  ],
+  "review": "draft"
+ },
+ {
   "title": "Special Travelling Correspondent of the Alta",
   "kinds": [
    "book"
@@ -68028,8 +69653,8 @@
    "imdb": [
     "Швидкість"
    ],
-   "agreeing": [],
    "kinoteatr": "Швидкість",
+   "agreeing": [],
    "title": "Швидкість"
   },
   "pl": {
@@ -68449,8 +70074,8 @@
    "imdb": [
     "Людина-павук: Навколо всесвіту"
    ],
-   "agreeing": [],
    "kinoteatr": "Людина-павук: Навколо всесвіту",
+   "agreeing": [],
    "title": "Людина-павук: Навколо всесвіту"
   },
   "pl": {
@@ -68976,7 +70601,10 @@
    "OPEN-a2fecd36ac63366aa706",
    "OPEN-bf88469633708c060129",
    "OPEN-e354c9472379203c4524",
-   "OPEN-e71925399e65c184efbd"
+   "OPEN-e71925399e65c184efbd",
+   "OPEN-08708cb6f01b37f1a933",
+   "OPEN-0cc62f7dbfdaf383fd7c",
+   "OPEN-c3073a35eb245e13ab19"
   ],
   "review": "approved",
   "status": "found",
@@ -69154,14 +70782,14 @@
     "links": 1
    },
    {
-    "wikidata": "Q123372684",
-    "year": 1979,
-    "links": 0
-   },
-   {
     "wikidata": "Q22092344",
     "links": 0,
     "uk": "Зоряні війни"
+   },
+   {
+    "wikidata": "Q123372684",
+    "year": 1979,
+    "links": 0
    }
   ],
   "decidedBy": "owner"
@@ -70088,13 +71716,13 @@
   "notes": [
    "Not a work: music festival (Milwaukee)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Sundance Film Festival",
@@ -70108,13 +71736,13 @@
   "notes": [
    "Not a work: film festival"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Sunday Father",
@@ -70625,6 +72253,20 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Swanton Bomb",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f09f4b89e32a8004743b"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Sweeney Todd",
   "kinds": [],
   "years": [],
@@ -70824,7 +72466,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-f0cbfb7e63f0381db480"
+   "OPEN-f0cbfb7e63f0381db480",
+   "OPEN-8af8c5efa6f2b3c4211b"
   ],
   "review": "approved",
   "status": "not_found",
@@ -71839,8 +73482,8 @@
    "imdb": [
     "Сльози сонця"
    ],
-   "agreeing": [],
    "kinoteatr": "Сльози Сонця",
+   "agreeing": [],
    "title": "Сльози сонця"
   },
   "pl": {
@@ -71878,6 +73521,49 @@
    "agreeing": []
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Teen Titans",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-3a4de882c1036f2660a8"
+  ],
+  "status": "found",
+  "notes": [
+   "UA: sources disagree"
+  ],
+  "wikidata": "Q638600",
+  "ids": {
+   "imdb": "tt0343314",
+   "filmweb": "181103"
+  },
+  "uk": {
+   "label": "Підлітки-Титани",
+   "article": "Підлітки-Титани",
+   "imdb": [
+    "Юні Титани"
+   ],
+   "check": "conflict",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "Підлітки-Титани"
+  },
+  "pl": {
+   "label": "Młodzi Tytani",
+   "article": "Młodzi Tytani",
+   "imdb": [
+    "Młodzi Tytani"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Młodzi Tytani"
+  },
+  "review": "draft"
  },
  {
   "title": "Teenage Mutant Ninja Turtles",
@@ -72079,8 +73765,8 @@
    "imdb": [
     "Тенет"
    ],
-   "agreeing": [],
    "kinoteatr": "Тенет",
+   "agreeing": [],
    "title": "Тенет"
   },
   "pl": {
@@ -72228,6 +73914,11 @@
   },
   "alternatives": [
    {
+    "wikidata": "Q131929095",
+    "year": 2024,
+    "links": 0
+   },
+   {
     "wikidata": "Q110493054",
     "year": 2005,
     "links": 0
@@ -72235,11 +73926,6 @@
    {
     "wikidata": "Q115520145",
     "year": 2014,
-    "links": 0
-   },
-   {
-    "wikidata": "Q131929095",
-    "year": 2024,
     "links": 0
    }
   ],
@@ -72442,6 +74128,7 @@
   "questionIds": [
    "OPEN-42bde024c31cb93d250b"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "official (owner's rule of 2026-12-31): sitcom That '70s Show (1998–2006); official: uk Wikipedia «Шоу 70-х» (decisions.json already has it, marked translated); question not translated yet"
@@ -72457,7 +74144,6 @@
    "imdb": [
     "Шоу 70'х"
    ],
-   "check": "conflict",
    "agreeing": [],
    "title": "Шоу 70-х"
   },
@@ -72467,12 +74153,10 @@
    "imdb": [
     "Różowe lata 70."
    ],
-   "check": "conflict",
    "agreeing": [],
    "title": "Różowe lata siedemdziesiąte"
   },
   "matchedBy": "alias",
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -72482,6 +74166,7 @@
   ],
   "years": [],
   "questionIds": [
+   "OPEN-5e101a50e5100ed0a910",
    "OPEN-86ead3a444a940cd62cf"
   ],
   "review": "checked",
@@ -73718,6 +75403,20 @@
   "decidedBy": "sources"
  },
  {
+  "title": "The Bad Haircut Party",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-62fae09be6bce3adadc3"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "The Bad News Bears",
   "kinds": [
    "book",
@@ -73836,6 +75535,7 @@
   "questionIds": [
    "OPEN-f5c48f108b5886e2a8c0"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "translated (owner's rule of 2026-12-31): 1949 musical film (Astaire & Rogers), distractor; no Ukrainian release found; translated; same as the reviewed question"
@@ -73847,7 +75547,6 @@
    "filmweb": "128316"
   },
   "uk": {
-   "check": "none",
    "agreeing": [],
    "title": "Барклі з Бродвею"
   },
@@ -73857,11 +75556,9 @@
    "imdb": [
     "Barkleyowie z Broadwayu"
    ],
-   "check": "conflict",
    "agreeing": [],
    "title": "Przygoda na Broadwayu"
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -74007,6 +75704,7 @@
   "questionIds": [
    "OPEN-82b8ffb2164a01b1add6"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "translated (owner's rule of 2026-12-31): 1961 Coleman Francis film (Tor Johnson), distractor; no Ukrainian title found; translated"
@@ -74017,7 +75715,6 @@
    "imdb": "tt0054673"
   },
   "uk": {
-   "check": "none",
    "agreeing": [],
    "title": "Звір із Юкка-Флетс"
   },
@@ -74025,11 +75722,9 @@
    "imdb": [
     "Bestia z Yucca Flats"
    ],
-   "check": "single",
    "agreeing": [],
    "title": "Bestia z Yucca Flats"
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -74340,8 +76035,8 @@
    "imdb": [
     "Теорія великого вибуху"
    ],
-   "agreeing": [],
    "kinoteatr": "Теорія великого вибуху",
+   "agreeing": [],
    "title": "Теорія великого вибуху"
   },
   "pl": {
@@ -74862,9 +76557,12 @@
    "OPEN-8a189986f83966a15f2b",
    "OPEN-18c381e3fd96fa0f2d01",
    "OPEN-3f78c22f091839ddd4be",
+   "OPEN-464a8d56c34c8be3459c",
    "OPEN-56f61dfcbe668926d3b0",
+   "OPEN-5ef61e82b18c13eb0e36",
    "OPEN-a7360adb4a2b095d8b5c",
-   "OPEN-aa47605c7cb3be4b62d8"
+   "OPEN-aa47605c7cb3be4b62d8",
+   "OPEN-af87ea3c45bb6d35185a"
   ],
   "review": "checked",
   "status": "found",
@@ -75150,17 +76848,17 @@
   },
   "alternatives": [
    {
-    "wikidata": "Q7719435",
-    "year": 1915,
-    "links": 6
-   },
-   {
     "wikidata": "Q107339175",
     "links": 6
    },
    {
     "wikidata": "Q624845",
     "year": 1958,
+    "links": 6
+   },
+   {
+    "wikidata": "Q7719435",
+    "year": 1915,
     "links": 6
    }
   ],
@@ -75220,8 +76918,8 @@
    "imdb": [
     "Перевага Борна"
    ],
-   "agreeing": [],
    "kinoteatr": "Перевага Борна",
+   "agreeing": [],
    "title": "Перевага Борна"
   },
   "pl": {
@@ -75299,6 +76997,7 @@
   "questionIds": [
    "OPEN-5941ee7e1bd7e6d63ecd"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: song from Meet Me in St. Louis; song stays original"
@@ -75315,14 +77014,12 @@
    "imdb": [
     "Фатальна пристрасть"
    ],
-   "check": "confirmed",
    "agreeing": []
   },
   "pl": {
    "imdb": [
     "Chłopak z sąsiedztwa"
    ],
-   "check": "single",
    "agreeing": []
   },
   "alternatives": [
@@ -75341,7 +77038,6 @@
     "links": 2
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -75400,7 +77096,8 @@
    "OPEN-c549576c608d148c8a7c",
    "OPEN-c5518943655eb3248d11",
    "OPEN-c57d0cebcdcfdc3bc6c3",
-   "OPEN-d9f89d8e0e9351a4ab25"
+   "OPEN-d9f89d8e0e9351a4ab25",
+   "OPEN-b723ee116bd787bf3c2e"
   ],
   "review": "checked",
   "status": "found",
@@ -75886,8 +77583,8 @@
     "Хатина у лісі",
     "Хижа в лісі"
    ],
-   "agreeing": [],
    "kinoteatr": "Хижа у лісі",
+   "agreeing": [],
    "title": "Хижа у лісі"
   },
   "pl": {
@@ -76152,6 +77849,20 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "The Caribe Cannibal",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-bace0a823cc465ccfc10"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "The Carpetbaggers",
   "kinds": [
    "book"
@@ -76262,6 +77973,7 @@
   "questionIds": [
    "OPEN-ed71aa951ca0fa40baa7"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "official (owner's rule of 2026-12-31): Mark Twain story (1865); official: published Ukrainian translation «Славнозвісна жаба-стрибунка з Калаверасу» (ukrlib.com.ua); the reviewed question uses «Знаменита жаба-стрибунка з округу Калаверас», which is not that title: change it"
@@ -76269,15 +77981,12 @@
   "wikidata": "Q3208053",
   "year": 1865,
   "uk": {
-   "check": "none",
    "agreeing": [],
    "title": "Славнозвісна жаба-стрибунка з Калаверасу"
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -76677,6 +78386,54 @@
    "agreeing": []
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "The Clique",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-324ff4f822c3008a1738"
+  ],
+  "status": "found",
+  "notes": [
+   "UA: only IMDb gives a title",
+   "PL: sources disagree"
+  ],
+  "wikidata": "Q2705011",
+  "year": 2008,
+  "ids": {
+   "imdb": "tt1059905",
+   "filmweb": "448247"
+  },
+  "uk": {
+   "imdb": [
+    "Протистояння"
+   ],
+   "check": "single",
+   "agreeing": [
+    "IMDb"
+   ],
+   "title": "Протистояння"
+  },
+  "pl": {
+   "label": "Elita",
+   "article": "Elita",
+   "imdb": [
+    "Klika"
+   ],
+   "check": "conflict",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "Elita"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q1213050",
+    "links": 3
+   }
+  ],
+  "review": "draft"
  },
  {
   "title": "The Color of Money",
@@ -77332,6 +79089,61 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "The Daily Show",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-a321fb39322d932e2a14"
+  ],
+  "status": "found",
+  "notes": [
+   "UA: title in Latin letters"
+  ],
+  "wikidata": "Q824192",
+  "ids": {
+   "imdb": "tt0115147"
+  },
+  "uk": {
+   "label": "The Daily Show with Trevor Noah",
+   "article": "The Daily Show",
+   "check": "single",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "The Daily Show"
+  },
+  "pl": {
+   "label": "The Daily Show with Trevor Noah",
+   "article": "The Daily Show",
+   "check": "single",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "The Daily Show"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q7728713",
+    "links": 1
+   }
+  ],
+  "review": "draft"
+ },
+ {
+  "title": "The Dakota Fanning Show",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-1254cba863effa7d86f2"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "The Damnation Game",
   "kinds": [
    "book"
@@ -77420,7 +79232,8 @@
    "FILM_TV-EXT-00109",
    "FILM_TV-EXT-00128",
    "FILM_TV-EXT-00131",
-   "OPEN-adae8ca377a7456447f2"
+   "OPEN-adae8ca377a7456447f2",
+   "OPEN-28be96efe84e293c7288"
   ],
   "review": "approved",
   "status": "found",
@@ -77694,6 +79507,35 @@
    "agreeing": []
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "The Dean Martin Show",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-69494faccfadea1a7580"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q4993498",
+  "ids": {
+   "imdb": "tt0058797"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "label": "The Dean Martin Show",
+   "article": "The Dean Martin Show",
+   "check": "single",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "The Dean Martin Show"
+  },
+  "review": "checked",
+  "decidedBy": "sources"
  },
  {
   "title": "The Death of Ivan Ilyich",
@@ -78074,8 +79916,8 @@
    "imdb": [
     "Диявол носить Прада"
    ],
-   "agreeing": [],
    "kinoteatr": "Диявол носить Прада",
+   "agreeing": [],
    "title": "Диявол носить «Прада»"
   },
   "pl": {
@@ -78563,6 +80405,20 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "The Donald",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-8e6e1b4d3a046e5b12d5"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "The Donna Reed Show",
   "kinds": [
    "series"
@@ -78878,14 +80734,14 @@
   "notes": [
    "translated (owner's rule of 2026-12-31): 1957 picture book by Priscilla and Otto Friedrich (basis of the 1971 TV special Here Comes Peter Cottontail); no Ukrainian edition; translated; same as the reviewed question"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": [],
    "title": "Великодній кролик, який проспав"
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Eclipse",
@@ -79581,13 +81437,13 @@
    "imdb": [
     "П'ятий елемент"
    ],
+   "kinoteatr": "П’ятий елемент",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
-   "kinoteatr": "П’ятий елемент",
    "title": "П'ятий елемент"
   },
   "pl": {
@@ -79823,6 +81679,7 @@
   ],
   "years": [],
   "questionIds": [
+   "OPEN-2911720bc00956144f3e",
    "OPEN-2cfb88e2dbfe30421866"
   ],
   "review": "checked",
@@ -80794,8 +82651,8 @@
    "imdb": [
     "Хрещений батько"
    ],
-   "agreeing": [],
    "kinoteatr": "Хрещений батько",
+   "agreeing": [],
    "title": "Хрещений батько"
   },
   "pl": {
@@ -80863,8 +82720,8 @@
     "Хрещений батько: Частина друга",
     "Хрещений батько. Частина II"
    ],
-   "agreeing": [],
    "kinoteatr": "Хрещений батько 2",
+   "agreeing": [],
    "title": "Хрещений батько 2"
   },
   "pl": {
@@ -80912,8 +82769,8 @@
     "Хрещений батько: Частина друга",
     "Хрещений батько. Частина II"
    ],
-   "agreeing": [],
    "kinoteatr": "Хрещений батько 2",
+   "agreeing": [],
    "title": "Хрещений батько 2"
   },
   "pl": {
@@ -81326,8 +83183,8 @@
    "imdb": [
     "Готель «Ґранд Будапешт»"
    ],
-   "agreeing": [],
    "kinoteatr": "Готель \"Гранд Будапешт\"",
+   "agreeing": [],
    "title": "Готель «Гранд Будапешт»"
   },
   "pl": {
@@ -81410,13 +83267,13 @@
   "notes": [
    "Not a work: band"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Great Debaters",
@@ -81976,13 +83833,13 @@
   "notes": [
    "Not a work: Adam Sandler song; song stays original"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Happy Return",
@@ -82430,6 +84287,7 @@
   "questionIds": [
    "OPEN-6547da28cc3f20e7388b"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "official (owner's rule of 2026-12-31): 2006 romantic comedy (Cameron Diaz, Kate Winslet); official: uk Wikipedia «Відпочинок за обміном», also Megogo and Sweet.tv; question not translated yet"
@@ -82446,7 +84304,6 @@
    "imdb": [
     "Відпочинок за обміном"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Відпочинок за обміном"
   },
@@ -82456,11 +84313,9 @@
    "imdb": [
     "Holiday"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Holiday"
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -82618,8 +84473,8 @@
    "imdb": [
     "Гостя"
    ],
-   "agreeing": [],
    "kinoteatr": "Гостя",
+   "agreeing": [],
    "title": "Господар"
   },
   "pl": {
@@ -82910,8 +84765,8 @@
    "imdb": [
     "Голодні ігри"
    ],
-   "agreeing": [],
    "kinoteatr": "Голодні ігри",
+   "agreeing": [],
    "title": "Голодні ігри"
   },
   "pl": {
@@ -83141,13 +84996,13 @@
    "imdb": [
     "Березневі іди"
    ],
+   "kinoteatr": "Березневі іди",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
-   "kinoteatr": "Березневі іди",
    "title": "Березневі іди"
   },
   "pl": {
@@ -83924,6 +85779,21 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "The Junkies",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-b1296437ce5651e2cf29",
+   "OPEN-bfdd57f26714a542a326"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "The Juror",
   "kinds": [
    "film"
@@ -84307,8 +86177,8 @@
    "imdb": [
     "Леді з Шанхаю"
    ],
-   "agreeing": [],
    "kinoteatr": "Леді из Шанхая",
+   "agreeing": [],
    "title": "Леді з Шанхаю"
   },
   "pl": {
@@ -84928,6 +86798,20 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "The Latin Donkey",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-d2ce6938b35f2739d841"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "The Legend of Bagger Vance",
   "kinds": [
    "film"
@@ -85102,8 +86986,8 @@
    "imdb": [
     "Король Лев"
    ],
-   "agreeing": [],
    "kinoteatr": "Король Лев",
+   "agreeing": [],
    "title": "Король Лев"
   },
   "pl": {
@@ -86699,6 +88583,51 @@
   "decidedBy": "sources"
  },
  {
+  "title": "The Marrying Man",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-c699784e5b3f7d0deed6"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q1217996",
+  "year": 1991,
+  "ids": {
+   "imdb": "tt0102411",
+   "filmweb": "11955"
+  },
+  "uk": {
+   "label": "Звичка одружуватися",
+   "article": "Звичка одружуватися",
+   "imdb": [
+    "Звичка одружуватися"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Звичка одружуватися"
+  },
+  "pl": {
+   "label": "Zawód pan młody",
+   "article": "Zawód pan młody",
+   "imdb": [
+    "Mężczyzna się żeni",
+    "Zawód: pan młody"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Zawód pan młody"
+  },
+  "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
   "title": "The Martian",
   "kinds": [
    "film"
@@ -86875,12 +88804,12 @@
    "imdb": [
     "Маска Зорро"
    ],
+   "kinoteatr": "The mask of Zorro",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb"
    ],
-   "kinoteatr": "The mask of Zorro",
    "title": "Маска Зорро"
   },
   "pl": {
@@ -87647,6 +89576,49 @@
   "decidedBy": "sources"
  },
  {
+  "title": "The New Batman Adventures",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-7e215f9c4b1a5744db37"
+  ],
+  "status": "found",
+  "notes": [
+   "PL: sources disagree"
+  ],
+  "wikidata": "Q2362994",
+  "ids": {
+   "imdb": "tt0118266",
+   "filmweb": "139867"
+  },
+  "uk": {
+   "label": "Нові пригоди Бетмена",
+   "article": "Нові пригоди Бетмена",
+   "imdb": [
+    "Нові пригоди Бетмена"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Нові пригоди Бетмена"
+  },
+  "pl": {
+   "label": "The New Batman Adventures",
+   "article": "The New Batman Adventures",
+   "imdb": [
+    "Nowe przygody Batmana"
+   ],
+   "check": "conflict",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "The New Batman Adventures"
+  },
+  "review": "draft"
+ },
+ {
   "title": "The Night Circus — Erin Morgenstern",
   "kinds": [
    "book"
@@ -87720,8 +89692,8 @@
    "imdb": [
     "Жах перед Різдвом"
    ],
-   "agreeing": [],
    "kinoteatr": "Жах перед Різдвом",
+   "agreeing": [],
    "title": "Жах перед Різдвом"
   },
   "pl": {
@@ -88207,7 +90179,8 @@
    "OPEN-8599e879a82d4b1019c8",
    "OPEN-b37ac68189cc412a7b62",
    "OPEN-d05ffd1a9f44a4aee2d0",
-   "OPEN-d9d4082827f3053b05ab"
+   "OPEN-d9d4082827f3053b05ab",
+   "OPEN-92137d241a32dc994bbb"
   ],
   "review": "approved",
   "status": "found",
@@ -89624,13 +91597,13 @@
   "notes": [
    "Not a work: Orthodox holiday (Pokrova)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Proud Family",
@@ -90191,12 +92164,12 @@
    "imdb": [
     "Читець"
    ],
+   "kinoteatr": "Читач",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb"
    ],
-   "kinoteatr": "Читач",
    "title": "Читець"
   },
   "pl": {
@@ -90433,6 +92406,30 @@
    "agreeing": [],
    "title": "Czerwone trzewiki"
   },
+  "decidedBy": "sources"
+ },
+ {
+  "title": "The Red Skelton Show",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-0a9aeddc00e2713a4716"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q2960406",
+  "ids": {
+   "imdb": "tt0043224"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "check": "none",
+   "agreeing": []
+  },
+  "review": "checked",
   "decidedBy": "sources"
  },
  {
@@ -91382,11 +93379,12 @@
     "uk": "Усе для людожерів"
    },
    {
-    "wikidata": "Q19098629",
+    "wikidata": "Q7762387",
+    "year": 1985,
     "links": 1
    },
    {
-    "wikidata": "Q19098631",
+    "wikidata": "Q19098629",
     "links": 1
    }
   ],
@@ -91594,12 +93592,12 @@
   },
   "alternatives": [
    {
-    "wikidata": "Q109967360",
-    "year": 1956,
+    "wikidata": "Q140244727",
     "links": 1
    },
    {
-    "wikidata": "Q140244727",
+    "wikidata": "Q109967360",
+    "year": 1956,
     "links": 1
    },
    {
@@ -91849,8 +93847,8 @@
    "imdb": [
     "Сверблячка сьомого року"
    ],
-   "agreeing": [],
    "kinoteatr": "Сверблячка сьомого року",
+   "agreeing": [],
    "title": "Сверблячка сьомого року"
   },
   "pl": {
@@ -92353,8 +94351,8 @@
    "imdb": [
     "Сімпсони"
    ],
-   "agreeing": [],
    "kinoteatr": "Сімпсони",
+   "agreeing": [],
    "title": "Сімпсони"
   },
   "pl": {
@@ -92637,14 +94635,14 @@
   "notes": [
    "official (owner's rule of 2026-12-31): The Sound of Music (musical/1965 film), distractor; official: uk Wikipedia «Звуки музики»; approved in decisions.json; same as the reviewed question"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": [],
    "title": "Звуки музики"
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Sound of Music",
@@ -92743,6 +94741,20 @@
    "agreeing": []
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "The Sports Junkies",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-d2ce6938b35f2739d841"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
  },
  {
   "title": "The Spy Who Came in From the Cold",
@@ -93339,6 +95351,31 @@
   "decidedBy": "sources"
  },
  {
+  "title": "The Surreal Life",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-881a52dbb90c98c0a998",
+   "OPEN-c464463f454afb02f420"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q3038772",
+  "ids": {
+   "imdb": "tt0337784"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "check": "none",
+   "agreeing": []
+  },
+  "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
   "title": "The Surreal Life 5",
   "kinds": [],
   "years": [],
@@ -93443,7 +95480,8 @@
   "notes": [
    "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Liz Kessler novel (pun tail/tale); translated"
   ],
-  "wikidata": "Q134723849",
+  "wikidata": "Q7767892",
+  "year": 2003,
   "uk": {
    "agreeing": [],
    "title": "Хвіст Емілі Віндснеп"
@@ -93453,8 +95491,7 @@
   },
   "alternatives": [
    {
-    "wikidata": "Q7767892",
-    "year": 2003,
+    "wikidata": "Q134723849",
     "links": 0
    }
   ],
@@ -93669,8 +95706,8 @@
    "imdb": [
     "Термінатор"
    ],
-   "agreeing": [],
    "kinoteatr": "Термінатор",
+   "agreeing": [],
    "title": "Термінатор"
   },
   "pl": {
@@ -93742,13 +95779,13 @@
   "notes": [
    "Not a work: Adam Sandler song; song stays original"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Thief and the Cobbler",
@@ -94085,6 +96122,7 @@
   "questionIds": [
    "OPEN-5941ee7e1bd7e6d63ecd"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "translated (owner's rule of 2026-12-31): 1950 Mario Lanza film, distractor; no Ukrainian release found; translated ('toast of' = darling of; coincides with the Soviet release title in sense); same as the reviewed question"
@@ -94098,15 +96136,12 @@
   "uk": {
    "label": "Рибалка з Нового Орлеана",
    "article": "Рибалка з Нового Орлеана",
-   "check": "single",
    "agreeing": [],
    "title": "Улюбленець Нового Орлеана"
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -94136,6 +96171,71 @@
    "agreeing": [],
    "title": "Stukostrachy"
   },
+  "decidedBy": "sources"
+ },
+ {
+  "title": "The Tonight Show",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-41c20ed98e90396f7c0a",
+   "OPEN-c73bacfadcb86a642b9c",
+   "OPEN-ddc1e1a037225120d6c6"
+  ],
+  "status": "found",
+  "notes": [
+   "UA: title in Latin letters"
+  ],
+  "wikidata": "Q1338655",
+  "uk": {
+   "label": "The Tonight Show",
+   "article": "The Tonight Show",
+   "check": "single",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "The Tonight Show"
+  },
+  "pl": {
+   "label": "The Tonight Show",
+   "article": "The Tonight Show",
+   "check": "single",
+   "agreeing": [
+    "Wikipedia"
+   ],
+   "title": "The Tonight Show"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q39074773",
+    "year": 2017,
+    "links": 1
+   }
+  ],
+  "review": "draft"
+ },
+ {
+  "title": "The Tonight Show Starring Johnny Carson",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ff1abe0abc0050aa614e"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q6057742",
+  "ids": {
+   "imdb": "tt0055708"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "check": "none",
+   "agreeing": []
+  },
+  "review": "checked",
   "decidedBy": "sources"
  },
  {
@@ -94392,21 +96492,19 @@
   "questionIds": [
    "OPEN-ed71aa951ca0fa40baa7"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "official (owner's rule of 2026-12-31): Mark Twain's 'A True Story, Repeated Word for Word as I Heard It' (1874); official: Ukrainian translation «Правдива історія» (ukrlib.com.ua); same as the reviewed question"
   ],
   "wikidata": "Q2654593",
   "uk": {
-   "check": "none",
    "agreeing": [],
    "title": "Правдива історія"
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -94519,6 +96617,7 @@
   "questionIds": [
    "OPEN-56eff3b7005d8a87e45c"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: carol; song stays original"
@@ -94528,11 +96627,9 @@
   "uk": {
    "label": "Дванадцять днів Різдва",
    "article": "Дванадцять днів Різдва",
-   "check": "single",
    "agreeing": []
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
   "alternatives": [
@@ -94546,7 +96643,6 @@
     "links": 1
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -94634,20 +96730,18 @@
   "questionIds": [
    "OPEN-5a4d20f5785f6c420209"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: Leroy Anderson orchestral piece; music stays original"
   ],
   "wikidata": "Q137387081",
   "uk": {
-   "check": "none",
    "agreeing": []
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -94894,7 +96988,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-498bbf390954266c15ed"
+   "OPEN-498bbf390954266c15ed",
+   "OPEN-e827468c7708160d64bf"
   ],
   "review": "checked",
   "status": "found",
@@ -95100,6 +97195,50 @@
   "decidedBy": "sources"
  },
  {
+  "title": "The War Wagon",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-b4ff0294afb29e76531a"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q1213015",
+  "year": 1967,
+  "ids": {
+   "imdb": "tt0062472",
+   "filmweb": "32270"
+  },
+  "uk": {
+   "label": "Військовий фургон",
+   "article": "Військовий фургон",
+   "imdb": [
+    "Військовий фургон"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Військовий фургон"
+  },
+  "pl": {
+   "label": "Wóz pancerny",
+   "article": "Wóz pancerny",
+   "imdb": [
+    "Wóz pancerny"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Wóz pancerny"
+  },
+  "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
   "title": "The Warlords",
   "kinds": [
    "film"
@@ -95139,6 +97278,20 @@
    "title": "Władcy wojny"
   },
   "review": "checked",
+  "decidedBy": "sources"
+ },
+ {
+  "title": "The Washington Post",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-7f1b81a9570b349b6ef9"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
   "decidedBy": "sources"
  },
  {
@@ -95688,8 +97841,8 @@
    "imdb": [
     "Іствікські відьми"
    ],
-   "agreeing": [],
    "kinoteatr": "Іствікські відьми",
+   "agreeing": [],
    "title": "Іствікські відьми"
   },
   "pl": {
@@ -95831,8 +97984,8 @@
    "imdb": [
     "Жінка у чорному"
    ],
-   "agreeing": [],
    "kinoteatr": "Жінка у чорному",
+   "agreeing": [],
    "title": "Жінка в чорному"
   },
   "pl": {
@@ -96744,13 +98897,13 @@
   "notes": [
    "Not a work: name of an icon of the Theotokos (Троєручиця)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Three's Company",
@@ -97173,7 +99326,8 @@
    "OPEN-8de5d1af0dc535a25f91",
    "OPEN-9bf5fb3c75811b340f82",
    "OPEN-a5f806950390642ac0a6",
-   "OPEN-e124a36c26d0e475d291"
+   "OPEN-e124a36c26d0e475d291",
+   "OPEN-2560bed8b14ad6bb3462"
   ],
   "review": "approved",
   "status": "found",
@@ -97192,8 +99346,8 @@
     "Титанік",
     "Титанік: 25 років"
    ],
-   "agreeing": [],
    "kinoteatr": "Титанік",
+   "agreeing": [],
    "title": "Титанік"
   },
   "pl": {
@@ -97790,6 +99944,62 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "Tony",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "POP_CULTURE-00003"
+  ],
+  "status": "found",
+  "notes": [
+   "UA: only IMDb gives a title",
+   "PL: only IMDb gives a title"
+  ],
+  "wikidata": "Q136311776",
+  "year": 2026,
+  "ids": {
+   "imdb": "tt33095251"
+  },
+  "uk": {
+   "imdb": [
+    "Тоні"
+   ],
+   "check": "single",
+   "agreeing": [
+    "IMDb"
+   ],
+   "title": "Тоні"
+  },
+  "pl": {
+   "imdb": [
+    "Tony"
+   ],
+   "check": "single",
+   "agreeing": [
+    "IMDb"
+   ],
+   "title": "Tony"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q7821735",
+    "year": 2009,
+    "links": 4
+   },
+   {
+    "wikidata": "Q13159418",
+    "year": 2013,
+    "links": 4
+   },
+   {
+    "wikidata": "Q17087952",
+    "year": 1982,
+    "links": 2
+   }
+  ],
+  "review": "draft"
+ },
+ {
   "title": "Tony Orlando and Dawn",
   "kinds": [
    "series"
@@ -98081,6 +100291,20 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "Top Thrill Dragster",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-43c810684269d0e10ec8"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Topaz",
   "kinds": [
    "film"
@@ -98188,6 +100412,47 @@
    "agreeing": []
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Torque",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-4a968591daa51f3eac16"
+  ],
+  "status": "found",
+  "notes": [
+   "UA: only IMDb gives a title"
+  ],
+  "wikidata": "Q670055",
+  "year": 2004,
+  "ids": {
+   "imdb": "tt0329691"
+  },
+  "uk": {
+   "imdb": [
+    "Обертальний момент"
+   ],
+   "check": "single",
+   "agreeing": [
+    "IMDb"
+   ],
+   "title": "Обертальний момент"
+  },
+  "pl": {
+   "label": "Torque: Jazda na krawędzi",
+   "article": "Torque: Jazda na krawędzi",
+   "imdb": [
+    "Torque: Jazda na krawędzi"
+   ],
+   "check": "confirmed",
+   "agreeing": [
+    "Wikipedia",
+    "IMDb"
+   ],
+   "title": "Torque: Jazda na krawędzi"
+  },
+  "review": "draft"
  },
  {
   "title": "Total Football",
@@ -98457,8 +100722,8 @@
    "imdb": [
     "Трафік"
    ],
-   "agreeing": [],
    "kinoteatr": "Трафік",
+   "agreeing": [],
    "title": "Трафік"
   },
   "pl": {
@@ -98563,8 +100828,8 @@
    "imdb": [
     "Трансформери: Помста полеглих"
    ],
-   "agreeing": [],
    "kinoteatr": "Трансформери: Помста полеглих",
+   "agreeing": [],
    "title": "Трансформери: Помста полеглих"
   },
   "pl": {
@@ -98726,10 +100991,9 @@
     "links": 3
    },
    {
-    "wikidata": "Q65150231",
-    "year": 2017,
-    "links": 2,
-    "uk": "Травма"
+    "wikidata": "Q7835799",
+    "year": 1962,
+    "links": 2
    }
   ],
   "decidedBy": "reviewer"
@@ -99168,13 +101432,13 @@
   "notes": [
    "Not a work: the Christmas season period (Christmas to Epiphany)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Twenty Thousand Leagues Under the Sea",
@@ -99324,6 +101588,52 @@
    "title": "Bliźniacy"
   },
   "decidedBy": "reviewer"
+ },
+ {
+  "title": "Twist of Fate",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f09f4b89e32a8004743b"
+  ],
+  "status": "found",
+  "notes": [
+   "PL: only IMDb gives a title"
+  ],
+  "wikidata": "Q107356050",
+  "ids": {
+   "imdb": "tt14411816"
+  },
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "imdb": [
+    "Baht Zamani"
+   ],
+   "check": "single",
+   "agreeing": [
+    "IMDb"
+   ],
+   "title": "Baht Zamani"
+  },
+  "alternatives": [
+   {
+    "wikidata": "Q7858482",
+    "year": 1954,
+    "links": 4
+   },
+   {
+    "wikidata": "Q16958558",
+    "links": 1
+   },
+   {
+    "wikidata": "Q48725718",
+    "links": 1
+   }
+  ],
+  "review": "draft"
  },
  {
   "title": "Twisted Brain",
@@ -100083,13 +102393,13 @@
   "notes": [
    "Not a work: Italian Christmas tradition"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Vacation",
@@ -100122,8 +102432,8 @@
    "imdb": [
     "Канікули"
    ],
-   "agreeing": [],
    "kinoteatr": "Канікули",
+   "agreeing": [],
    "title": "Канікули"
   },
   "pl": {
@@ -100142,13 +102452,12 @@
     "links": 2
    },
    {
-    "wikidata": "Q20039684",
-    "year": 2008,
+    "wikidata": "Q3068790",
+    "year": 2007,
     "links": 1
    },
    {
-    "wikidata": "Q20947844",
-    "year": 2006,
+    "wikidata": "Q12625578",
     "links": 1
    }
   ],
@@ -100421,18 +102730,18 @@
   },
   "alternatives": [
    {
-    "wikidata": "Q26448893",
-    "year": 1951,
-    "links": 3
-   },
-   {
-    "wikidata": "Q71131109",
-    "year": 2019,
-    "links": 3
-   },
-   {
     "wikidata": "Q3556249",
     "year": 1917,
+    "links": 3
+   },
+   {
+    "wikidata": "Q11081975",
+    "year": 1963,
+    "links": 3
+   },
+   {
+    "wikidata": "Q26448893",
+    "year": 1951,
     "links": 3
    }
   ],
@@ -100542,13 +102851,13 @@
   "notes": [
    "Not a work: Sicilian wedding custom"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Viva La Bam",
@@ -101202,6 +103511,20 @@
   "decidedBy": "reviewer"
  },
  {
+  "title": "Warcraft III: The Frozen Throne",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ee335233af6638000d50"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Warlord",
   "kinds": [
    "film"
@@ -101410,6 +103733,7 @@
   "questionIds": [
    "OPEN-03395226ced4c7e5399e"
   ],
+  "review": "checked",
   "status": "ambiguous",
   "notes": [
    "Not a work: morning glory cultivar name (plant)"
@@ -101422,11 +103746,9 @@
   "uk": {
    "label": "Весільні дзвони",
    "article": "Весільні дзвони",
-   "check": "single",
    "agreeing": []
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
   "alternatives": [
@@ -101445,7 +103767,6 @@
     "links": 0
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -101522,6 +103843,27 @@
     "links": 2
    }
   ],
+  "decidedBy": "sources"
+ },
+ {
+  "title": "Weekend Update",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-acf340a4f857b43ad69e"
+  ],
+  "status": "found",
+  "notes": [],
+  "wikidata": "Q14544",
+  "uk": {
+   "check": "none",
+   "agreeing": []
+  },
+  "pl": {
+   "check": "none",
+   "agreeing": []
+  },
+  "review": "checked",
   "decidedBy": "sources"
  },
  {
@@ -101645,6 +103987,7 @@
   "questionIds": [
    "OPEN-f5c48f108b5886e2a8c0"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "official (owner's rule of 2026-12-31): musical (1957) / films 1961, 2021, distractor; official: uk Wikipedia «Вестсайдська історія»; same as the reviewed question"
@@ -101661,7 +104004,6 @@
    "imdb": [
     "Вестсайдська історія"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "Вестсайдська історія"
   },
@@ -101671,7 +104013,6 @@
    "imdb": [
     "West Side Story"
    ],
-   "check": "confirmed",
    "agreeing": [],
    "title": "West Side Story"
   },
@@ -101689,7 +104030,6 @@
     "links": 2
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -102136,6 +104476,7 @@
   "questionIds": [
    "OPEN-3fb10f7ca9b8e85c40b8"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "translated (owner's rule of 2026-12-31): 1992 film (Dermot Mulroney); no official Ukrainian release found (a pirate dub listing «День у Місті Ангелів» looks like a Russian-release calque, not used); translated; same as the reviewed question"
@@ -102147,7 +104488,6 @@
    "filmweb": "11622"
   },
   "uk": {
-   "check": "none",
    "agreeing": [],
    "title": "Куди тебе приведе день"
   },
@@ -102157,11 +104497,9 @@
     "Dokąd zawiedzie nas dzień",
     "Tam, gdzie zaprowadzi Cię dzień"
    ],
-   "check": "single",
    "agreeing": [],
    "title": "Dokąd zawiedzie cię dzień"
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -102277,6 +104615,7 @@
   "questionIds": [
    "OPEN-7a6bf86bc9214727a474"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: Irving Berlin song; song stays original"
@@ -102293,7 +104632,6 @@
    "imdb": [
     "Світле Різдво"
    ],
-   "check": "confirmed",
    "agreeing": []
   },
   "pl": {
@@ -102302,7 +104640,6 @@
    "imdb": [
     "Białe Boże Narodzenie"
    ],
-   "check": "confirmed",
    "agreeing": []
   },
   "alternatives": [
@@ -102311,7 +104648,6 @@
     "links": 7
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -102389,13 +104725,13 @@
   "notes": [
    "Not a work: festival (St Petersburg)"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "White Oleander",
@@ -102795,6 +105131,20 @@
   "decidedBy": "sources"
  },
  {
+  "title": "Wild Arctic",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-28351a9aac06b44a5b1f"
+  ],
+  "review": "checked",
+  "status": "not_found",
+  "notes": [
+   "No work with this title on Wikidata: the original stays"
+  ],
+  "decidedBy": "sources"
+ },
+ {
   "title": "Wild in the Country",
   "kinds": [
    "film"
@@ -103075,7 +105425,8 @@
   "years": [],
   "questionIds": [
    "OPEN-470874d8abaf21c52ba1",
-   "OPEN-6100c2550b6b9c27514b"
+   "OPEN-6100c2550b6b9c27514b",
+   "OPEN-f5868db60143024aaf3f"
   ],
   "review": "approved",
   "status": "found",
@@ -103311,14 +105662,14 @@
   "notes": [
    "translated (owner's rule of 2026-12-31): the witches' chant 'Double, double toil and trouble' from Shakespeare's Macbeth (IV.1), anthologised as a Halloween poem; poem → title translated; question not translated yet"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": [],
    "title": "Заклинання відьом"
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  },
  {
   "title": "Without a Trace",
@@ -103353,13 +105704,13 @@
   },
   "alternatives": [
    {
-    "wikidata": "Q115689767",
-    "year": 2023,
+    "wikidata": "Q97323893",
+    "year": 2018,
     "links": 1
    },
    {
-    "wikidata": "Q97323893",
-    "year": 2018,
+    "wikidata": "Q115689767",
+    "year": 2023,
     "links": 1
    }
   ],
@@ -103617,6 +105968,7 @@
   "questionIds": [
    "OPEN-5291435c76499187ab32"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: nickname of Emily Dickinson (not the Wilkie Collins novel)"
@@ -103627,14 +105979,11 @@
    "imdb": "tt0040973"
   },
   "uk": {
-   "check": "none",
    "agreeing": []
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -103691,8 +106040,8 @@
    "imdb": [
     "Диво-жінка"
    ],
-   "agreeing": [],
    "kinoteatr": "Диво-жінка",
+   "agreeing": [],
    "title": "Диво-жінка"
   },
   "pl": {
@@ -103873,7 +106222,10 @@
   "questionIds": [
    "OPEN-568f824e797095198135",
    "OPEN-12741267532ed5b0c11a",
-   "OPEN-bee9b19aaf6613a51f6e"
+   "OPEN-bee9b19aaf6613a51f6e",
+   "OPEN-32272ef084493798936d",
+   "OPEN-4d910baeeebc67b46780",
+   "OPEN-b9995e57959a8521cc09"
   ],
   "review": "approved",
   "status": "ambiguous",
@@ -104411,30 +106763,31 @@
   "questionIds": [
    "OPEN-e21f357bd1a5dde4e5e9"
   ],
+  "review": "checked",
   "status": "found",
   "notes": [
    "Not a work: Elton John song; song stays original"
   ],
-  "wikidata": "Q139759430",
+  "wikidata": "Q16968356",
+  "ids": {
+   "imdb": "tt0891428"
+  },
   "uk": {
-   "check": "none",
    "agreeing": []
   },
   "pl": {
-   "check": "none",
    "agreeing": []
   },
   "alternatives": [
    {
-    "wikidata": "Q16968356",
+    "wikidata": "Q17231519",
     "links": 1
    },
    {
-    "wikidata": "Q17231519",
+    "wikidata": "Q139759430",
     "links": 1
    }
   ],
-  "review": "checked",
   "decidedBy": "reviewer"
  },
  {
@@ -104622,12 +106975,12 @@
   "notes": [
    "Not a work: Russian Christmas greeting"
   ],
-  "decidedBy": "reviewer",
   "uk": {
    "agreeing": []
   },
   "pl": {
    "agreeing": []
-  }
+  },
+  "decidedBy": "reviewer"
  }
 ]
