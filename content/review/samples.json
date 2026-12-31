@@ -156,5 +156,42 @@
       "OPEN-39228c465dd27ff2c8f1",
       "OPEN-39e675d1497cd66ebe7c"
     ]
+  },
+  {
+    "id": "S-005",
+    "target": "content/translations/uk/film-001.jsonl",
+    "size": 25,
+    "acceptMax": 1,
+    "seed": 2035243435,
+    "createdAt": "2026-12-31",
+    "kind": "translations",
+    "population": 478,
+    "items": [
+      "OPEN-049b03cd2a8d7802d6c1",
+      "OPEN-0bf16d573a066d2fb9b1",
+      "OPEN-0e9311bf59717568bdae",
+      "OPEN-1314d0a3a1020ab52d31",
+      "OPEN-1687c899a09a123f86b8",
+      "OPEN-18b5ea3b67f9b2232c48",
+      "OPEN-1a024f8d69cba7f74212",
+      "OPEN-1d4d856cb0cc9ce013e6",
+      "OPEN-1ecfd9a1f218cb6f0693",
+      "OPEN-254b86c35511577c4694",
+      "OPEN-286ebadef0fb9a24402a",
+      "OPEN-2b0805fdda6ddb277bce",
+      "OPEN-2e94821eeab2ae34c6bc",
+      "OPEN-308d32a1cb9e8c71d79d",
+      "OPEN-30961af8c9a676b01d89",
+      "OPEN-31b80f7129695a54a199",
+      "OPEN-32a3b39136a1deb45420",
+      "OPEN-35488134e8775ddc64c9",
+      "OPEN-355c28c54b6bc1eca701",
+      "OPEN-3b19d3bb0a59ba2a38e0",
+      "OPEN-3bab76aa9c52283ce952",
+      "OPEN-3f3bbba60891dfe6ddba",
+      "OPEN-404d254c32ea7ff28d7a",
+      "OPEN-4131c1bf6fd9a29ace2d",
+      "OPEN-41774c607b957a18860e"
+    ]
   }
 ]

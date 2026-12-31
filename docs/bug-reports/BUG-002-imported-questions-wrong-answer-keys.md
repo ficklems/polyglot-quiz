@@ -54,6 +54,30 @@ Flagged by a translator or reviewer and confirmed by an independent fact check w
 | `OPEN-394fe7d4a9375eeae872` | False fact in the prompt: In the early 1960s, John Hammond signed a Canadian-born baritone singe… |
 | `OPEN-39e262a3536fea6810c0` | False fact in the prompt: He is often cited as the ideal rock drummer and was known as "Bonzo." … |
 
+### Found in the film-001 batch (2026-12-31)
+
+Flagged by a translator and confirmed by an independent fact check (web search) or by the
+independent reviewer:
+
+| Record                      | Problem                                                                                                                                      |
+| --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `OPEN-065e8271143763b529a4` | Wrong answer key: Bud Fowler played professionally from 1878 (SABR Games Project 'May 17, 1878: Bud Fowler becomes the first Black player in |
+| `OPEN-13482d07d3c008cbac21` | Wrong answer key: 'The Artist' (2011), a silent film, won Best Picture at the 84th Academy Awards in 2012 (Wikipedia 'The Artist (film)'; NP |
+| `OPEN-16c480519aa7f8553565` | False fact in the prompt: Downey's Palm Springs arrest (Merv Griffin's hotel, cocaine) was over Thanksgiving weekend in November 2000 (Salon |
+| `OPEN-1d6bd4bd245e814d9393` | Options do not answer the question: Roth's 'nothing to do with business' speech is about the killing of Moe Greene (Wikipedia 'Hyman Roth',  |
+| `OPEN-28941509ddfc1defabbe` | Options do not answer the question: The character is Travis Bickle (Wikipedia 'Travis Bickle'; IMDb tt0075314). The options are all film tit |
+| `OPEN-2d3a3d9bebfc1ba4f023` | False fact in the prompt: At the 1980 (52nd) Academy Awards, Duvall was only nominated for Best Supporting Actor for 'Apocalypse Now'. Melvy |
+| `OPEN-2de37979bb34b10f9cb0` | False fact in the prompt: 'David and Bathsheba' was a box-office success, listed as the top-grossing film of 1951 with about $7 million in U |
+| `OPEN-349d380a741562f64548` | False fact in the prompt: Sarandon and Robbins met on 'Bull Durham' and became a couple in 1988. Their 2009 split was reported as the end of |
+| `OPEN-3677db4932099a065cb5` | False fact in the prompt: Orin Scrivello comes from the 1982 stage musical and its 1986 film adaptation, in which Steve Martin played him (W |
+| `OPEN-3d1035b3331c4ddac6b7` | Wrong answer key: World Series games ended in ties in 1907, 1912 and 1922. The last was Game 2 of 1922, Giants v Yankees, 3–3, called after  |
+| `OPEN-3fa0dc7dfe089016bdb4` | Wrong answer key: Stella Adler was born in New York City in 1901 and died on 21 December 1992 in Los Angeles (Wikipedia 'Stella Adler'; IMDb |
+| `OPEN-413fe645f9a55037960c` | False fact in the prompt: Burton (born in Pontrhydyfen, Wales; O'Brien in 'Nineteen Eighty-Four'; married Elizabeth Taylor twice) received s |
+| `OPEN-06cb8be42eaa00ae4345` | SOURCE FACT: the prompt says Chaplin signed the $1,000,000 contract shortly after arriving in the US in 1910; he signed it with First Nation |
+| `OPEN-146cfe99cd30032df2b9` | SOURCE FACT: Moses Malone played 21 professional seasons, only 19 of them in the NBA (2 in the ABA). The '21 seasons in the NBA' clue actual |
+| `OPEN-1b78e9981d2281021716` | SOURCE FACT: the English places the decommissioning in the "Star Trek" television series, but the Enterprise NCC-1701 is decommissioned (and |
+| `OPEN-257aefaa4f92804aeb95` | SOURCE FACT: the English names no show or film, so «Frank» is undefined and the question cannot be answered or checked (the translator noted |
+
 ## Evidence
 
 Reviewer findings with the reasoning: `content/review/translations/music-001.json`

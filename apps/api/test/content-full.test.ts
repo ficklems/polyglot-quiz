@@ -356,7 +356,7 @@ describe('Ukrainian translations (content/translations/uk)', () => {
         .filter((title) => norm(pl.prompt).includes(norm(title)))
         .filter((title) => !norm(uk.prompt).includes(norm(title)))
         .filter((title) => !uk.prompt.includes(LOCALIZED_TITLES[title] ?? '\u0000'))
-        .filter((title) => !uk.prompt.includes(approvedTitles.get(title) ?? '\u0000'))
+        .filter((title) => !loose(uk.prompt).includes(loose(approvedTitles.get(title) ?? '\u0000')))
         .map((title) => `${row.id}: ${title}`);
     });
     expect(missing).toEqual([]);
@@ -464,6 +464,13 @@ const LOCALIZED_TITLES: Record<string, string> = {
   'Monterey Pop Festival': 'Монтерейському поп-фестивалі',
   andante: 'анданте',
   Mike: 'Майк',
+  // Not works: a law, a nickname, characters, and Homer's poem with its classical title.
+  'Keene Act': 'закон Кіна',
+  'Salem Strangler': 'Салемський душитель',
+  'El Gallo': 'Ель Гальо',
+  Rosie: 'Розі',
+  'Mr. Bean': 'містера Біна',
+  Iliad: 'Іліада',
 };
 
 /** Approved Ukrainian titles of films, series and books (content/titles), by English title. */
@@ -477,10 +484,19 @@ const approvedTitles = new Map(
     .map((e) => [e.title, e.uk!.title!]),
 );
 
-/** Only punctuation differs (apostrophes restored, "&" added): not a translation. */
+/** Apostrophes and nested quotes vary with typography («Клуб „Сніданок“», П’ятниця). */
+function loose(s: string): string {
+  return s
+    .replace(/[’ʼ`‘]/g, "'")
+    .replace(/[«»„“”"]/g, '')
+    .toLowerCase();
+}
+
+/** Only punctuation differs (apostrophes restored, "&" for "and"): not a translation. */
 function sameLetters(original: string, fixed: string): boolean {
   const letters = (s: string) =>
     s
+      .replace(/&/g, 'and')
       .normalize('NFD')
       .replace(/[^\p{L}\p{N}]/gu, '')
       .toLowerCase();
