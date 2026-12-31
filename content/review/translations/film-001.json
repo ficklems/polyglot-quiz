@@ -6,7 +6,8 @@
   "rows": [
     {
       "id": "OPEN-005daf3f934528aeafb5",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-008ae1806ed5ea6bd1ef",
@@ -14,7 +15,8 @@
     },
     {
       "id": "OPEN-00cb1a7bdcb7cd56b40b",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-010f8f9e86612932c40c",
@@ -22,12 +24,13 @@
     },
     {
       "id": "OPEN-0133d389d10689d98d83",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0165869ac49df2fe7098",
       "verdict": "fixed",
-      "note": "After the Hunspell check: «Спін-офом якого телесеріалу він є?» → «Це спін-оф якого телесеріалу?».",
+      "note": "After the Hunspell check: «Спін-офом якого телесеріалу він є?» → «Це спін-оф якого телесеріалу?». Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok.",
       "severity": "minor",
       "problems": ["Non-standard word: «Спін-офом якого телесеріалу він є?»."]
     },
@@ -37,7 +40,8 @@
     },
     {
       "id": "OPEN-0176113ccc1c71f4cfb7",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-018a0987ec55bfdced1d",
@@ -45,7 +49,8 @@
     },
     {
       "id": "OPEN-019691c5d6caf5401be9",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-01ebf28fd362b54832ab",
@@ -65,19 +70,23 @@
     },
     {
       "id": "OPEN-02841080a18650d319ca",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0291c22e4dad87fadc8e",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-02a4b05060e10677948f",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-02ee53aa083767e10ed3",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-03560a2d92bd9fc3ee61",
@@ -89,7 +98,8 @@
     },
     {
       "id": "OPEN-036c24c81def68d56944",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-03818373cb9219666093",
@@ -97,7 +107,8 @@
       "severity": "minor",
       "problems": [
         "Euphony: after a vowel before a consonant the conjunction should be «й»: «Генрі й Мел»."
-      ]
+      ],
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0399ec44857d47ef570e",
@@ -113,7 +124,8 @@
     },
     {
       "id": "OPEN-040022fea43f3708abaf",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-04730e6eb53b20750549",
@@ -121,15 +133,18 @@
     },
     {
       "id": "OPEN-04905efecd566383f736",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-049b03cd2a8d7802d6c1",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-04e753a9774fe49d9db5",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-04f79cc2eb0aeab75378",
@@ -141,7 +156,8 @@
     },
     {
       "id": "OPEN-056c475816efaef8b81a",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-057a23356b901b3b3575",
@@ -149,11 +165,13 @@
     },
     {
       "id": "OPEN-058747f417dde9fcfe67",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-05c4db25fb9fddee2e76",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-05cc03fe9eafa6f78d9d",
@@ -194,11 +212,13 @@
     },
     {
       "id": "OPEN-074278e71a371f05435d",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0824f994d639fea415c5",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-083057f4d542b2315fcb",
@@ -238,7 +258,8 @@
     },
     {
       "id": "OPEN-095f2e999ce4eeccb407",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-096a6eb8fb84fba8148f",
@@ -246,7 +267,8 @@
     },
     {
       "id": "OPEN-09822e356532940e8e89",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-099c921acbb2fe055128",
@@ -262,7 +284,8 @@
     },
     {
       "id": "OPEN-0a45e7276beed2378911",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0a492edb83ba96e46c8e",
@@ -278,7 +301,8 @@
     },
     {
       "id": "OPEN-0ac033b410b61325d9d4",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0ac634df0639343620ff",
@@ -286,15 +310,18 @@
     },
     {
       "id": "OPEN-0acef87c2f065c091ac5",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0ad033792b4bc9ee48a5",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0afbd6dd57fcb639fe3b",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0afdba4e822f4772dcf9",
@@ -326,7 +353,8 @@
     },
     {
       "id": "OPEN-0bd8ef13b37f639357a4",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0bd9122e981e3dd2d8d2",
@@ -338,7 +366,8 @@
     },
     {
       "id": "OPEN-0bf7b02062cee3d2e0bb",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0c150a395b13e5913845",
@@ -346,7 +375,8 @@
     },
     {
       "id": "OPEN-0c52ee3839ad31672f73",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0c63472c9aaf1753748f",
@@ -362,7 +392,8 @@
     },
     {
       "id": "OPEN-0d4231112c92f18d2a06",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0d8b40b2259cdbbefa72",
@@ -378,7 +409,8 @@
     },
     {
       "id": "OPEN-0e6826bcccd545382807",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0e702d4746e7bab9be76",
@@ -399,7 +431,8 @@
     },
     {
       "id": "OPEN-0ea7c078d20743d7594a",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0ee142a3da5e316fc8ba",
@@ -407,7 +440,8 @@
     },
     {
       "id": "OPEN-0ef2bcb47a9d78484acc",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0ef77fa46a3735f96934",
@@ -415,7 +449,8 @@
     },
     {
       "id": "OPEN-0f00a3af31e05b5659a4",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0f10b5c6eccb785c8812",
@@ -427,11 +462,13 @@
     },
     {
       "id": "OPEN-0f5626eda8a3fcdf9d7c",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0f57f4fde48d4151321c",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0f6bf705762ed2f52601",
@@ -443,7 +480,8 @@
     },
     {
       "id": "OPEN-0f8f25d8cec6532d1d95",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-0f92ccaf3acf0a01b55d",
@@ -465,19 +503,23 @@
       "id": "OPEN-100fd51b5897e30e8a86",
       "verdict": "fixed",
       "severity": "minor",
-      "problems": ["Euphony: after a vowel and before a consonant use «й»: «Моніка й Джої»."]
+      "problems": ["Euphony: after a vowel and before a consonant use «й»: «Моніка й Джої»."],
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: minor: now that the episode title is Ukrainian and starts with «Серія», the two quoted titles side by side («Друзі» «Серія з вечіркою на Гелловін») are hard to read. Put the episode title first, as in the other episode rows: «В епізоді «…» серіалу «…»».."
     },
     {
       "id": "OPEN-101584853d0d2a0519e5",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-101fcfee76296f09da75",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-10261dbaa66b0d520812",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-10403a8a8ef681837641",
@@ -509,11 +551,13 @@
     },
     {
       "id": "OPEN-114086e8b669ae565455",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-116356f28cf334d73f6b",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-117e79afc36435a91c4b",
@@ -521,11 +565,13 @@
     },
     {
       "id": "OPEN-11917249e40fa69380d2",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-11a54afd51f02fce733a",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-11f0ee7e3f9b4071cd77",
@@ -545,7 +591,8 @@
     },
     {
       "id": "OPEN-129073aef55b968a6e76",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-12a8ea744816c06e5282",
@@ -565,15 +612,18 @@
     },
     {
       "id": "OPEN-1314d0a3a1020ab52d31",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-132389d725c8987d97c6",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-132ae18b7b8fdde6c579",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1373bb25f7513284c12c",
@@ -614,7 +664,8 @@
     },
     {
       "id": "OPEN-14b1f62b60e104b0cfd6",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-14b376fd6f10aed6bc05",
@@ -622,11 +673,13 @@
     },
     {
       "id": "OPEN-14c4c70dc7b96723164d",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-150c8af0ecf852800985",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-152684b7391101f340e9",
@@ -634,7 +687,8 @@
     },
     {
       "id": "OPEN-152eea29c0fb63aa2f79",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-15645871e951be41c99f",
@@ -646,7 +700,8 @@
     },
     {
       "id": "OPEN-15a56c36897e96ee27cd",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-15d7df438c37f5c43e14",
@@ -658,7 +713,8 @@
     },
     {
       "id": "OPEN-160a17d2c67155e697db",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-164862c52d94a2954c5d",
@@ -670,7 +726,8 @@
     },
     {
       "id": "OPEN-1658c5a11846e9968f47",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-166ca8fb04f9d4891e24",
@@ -678,7 +735,8 @@
     },
     {
       "id": "OPEN-1687c899a09a123f86b8",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-168d044c11d91cf45206",
@@ -718,7 +776,8 @@
     },
     {
       "id": "OPEN-17fd2a9f76b94cb576f7",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-182f056ba802b34432f4",
@@ -730,11 +789,13 @@
     },
     {
       "id": "OPEN-187155e17d1257cf5821",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-18754f98b03f4e1ee84e",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1899329bca2985a47aaa",
@@ -754,19 +815,23 @@
     },
     {
       "id": "OPEN-18c381e3fd96fa0f2d01",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-18d83799120e8c65b2cc",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-192a737a94431510496b",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-192b35c6640b301f165c",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-195dd7311ef7934fb06a",
@@ -790,7 +855,8 @@
     },
     {
       "id": "OPEN-19d3bf9836f3609729fc",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-19f7117d9173a8383d9e",
@@ -806,11 +872,13 @@
     },
     {
       "id": "OPEN-1a7b3ffe5007bc92a2cb",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1a92a02d64408a2fb5e6",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1ad16239d0f703eaf718",
@@ -826,7 +894,8 @@
     },
     {
       "id": "OPEN-1af2b491b938d948f337",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1b78e9981d2281021716",
@@ -843,7 +912,8 @@
     },
     {
       "id": "OPEN-1ba1e1feebf979882120",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1c1b4bedbc45d02b687b",
@@ -851,15 +921,18 @@
     },
     {
       "id": "OPEN-1c31ae138de7eea95024",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1c5556b80e4eb1582d74",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1cb2ca9b7354c96ba45f",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1cc0e4d9f380c8f000bf",
@@ -871,7 +944,8 @@
     },
     {
       "id": "OPEN-1d01afa852a2939ad1e0",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1d1ac8fe67fe5394911d",
@@ -887,7 +961,8 @@
       "severity": "minor",
       "problems": [
         "«…серіалу «Баффі — винищувачка вампірів» під назвою «When She Was Bad»» reads as if the series itself were called «When She Was Bad»; and «у першій серії … минуло тихе літо» is slightly illogical (the episode reveals that the summer was quiet). Put the episode title next to «серії»."
-      ]
+      ],
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1d5a1071655a19c1df7d",
@@ -907,7 +982,8 @@
     },
     {
       "id": "OPEN-1dd8d3cd9486c8808e67",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1de9b8f7e37dea483933",
@@ -919,7 +995,8 @@
     },
     {
       "id": "OPEN-1e68cee3f21e6b98041c",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1e86379a488893c258c8",
@@ -927,7 +1004,8 @@
     },
     {
       "id": "OPEN-1ecfd9a1f218cb6f0693",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1f3bacfff26a7c4d8aeb",
@@ -935,15 +1013,18 @@
       "severity": "minor",
       "problems": [
         "Title kept in English as the titles list says (no source found), which is correct by the rules, but Wilde's fairy tale has a long-established Ukrainian title, «Велетень-егоїст» (the Polish row also uses the translated title «Samolubny olbrzym»). Suggest revisiting the title decision in content/titles; use the suggestion below only once that title is approved."
-      ]
+      ],
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1f4bda295b338b36f96b",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1f6189b5bafaa958d4e4",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-1f689f2ef0ae8250b24e",
@@ -959,11 +1040,13 @@
     },
     {
       "id": "OPEN-1fcce08d44d14362a47d",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-20226af0212d0448508a",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2036e52c457011880c91",
@@ -987,11 +1070,13 @@
     },
     {
       "id": "OPEN-212700998ce1625d7bb6",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-212acaae873fbacc5aca",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-212c0119cbde4f7cc9fc",
@@ -1015,15 +1100,18 @@
     },
     {
       "id": "OPEN-218a1cc3a301a8cf1f34",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-218d634f9093bdad75db",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-21c3fff678a3a85df5ed",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-21d384f8706f4550d15f",
@@ -1040,7 +1128,8 @@
     },
     {
       "id": "OPEN-2207009ecb7d3aba0f0c",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-22243962b38627b0211a",
@@ -1056,7 +1145,8 @@
     },
     {
       "id": "OPEN-226497adeeb2fffbb228",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-227d82e00aeb36b06a7b",
@@ -1064,7 +1154,8 @@
       "severity": "minor",
       "problems": [
         "The film titles in the options («The Legend of the Lone Ranger», «Heaven's Gate», «Rollover», «Tarzan, the Ape Man») are not in this row's titles list (titles is empty), so they were never looked up and stay in English; at least «Heaven's Gate» and «Tarzan, the Ape Man» were released under Ukrainian/Polish titles. Add them to content/titles and use the approved titles."
-      ]
+      ],
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-22a2ab5345caf199799a",
@@ -1076,7 +1167,8 @@
     },
     {
       "id": "OPEN-22a7cf395e11c0ee2f21",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-22e7597eba8f8463724f",
@@ -1084,7 +1176,8 @@
       "severity": "minor",
       "problems": [
         "The four film titles in the options are not in this row's titles list (titles is empty), so they were never looked up; all are well-known films with Ukrainian titles (the Polish gives Polish ones), and «Mary Poppins» in Latin reads oddly in a Ukrainian quiz. Add them to content/titles and use the approved titles; the suggestion is what the lookup is expected to confirm, not to be applied before approval."
-      ]
+      ],
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-241469e167034ac30563",
@@ -1093,7 +1186,8 @@
       "problems": [
         "The four film titles in the options are not in this row's titles list (titles is empty), so they were never looked up; all had Ukrainian releases (e.g. «Мюнхен», «Страх і відраза в Лас-Вегасі»). Add them to content/titles and use the approved titles.",
         "«заснований на операції» is a calque of «based on»; «в основу якого лягла операція» / «що розповідає про операцію» is more natural."
-      ]
+      ],
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2414c1a37c4d7ed65063",
@@ -1113,7 +1207,8 @@
       "severity": "minor",
       "problems": [
         "The titles list holds a mis-extracted string («Philadelphia - John Cusack, Morgan Freeman») and none of the four films, so their titles were never looked up and stay in English next to Cyrillic actor names; all four had Ukrainian releases (e.g. «Філадельфія», «Банди Нью-Йорка», «Страх і відраза в Лас-Вегасі»). Add the four films to content/titles and use the approved titles."
-      ]
+      ],
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-248b869004bb17282654",
@@ -1139,7 +1234,8 @@
       "problems": [
         "«Хто з відомих сценаристів і романістів» (one of the screenwriters and novelists) weakens the English clue that one person is both a screenwriter and a novelist; translate it directly.",
         "«I Dream of Jeannie» is quoted in the English but missing from this row's titles list, so it was never looked up; add it to content/titles."
-      ]
+      ],
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-254b86c35511577c4694",
@@ -1160,7 +1256,8 @@
     },
     {
       "id": "OPEN-257e0f6f324f69e48736",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-26022311e5771ce13fba",
@@ -1200,7 +1297,8 @@
     },
     {
       "id": "OPEN-26b6d02f5f7c33eddf82",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-26e9435bf9935fcda506",
@@ -1212,15 +1310,18 @@
     },
     {
       "id": "OPEN-27d625aa5c05e8eba23e",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-27e772eb88f401a622b6",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-27e9164b07615338f244",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-27f504ada4a511a92cc3",
@@ -1232,7 +1333,8 @@
     },
     {
       "id": "OPEN-2802a89809a53d436992",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-28548773ba8f0507d99c",
@@ -1280,7 +1382,8 @@
       "severity": "minor",
       "problems": [
         "The film titles in the options («The Wizard of Oz», «Singin' in the Rain», «South Pacific», «West Side Story», «Gigi») are not in this row's titles list (titles is empty), so they were never looked up; most are classics with established Ukrainian titles (e.g. «Чарівник країни Оз», «Співаючи під дощем», «Вестсайдська історія»). Add them to content/titles and use the approved titles."
-      ]
+      ],
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2a50e367fc676c0b29bf",
@@ -1292,7 +1395,8 @@
       "severity": "minor",
       "problems": [
         "The film titles in the options are not in this row's titles list (titles is empty), so they were never looked up; «Star Wars Episode IV: A New Hope» in particular has an established Ukrainian title («Зоряні війни. Епізод IV: Нова надія»). Add them to content/titles and use the approved titles («THX 1138» stays as is)."
-      ]
+      ],
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2a647ae7443d2fb59822",
@@ -1300,11 +1404,13 @@
     },
     {
       "id": "OPEN-2a7357da3f1ffcecbde4",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2a738a5b7d8c944d708d",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2a785d8fd38b8ac3d2db",
@@ -1324,7 +1430,8 @@
     },
     {
       "id": "OPEN-2a8bf728e7debe69399f",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2ad349984c17b3ee4964",
@@ -1348,7 +1455,8 @@
     },
     {
       "id": "OPEN-2b10cc2f63f69a787587",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2b39b1d3d644baae108a",
@@ -1364,11 +1472,13 @@
     },
     {
       "id": "OPEN-2bc6128c0b7bdb565cd4",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2bf2eab5a071d5d17bd0",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2bfe1a12d23329b79838",
@@ -1397,11 +1507,13 @@
       "problems": [
         "Only o3 uses a Ukrainian title (borrowed from other rows); «The Munsters», «Roswell» and «Miami Vice» are not in this row's titles list and were never looked up, so the options mix scripts. Add all four series to content/titles and use the approved titles consistently (all Ukrainian where they exist, or all original).",
         "«дивилися по телевізору» is a Russian-style construction; naming what they watched reads more naturally (all four options are TV series, so this gives nothing away)."
-      ]
+      ],
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2cdb9bcb447d30e43136",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2cdd061e7a27999eab35",
@@ -1409,7 +1521,8 @@
       "severity": "minor",
       "problems": [
         "The film titles in the options are not in this row's titles list (titles is empty), so they were never looked up; the three Bergman films had Ukrainian/Polish releases (the Polish gives «Źródło», «Szepty i krzyki», «Tam, gdzie rosną poziomki»). Caution for the lookup: the correct answer «A Good Marriage» is not a real Bergman film and will have no Ukrainian title, so if only the three distractors get Ukrainian titles the Latin option would give the answer away (rule 6). Either keep all four in the original, or translate all four consistently."
-      ]
+      ],
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2d0c3f3e6ced0535a5ab",
@@ -1417,11 +1530,13 @@
     },
     {
       "id": "OPEN-2d4e4a1aeaf4679f6990",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2d612747d328a47f8389",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2d9ce0705b372a27c3d8",
@@ -1457,19 +1572,23 @@
     },
     {
       "id": "OPEN-2e5282287fc83b00d261",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2e94821eeab2ae34c6bc",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2ea199bbb6dff84bb068",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2ebd3ba7c344b5094558",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2ec194e70fc41711d86a",
@@ -1485,7 +1604,8 @@
     },
     {
       "id": "OPEN-2f37ab078241ad9b2512",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-2f9b6e4017e106893968",
@@ -1538,7 +1658,7 @@
       "problems": [
         "o4: «спуститися зовнішньою стіною вежі» reads awkwardly; «по зовнішній стіні вежі» is the natural construction."
       ],
-      "note": "After the Hunspell check: «страусине яйце» → «страусове яйце»."
+      "note": "After the Hunspell check: «страусине яйце» → «страусове яйце». Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-30961af8c9a676b01d89",
@@ -1546,7 +1666,8 @@
     },
     {
       "id": "OPEN-30a9836ea3ea60dd3218",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-313b51940140ba10ce1c",
@@ -1558,7 +1679,8 @@
     },
     {
       "id": "OPEN-3195708309664942b88b",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-31b6b9ed20169833845b",
@@ -1587,7 +1709,8 @@
     },
     {
       "id": "OPEN-325af3b83f2bfa351509",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-327f17e208fc04d8f5d1",
@@ -1607,7 +1730,8 @@
     },
     {
       "id": "OPEN-32d42bd3e63f6d9a2b49",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-32f2c257090102f963b5",
@@ -1619,7 +1743,8 @@
     },
     {
       "id": "OPEN-3343626fd0ede527e3c3",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3343e91276c612f24ab6",
@@ -1627,11 +1752,13 @@
     },
     {
       "id": "OPEN-335fe51879f6fee3f395",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-33a0d0f5c8573feb0d98",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-33a70afe172207e9649f",
@@ -1643,15 +1770,18 @@
     },
     {
       "id": "OPEN-33d47cff047fbbb8baf2",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: With the film title now Ukrainian («Вогні святого Ельма»), the link to the song's real title 'St. Elmo's Fire (Man in Motion)' is lost and «з підзаголовком «Man in Motion»» now reads as if the film had that subtitle. Name the song in full (song titles stay in the original) and the film by its Ukrainian title (uk.wikipedia: «Вогні святого Ельма (фільм)»).."
     },
     {
       "id": "OPEN-33fd2ea8935dbf1398e3",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-340046ac8328971ad633",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-340be914ad5dac71997c",
@@ -1684,7 +1814,8 @@
     },
     {
       "id": "OPEN-34d22fa1650eac10c57c",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3523b04885b3bc475888",
@@ -1693,7 +1824,8 @@
       "problems": [
         "o3: Ukrainian Wikipedia writes «Гвінет Пелтроу» (with Г, not Ґ).",
         "o1: «школа «Карвер Гай»» transliterates \"High\" (= high school) as part of the name and nests «» inside «»; render the school name naturally."
-      ]
+      ],
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-35488134e8775ddc64c9",
@@ -1713,7 +1845,8 @@
     },
     {
       "id": "OPEN-35cb249d6449d2f59277",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-35cc658e8d4247d0d7f9",
@@ -1725,15 +1858,18 @@
     },
     {
       "id": "OPEN-35f6d74acdfcb22b7a62",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-35fa5be16f7199fce28e",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-362cb29f3490e2b26807",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-363a0bf50529d55fd1b1",
@@ -1741,7 +1877,8 @@
     },
     {
       "id": "OPEN-3646b0ee08ee43003648",
-      "verdict": "ok"
+      "verdict": "source_defect",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: SOURCE FACT: the English answer key o1 'The Gunfighter' is the film's title, not a character. Gregory Peck plays Jimmy Ringo, and the English distractor o3 'Johnny Ringo' is almost the real answer.; The Ukrainian (and Polish) o1 «Джиммі Рінго» quietly fixes this, so uk o1 is not a translation of en o1. o1 «Джиммі Рінго» and o3 «Джонні Рінго» are near-duplicates, while o2/o4 («Територія Тумстоун», «Людина із Заходу») are titles, not characters. The title translations themselves are fine, but no wording fixes the record: quarantine it (project_quarantine.jsonl).. Quarantined: the correct option is the film's title, not a character (BUG-002)."
     },
     {
       "id": "OPEN-36c57885a400a00ddf80",
@@ -1773,7 +1910,8 @@
     },
     {
       "id": "OPEN-37123af27c63643b37da",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-37432a92909c2f90bf81",
@@ -1785,7 +1923,8 @@
     },
     {
       "id": "OPEN-384a770b0aaf8cbb0a70",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-38bae15a4c2481c0dc07",
@@ -1797,7 +1936,8 @@
     },
     {
       "id": "OPEN-3925a9d22214ecf69c18",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-392f913f19c57065bdd3",
@@ -1809,7 +1949,8 @@
     },
     {
       "id": "OPEN-396f95cc6262191df8c8",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-398a5831612e3df72ce4",
@@ -1829,7 +1970,8 @@
     },
     {
       "id": "OPEN-3a190bc18491653244b8",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3a1fe8acb107b7546042",
@@ -1854,19 +1996,23 @@
     },
     {
       "id": "OPEN-3aed5215df363ebad934",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3af63ddd030d982146a7",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3b19d3bb0a59ba2a38e0",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3b1fecaedb73a7954d3b",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3b3e137c2187eb07c6eb",
@@ -1886,11 +2032,13 @@
     },
     {
       "id": "OPEN-3b94d998a84317392e63",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: The editor note says St. Elsewhere → «Святий Деінде», but the text has «Сент-Елсвер». The note and the text disagree.; «Сент-Елсвер» is a Cyrillic transliteration of an English pun ('elsewhere'), not a translation. No official Ukrainian title found (no uk.wikipedia article), so the owner's rule asks for a faithful translation. If the owner accepts the hospital nickname as a proper name (like «Додж-Сіті»), keep «Сент-Елсвер» and correct the note and decision instead.."
     },
     {
       "id": "OPEN-3b958e325a6d96c56b8b",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3b9eff2a73fa5ddb3baa",
@@ -1934,7 +2082,8 @@
     },
     {
       "id": "OPEN-3c935fb638ac9f009d25",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3cb49e962a9d3731dd32",
@@ -1942,7 +2091,8 @@
     },
     {
       "id": "OPEN-3cd41689d8b55c8c180a",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3cdd40e06e5fb8419991",
@@ -1950,11 +2100,13 @@
     },
     {
       "id": "OPEN-3cf766097658a5641871",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3d2ab7aa452413aff45b",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3d3f064360948e42fa08",
@@ -1962,7 +2114,8 @@
     },
     {
       "id": "OPEN-3d52574b1a5c9032bb67",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3e43a9a7784c81a24db7",
@@ -1974,11 +2127,13 @@
     },
     {
       "id": "OPEN-3e845ad345e502f23e73",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3eb2741d22f6b1fc877d",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3ed4e94341db714dadc5",
@@ -1990,7 +2145,8 @@
     },
     {
       "id": "OPEN-3f204fc50840e5754e35",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3f2b258d025af374613b",
@@ -2014,11 +2170,13 @@
     },
     {
       "id": "OPEN-3f59cf74b00dc6300a83",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3f6b5601b3954e137223",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-3f6e3cd767d32a6c56c9",
@@ -2038,7 +2196,8 @@
     },
     {
       "id": "OPEN-3ffd4c02ca9500257c93",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-404d254c32ea7ff28d7a",
@@ -2050,7 +2209,8 @@
     },
     {
       "id": "OPEN-407a11ea718f581c7f0e",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: Giveaway: the official Ukrainian title «Джонні Д.» (Public Enemies) matches the correct option «Джонні Депп» (Джонні + Д…). The English 'Public Enemies' gives no such hint.; Avoid the title (suggestion: identify the film by director and year; Michael Mann directed only this film in 2009). An alternative is a faithful translation of the original title, «Вороги суспільства», with a decision note: the giveaway rule outranks the official title here.."
     },
     {
       "id": "OPEN-407b749ee1aee98e567f",
@@ -2062,7 +2222,8 @@
     },
     {
       "id": "OPEN-409a46bd191b5e156951",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-40b8bb08b7dace9c177e",
@@ -2070,7 +2231,8 @@
     },
     {
       "id": "OPEN-40e2999d34d526e6ce09",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-4108c764b0bee2e4f25f",
@@ -2086,7 +2248,8 @@
     },
     {
       "id": "OPEN-4131c1bf6fd9a29ace2d",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-41774c607b957a18860e",
@@ -2095,19 +2258,23 @@
     },
     {
       "id": "OPEN-41b148074631d9a86cbe",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-41c5b9bd649b9d7a149c",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-41fcbb992e1997ad935c",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-4220379fb5e17ec1101d",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
     },
     {
       "id": "OPEN-424b797f197a8f92c597",

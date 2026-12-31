@@ -78,6 +78,12 @@ independent reviewer:
 | `OPEN-1b78e9981d2281021716` | SOURCE FACT: the English places the decommissioning in the "Star Trek" television series, but the Enterprise NCC-1701 is decommissioned (and |
 | `OPEN-257aefaa4f92804aeb95` | SOURCE FACT: the English names no show or film, so «Frank» is undefined and the question cannot be answered or checked (the translator noted |
 
+### Found in the film-001 title update (2026-12-31)
+
+| Record | Problem |
+| --- | --- |
+| `OPEN-3646b0ee08ee43003648` | The correct option is "The Gunfighter", the film's own title, not a character (Gregory Peck plays Jimmy Ringo); the other options mix titles and names. |
+
 ## Evidence
 
 Reviewer findings with the reasoning: `content/review/translations/music-001.json`

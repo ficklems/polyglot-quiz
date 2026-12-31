@@ -448,6 +448,13 @@
   "approved": true
  },
  {
+  "title": "A Visit from St. Nicholas",
+  "uk": "Візит святого Миколая",
+  "pl": "Noc wigilijna",
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): translated."
+ },
+ {
   "title": "A Woman of Paris",
   "uk": "Парижанка",
   "pl": "Paryżanka",
@@ -761,6 +768,13 @@
   "pl": null,
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Oprah Winfrey's morning talk show; translated"
+ },
+ {
+  "title": "Am I Cool or Not",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): a CD album, not a work."
  },
  {
   "title": "Amadeus",
@@ -1202,6 +1216,13 @@
   "pl": "Lepiej być nie może",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "As I Lay Dying",
+  "uk": "Коли я помирала",
+  "pl": "Kiedy umieram",
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): translated; no Ukrainian edition found, «В свою останню годину» copies a Russian title."
  },
  {
   "title": "As You Like It",
@@ -3787,6 +3808,20 @@
   "note": "UA: uk.wikipedia article; PL settled"
  },
  {
+  "title": "Dr. Seuss",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): a pen name."
+ },
+ {
+  "title": "Dr. Strangelove",
+  "uk": "Доктор Стрейнджлав",
+  "pl": "Doktor Strangelove, czyli jak przestałem się martwić i pokochałem bombę",
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): short form of the official title."
+ },
+ {
   "title": "Dracula",
   "uk": "Дракула",
   "pl": "Drakula",
@@ -5222,6 +5257,20 @@
   "approved": true
  },
  {
+  "title": "Godzilla vs. Destoroyah",
+  "uk": "Годзілла проти Руйнівника",
+  "pl": "Godzilla kontra Destruktor",
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): foreign g → г."
+ },
+ {
+  "title": "Godzilla vs. Hedorah",
+  "uk": "Годзілла проти Хедори",
+  "pl": "Godzilla kontra Hedora",
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): foreign g → г."
+ },
+ {
   "title": "GoldenEye",
   "uk": "Золоте око",
   "pl": null,
@@ -5964,6 +6013,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — The Simpsons episode; translated"
  },
  {
+  "title": "Homer vs. Patty and Selma",
+  "uk": "Гомер проти Петті та Сельми",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): Simpsons episode; translated."
+ },
+ {
   "title": "Homestar Runner",
   "uk": "Гоумстар Раннер",
   "pl": null,
@@ -6130,6 +6186,27 @@
   "pl": null,
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Hustle & Flow (2005), distractor; no UA title found; translated; doubtful wording Reviewer: Unsure; decided by the coordinator: transliterated slang; «Метушня і рух» copies the Russian title"
+ },
+ {
+  "title": "I Dream of Jeannie",
+  "uk": "Я мрію про Джинні",
+  "pl": "I Dream of Jeannie",
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): translated."
+ },
+ {
+  "title": "I Married a Witch",
+  "uk": "Я одружився з відьмою",
+  "pl": "Ożeniłem się z czarownicą",
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): translated."
+ },
+ {
+  "title": "I Only Have Eyes for You",
+  "uk": "Я бачу лише тебе",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): Buffy episode; translated."
  },
  {
   "title": "Ice Age",
@@ -7777,6 +7854,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Magnum, P.I. (1980–88); translated"
  },
  {
+  "title": "Magnum, P.I",
+  "uk": "Магнум, приватний детектив",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): as the reviewed entry for Magnum, P.I.."
+ },
+ {
   "title": "Major League",
   "uk": "Вища ліга",
   "pl": "Pierwsza liga",
@@ -8393,6 +8477,20 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — invented distractor; translated"
  },
  {
+  "title": "Mr. Green Jeans",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): a character."
+ },
+ {
+  "title": "Mr. Holland's Opus",
+  "uk": "Опус містера Голланда",
+  "pl": "Symfonia życia",
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): translated."
+ },
+ {
   "title": "Mr. Hollands Opus",
   "uk": "Опус містера Голланда",
   "pl": null,
@@ -8405,6 +8503,13 @@
   "pl": "Pan mamuśka",
   "by": "reviewer",
   "note": "1983 film; filmweb confirms Pan mamuśka; UA Wikipedia title"
+ },
+ {
+  "title": "Mr. Moose",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): a character."
  },
  {
   "title": "Mr. Rogers Neighborhood",
@@ -8428,11 +8533,25 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — invented distractor (The Sixth Sense question); translated"
  },
  {
+  "title": "Mr. Sunshine",
+  "uk": "Містер Саншайн",
+  "pl": "Mr. Sunshine",
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): translated."
+ },
+ {
   "title": "Mr. T and Tina",
   "uk": "Містер Ті й Тіна",
   "pl": null,
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — 1976 ABC sitcom; translated"
+ },
+ {
+  "title": "Mrs. Dalloway",
+  "uk": "Місіс Делловей",
+  "pl": "Pani Dalloway",
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): Ukrainian edition title."
  },
  {
   "title": "Mulan",
@@ -11527,6 +11646,20 @@
   "pl": "Menedżer w bamboszach",
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Australian film Spotswood (1992); suburb name in Cyrillic"
+ },
+ {
+  "title": "St. Elmo's Fire",
+  "uk": "Вогні святого Ельма",
+  "pl": "Ognie św. Elma",
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): uk.wikipedia."
+ },
+ {
+  "title": "St. Elsewhere",
+  "uk": "Сент-Елсвер",
+  "pl": null,
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): the hospital's nickname, transliterated; no Ukrainian title."
  },
  {
   "title": "Stand -Up",
@@ -16879,6 +17012,13 @@
   "pl": null,
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "U.S. Marshals",
+  "uk": "Маршали США",
+  "pl": "Wydział pościgowy",
+  "by": "reviewer",
+  "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): translated; «Служителі закону» copies the Russian title."
  },
  {
   "title": "Ugly Betty",
