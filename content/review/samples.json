@@ -267,5 +267,42 @@
       "The Wings of Eagles",
       "Wagon Train"
     ]
+  },
+  {
+    "id": "S-008",
+    "target": "content/translations/uk/traditions-001.jsonl",
+    "size": 25,
+    "acceptMax": 1,
+    "seed": 677288407,
+    "createdAt": "2026-12-31",
+    "kind": "translations",
+    "population": 401,
+    "items": [
+      "OPEN-1933d85ea07a4ab46eba",
+      "OPEN-21c1a7912b6b1bef6e0c",
+      "OPEN-2be5841865e516d8e256",
+      "OPEN-2c23aaea6e34544a13e4",
+      "OPEN-2d1b5e8040934a5c05fc",
+      "OPEN-3e7ebaf71a4fa3012e73",
+      "OPEN-4d74f44897479931308c",
+      "OPEN-501b6b9e1a9563c6b32f",
+      "OPEN-538005e7a1326ba94a6e",
+      "OPEN-613db101208f42715a93",
+      "OPEN-61c5bed8000dd7d9eb6c",
+      "OPEN-66f640f806f91ecc3172",
+      "OPEN-81a8cbc91ac4a2b8662e",
+      "OPEN-837ad2096ea57a79477c",
+      "OPEN-9ba3d981797cd66fa3b8",
+      "OPEN-a131229ccdda4b41c86b",
+      "OPEN-bc8b0c53b9d11e28c41a",
+      "OPEN-bf6b6a0aa3fba8738b10",
+      "OPEN-ce2c7225c5b340dd5374",
+      "OPEN-d1c1695d3116a2455088",
+      "OPEN-d3b5a4a41b81cf15d513",
+      "OPEN-dcb93929f9c7ae816a4c",
+      "OPEN-e23b85f4679b60c5c752",
+      "OPEN-f498b27402972f4f536c",
+      "OPEN-f6031860702c7f5291b9"
+    ]
   }
 ]

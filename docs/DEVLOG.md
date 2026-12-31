@@ -80,23 +80,23 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
-## 2026-12-31 · Holidays and world records in Ukrainian, parked (branch `feat/traditions-001`)
+## 2026-12-31 · Holidays and world records in Ukrainian (branch `feat/traditions-001`)
 
 ### Done
 
-- **413 questions translated** (`content/translations/uk/traditions-001.jsonl`, status `draft`):
-  all untranslated Holidays & Traditions and World Records questions with options. In
-  Ukrainian these categories have only 6 and 5 playable questions, so no round can start yet.
-  1 skipped (English wordplay). Translator notes: `docs/content-review/traditions-001-notes.md`.
-- **Fact check:** translators flagged 12 questions. An independent agent with web search
-  confirmed 11 defects: 4 with two right answers, 3 wrong keys, 4 false statements (e.g. Modugno
-  won Sanremo four times, not twice). The table is in the notes file.
-
-### Parked
-
-- The independent review did not run: the reviewer agents stopped at the usage limit. Drafts
-  are not served, so the game is unchanged. Next: independent review → apply fixes → quarantine
-  the 11 (BUG-002) → Hunspell → `content:mark-checked` → sample → merge.
+- **413 questions translated** (`content/translations/uk/traditions-001.jsonl`, now `checked`):
+  every untranslated Holidays & Traditions and World Records question with options. Before this,
+  Ukrainian had only 6 and 5 playable questions in these categories. 1 skipped (English
+  wordplay).
+- **Independent review with the owner's new rules** (titles in Ukrainian, rappers and DJs in
+  Latin): 347 ok, 54 fixed (mostly film and book titles the translators had kept in English),
+  12 source defects. 11 were confirmed by an independent fact check with web search, 1 by the
+  reviewer (e.g. Modugno won Sanremo four times, not twice). All 12 quarantined (BUG-002).
+- **Titles:** extraction now also reads Holidays and Records (94 new). An agent decided them:
+  30 works got Ukrainian titles («Різдво Чарлі Брауна», «Книга рекордів Гіннеса»), and 64 are
+  not works (songs, greetings, festivals).
+- Hunspell allowlist (зарубіжних, новолуння, заручальна…). Sample **S-008** (25 of 401) waits
+  for the owner. Translator notes and the fact-check table: `docs/content-review/traditions-001-notes.md`.
 
 ### Overnight session summary (2026-12-31)
 
