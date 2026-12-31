@@ -4,6 +4,44 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · People's names in Ukrainian Cyrillic (branch `feat/names-cyrillic`)
+
+### Done
+
+- **Owner's decisions:** samples S-001 (music translations) and S-002 (titles) had no errors:
+  the 510 music rows and 1,940 titles are approved. People's names are now written in Ukrainian
+  Cyrillic, as Ukrainian Wikipedia writes them, everywhere in the game; bands, songs, albums and
+  brands stay in the original (`original_name_policy.json`, translation guide, checklists).
+- **Text edits overlay** `content/edits/<lang>/*.jsonl` (`textEditSchema`): reviewed changes to
+  the text of served records, same draft → checked → approved flow as translations; until a row
+  is approved the record keeps its current text, so pending edits take nothing away.
+- **579 records edited** (`content/edits/uk/names-001.jsonl`): ten editor agents read the 2,109
+  Ukrainian questions with Latin text; four independent reviewers checked every edit
+  (`NAMES_REVIEW_CHECKLIST.md`): 546 ok, 33 fixed (a genitive in an option, «з Мераєю Кері»,
+  names left in Latin that made the answer stand out by its script, spellings such as
+  «Льюїс Керрол», «Пауло Коельйо»), and one spelling per person across batches. Sample S-003
+  (25 of 538 served) waits for the owner.
+
+### Decisions and why
+
+- **An overlay instead of editing the archive:** the gzip archive stays the source; the edit
+  is reviewable in a pull request and reversible.
+- **Script mixing as a hint:** a Cyrillic answer among Latin people's names (or the reverse)
+  gives it away, so reviewers checked the options as a set. A solo artist among bands still
+  differs in script, as it already does in kind; that stays.
+
+### Verified
+
+- Vitest (API 387 + edits tests, web 80), content-full checks for edits (known ids, review of
+  every checked row, Latin titles kept), lint, typecheck, Prettier.
+
+### Next
+
+- Owner: sample S-003. Some names stay in Latin where reviewers were unsure (sanah in a few
+  questions, DJ names, wrestlers' ring names); film and series titles come from `content/titles`.
+
+---
+
 ## 2026-12-31 · Report a mistake (branch `feat/report-mistake`)
 
 ### Done
