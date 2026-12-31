@@ -1,5 +1,5 @@
 import type { Locator, Page } from '@playwright/test';
-import type { Language } from '@pq/shared';
+import type { Language, ReportReason } from '@pq/shared';
 import {
   correctAnswerText,
   correctMapOptionId,
@@ -208,6 +208,60 @@ export class QuizPage {
   /** "Why: …" under the feedback, when the question has an explanation. */
   get explanation(): Locator {
     return this.page.getByText(text(this.lang, 'quiz.explanation'), { exact: true }).locator('..');
+  }
+
+  /** "Report a mistake", offered after an answer. */
+  get reportButton(): Locator {
+    return this.page.getByRole('button', { name: text(this.lang, 'quiz.reportButton') });
+  }
+
+  /** The same button once the question was reported in this round. */
+  get reportedButton(): Locator {
+    return this.page.getByRole('button', { name: text(this.lang, 'quiz.reportSentButton') });
+  }
+
+  get reportDialog(): Locator {
+    return this.page.getByRole('dialog', { name: text(this.lang, 'quiz.reportTitle') });
+  }
+
+  reportReason(reason: ReportReason): Locator {
+    return this.reportDialog.getByRole('radio', {
+      name: text(this.lang, `quiz.reportReasons.${reason}`),
+    });
+  }
+
+  get reportComment(): Locator {
+    return this.reportDialog.getByLabel(text(this.lang, 'quiz.reportComment'));
+  }
+
+  get reportSendButton(): Locator {
+    return this.reportDialog.getByRole('button', { name: text(this.lang, 'quiz.reportSend') });
+  }
+
+  get reportCancelButton(): Locator {
+    return this.reportDialog.getByRole('button', { name: text(this.lang, 'quiz.reportCancel') });
+  }
+
+  get reportThanks(): Locator {
+    return this.reportDialog.getByRole('status');
+  }
+
+  get reportCloseButton(): Locator {
+    return this.reportDialog.getByRole('button', { name: text(this.lang, 'quiz.reportClose') });
+  }
+
+  get reportError(): Locator {
+    return this.reportDialog.getByRole('alert');
+  }
+
+  /** Opens the report dialog, picks a reason, adds a comment if given and sends. */
+  async report(reason: ReportReason, comment?: string): Promise<void> {
+    return step(`Report the question: ${reason}`, async () => {
+      await this.reportButton.click();
+      await this.reportReason(reason).check();
+      if (comment) await this.reportComment.fill(comment);
+      await this.reportSendButton.click();
+    });
   }
 
   get quitDialog(): Locator {

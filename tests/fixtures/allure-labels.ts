@@ -14,6 +14,8 @@ const FEATURES: Record<string, string> = {
   explanations: 'Explanations after an answer',
   translations: 'Ukrainian translations',
   leaderboard: 'Leaderboard',
+  report: 'Report a mistake',
+  reports: 'Report a mistake',
   topics: 'Topics and health',
   catalog: 'Catalog',
   rounds: 'Rounds',
