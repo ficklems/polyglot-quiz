@@ -86,6 +86,7 @@ quiz-game/
 │   ├── legacy/questions.jsonl    # The 45 questions of milestones 0–2, dataset schema
 │   ├── migrations/               # legacy-duplicate-map.json (retired id → kept id)
 │   ├── titles/                   # Film/series/book titles: candidates.json, titles.json (Wikidata)
+│   ├── translations/uk/, edits/<lang>/   # Reviewed Ukrainian translations and text edits
 │   ├── review/                   # Audit findings used to decide what is served
 │   ├── categories.json, collections.json, sampling_policy.json, original_name_policy.json, …
 │   └── DATA_SOURCES.md, RESEARCH_SOURCES.md, licenses/   # Sources: repo docs only, never in the UI
@@ -228,8 +229,8 @@ Playwright rules (from the official best practices):
   translated. All records are drafts until a separate fact, rights and language review.
 - Sources and licenses live in the repository only (`content/DATA_SOURCES.md` …). No
   sources screen, credits menu or per-question source links in the game.
-- Original names (bands, songs, albums, stage names, brands, meme phrases) are never
-  translated: `content/original_name_policy.json`.
+- Original names (bands, songs, albums, brands, meme phrases) are never translated; people's
+  names are Cyrillic in Ukrainian: `content/original_name_policy.json`.
 - After changing content, run `npm run content:report` and commit `docs/CONTENT_REPORT.md`.
 - New questions written for the project: a plain JSONL file in `content/questions/` (not gzip,
   so pull requests show them), ids with their own prefix (`MUSIC-TS-001`), `reviewStatus:
@@ -251,9 +252,15 @@ draft`, sources per record, a real explanation (not "Correct answer: …") in al
   `content/review/translations/<file>.json`, then `content:mark-checked`. Never mark rows
   checked without that review, and never approve them yourself: `content:sample` draws 25 rows
   for the owner and `content:accept-sample` records her verdict (approved with ≤1 error).
-  Names of bands, songs, albums and artists stay as in the original (spelling errors of the
+  Translators follow `docs/content-review/TRANSLATION_GUIDE.md`. People's names are written in
+  Ukrainian Cyrillic as Ukrainian Wikipedia writes them and declined (owner's decision of
+  2026-12-31); bands, songs, albums and brands stay in the original (spelling errors of the
   archive may be fixed); place names and generic words are translated; wording must not hint at
   the answer (e.g. a feminine noun when options include men).
+- Text changes to served records (e.g. people's names in Cyrillic, spelling fixes in English):
+  `content/edits/<lang>/*.jsonl` rows (`textEditSchema`), never edits of the gzip archive. Same
+  flow as translations (independent review in `content/review/edits/`, `content:mark-checked`,
+  sample, `content:accept-sample`); until approved the record keeps the text it is served with.
 - Defects of the imported questions themselves (wrong answer key, false fact in the prompt):
   quarantine them in `content/review/project_quarantine.jsonl` with the problem and a bug report.
 - Film, series and book titles: `content/titles/`. `content:titles-extract` lists them

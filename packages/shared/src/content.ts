@@ -130,6 +130,36 @@ export const translationOverrideSchema = z.strictObject({
 });
 export type TranslationOverride = z.infer<typeof translationOverrideSchema>;
 
+/**
+ * content/edits/<lang>/*.jsonl: a reviewed change to the text of a record in one language, e.g.
+ * people's names written in Ukrainian Cyrillic (owner's decision, 2026-12-31) or a spelling fix
+ * in the English archive. Until the row is approved the record keeps its current text, so a
+ * pending edit never takes a served question away.
+ */
+export const TEXT_EDIT_REASONS = ['names', 'spelling'] as const;
+const editedTextSchema = z.string().trim().min(1);
+export const textEditSchema = z.strictObject({
+  id: z.string().regex(/^[A-Za-z0-9_-]{3,64}$/),
+  reason: z.enum(TEXT_EDIT_REASONS),
+  prompt: editedTextSchema.optional(),
+  options: z
+    .array(z.strictObject({ id: contentOptionIdSchema, text: editedTextSchema }))
+    .min(1)
+    .optional(),
+  leftItems: z
+    .array(z.strictObject({ id: itemIdSchema, text: editedTextSchema }))
+    .min(1)
+    .optional(),
+  rightItems: z
+    .array(z.strictObject({ id: itemIdSchema, text: editedTextSchema }))
+    .min(1)
+    .optional(),
+  explanation: editedTextSchema.optional(),
+  answerFeedback: editedTextSchema.optional(),
+  status: z.enum(TRANSLATION_STATUSES),
+});
+export type TextEdit = z.infer<typeof textEditSchema>;
+
 export const categorySchema = z.object({
   id: z.string().regex(/^[a-z0-9]+(?:_[a-z0-9]+)*$/),
   name: z.object({ uk: z.string().min(1), en: z.string().min(1), pl: z.string().min(1) }),

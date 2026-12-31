@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';
 import {
@@ -8,6 +8,7 @@ import {
   type Language,
   type QuestionRecord,
   type TranslationOverride,
+  textEditSchema,
   translationOverrideSchema,
 } from '@pq/shared';
 import { DEFAULT_CONTENT_DIR, loadContent, type ContentBundle } from '../src/content/load-content';
@@ -69,8 +70,15 @@ describe('content dataset', () => {
   );
 
   it('never serves Ukrainian machine translation, open flags or profanity', () => {
+    // An imported record (OPEN-*) is served in Ukrainian only with an approved translation.
+    const approved = new Set(
+      translationRows()
+        .filter((r) => r.status === 'approved')
+        .map((r) => r.id),
+    );
     for (const q of served('uk')) {
-      expect(q.record.id.startsWith('OPEN-'), q.record.id).toBe(false);
+      if (q.record.id.startsWith('OPEN-'))
+        expect(approved.has(q.record.id), q.record.id).toBe(true);
     }
     for (const lang of LANGUAGES) {
       expect(served(lang).some((q) => q.record.contentFlags?.includes('profanity'))).toBe(false);
@@ -392,6 +400,56 @@ describe('film, series and book titles (content/titles)', () => {
         !e.notes.some((n) => n.includes('Latin letters')),
     );
     expect(latin.map((e) => e.title)).toEqual([]);
+  });
+});
+
+describe('text edits (content/edits)', () => {
+  const dir = join(DEFAULT_CONTENT_DIR, 'edits');
+  const files = readdirSync(dir).flatMap((lang) =>
+    readdirSync(join(dir, lang)).map((f) => ({ lang, path: join(dir, lang, f) })),
+  );
+  const rows = files.flatMap(({ lang, path }) =>
+    readFileSync(path, 'utf8')
+      .split('\n')
+      .filter((line) => line.trim() !== '')
+      .map((line) => ({ lang, row: textEditSchema.parse(JSON.parse(line)) })),
+  );
+
+  it('apply to known records, with no invalid rows', () => {
+    expect(content.report.edits.unknownIds).toEqual([]);
+    expect(content.report.edits.invalidRows).toEqual([]);
+    expect(content.report.edits.written).toBe(rows.length);
+  });
+
+  it('are checked or approved only with an independent review of every row', () => {
+    const reviewDir = join(DEFAULT_CONTENT_DIR, 'review', 'edits');
+    const reviewed = new Set(
+      existsSync(reviewDir)
+        ? readdirSync(reviewDir).flatMap((f) =>
+            translationReviewSchema
+              .parse(JSON.parse(readFileSync(join(reviewDir, f), 'utf8')))
+              .rows.map((r) => r.id),
+          )
+        : [],
+    );
+    const unreviewed = rows.filter(({ row }) => row.status !== 'draft' && !reviewed.has(row.id));
+    expect(unreviewed.map(({ row }) => row.id)).toEqual([]);
+  });
+
+  it('keep song and album titles the English quotes in names edits', () => {
+    const lost = rows.flatMap(({ lang, row }) => {
+      if (row.reason !== 'names' || !row.prompt) return [];
+      const record = content.questions.find((q) => q.record.id === row.id)!.record;
+      const before = record.localizations[lang as 'uk'].prompt;
+      // A «quoted» Latin title of two or more words is still there after the edit; in
+      // «Title — Author» only the title part counts (the author becomes Cyrillic).
+      return [...before.matchAll(/«([^»]{2,80})»/g)]
+        .map((m) => m[1]!.split(' — ')[0]!)
+        .filter((title) => !/\p{Script=Cyrillic}/u.test(title) && title.includes(' '))
+        .filter((title) => !row.prompt!.includes(title))
+        .map((title) => `${row.id}: ${title}`);
+    });
+    expect(lost).toEqual([]);
   });
 });
 

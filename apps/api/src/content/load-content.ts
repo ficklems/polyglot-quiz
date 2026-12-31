@@ -8,7 +8,9 @@ import {
   collectionSchema,
   EXCLUSION_REASONS,
   explanationOverrideSchema,
+  textEditSchema,
   translationOverrideSchema,
+  type TextEdit,
   type TranslationOverride,
   LANGUAGES,
   questionRecordSchema,
@@ -23,6 +25,7 @@ import {
 } from '@pq/shared';
 import { computeExclusions, emptyFlags, type ReviewFlags } from './exclusions';
 import { withExplanations } from './explanations';
+import { withEdit } from './edits';
 import { withTranslation } from './translations';
 import { exactDuplicateKey, structuralProblems } from './validate';
 
@@ -55,6 +58,14 @@ export type ContentReport = {
     /** Rows for ids that are not in the content (typo, or the record was removed). */
     unknownIds: string[];
     invalidRows: { file: string; line: number; problem: string }[];
+  };
+  edits: {
+    /** Rows in content/edits/<lang>/ that matched a record. */
+    written: number;
+    /** Of those, approved and applied (the rest wait; the record keeps its current text). */
+    approved: number;
+    unknownIds: string[];
+    invalidRows: { file: string; line?: number; problem: string }[];
   };
   translations: {
     /** Rows in content/translations/uk that replaced a record's machine-translated Ukrainian. */
@@ -134,6 +145,39 @@ function loadExplanationOverrides(
     });
   }
   return overrides;
+}
+
+/** content/edits/<lang>/*.jsonl: reviewed text edits per language, by id. */
+function loadTextEdits(
+  dir: string,
+  hash: ReturnType<typeof createHash>,
+  report: ContentReport,
+): Map<Language, Map<string, TextEdit>> {
+  const byLang = new Map<Language, Map<string, TextEdit>>();
+  for (const lang of LANGUAGES) {
+    const folder = join(dir, 'edits', lang);
+    if (!existsSync(folder)) continue;
+    const rows = new Map<string, TextEdit>();
+    for (const name of readdirSync(folder).sort()) {
+      if (!/\.jsonl$/.test(name)) continue;
+      readJsonl(join(folder, name), hash).forEach((raw, index) => {
+        const parsed = textEditSchema.safeParse(raw);
+        const where = { file: `edits/${lang}/${name}`, line: index + 1 };
+        if (!parsed.success) {
+          report.edits.invalidRows.push({
+            ...where,
+            problem: parsed.error.issues[0]?.message ?? 'invalid',
+          });
+        } else if (rows.has(parsed.data.id)) {
+          report.edits.invalidRows.push({ ...where, problem: `repeated id ${parsed.data.id}` });
+        } else {
+          rows.set(parsed.data.id, parsed.data);
+        }
+      });
+    }
+    byLang.set(lang, rows);
+  }
+  return byLang;
 }
 
 function loadTranslationOverrides(
@@ -268,9 +312,11 @@ export function loadContent(dir = DEFAULT_CONTENT_DIR): ContentBundle {
       invalidRows: [],
     },
     translations: { written: 0, approved: 0, unknownIds: [], invalidRows: [] },
+    edits: { written: 0, approved: 0, unknownIds: [], invalidRows: [] },
   };
   const overrides = loadExplanationOverrides(dir, hash, report);
   const translations = loadTranslationOverrides(dir, hash, report);
+  const edits = loadTextEdits(dir, hash, report);
 
   const sources: { path: string; origin: PreparedQuestion['origin'] }[] = [];
   const questionDir = join(dir, 'questions');
@@ -310,7 +356,21 @@ export function loadContent(dir = DEFAULT_CONTENT_DIR): ContentBundle {
           file: 'translations/uk',
           problem: translated.problem,
         });
-      const record = translated.record;
+      let record = translated.record;
+      for (const lang of LANGUAGES) {
+        const edit = edits.get(lang)?.get(record.id);
+        if (!edit) continue;
+        report.edits.written++;
+        // A pending edit changes nothing: the record keeps the text it is served with now.
+        if (edit.status !== 'approved') continue;
+        const applied = withEdit(record, edit, lang);
+        if (applied.problem) {
+          report.edits.invalidRows.push({ file: `edits/${lang}`, problem: applied.problem });
+          continue;
+        }
+        record = applied.record;
+        report.edits.approved++;
+      }
       if (explained.written) report.explanations.written++;
       for (const lang of explained.hidden) report.explanations.hiddenAnswerOnly[lang]++;
       if (seenIds.has(record.id)) {
@@ -356,6 +416,9 @@ export function loadContent(dir = DEFAULT_CONTENT_DIR): ContentBundle {
 
   report.explanations.unknownIds = [...overrides.keys()].filter((id) => !seenIds.has(id));
   report.translations.unknownIds = [...translations.keys()].filter((id) => !seenIds.has(id));
+  report.edits.unknownIds = [...edits.values()].flatMap((rows) =>
+    [...rows.keys()].filter((id) => !seenIds.has(id)),
+  );
 
   for (const q of questions) {
     for (const lang of LANGUAGES) {

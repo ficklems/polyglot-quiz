@@ -3,17 +3,20 @@
  * docs/content-review/samples/<id>.md; the sample is logged in content/review/samples.json.
  *   npm run content:sample -- content/translations/uk/music-001.jsonl
  *   npm run content:sample -- content/titles/titles.json
+ *   npm run content:sample -- content/edits/uk/names-001.jsonl
  */
 import { existsSync, readFileSync } from 'node:fs';
 import { relative, resolve } from 'node:path';
-import { translationOverrideSchema } from '@pq/shared';
+import { textEditSchema, translationOverrideSchema, type Language } from '@pq/shared';
 import { loadContent } from './load-content';
 import {
   SAMPLING_PLAN,
   drawSample,
+  editSampleSheet,
   nextSampleId,
   titleSampleSheet,
   translationSampleSheet,
+  type EditSampleItem,
   type SampleRecord,
 } from './sampling';
 import {
@@ -85,6 +88,50 @@ if (repoPath === TITLES_FILE) {
       links: workLinks(entry, filmweb),
       prompt: byId.get(entry.questionIds[0]!)?.record.localizations.en.prompt,
     })),
+  );
+} else if (repoPath.startsWith('content/edits/')) {
+  const lang = repoPath.split('/')[2] as Language;
+  const rows = readFileSync(path, 'utf8')
+    .split('\n')
+    .filter((line) => line.trim() !== '')
+    .map((line) => textEditSchema.parse(JSON.parse(line)))
+    .filter((r) => r.status === 'checked' && byId.get(r.id)?.exclusions[lang].length === 0);
+  const picked = drawSample(rows, SAMPLING_PLAN.size, seed);
+  sample = { ...base, kind: 'edits', population: rows.length, items: picked.map((r) => r.id) };
+  sheet = editSampleSheet(
+    sample,
+    picked.map((row) => {
+      const record = byId.get(row.id)!.record;
+      const now = record.localizations[lang];
+      const en = record.localizations.en;
+      const changes: EditSampleItem['changes'] = [];
+      const add = (
+        field: string,
+        before?: string | null,
+        after?: string,
+        english?: string | null,
+      ) => {
+        if (after !== undefined && after !== before) {
+          changes.push({
+            field,
+            before: before ?? '—',
+            after,
+            ...(english ? { en: english } : {}),
+          });
+        }
+      };
+      add('prompt', now.prompt, row.prompt, en.prompt);
+      for (const field of ['options', 'leftItems', 'rightItems'] as const) {
+        for (const item of row[field] ?? []) {
+          const text = (list?: { id: string; text: string }[]) =>
+            list?.find((x) => x.id === item.id)?.text;
+          add(`${field} ${item.id}`, text(now[field]), item.text, text(en[field]));
+        }
+      }
+      add('explanation', now.explanation, row.explanation, en.explanation);
+      add('answerFeedback', now.answerFeedback, row.answerFeedback, en.answerFeedback);
+      return { id: row.id, category: record.category, changes };
+    }),
   );
 } else {
   // Only rows that would be served once approved: a quarantined record is not worth a look.
