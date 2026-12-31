@@ -6,10 +6,12 @@ writes them; bands, songs, albums, films, books, brands stay in the original). T
 stored in `content/review/edits/<file>.json`.
 
 ## Input
+
 JSONL, one edited record per line: `{id, category, changes: [{field, before, after, en}]}`:
 each changed field as it is served now (`before`), as edited (`after`) and in English (`en`).
 
 ## Check every row
+
 1. **Only names changed.** Apart from people's names (and the grammar a Cyrillic name needs,
    e.g. «з» → «із», a declined ending) the text is identical. Nothing else reworded, no fact,
    number or answer changed.
@@ -28,6 +30,7 @@ each changed field as it is served now (`before`), as edited (`after`) and in En
 6. **Nothing broken.** No two identical options, no stray Latin letters inside Cyrillic words.
 
 ## Output
+
 JSONL at the path given, one line per input row, in input order:
 `{"id": "...", "verdict": "ok"}` or
 `{"id": "...", "verdict": "fix", "severity": "error" | "minor", "problems": ["…"],

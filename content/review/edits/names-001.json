@@ -1,0 +1,2468 @@
+{
+  "file": "content/edits/uk/names-001.jsonl",
+  "reviewer": "Independent Claude agents (fresh context), four parts",
+  "checklist": "docs/content-review/NAMES_REVIEW_CHECKLIST.md",
+  "reviewedAt": "2026-12-31",
+  "rows": [
+    {
+      "id": "LITERATURE-00016",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-00023",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00025",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00026",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00027",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00028",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00029",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Lewis Carroll: Ukrainian Wikipedia (and Ukrainian editions of Alice) write «Льюїс Керрол», with a single «л» at the end, not «Керролл»."
+      ]
+    },
+    {
+      "id": "LITERATURE-EXT-00030",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00031",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00032",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00033",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00034",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00035",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00036",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00037",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00038",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00039",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00040",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00041",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00042",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00043",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00044",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00045",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00046",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00047",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00048",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00049",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Paulo Coelho: Ukrainian Wikipedia (and Ukrainian editions) write «Пауло Коельйо»; «Коельо» follows the Russian form."
+      ]
+    },
+    {
+      "id": "LITERATURE-EXT-00050",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00051",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00052",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00053",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00054",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00055",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00056",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00057",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00058",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Lewis Carroll: Ukrainian Wikipedia (and Ukrainian editions of Alice) write «Льюїс Керрол», with a single «л» at the end, not «Керролл».",
+        "Paulo Coelho: Ukrainian Wikipedia (and Ukrainian editions) write «Пауло Коельйо»; «Коельо» follows the Russian form."
+      ]
+    },
+    {
+      "id": "LITERATURE-EXT-00059",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00060",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00061",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00062",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00063",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00064",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00065",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00066",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00067",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00068",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Lewis Carroll: Ukrainian Wikipedia (and Ukrainian editions of Alice) write «Льюїс Керрол», with a single «л» at the end, not «Керролл»."
+      ]
+    },
+    {
+      "id": "LITERATURE-EXT-00069",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Paulo Coelho: Ukrainian Wikipedia (and Ukrainian editions) write «Пауло Коельйо»; «Коельо» follows the Russian form."
+      ]
+    },
+    {
+      "id": "LITERATURE-EXT-00070",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00071",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00072",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00073",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00074",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00075",
+      "verdict": "ok"
+    },
+    {
+      "id": "LITERATURE-EXT-00076",
+      "verdict": "ok"
+    },
+    {
+      "id": "MS-0a348ac4d94f9da05a78",
+      "verdict": "ok"
+    },
+    {
+      "id": "MS-2be4e33aa3e21f6ff7ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "MS-34c5f166f6abb229ee09",
+      "verdict": "ok"
+    },
+    {
+      "id": "MS-3bcff9434a93a455bca8",
+      "verdict": "ok"
+    },
+    {
+      "id": "MS-46401467ee79e69e95b7",
+      "verdict": "ok"
+    },
+    {
+      "id": "MS-91f060a9ad4b39eb228d",
+      "verdict": "ok"
+    },
+    {
+      "id": "MS-d14a58bae804a2b80b5b",
+      "verdict": "ok"
+    },
+    {
+      "id": "MS-ea92a6127bf34763b8fb",
+      "verdict": "ok"
+    },
+    {
+      "id": "MS-f55b080c8b804ab13085",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00001",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00002",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00003",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00004",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00005",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00006",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00007",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00008",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00009",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00010",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00011",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00021",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00024",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00025",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00026",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00027",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00028",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00029",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00030",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00031",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00032",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00033",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00034",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00036",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-00043",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00049",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00050",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00057",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00060",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00062",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00067",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00069",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00070",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00077",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00079",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00081",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00082",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00083",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00085",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00086",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00087",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00088",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00089",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00090",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00091",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00092",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00093",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00094",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00095",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00096",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00097",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00100",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00101",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00102",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00103",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00104",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00105",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00106",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00107",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00109",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00110",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00111",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00112",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00117",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00118",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00119",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00120",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00121",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00122",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00124",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00125",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00128",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00129",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00130",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00131",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00141",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00160",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00166",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00167",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00168",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00169",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00171",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00172",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Rule 3: the option and answerFeedback now say «Едита Гурняк», but the served explanation of the same record (content/explanations/music.jsonl, not part of the edit) says «Едита Ґурняк». Use one form; «Гурняк» matches the other edits (MUSIC-EXT-00175, -00196)."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00173",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Rule 5: people's names in two scripts: «Мрозу» is the only Cyrillic option (a distractor), while the solo singer sanah (o4) stays in Latin.",
+        "sanah (stage name of a solo singer, a real person) was left in Latin (editor unsure) while the other singers' names are Cyrillic. This option was not part of the edit. Suggested form «Сана» follows her pronunciation; confirm it against Ukrainian Wikipedia and use one form in every record."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00174",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00175",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00176",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Rule 5: sanah (o2) is the only Latin option among four solo singers, so this distractor stands out by its script.",
+        "sanah (stage name of a solo singer, a real person) was left in Latin (editor unsure) while the other singers' names are Cyrillic. This option was not part of the edit. Suggested form «Сана» follows her pronunciation; confirm it against Ukrainian Wikipedia and use one form in every record."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00177",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00178",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00180",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00181",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Rules 3/5: people's names in two scripts: sanah (o2) stays Latin next to «Давид Подсядло» and «Сильвія Гжещак» (no single option stands out, since the answer Myslovitz is a band in Latin).",
+        "sanah (stage name of a solo singer, a real person) was left in Latin (editor unsure) while the other singers' names are Cyrillic. This option was not part of the edit. Suggested form «Сана» follows her pronunciation; confirm it against Ukrainian Wikipedia and use one form in every record."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00182",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00183",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Rule 5: the correct answer «Кортез» is the only Cyrillic option, while another solo singer, sanah (o3), stays in Latin, so the answer stands out by its script.",
+        "sanah (stage name of a solo singer, a real person) was left in Latin (editor unsure) while the other singers' names are Cyrillic. This option was not part of the edit. Suggested form «Сана» follows her pronunciation; confirm it against Ukrainian Wikipedia and use one form in every record. If Ukrainian Wikipedia keeps sanah in Latin, this question still needs another fix."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00184",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00185",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Rule 5: sanah (o1) is the only Latin option among four solo singers, so this distractor stands out by its script.",
+        "sanah (stage name of a solo singer, a real person) was left in Latin (editor unsure) while the other singers' names are Cyrillic. This option was not part of the edit. Suggested form «Сана» follows her pronunciation; confirm it against Ukrainian Wikipedia and use one form in every record."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00186",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00187",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00188",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Rule 3: «Дарія Зав’ялов» here, but «Дарія Завялов» in the other edits (MUSIC-EXT-00184, -00185) and in the project's own explanation of MUSIC-EXT-00184 («Дарії Завялов»); the same person must be spelled one way."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00189",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Rule 3: «Сильвія Ґжещак» here, but «Сильвія Гжещак» in MUSIC-EXT-00176, -00177, -00181 (and in batch 1). One form is needed; «Г» matches how these edits render g elsewhere (Едита Гурняк, Маргарет, Леді Гага, Глорія Гейнор) and the usual Ukrainian Wikipedia practice. The project's explanation of this record (content/explanations/music.jsonl, not part of the edit) also says «Ґжещак» and must follow the chosen form.",
+        "Rule 3: «Давід Подсядло» (o3) vs «Давид Подсядло» in the other edits and in the explanation of MUSIC-EXT-00182."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00190",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Rules 3/5: the Polish singer Margaret (o4, not part of the edit) is left in Latin, while she is «Маргарет» in MUSIC-EXT-00175, -00184, -00185 (and in batch 1); the only Latin person's name among Cyrillic ones.",
+        "Rule 3: «Сильвія Ґжещак» here, but «Сильвія Гжещак» in MUSIC-EXT-00176, -00177, -00181 (and in batch 1). One form is needed; «Г» matches how these edits render g elsewhere (Едита Гурняк, Маргарет, Леді Гага, Глорія Гейнор) and the usual Ukrainian Wikipedia practice."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00191",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Rule 5: the correct answer «Сарса» is the only Cyrillic option, while another solo singer, sanah (o4), stays in Latin, so the answer stands out by its script.",
+        "sanah (stage name of a solo singer, a real person) was left in Latin (editor unsure) while the other singers' names are Cyrillic. This option was not part of the edit. Suggested form «Сана» follows her pronunciation; confirm it against Ukrainian Wikipedia and use one form in every record. If Ukrainian Wikipedia keeps sanah in Latin, this question still needs another fix."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00193",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00196",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00197",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00198",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00199",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Rule 3: «Давід Подсядло» here, but «Давид Подсядло» in the other edits (MUSIC-EXT-00174, -00181, -00182) and in the project's own explanation of MUSIC-EXT-00182 («альбому Давида Подсядла»); the same person must be spelled one way."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00200",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Rule 3: «Дарія Зав’ялов» here, but «Дарія Завялов» in the other edits (MUSIC-EXT-00184, -00185) and in the project's own explanation of MUSIC-EXT-00184 («Дарії Завялов»); the same person must be spelled one way. Polish «wia» gives «вя» without an apostrophe (cf. Квятковський).",
+        "Rules 3/5: sanah (leftItems l2, not part of the edit) stays in Latin among Cyrillic singers' names. sanah (stage name of a solo singer, a real person) was left in Latin (editor unsure) while the other singers' names are Cyrillic. This option was not part of the edit. Suggested form «Сана» follows her pronunciation; confirm it against Ukrainian Wikipedia and use one form in every record."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00201",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Rule 3: «Сильвія Ґжещак» here, but «Сильвія Гжещак» in MUSIC-EXT-00176, -00177, -00181 (and in batch 1). One form is needed; «Г» matches how these edits render g elsewhere (Едита Гурняк, Маргарет, Леді Гага, Глорія Гейнор) and the usual Ukrainian Wikipedia practice."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00202",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00203",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00204",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00205",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00206",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00207",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00208",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00209",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00210",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00211",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00212",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00213",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00214",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00215",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00216",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00217",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00218",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00219",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00220",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00221",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00222",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Rule 3: the option and answerFeedback now say «Емі Вайнгауз» (Ukrainian Wikipedia form), but the served explanation of the same record (content/explanations/music.jsonl, not part of the edit) says «Емі Вайнгаус»."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00223",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00224",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00225",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00226",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00227",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00228",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Rule 3: the option and answerFeedback now say «Олівія Родріго» (Ukrainian Wikipedia form, also in MUSIC-EXT-00213 and MUSIC-TS-042), but the served explanation of the same record (content/explanations/music.jsonl, not part of the edit) says «Олівії Родріґо»."
+      ]
+    },
+    {
+      "id": "MUSIC-EXT-00229",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00231",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00232",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00233",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00234",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00235",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00236",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00237",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00238",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00241",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00244",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00245",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00247",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00248",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-EXT-00249",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-001",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-002",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-003",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-004",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-005",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-006",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-007",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-008",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-009",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-011",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-012",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-013",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-014",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-015",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-016",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-018",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-019",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-021",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-027",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-028",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-029",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-030",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-031",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-032",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-033",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-035",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-036",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-037",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-038",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-039",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-040",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-041",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-042",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-043",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-044",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-045",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-046",
+      "verdict": "ok"
+    },
+    {
+      "id": "MUSIC-TS-047",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00057ee4368e5456b5b6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00089ca1377be15d95f6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00101566f0fcdd9aefb3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-001de45a2ce49e2fc881",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-001fa9f196bc6dc4a93b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0029afe0afd895d01ffe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0030b9813c7faabfbfb2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0054e753cc68dad8b56b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-007b51eb86871736c99e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-008bd6246b5dfc61e63b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-008d0800146b13be5fba",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Rule 5: «Governor Davis» (o2, a real person: the singer and Louisiana governor Jimmie Davis; not part of the edit) is the only Latin option among Cyrillic people's names, so this distractor stands out by its script. The title needs translating together with the name."
+      ]
+    },
+    {
+      "id": "OPEN-0096985502a7495544aa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00a6c98e374d079b59e7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00c04e3dec664fc6c02b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00c72f4765f9d61ee24a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00d4120903a96b4d6d62",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00d7b3337c24bea3e8d4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00d80a77572be18df0bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-011ffdc197aeea8bedf6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01481fcc115095d7e78f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-015c4394d2935068c162",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01600e45e4edbfa54e67",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-016f3776584d91ffce40",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01a1f369f1d60e383f2b",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Rules 3/5: the question asks for a vocalist and all options are singers, but Meat Loaf (a solo performer's stage name, Ukrainian Wikipedia «Міт Лоуф») and Bon Jovi (here the singer Jon Bon Jovi; the project's explanation of MUSIC-EXT-00210 writes «Джон Бон Джові») stay in Latin, while «Ексл Роуз» (the answer) and «Боно» are Cyrillic. The Latin pair reads like band names, which narrows the choice to the two Cyrillic options. Neither option was part of the edit."
+      ]
+    },
+    {
+      "id": "OPEN-01cac920513df3c2d475",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-021842b84b1b050067bc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0239c5148a405e0c1670",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02429f27b82bf30e23b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-025e9d4b2a2c4ce661e1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02747d77a1775f4d4442",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02b563082002cd4604b0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02d40b68afc9a7d822e0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02f55c10b85379044cdb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0303a30b0b2403acf889",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0305e118d6794ddb08ac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-032c96a189f099495964",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-033be21a936ec177fb92",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0348d94a28ef2bbf9a57",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-035f1fb8a5d0eaed234d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-036a49e1efce3e82acec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03b6f0d6f9cf45db1bb7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03c3a9e2cb03f9bdc46c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Reba McEntire: Ukrainian Wikipedia (as far as I know) writes «Реба Макінтайр», matching the pronunciation MAK-in-tyre; «Макентайр» is a letter-by-letter rendering. Verify and use one spelling everywhere (also OPEN-0a45f5174310c97de258 and the other batches)."
+      ]
+    },
+    {
+      "id": "OPEN-03d27cb197ea1dd8a29c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03d5e7d0f42869653457",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03dcff80dad1f7fafc27",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03e3bade54be0fe5d91c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04539c80e6fd4712ea2b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-047f5201510eb322184c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04ba406fee03172978a6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04d778faa235c1b9d1b9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04e4336b755e31324f55",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04ee0bc8ebfa5f71cceb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04f3dc70821c970f5340",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04f79ee1bc2b4f2d6782",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0518d2098417a49f4391",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0543aa22f54c2f1c3a6c",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Option o2 'Dave (the snake) Sabo' (a real person, the Skid Row guitarist) was left in Latin while the other three people's names were converted, so it is the only Latin option and stands out (rule 5).",
+        "Sabo is pronounced SAY-bo; the nickname can be transliterated like the name."
+      ]
+    },
+    {
+      "id": "OPEN-0563b7d3b7bcf7510559",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Option o3 keeps 'The Edge' in Latin although it is the stage name of a real person (U2's guitarist), now next to «Боно» in the prompt and «Володимира Леніна» in o4; another record in this dataset (OPEN-1a9ecba0c21aaf216613) already writes him «Едж». Same person, same spelling; masculine, so declined after «дружину»."
+      ]
+    },
+    {
+      "id": "OPEN-057b478664bba618d236",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-05847d81dcdd55a7256d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0589d69d407acdf899ef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-05b5895bfd0ef06fc435",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-05da04d036b7e7a6c7db",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0607d406cfdea09f0c36",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-060bc4231900fd471c82",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-062b9566d72f05be5dc5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0633492be100a91d28bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0633f89af7ffa0f2c6e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-065b497915fddd7649cd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-067da4a36e6df2f759a2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-068f054076278a805234",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-06ad7a5f027b26313961",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-06d46e46b00978e2e1cc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-07092adff2412791176f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-070c6f5ebde5f0448662",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-073ab6d1989c529554fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0746bd223d0737113eaa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-078cb580f5d69a1d6056",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-07c16e4cda83e6d01f13",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-07e3f3163130c4426955",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-07f1123560560d863659",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-085d86f527d65e1c0f91",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-088255ca57b28f0a7487",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-08a4c8e52b7533161e9c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-08c38f6a9d701aea79d6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0939c27c81bc3509e8e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-094582e92f224a6d26c6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0967d2efc6f0add19cc7",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Only Bob Marley was converted; the correct answer 'Elephant Man' (stage name of a real Jamaican deejay, a solo performer) stayed in Latin, so the options now mix Latin and Cyrillic people's names and «Боб Марлі» stands out by script (rule 5).",
+        "Convert Elephant Man too (no Ukrainian Wikipedia article known; standard transliteration), in the option and in answerFeedback."
+      ]
+    },
+    {
+      "id": "OPEN-098260e03453704f3da7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0983400d9e6dd9e6b4eb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09ae05febdc02c9c1c48",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09b83c7f57eb86721af4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a09058b43c51e5a76a9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a14611954795919c423",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a351454f2daad6aa73f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a45f5174310c97de258",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Reba McEntire: Ukrainian Wikipedia (as far as I know) writes «Реба Макінтайр» (pronounced MAK-in-tyre), not «Макентайр». Verify and keep one spelling across records (also OPEN-03c3a9e2cb03f9bdc46c)."
+      ]
+    },
+    {
+      "id": "OPEN-0a6823f2176c40efbd69",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a9d49fc210bd9c9a698",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0abe7589a70d35a487c9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0add5deed2b5c760ec96",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ade3c4ed706b29335a1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b1d8ac448c3f3e47ffa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b320c95d3e7c2f96e43",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b3254377336dd5523a3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b7393aff25592036462",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b79de88e241c62a0a91",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b7d41ba9c57b345769d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b9796cfcdf87045c0d1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0bb6774b234dd667d848",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0bc18f7ac1d1a7d71ae4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0bcaf5358b854bbc7274",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c01c75a5d17a8a58265",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c33681894e44fc18ad8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c690adf2bfb0fc5a298",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0cf94437bfb543b67c3e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0d4dfc8086c2f934cd58",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0d9e7e3c5824226e9cbc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0dcd8246909a9d52c929",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0dd4c6ec9f3e8c5efdf3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0dd770a3d703e5fbb384",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e02d5cf29b987205f15",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e067c5bc04f8c3c6182",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e35105c09240666bb76",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e62454494f2429abb8d",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Wrong case: after «роботою з» the instrumental is needed, «з Мераєю Кері», not the genitive/dative «Мераї» (the other two names are correct: Вітні Г’юстон, Аретою Франклін)."
+      ]
+    },
+    {
+      "id": "OPEN-0e751dac7ad1d094aca0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ea7be1e6f079982668a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ebe5ff972e8783f39f3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ec890bb329d40e3141b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ed6c46aa9aa28ce7413",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f1b70dbb6bb8d23b4d4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f37827420d6018725c5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f661bfaeeea3888ca40",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f7d56138be3b8fbc0b6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f82ececec8e2e8c72de",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0fe4d0727bcbc6c9226d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0fef0b9029ec0b201b41",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ff56125b94f2943c56e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1028a859efb46cfa4a3c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-107720c2fd6a429ff017",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-10b1d9781953d1d77d88",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-10d2bdfa77493b0f121e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-10f255ea5c5d62c3dbac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11026685d5581eb97b73",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11258a741b9942a11a1b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1141461914c8b938b1bd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11654ce1754aabd1c1c6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11692233ae0712272d19",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11bac61dc1cc3b60bfee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11c79d00d7d3d5bc6ef0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11e53e10014ed66049d9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11e785abd9500db9cfc5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-121db530f9ad6f94f3d9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-122610b37e9810570973",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1258e29c041b3c27ad53",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1288c6a9b757f5b151f1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12b047ccdb75bf4c02e8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12e172cf8accb8df789c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-132754682693356c5d8b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1389b1b0fe36af9dfdb9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13b43dd9b66135ab1e56",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13f9291b6c6e43d42c74",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-14353b512d877a1bc23d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-143cbac9d31ce7ef0137",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-145eafdea247cf9375a1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1461316406d30a46eba3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-146b75a5dcf7030476da",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1478117c2b58caf45ab1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-14a28aaf5ef8fac685b2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-14d5007cb5e8e1c6fcac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1503f41aa319f11ffc4a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-15598b3bc1092e2ac44b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-15792db2cc53910e54ee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-157a3ac85a7c5b2816e2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1598bd0b9c810e97b229",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-15a1396fc460d82959ed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-15dbfd1847ab814b4005",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-15e5d1c38508d6f9bbab",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-15e9645d5c18ce5dff89",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-164161ef850d477bcbcd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-167f82d5f8616f1cbec2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-16a37d92ff8dfbcf83ae",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Option o2 is in the genitive «Мераї Кері»; options must be in the nominative «Мерая Кері» (as in OPEN-03e3bade54be0fe5d91c)."
+      ]
+    },
+    {
+      "id": "OPEN-16e4a04f122d2b5e11d4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-170271ceef63c85de772",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17380e5308d24c2dada5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1743ab377acf35f20cc1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-174515313c99bc6e9a15",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1749e67b9abf0c208c73",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17585df43f1023942aac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-175c62926b6debbf2142",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1762afb2ec38112c4e1f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1763f4ddbf7ec12e8cb4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17ba9cee5f000454d1f9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17c66196fb254f6783d7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17f049f7237e6913cbcf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1895041e45ce07bd4146",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18aa3e0ceb59c8b23438",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18b660f3d843cf15a89c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18ceecab7bfbf9622051",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18d6018e39d86b864c3a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18d63d7711f9963ff805",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18fef4df0b4353ee1b0d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-19082d0c788da32ff50e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-19257c13dfc210eec24d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-195921aabb388f91c823",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-195bb1dc5442efcee227",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-19b0251d7fc8584ed34d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-19e658722fdedc572a56",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Option o2 «Мераї Кері» uses an oblique-case form of the first name; options must be in the nominative, and Ukrainian Wikipedia (and the other rows of this batch) write «Мерая Кері»."
+      ]
+    },
+    {
+      "id": "OPEN-19e8db8608cb8b24b8aa",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Option o4 «Вінс Велник»: standard Ukrainian transliteration of Welnick is «Велнік» (і, as in «Вінс», «Нік»); «Велник» follows the Russian form."
+      ]
+    },
+    {
+      "id": "OPEN-1a19d15c7c333c8a50af",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a32d9ba7c064d9e6f28",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a3e39b700a28d5ea014",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a67bf776b7d8c731315",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a88f00dc97131d07a8f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a8c7dca26c1d4befc6b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a9ecba0c21aaf216613",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1ac49de7483d75332e4b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1b07259775a8f698e63a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1b09e12c3b092747ad27",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1b1fade148bf0f6da8ac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1b2461a7518ac89ca815",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1b965ac34dcaea839c03",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1b9f21a6dca5b64bd464",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1bc525a31119bf3f9173",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1bd52e469a3dc3a141e6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1bd7128a45c0ffd279d6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c157eb3cb2923ac427a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c44d4250562a9e2f8d0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c4f2c9c8548419c9917",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c5288fe7deb52eea9ce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c57ffb76c213dde9b53",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c6fca2cf8e0d07fe8ff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c7097ffec804517eac8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1ca0d58e1251b997c3c9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1cbb9e41c7fa91523bef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1cbe122e9a60492170f6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1cc18a2c0f6d2d56dafc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1cd5d20bb66a8094ac05",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1cdaad33ccfcb3401711",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d02ab231b47a214be9e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d31d69d724ffd85a8df",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d6d4bee9feae7bb8359",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d8f55e9df1f5a603c28",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1da429c2ff6a3c5fae4d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1da67372e74ab47c1f1e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1de10898a2f37cb6306d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e05f5bb09e6494c4b10",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e075940acf07e47c5e3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e40f49226098d86bccd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e491257e59dc7a22c47",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e51476b3a07a914d11e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e89950e0d39631782e9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1ed4e6e9466b99ed4bf6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1f29f3e04cac55dd01b0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1f5145b848195c7b4cd6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1fcb70d1793b84d01353",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1fcf8a177b5c54511542",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1ff3da60c910412b9d1b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-203f02e5eba92160af01",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-205014731bd1fd161ab8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-205abf054f93e7115f59",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2063b1ff1136162c1581",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-209eb53979f8c1da7ffa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20a34e92d3bbe62c716f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20b1e16b28d762eaf74e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20b25bb767d438707599",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-210479421db72897a734",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2121a17a019825cab9de",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-214974e7e7a2a31ed248",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2153030c423f580a6ed5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2153bea6276f4f83af3a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-216d36a94e40823e3e0d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-21a48bbec7ac3feb6031",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-21a68f4698f8204a618f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-21af7553337c5579bffb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-21cd0c616df4ccf46858",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-21d8249b47e9093dcfdc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-21f2f06ee9d1d36ef4ac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-225f096b87c076f30d8d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22884e9cc104877db1f3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22c8f05e3ee132c8037a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22caae9368b57736fa13",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22e74abb14d76b106f68",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22ebcfcb8bd1559f2f5f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-230646928ecc1315a242",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-230fcb8e037c28c81d73",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-23701afeb8da1e71af04",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-23acd6c5b78383cc9025",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-23b07715c759548f8de8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-23b7317fc4ed1c3238a5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-23bbfb8275753e65fa9b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-23f90d66c2501cca6017",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2414dbf5dbfb01abcae2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-24181ef4f713213964fe",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Option o3 «Дайана Росс» is inconsistent with the rest of the batch and Ukrainian Wikipedia, which write «Даяна Росс» (same person, same spelling)."
+      ]
+    },
+    {
+      "id": "OPEN-242644de7ebfa27d4ee4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-24515afd5eeba3124267",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-246e64c5100918785bb6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-24b2ed6c13494a5f47b8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-24b36203cd123316b26b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-250ca00aa33f1e0bd3f7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2529ae8eba8c5e9ab333",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2541391a131be4ef4436",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2556af0a7492e46153ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2567e79ffa61b1b5a09c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Option o3 «Дайана Росс» is inconsistent with the rest of the batch and Ukrainian Wikipedia, which write «Даяна Росс» (same person, same spelling)."
+      ]
+    },
+    {
+      "id": "OPEN-256b38c875c54c4701bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-256eb1c2c4ba1d3c47db",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-25786bad50fbef9cdd4b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-257c288ecd6cc8645c9b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-257fdee53cd8c1889d19",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-259cd0e1b43ffd6d05da",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-25af386057dad6c72d89",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-25c8b3cc07902547955d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-25ceb46d8611bc6f6d9e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-25e61b67adc3d65bf78f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-25f17e558f59c02b51e3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-25f80dc2eb3fbd82934a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-260233acfb75d67e71bb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-266b202e5985fc7765c7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-269ee637eee4eec6234e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-26b7201c3e65ca8eb9b9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-26ca89d1a542b42aa306",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-26eec629e095cb2864cf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-26f192ddca7a8edf14de",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-272f756f4ccbea59f082",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-276ddcbe3360a0ec4b37",
+      "verdict": "ok"
+    },
+    {
+      "id": "RES-11e6f287197c27e48403",
+      "verdict": "ok"
+    },
+    {
+      "id": "music-05",
+      "verdict": "ok"
+    },
+    {
+      "id": "music-06",
+      "verdict": "ok"
+    },
+    {
+      "id": "music-09",
+      "verdict": "ok"
+    },
+    {
+      "id": "music-13",
+      "verdict": "ok"
+    }
+  ]
+}

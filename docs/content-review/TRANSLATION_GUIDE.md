@@ -4,11 +4,13 @@ Instructions for whoever translates a batch (phase 7b). The result is reviewed i
 (`TRANSLATION_REVIEW_CHECKLIST.md`), spellchecked, and the owner checks a random sample.
 
 ## What to translate
+
 Each input row has the English prompt and options (the source) and the Polish (a reviewed
 translation, to confirm the meaning). Write the Ukrainian prompt and every option, keeping the
 option ids. The answer must stay exactly the same.
 
 ## Rules
+
 1. **Meaning first.** Same facts, nothing added or lost, still exactly one right answer.
 2. **People's names in Ukrainian Cyrillic** (owner's decision, 2026-12-31): singers, actors,
    directors, writers, scientists, athletes, politicians, any real person, spelled as in Ukrainian
@@ -32,6 +34,7 @@ option ids. The answer must stay exactly the same.
    English is factually wrong (say "SOURCE FACT" and why).
 
 ## Output
+
 JSONL, one line per input row, in input order:
 `{"id": "...", "prompt": "...", "options": [{"id": "o1", "text": "..."}, ...]}` or
 `{"id": "...", "skip": "reason"}`.

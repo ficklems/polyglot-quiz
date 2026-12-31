@@ -82,5 +82,42 @@
       "accepted": true,
       "decidedAt": "2026-12-31"
     }
+  },
+  {
+    "id": "S-003",
+    "target": "content/edits/uk/names-001.jsonl",
+    "size": 25,
+    "acceptMax": 1,
+    "seed": 875015361,
+    "createdAt": "2026-12-31",
+    "kind": "edits",
+    "population": 538,
+    "items": [
+      "LITERATURE-EXT-00031",
+      "LITERATURE-EXT-00035",
+      "LITERATURE-EXT-00071",
+      "MS-34c5f166f6abb229ee09",
+      "MUSIC-00021",
+      "MUSIC-EXT-00085",
+      "MUSIC-EXT-00095",
+      "MUSIC-EXT-00112",
+      "MUSIC-EXT-00118",
+      "MUSIC-EXT-00173",
+      "MUSIC-EXT-00178",
+      "MUSIC-EXT-00181",
+      "MUSIC-TS-004",
+      "OPEN-0054e753cc68dad8b56b",
+      "OPEN-0305e118d6794ddb08ac",
+      "OPEN-04e4336b755e31324f55",
+      "OPEN-0ade3c4ed706b29335a1",
+      "OPEN-145eafdea247cf9375a1",
+      "OPEN-18ceecab7bfbf9622051",
+      "OPEN-1a67bf776b7d8c731315",
+      "OPEN-1a8c7dca26c1d4befc6b",
+      "OPEN-1c5288fe7deb52eea9ce",
+      "OPEN-1c6fca2cf8e0d07fe8ff",
+      "OPEN-210479421db72897a734",
+      "OPEN-24b2ed6c13494a5f47b8"
+    ]
   }
 ]
