@@ -120,7 +120,7 @@
       "problems": [
         "SOURCE FACT: the English prompt ('What movie features a hit song by Bryan Adams?') has two right answers: Don Juan DeMarco (1995) also features Bryan Adams's hit 'Have You Ever Really Loved a Woman?'. The uk (and pl) prompts name '(Everything I Do) I Do It for You', which removes the ambiguity in those languages, but the English text served as is stays ambiguous; the English prompt needs the same fix or the record must be quarantined."
       ],
-      "note": "Sent to the fact check (two agents must agree before quarantine)."
+      "note": "Confirmed by the independent fact check: quarantined (BUG-002)."
     },
     {
       "id": "OPEN-078e776113d5d57f8711",
@@ -775,7 +775,7 @@
       "problems": [
         "SOURCE FACT: \"Gypsies, Tramps and Thieves\" was Cher's first SOLO US #1, not her first ever: \"I Got You Babe\" (Sonny & Cher) topped the Billboard Hot 100 in 1965. The Ukrainian «першим у кар’єрі хітом №1» repeats the false claim (an English text edit to 'first solo #1' would make the record correct)."
       ],
-      "note": "Sent to the fact check (two agents must agree before quarantine)."
+      "note": "Confirmed by the independent fact check: quarantined (BUG-002)."
     },
     {
       "id": "OPEN-2b6f8396f1409ff03adb",
@@ -904,12 +904,12 @@
     },
     {
       "id": "OPEN-2de3fd1018af7df06d38",
-      "verdict": "source_defect",
+      "verdict": "ok",
       "severity": "error",
       "problems": [
         "SOURCE FACT: \"Tears in Heaven\" was released and charted in 1992 (No. 2 on the Billboard Hot 100 in early 1992); 1993 is the year of its Grammy wins, so 'had a major hit in 1993' is wrong. The answer (Eric Clapton) stays unique."
       ],
-      "note": "Sent to the fact check (two agents must agree before quarantine)."
+      "note": "Flagged as a source error; the independent fact check found the question fine."
     },
     {
       "id": "OPEN-2def6759ffbb32be6c21",
