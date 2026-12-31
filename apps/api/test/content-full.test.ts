@@ -471,6 +471,10 @@ const LOCALIZED_TITLES: Record<string, string> = {
   Rosie: 'Розі',
   'Mr. Bean': 'містера Біна',
   Iliad: 'Іліада',
+  // Festivals and customs, not works.
+  'Sundance Film Festival': 'Санденс',
+  'La Tomatina': 'Томатіна',
+  'Urn of Fate': 'урна долі',
 };
 
 /** Approved Ukrainian titles of films, series and books (content/titles), by English title. */
