@@ -19,11 +19,13 @@ translation you can use to confirm the meaning. `uk` is what you review.
    no fact changed (names, years, numbers, places), nothing lost or added, the question still has
    exactly one right answer (`correctOptionId`) and does not become ambiguous.
 2. **Options match by id.** `uk.options.oN` is the translation of `en.options.oN`.
-3. **Names stay original.** Names of bands, artists, songs, albums, stage names and brands are
-   NOT translated or transliterated: they stay exactly as in English, in Latin letters
-   (e.g. «Meat and Potato Man», Alan Jackson, The Beatles). Song/album titles are in «…» quotes.
-   Generic words (rock, jazz, guitar, orchestra, Grammy award) ARE translated into Ukrainian.
-   A person's well-established Ukrainian spelling (Моцарт, Бетховен, Чайковський) is also fine.
+3. **Names.** Real people's names (singers, actors, writers, any real person, also stage names
+   of solo performers) are in **Ukrainian Cyrillic**, as Ukrainian Wikipedia writes them, and
+   declined to fit the sentence («альбом Майкла Джексона», «пісня Тейлор Свіфт»); Latin only
+   where Ukrainian Wikipedia keeps it (50 Cent). Bands and groups (also duos named after people),
+   songs, albums, singles and brands stay exactly as in English, in Latin letters; song and album
+   titles are in «…». Generic words (rock, jazz, guitar, Grammy award) are translated. Options
+   must not mix Latin and Cyrillic people's names so that one stands out.
 4. **Fixed options.** True/False → «Правда» / «Неправда»; Yes/No → «Так» / «Ні», and a yes/no
    prompt is phrased as a question.
 5. **Ukrainian language.** Correct spelling and grammar (cases, agreement, verb aspect), natural

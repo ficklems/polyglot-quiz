@@ -1,5 +1,5 @@
 {
-  "rule": "Keep original song, album, single, band and stage names unchanged in all three languages. Translate question prose, explanations and generic answers, not artist names or original music titles. Preserve diacritics, punctuation and official spelling. For Ukrainian and Polish original names preserve native-script spelling rather than romanization. Do not treat untranslated title/name options as a translation defect. For film and book titles, use an established localized release title when available, optionally with original title; do not literal-translate on guesswork. Source spelling and title ambiguity still require review.",
+  "rule": "Keep original song, album, single and band names unchanged in all three languages (bands also when named after people, e.g. Simon & Garfunkel). People's names: in Ukrainian, real people (singers, actors, directors, writers, any real person, including stage names of solo performers) are written in Ukrainian Cyrillic as Ukrainian Wikipedia writes them and declined as Ukrainian grammar needs (owner's decision, 2026-12-31); Latin only where Ukrainian Wikipedia keeps it. English and Polish keep people's names in Latin script. Translate question prose, explanations and generic answers. Preserve diacritics, punctuation and official spelling of original titles. For film and book titles, use the established localized release title (content/titles/), never a literal translation. Source spelling and title ambiguity still require review.",
   "appliesTo": [
     "prompts",
     "options",
@@ -9,5 +9,6 @@
     "answer_feedback"
   ],
   "automaticHeuristic": "Only aligned English/Polish name-like options or matching quoted title spans are automatically restored; ambiguous records are flagged, not certified.",
-  "doNot": "Never change correct option IDs when only editing names. No lyrics or quoted song content."
+  "doNot": "Never change correct option IDs when only editing names. No lyrics or quoted song content.",
+  "changed": "2026-12-31: people's names in Ukrainian Cyrillic (previously kept in the original)"
 }

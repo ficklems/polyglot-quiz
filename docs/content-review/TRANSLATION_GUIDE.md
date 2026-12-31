@@ -1,0 +1,37 @@
+# Translating imported questions into Ukrainian
+
+Instructions for whoever translates a batch (phase 7b). The result is reviewed independently
+(`TRANSLATION_REVIEW_CHECKLIST.md`), spellchecked, and the owner checks a random sample.
+
+## What to translate
+Each input row has the English prompt and options (the source) and the Polish (a reviewed
+translation, to confirm the meaning). Write the Ukrainian prompt and every option, keeping the
+option ids. The answer must stay exactly the same.
+
+## Rules
+1. **Meaning first.** Same facts, nothing added or lost, still exactly one right answer.
+2. **People's names in Ukrainian Cyrillic** (owner's decision, 2026-12-31): singers, actors,
+   directors, writers, scientists, athletes, politicians, any real person, spelled as in Ukrainian
+   Wikipedia (Майкл Джексон, Тейлор Свіфт, Мадонна) and declined to fit the sentence («альбом
+   Майкла Джексона»); keep Latin only if Ukrainian Wikipedia does (50 Cent). Options stand alone:
+   nominative.
+3. **Original names stay as they are:** bands and groups (also duos named after people), songs,
+   albums, singles, brands, companies. Song and album titles go in «…». Fix an obvious spelling
+   error of the English archive (Creedance → Creedence) when the Polish has it right.
+4. **Films, series and books:** use the Ukrainian title given in the row's `titles` (approved
+   titles); with no title given, keep the original in «…». Never translate a title literally.
+5. **Place names and generic words are translated** (Ліверпуль, капоейра, «Ґреммі» за найкращий
+   новий виконавець).
+6. **Fixed options:** True/False → «Правда» / «Неправда»; Yes/No → «Так» / «Ні», with the prompt
+   phrased as a question.
+7. **No hints.** Don't let grammar reveal the answer: no feminine «співачка» when options include
+   men, no case ending that fits one option only; use «Хто…?», «Кого…?», «зірка», «виконавець».
+8. **Natural modern Ukrainian:** no russisms or calques («брати участь», «протягом», «є», not
+   «приймати участь», «на протязі», «являється»), Ukrainian quotes «…», apostrophe ’.
+9. **Skip** a row built on lyrics or film quotes, one that needs audio or a picture, and one whose
+   English is factually wrong (say "SOURCE FACT" and why).
+
+## Output
+JSONL, one line per input row, in input order:
+`{"id": "...", "prompt": "...", "options": [{"id": "o1", "text": "..."}, ...]}` or
+`{"id": "...", "skip": "reason"}`.
