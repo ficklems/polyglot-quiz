@@ -1,0 +1,263 @@
+{
+  "file": "content/edits/en/spelling-001.jsonl",
+  "reviewer": "Found by the independent reviewers of the music-001 translations; every fix checked again by a separate independent agent (fresh context), whose additions were applied",
+  "checklist": "Spelling fixes only: correct spelling of the real name, no change of the correct option, nothing else misspelled in the touched text",
+  "reviewedAt": "2026-12-31",
+  "rows": [
+    {
+      "id": "OPEN-008d0800146b13be5fba",
+      "verdict": "ok",
+      "problems": [
+        "Source typo copied from English: o1 'Jimmie Rogers' should be 'Jimmie Rodgers' (Polish has it right)."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-0109e4cef660b0176c2e",
+      "verdict": "ok",
+      "problems": [
+        "Source typo copied from English: the '&' is missing in the o3 and o4 band names (Polish: 'Bo Donaldson & The Heywoods', 'Joe Lagalante & Stinkfinger')."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-02b563082002cd4604b0",
+      "verdict": "ok",
+      "problems": [
+        "Source typo copied from English: o3 'Mind, Body Soul' is missing the '&' (album: 'Mind, Body & Soul', as in Polish)."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-0303a30b0b2403acf889",
+      "verdict": "ok",
+      "problems": [
+        "Source typo copied from English: stray space before the hyphen in o3 'Suzana Hernandez -Ramirez' (Polish fixed it)."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-033fbf12713a068ebbd0",
+      "verdict": "ok",
+      "problems": [
+        "Source typo copied from English: o2 is missing the '&' ('Gladys Knight & The Pips', as in Polish)."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-03d5e7d0f42869653457",
+      "verdict": "fixed",
+      "problems": [
+        "Source typo copied from English: o1 'Right Were You Want Me' should be 'Right Where You Want Me'; o4 'Shes No You' is missing the apostrophe (Polish has both right).",
+        "Second review: o1 fix 'Right Where You Want Me' is correct, but distractor o4 'Shes No You' still lacks the apostrophe (She's No You); fixing only the correct option makes it the one clean title."
+      ],
+      "note": "Applied the second reviewer's fuller fix.",
+      "severity": "minor"
+    },
+    {
+      "id": "OPEN-04d778faa235c1b9d1b9",
+      "verdict": "ok",
+      "problems": [
+        "Source typo copied from English: o1 'Charlei Christian' should be 'Charlie Christian' (Polish has it right).",
+        "'за три роки з Benny Goodman' is clipped; 'за три роки співпраці з Benny Goodman' reads naturally."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-0633f89af7ffa0f2c6e5",
+      "verdict": "ok",
+      "problems": [
+        "Source typo copied from English: o2 'Tom Johnes' should be 'Tom Jones' (Polish has it right)."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-06359e9f7f54e674bbd7",
+      "verdict": "fixed",
+      "problems": [
+        "Source typo copied from English: o1 is missing the '&' and o3 'The OJays' is missing the apostrophe (Polish has both right).",
+        "Second review: o1 'Gladys Knight & the Pips' is correct, but distractor o3 'The OJays' still lacks the apostrophe (The O'Jays)."
+      ],
+      "note": "Applied the second reviewer's fuller fix.",
+      "severity": "minor"
+    },
+    {
+      "id": "OPEN-0666dbef4e19eb83d660",
+      "verdict": "ok",
+      "problems": [
+        "Source typo copied from English: o3 is missing the '&' ('England Dan & John Ford Coley', as in Polish)."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-073ab6d1989c529554fc",
+      "verdict": "ok",
+      "problems": [
+        "Source typo copied from English: o2 'e.e. cumings' should be 'e.e. cummings', o3 'Herman Hesse' should be 'Hermann Hesse', o4 'Edmund Spencer' should be 'Edmund Spenser' (Polish has all three right)."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-07eda9e84149a29f80d3",
+      "verdict": "ok",
+      "problems": [
+        "Source typo copied from English: o1 is missing the leading 'The' (title: 'The Long and Winding Road', as in Polish)."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-0e52236906c91db60c3a",
+      "verdict": "ok",
+      "problems": [
+        "Band names in o1–o3 lost the '&' (defect copied from the English source); real names: Lisa Lisa & Cult Jam with Full Force, Wendy & The Dope MCs, Samantha Fox & the Foxettes (Polish has them right)."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-11d804a2d50ee88c706e",
+      "verdict": "ok",
+      "problems": [
+        "o2 'Cornelius Brothers Sister Rose' lacks the '&' (defect copied from the English source); the act is Cornelius Brothers & Sister Rose (Polish has it right)."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-16a37d92ff8dfbcf83ae",
+      "verdict": "ok",
+      "problems": [
+        "o1 'Beyonce' lacks the accent (copied from the English); the stage name is Beyoncé, as spelled in another row of this file and in the Polish."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-17585df43f1023942aac",
+      "verdict": "fixed",
+      "problems": [
+        "Duo names in o1–o3 lost the '&' (defect in the English source): 'Peter Gordon' now looks like one person although the question asks for a duo, while only the wrong o4 'Chad & Jeremy' looks like a duo. Real names: Peter & Gordon, Sam & Dave, Buchner & Garcia (as in the Polish).",
+        "'хітом вона стала не в The Beatles, а в якого дуету' is unidiomatic; needs 'у виконанні'.",
+        "Second review: Peter & Gordon and Sam & Dave are correct, but the 'Pac-Man Fever' duo is Buckner & Garcia (Jerry Buckner), not 'Buchner'; o3 is still misspelled after the fix."
+      ],
+      "note": "Applied the second reviewer's fuller fix.",
+      "severity": "minor"
+    },
+    {
+      "id": "OPEN-177af837a19f2255b742",
+      "verdict": "ok",
+      "problems": [
+        "o4 'Earth, Wind Fire' lacks the '&' (defect copied from the English source); the band is Earth, Wind & Fire.",
+        "Feminine 'стала' agrees with an implied 'пісня'; add the noun."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-17f049f7237e6913cbcf",
+      "verdict": "fixed",
+      "problems": [
+        "o1 'Napoleon the XIV': the act is called Napoleon XIV, without 'the' (error from the English source; Polish has it right). o2 and o4 should follow the same pattern.",
+        "Second review: Fix only drops 'the' from distractor o4; the correct option o1 stays misspelled: the artist is 'Napoleon XIV', not 'Napoleon the XIV'. Fix o1 and o2 the same way (as in Polish) so the options stay consistent. Prompt title is also misspelled: the single is 'They're Coming to Take Me Away, Ha-Haaa!'."
+      ],
+      "note": "Applied the second reviewer's fuller fix.",
+      "severity": "minor"
+    },
+    {
+      "id": "OPEN-18372b4ca0713155bac3",
+      "verdict": "ok",
+      "problems": [
+        "o2 'Green ,Green Grass of Home' has a misplaced comma copied from the English source (Polish has it right)."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-19385cc5c435d951ebdd",
+      "verdict": "ok",
+      "problems": [
+        "o4 'Earth, Wind Fire' lacks the '&' (defect copied from the English source); the band is Earth, Wind & Fire."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-1b09e12c3b092747ad27",
+      "verdict": "ok",
+      "problems": [
+        "Source typo carried over from the English archive; Polish has the correct spelling. o4 the band is 'Dilated Peoples', not 'Dilated People'."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-1c00560adb84c4ddc27e",
+      "verdict": "ok",
+      "problems": [
+        "Source typo carried over from the English archive; Polish has the correct spelling. o1 (correct answer) 'Sir Mix -Alot' should be 'Sir Mix-a-Lot'; o4 'Ice T' should be 'Ice-T'."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-1d8f55e9df1f5a603c28",
+      "verdict": "fixed",
+      "problems": [
+        "Source typo carried over from the English archive; Polish has the correct spelling. o2 should be 'Guns N’ Roses', o3 should be 'Megadeth' (not 'Megadeath').",
+        "Second review: Megadeth fix is correct, but distractor o2 'Guns n Roses' is still misspelled (Guns N' Roses). The prompt's 'Be Chrool to Your Scuel' is the real stylized title, fine."
+      ],
+      "note": "Applied the second reviewer's fuller fix.",
+      "severity": "minor"
+    },
+    {
+      "id": "OPEN-1e05f5bb09e6494c4b10",
+      "verdict": "ok",
+      "problems": [
+        "Source typo carried over from the English archive; Polish has the correct spelling. o2 'Ja-Rul' should be 'Ja Rule'."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-1e51476b3a07a914d11e",
+      "verdict": "ok",
+      "problems": [
+        "Source typo carried over from the English archive; Polish has the correct spelling. o1 (correct answer) is 'Marc Anthony', not 'Mark Anthony'."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-22c8f05e3ee132c8037a",
+      "verdict": "ok",
+      "problems": [
+        "Source typo carried over from the English archive; Polish has the correct spelling. o1 (correct answer) is 'Babatunde Olatunji', not 'Olatinji'."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-250ca00aa33f1e0bd3f7",
+      "verdict": "fixed",
+      "problems": [
+        "Source typo carried over from the English archive; Polish has the correct spelling. o2 should be 'Isn’t It a Pity', o4 'What Is Life'.",
+        "Second review: o4 'What Is Life' is only a capitalization fix; the actual misspelling o2 'Isnt it a Pity' (missing apostrophe) is left: the title is 'Isn't It a Pity'."
+      ],
+      "note": "Applied the second reviewer's fuller fix.",
+      "severity": "minor"
+    },
+    {
+      "id": "OPEN-26c3390c518898a07534",
+      "verdict": "ok",
+      "problems": [
+        "Source typo carried over from the English archive; Polish has the correct spelling. o2 should be 'Gladys Knight & the Pips' (the '&' was dropped)."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-26f7f73efd23051672a0",
+      "verdict": "ok",
+      "problems": [
+        "Source typo carried over from the English archive; Polish has the correct spelling. Album titles are 'The Piper at the Gates of Dawn' (o1, correct answer) and 'The Dark Side of the Moon' (o4)."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    },
+    {
+      "id": "OPEN-26fbf46c56211767c46e",
+      "verdict": "ok",
+      "problems": [
+        "Source typo carried over from the English archive; Polish has the correct spelling. o2 should be 'Static-X'."
+      ],
+      "note": "The fix is the spelling the Polish already uses."
+    }
+  ]
+}

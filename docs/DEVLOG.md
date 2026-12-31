@@ -4,6 +4,32 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · Spelling fixes of the English archive (branch `feat/en-spelling`)
+
+### Done
+
+- **30 English questions get spelling fixes** (`content/edits/en/spelling-001.jsonl`,
+  `reason: spelling`, status `checked`): names of artists, bands, songs and albums the archive
+  misspelled ("Jimmie Rogers" → "Jimmie Rodgers", "Mind, Body Soul" → "Mind, Body & Soul",
+  "Isnt it a Pity" → "Isn't It a Pity"). The reviewers of the music-001 translations found them.
+- **Second independent check** of every fix (`content/review/edits/spelling-en-001.json`): 24
+  ok, 6 incomplete. In those 6, another option of the same question was still misspelled. One
+  fix would have left the correct option as the only clean title, which is a giveaway. The
+  fuller fixes were applied ("The O'Jays", "Guns N' Roses", "Buckner & Garcia", "Napoleon XIV").
+- Sample **S-006** (25 of 30) waits for the owner. Until she accepts it, players see the old
+  text.
+
+### Decisions and why
+
+- **Fix every misspelled option of a question, not just one.** A single clean option among
+  misspelled ones gives the answer away.
+
+### Next
+
+- Owner: S-006. More fixes can come from the next translation batches; they go into a new file.
+
+---
+
 ## 2026-12-31 · First film and TV questions in Ukrainian (branch `feat/film-001`)
 
 ### Done
