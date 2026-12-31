@@ -1,0 +1,70 @@
+{
+  "file": "content/edits/uk/names-002.jsonl",
+  "reviewer": "Independent Claude agent (fresh context)",
+  "checklist": "docs/content-review/NAMES_REVIEW_CHECKLIST.md",
+  "reviewedAt": "2026-12-31",
+  "rows": [
+    {
+      "id": "OPEN-005a7830f2df22b5520e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00a6e6a37f4ec7d397d6",
+      "verdict": "ok",
+      "note": "Rapper/DJ names then restored to the original spelling (owner's decision)."
+    },
+    {
+      "id": "OPEN-04afe71c8c2e973ac44f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-057c46e8e445ae7f93b7",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4 «Алхімік» translates the producer's stage name The Alchemist, while the rule for people with no uk.wiki article is standard transliteration, and uk.wiki transliterates English-word stage names (Флі, Едж), never translates them. It is also inconsistent within the question: «Chairman Hahn» is transliterated («Чермен Ган»), not translated. o1 «Джонатан Девіс» (uk.wiki title) and «Ган» (uk.wiki «Джозеф Ган») are right; all four Cyrillic, answer (o1) does not stand out."
+      ],
+      "note": "Rapper/DJ names then restored to the original spelling (owner's decision)."
+    },
+    {
+      "id": "OPEN-0a12c75b76fdccfad03b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1412ec46396466f96d3c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-16888be621e24b2b1a7f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17ffcfc9aae1a842d763",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1f16f4198267f1876768",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1fb64049e7a3e7a11c6a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ad7d4ac7d729ff17abc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-348350b73a7fcc0066e9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3692eda523ee828e008c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37fddaaad511b18edfde",
+      "verdict": "ok"
+    }
+  ]
+}

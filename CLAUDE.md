@@ -254,7 +254,8 @@ draft`, sources per record, a real explanation (not "Correct answer: …") in al
   for the owner and `content:accept-sample` records her verdict (approved with ≤1 error).
   Translators follow `docs/content-review/TRANSLATION_GUIDE.md`. People's names are written in
   Ukrainian Cyrillic as Ukrainian Wikipedia writes them and declined (owner's decision of
-  2026-12-31); bands, songs, albums and brands stay in the original (spelling errors of the
+  2026-12-31), except rappers and DJs, whose stage and real names stay as in the original
+  (owner's decision of 2026-12-31, 13:11); bands, songs, albums and brands stay in the original (spelling errors of the
   archive may be fixed); place names and generic words are translated; wording must not hint at
   the answer (e.g. a feminine noun when options include men).
 - Text changes to served records (e.g. people's names in Cyrillic, spelling fixes in English):

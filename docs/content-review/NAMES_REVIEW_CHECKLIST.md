@@ -2,7 +2,8 @@
 
 The instructions each independent reviewer gets for name edits (owner's decision of
 2026-12-31: in Ukrainian, names of real people are written in Cyrillic, as Ukrainian Wikipedia
-writes them; bands, songs, albums, films, books, brands stay in the original). The result is
+writes them; rappers and DJs keep their names as in the original; bands, songs, albums, brands
+stay in the original). The result is
 stored in `content/review/edits/<file>.json`.
 
 ## Input

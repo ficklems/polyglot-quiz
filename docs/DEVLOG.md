@@ -4,6 +4,31 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · Names: leftovers in Cyrillic, rappers and DJs in the original (branch `feat/names-002`)
+
+### Done
+
+- **People's names left in Latin are now in Cyrillic** (26 questions: wrestlers «Галк Гоган»,
+  «Родді Пайпер», «Залізний Шейх»; «Ферґі», «Бі Джей Томас», «Літл Річард», Spice Girls
+  nicknames). They were found by two agents and checked by an independent reviewer (3 fixes).
+  Rows already in `names-001` were updated there; 14 new rows are in `names-002`.
+- **Rappers and DJs keep their original names (owner's decision):** stage and real names stay
+  in Latin, not declined (Eminem, Snoop Dogg, Kanye West, Lauryn Hill, Mike Shinoda, Joe Hahn,
+  DJ Screw, Moby, dancehall deejays). Ukrainian rappers keep their Ukrainian names. Agents found
+  39 such names among option texts and fixed 35 questions (prompts, options and two
+  explanations). Rule written into CLAUDE.md, the guide, both checklists and the name policy.
+- **No hints:** where the correct answer would be the only option in its script, the question's
+  other people's options are in Latin too (5 questions, e.g. Lauryn Hill among Diana Ross and
+  Whitney Houston).
+- Small fixes: city options of a Bow Wow question translated; «(First Lady of Song)» gloss
+  removed; «Джо Ган» (h → г).
+
+### Next
+
+- Owner: S-003 (names) now includes these changes; the new `names-002` rows join the next sample.
+
+---
+
 ## 2026-12-31 · «Греммі» and titles always in Ukrainian (branch `fix/titles-and-grammy`)
 
 ### Done

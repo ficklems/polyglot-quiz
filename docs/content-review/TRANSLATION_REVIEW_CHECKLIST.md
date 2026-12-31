@@ -22,7 +22,8 @@ translation you can use to confirm the meaning. `uk` is what you review.
 3. **Names.** Real people's names (singers, actors, writers, any real person, also stage names
    of solo performers) are in **Ukrainian Cyrillic**, as Ukrainian Wikipedia writes them, and
    declined to fit the sentence («альбом Майкла Джексона», «пісня Тейлор Свіфт»); Latin only
-   where Ukrainian Wikipedia keeps it (50 Cent). Bands and groups (also duos named after people),
+   where Ukrainian Wikipedia keeps it (50 Cent). Rappers and DJs keep their names exactly as in
+   English (stage and real names). Bands and groups (also duos named after people),
    songs, albums, singles and brands stay exactly as in English, in Latin letters; song and album
    titles are in «…». Generic words (rock, jazz, guitar, Grammy award) are translated. Options
    must not mix Latin and Cyrillic people's names so that one stands out.

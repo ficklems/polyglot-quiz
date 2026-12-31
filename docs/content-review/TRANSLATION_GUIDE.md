@@ -16,7 +16,8 @@ option ids. The answer must stay exactly the same.
    directors, writers, scientists, athletes, politicians, any real person, spelled as in Ukrainian
    Wikipedia (Майкл Джексон, Тейлор Свіфт, Мадонна) and declined to fit the sentence («альбом
    Майкла Джексона»); keep Latin only if Ukrainian Wikipedia does (50 Cent). Options stand alone:
-   nominative.
+   nominative. **Rappers and DJs are the exception:** their stage and real names stay exactly as in
+   the original (Eminem, DJ Screw, Jay-Z), not declined (owner's decision of 2026-12-31).
 3. **Original names stay as they are:** bands and groups (also duos named after people), songs,
    albums, singles, brands, companies. Song and album titles go in «…». Fix an obvious spelling
    error of the English archive (Creedance → Creedence) when the Polish has it right.

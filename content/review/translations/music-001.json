@@ -74,7 +74,8 @@
     },
     {
       "id": "OPEN-00a6e6a37f4ec7d397d6",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-00c04e3dec664fc6c02b",
@@ -416,7 +417,8 @@
       "problems": [
         "'З ким із них' points back to the artists who did collaborate, which makes no sense; refer to the listed artists instead.",
         "Band name with a plural verb ('Linkin Park ... співпрацювали'); 'гурт Linkin Park ... не співпрацював' is more standard."
-      ]
+      ],
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-05847d81dcdd55a7256d",
@@ -428,7 +430,8 @@
     },
     {
       "id": "OPEN-05b5895bfd0ef06fc435",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-05bd5707dfc4ec3f63d8",
@@ -549,7 +552,8 @@
     },
     {
       "id": "OPEN-07092adff2412791176f",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-070c6f5ebde5f0448662",
@@ -605,7 +609,8 @@
       "problems": [
         "'Що незвичне ... відбувається': idiomatic Ukrainian uses the genitive 'Що незвичного'.",
         "o3 'грає на басу': 'грає на бас-гітарі' is the standard wording."
-      ]
+      ],
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-07c45445c4ef9c9de78d",
@@ -679,7 +684,8 @@
     },
     {
       "id": "OPEN-0967d2efc6f0add19cc7",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-097fa1d57b4107918a54",
@@ -1062,7 +1068,8 @@
     },
     {
       "id": "OPEN-0fef0b9029ec0b201b41",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-0ff56125b94f2943c56e",
@@ -1367,7 +1374,8 @@
     },
     {
       "id": "OPEN-15dbfd1847ab814b4005",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-15e5d1c38508d6f9bbab",
@@ -1553,7 +1561,8 @@
     },
     {
       "id": "OPEN-18aa3e0ceb59c8b23438",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-18b660f3d843cf15a89c",
@@ -1771,7 +1780,8 @@
       "severity": "minor",
       "problems": [
         "Source typo carried over from the English archive; Polish has the correct spelling. o4 the band is 'Dilated Peoples', not 'Dilated People'."
-      ]
+      ],
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-1b1e7ca5a4595f5769a8",
@@ -1977,11 +1987,13 @@
       "severity": "minor",
       "problems": [
         "Source typo carried over from the English archive; Polish has the correct spelling. o2 'Ja-Rul' should be 'Ja Rule'."
-      ]
+      ],
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-1e075940acf07e47c5e3",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-1e08dd929406b1fe47cf",
@@ -2114,7 +2126,8 @@
     },
     {
       "id": "OPEN-205014731bd1fd161ab8",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-205abf054f93e7115f59",
@@ -2155,11 +2168,13 @@
     },
     {
       "id": "OPEN-20b1e16b28d762eaf74e",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-20b25bb767d438707599",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-20f1df9a57931a380ff5",
@@ -2329,7 +2344,8 @@
       "severity": "minor",
       "problems": [
         "Source typo carried over: o1 (correct answer) is spelled 'Jean-Michel Jarre' (with a hyphen)."
-      ]
+      ],
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-23bbfb8275753e65fa9b",
@@ -2361,7 +2377,8 @@
     },
     {
       "id": "OPEN-24181ef4f713213964fe",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-242644de7ebfa27d4ee4",
@@ -2449,7 +2466,8 @@
     },
     {
       "id": "OPEN-257c288ecd6cc8645c9b",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-257fdee53cd8c1889d19",
@@ -2473,7 +2491,8 @@
     },
     {
       "id": "OPEN-25ceb46d8611bc6f6d9e",
-      "verdict": "ok"
+      "verdict": "ok",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
     },
     {
       "id": "OPEN-25e61b67adc3d65bf78f",
