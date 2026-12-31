@@ -91,7 +91,7 @@ export default defineConfig({
       command: 'npm run start -w @pq/api',
       cwd: '..',
       url: `${apiURL}/api/health`,
-      env: { DB_PATH: ':memory:', LOG_LEVEL: 'warn', PORT: '3000' },
+      env: { DB_PATH: ':memory:', LOG_LEVEL: 'warn', PORT: '3000', REPORTS_PER_WINDOW: '10000' },
       reuseExistingServer: !isCI,
       timeout: 60_000,
     },
