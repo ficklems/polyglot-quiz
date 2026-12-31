@@ -30,8 +30,11 @@ JSONL, one title per line:
    - a title the sources give: the release/publication title as you know it. When sources
      disagree, the Wikipedia article usually follows the official title; IMDb often lists
      alternative or TV titles, and older IMDb entries for Ukraine may be unofficial;
-   - `null` = keep the original English title (no Ukrainian/Polish release title, or the work was
+   - Polish `null` = keep the original English title (no Polish release title, or the work was
      released there under its original name, e.g. many Polish releases keep English titles);
+   - Ukrainian: never `null` for a real film, series, cartoon or book (owner's decision of
+     2026-12-31). With no official Ukrainian title, write a faithful Ukrainian translation of the
+     title and start the note with "translated:". `null` only for something that is not a work;
    - a title no source gives, only if you are sure it is the official one (set `ownKnowledge: true`).
      A Ukrainian title must be Ukrainian (not Russian), in Cyrillic, unless the work kept its Latin
      name in Ukraine (then `null`). Write titles exactly as released (capitalization as in Ukrainian

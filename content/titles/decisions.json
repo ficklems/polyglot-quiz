@@ -9661,10 +9661,11 @@
  },
  {
   "title": "Stand By Me",
-  "uk": null,
-  "pl": null,
-  "by": "sources",
-  "approved": true
+  "uk": "Залишся зі мною",
+  "pl": "Stań przy mnie",
+  "by": "owner",
+  "approved": true,
+  "note": "Owner's decision of 2026-12-31: titles of films, series and cartoons are translated; the lookup had matched another work. The 1986 film (Rob Reiner); Ukrainian title as in IMDb/cinematerial akas, Polish as on Filmweb."
  },
  {
   "title": "Star Island",
@@ -9696,10 +9697,11 @@
  },
  {
   "title": "Star Wars",
-  "uk": null,
-  "pl": null,
-  "by": "sources",
-  "approved": true
+  "uk": "Зоряні війни",
+  "pl": "Gwiezdne wojny",
+  "by": "owner",
+  "approved": true,
+  "note": "Owner's decision of 2026-12-31: titles of films, series and cartoons are translated; the lookup had matched another work. Sources: the Ukrainian and Polish titles of the franchise and the 1977 film."
  },
  {
   "title": "Star Wars (1977)",
@@ -12951,10 +12953,11 @@
  },
  {
   "title": "The Scarlet Letter",
-  "uk": null,
+  "uk": "Червона літера",
   "pl": "Szkarłatna litera",
-  "by": "sources",
-  "approved": true
+  "by": "owner",
+  "approved": true,
+  "note": "Owner's decision of 2026-12-31: titles of films, series and cartoons are translated; the lookup had matched another work. Hawthorne's novel (Ukrainian edition: Фабула, 2017, transl. В. Меренкова); the 1926 film is its adaptation."
  },
  {
   "title": "The Scarlet Plague",
@@ -12993,10 +12996,11 @@
  },
  {
   "title": "The Selfish Giant",
-  "uk": null,
-  "pl": null,
-  "by": "sources",
-  "approved": true
+  "uk": "Хлопчик і Велетень",
+  "pl": "Samolubny olbrzym",
+  "by": "owner",
+  "approved": true,
+  "note": "Owner's decision of 2026-12-31: titles of films, series and cartoons are translated; the lookup had matched another work. Wilde's tale; Ukrainian title as in Ukrainian school materials (naurok.com.ua)."
  },
  {
   "title": "The Serpent and the Rainbow",

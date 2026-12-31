@@ -20,10 +20,15 @@ option ids. The answer must stay exactly the same.
 3. **Original names stay as they are:** bands and groups (also duos named after people), songs,
    albums, singles, brands, companies. Song and album titles go in «…». Fix an obvious spelling
    error of the English archive (Creedance → Creedence) when the Polish has it right.
-4. **Films, series and books:** use the Ukrainian title given in the row's `titles` (approved
-   titles); with no title given, keep the original in «…». Never translate a title literally.
-5. **Place names and generic words are translated** (Ліверпуль, капоейра, «Ґреммі» за найкращий
-   новий виконавець).
+4. **Films, series, cartoons and books are always in Ukrainian** (owner's decision of 2026-12-31):
+   use the Ukrainian title given in the row's `titles` (approved titles). If a work has no title
+   there, use its official Ukrainian title (Ukrainian Wikipedia, kino-teatr.ua, publishers) or,
+   when it has none, translate the title faithfully, and say so in a note. Keep the original only
+   where Ukrainian would break the question (it asks about the spelling, or the options differ
+   only in English wording), with a note.
+5. **Place names and generic words are translated** (Ліверпуль, капоейра, «Греммі» за найкращий
+   новий виконавець). Foreign [g] is «г» (Греммі, Гренландія, Чикаго: Правопис 2019, § 122);
+   «ґ» is allowed only in people's names, and there we follow Ukrainian Wikipedia.
 6. **Fixed options:** True/False → «Правда» / «Неправда»; Yes/No → «Так» / «Ні», with the prompt
    phrased as a question.
 7. **No hints.** Don't let grammar reveal the answer: no feminine «співачка» when options include
