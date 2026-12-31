@@ -41,15 +41,18 @@ const normalizeTitle = (s: string) =>
     .replace(/[,.;:?!]+$/, '')
     .trim();
 
-/** A quoted span that reads like a title: short, no sentence inside, starts with a capital or digit. */
-function looksLikeTitle(span: string): boolean {
+/**
+ * A span that reads like a title: short and starting with a capital or digit. A quoted span
+ * must also hold no sentence and no "I"/"you" (lines of dialogue); an option of a question that
+ * asks for a work is a title already ("E.T. the Extra-Terrestrial", "The King and I").
+ */
+function looksLikeTitle(span: string, option = false): boolean {
   const words = span.split(' ');
   return (
     words.length <= 8 &&
     span.length >= 2 &&
     /^[\p{Lu}\p{N}]/u.test(span) &&
-    !/[.!?]\s/.test(span) &&
-    !/\b(I|you|we|my|your)\b/.test(span)
+    (option || (!/[.!?]\s/.test(span) && !/\b(I|you|we|my|your)\b/.test(span)))
   );
 }
 
@@ -57,15 +60,51 @@ function kindsIn(context: string): TitleKind[] {
   return KIND_WORDS.filter(([, re]) => re.test(context)).map(([k]) => k);
 }
 
-const OPTION_TITLES =
+/**
+ * The prompt asks for a work, so the options are titles: "Which 1977 sci-fi classic…",
+ * "In what movie did…", "…a role in which film". Between the question word and the work only
+ * describing words may stand (a year, a name, a genre: "which Disney movie"), so "which
+ * President in the film…" or "what instrument did … play" do not count.
+ */
+const ASKS_FOR_WORK =
+  /\b(?:which|what)\s+(?:of\s+(?:these|the\s+following)\s+)?((?:[\w'-]+\s+){0,4}?)(film|movie|musical|series|show|sitcom|cartoon|anime|novel|book|play|classic)s?\b(?:\s+([\w'-]+))?/gi;
+const DESCRIBING =
+  /^(\d{4}s?|[\p{Lu}][\p{L}'.-]*|animated|tv|television|sci-fi|science|fiction|horror|comedy|historical|classic|cult|silent|live-action|famous|popular|short|feature|war|western|crime|romantic|comic|fantasy|documentary|adventure|action|superhero|teen|holiday|epic|award-winning|oscar-winning|hit|stop-motion|computer-animated|biographical|musical|mystery|thriller|detective|spy|disaster|family|children's|young|adult|graphic|dystopian|satirical)$/u;
+const NOT_THE_WORK =
+  /\b(actor|actress|character|director|year|song|studio|network|channel|company|award|role|star|villain|hero|city|country|episode|season|decade|genre|composer|author|writer|president|singer|band|artist|comedian|notes?|theme|line|scene|quote|host|producer|franchise|icon|legend)s?\b/i;
+/** The first rule (7a): a prompt that starts by asking for a work. Kept so no listed title drops out. */
+const STARTS_WITH_WORK =
   /^(which|what)\s+(?:\d{4}\s+)?(?:(animated|tv|television)\s+)?(film|movie|series|show|sitcom|cartoon|novel|book|play)\b/i;
+/** Generic comparisons whose options are works when the category is film or animation. */
+const COMPARES_WORKS = /^(which (came|was released) (first|earlier)|order from earliest)/i;
+const SCREEN = new Set(['film_tv', 'animation']);
+const OPTION_TYPES = new Set(['multiple_choice', 'emoji', 'order', 'higher_lower']);
+
+function asksForWork(record: QuestionRecord, prompt: string): TitleKind[] | undefined {
+  if (!OPTION_TYPES.has(record.type)) return undefined;
+  const starts = STARTS_WITH_WORK.exec(prompt);
+  if (starts && record.type === 'multiple_choice') return kindsIn(starts[0]);
+  for (const m of prompt.matchAll(ASKS_FOR_WORK)) {
+    const gap = m[1]!.trim().split(/\s+/).filter(Boolean);
+    const kind = m[2]!.toLowerCase();
+    // "Which play" is a work; "what instrument did she play" is not. "Classic" is a noun only
+    // after a description ("sci-fi classic"), not in "what classic line".
+    if (kind === 'play' && gap.length > 0) continue;
+    if (kind === 'classic' && gap.length === 0) continue;
+    // "Which movie star", "which action film character": the answer is not the work.
+    if (m[3] && NOT_THE_WORK.test(m[3])) continue;
+    if (gap.every((w) => DESCRIBING.test(w)) && !NOT_THE_WORK.test(m[1]!)) return kindsIn(m[0]);
+  }
+  if (SCREEN.has(record.category) && COMPARES_WORKS.test(prompt)) return [];
+  return undefined;
+}
 
 /** Titles the English prompts quote, plus options when the prompt asks for a film, show or book. */
 export function titleCandidates(records: readonly QuestionRecord[]): TitleCandidate[] {
   const byTitle = new Map<string, TitleCandidate>();
-  const add = (title: string, kinds: TitleKind[], years: number[], id: string) => {
+  const add = (title: string, kinds: TitleKind[], years: number[], id: string, option = false) => {
     const key = normalizeTitle(title);
-    if (!looksLikeTitle(key)) return;
+    if (!looksLikeTitle(key, option)) return;
     const c = byTitle.get(key) ?? { title: key, kinds: [], years: [], questionIds: [] };
     c.kinds = [...new Set([...c.kinds, ...kinds])].sort();
     c.years = [...new Set([...c.years, ...years])].sort();
@@ -85,11 +124,10 @@ export function titleCandidates(records: readonly QuestionRecord[]): TitleCandid
       const years = [...before.matchAll(/\b(1[89]\d\d|20\d\d)\b/g)].map((y) => Number(y[1]));
       add(m[1]!, kinds, years, record.id);
     }
-    const asks = OPTION_TITLES.exec(prompt);
-    if (asks && record.type === 'multiple_choice') {
-      const kinds = kindsIn(asks[0]);
+    const kinds = asksForWork(record, prompt);
+    if (kinds) {
       for (const option of record.localizations.en.options ?? []) {
-        if (!/^\d+$/.test(option.text)) add(option.text, kinds, [], record.id);
+        if (!/^\d+$/.test(option.text)) add(option.text, kinds, [], record.id, true);
       }
     }
   }

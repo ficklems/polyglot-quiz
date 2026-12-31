@@ -4,6 +4,49 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · Titles from answer options (branch `feat/titles-options`)
+
+### Done
+
+- **Title extraction reads more options.** The first rule took options only when a prompt
+  started with "Which film…". The film-001 translators kept meeting titles it had missed (Mary
+  Poppins, Top Gun, E.T. the Extra-Terrestrial, Munich). Options now count whenever the prompt
+  asks for a work anywhere: "In what movie did…", "…a role in which film", "Which 1977 sci-fi
+  classic". Only describing words may stand between "which" and the work, so "which movie star"
+  and "what instrument did she play" don't count. Generic comparisons in film and animation
+  count too ("Which came first?"). The first rule stays, so no listed title drops out.
+  **852 new titles** (2,815 in all).
+- **Lookup** (`titles.yml` on the branch): sources settled 668 of the new titles (390 found and
+  agreeing, 278 not on Wikidata, which keep the original). 207 were undecided (184 new + 23 old).
+- **Independent review** of the 207 by three agents with a fresh context
+  (`TITLE_REVIEW_CHECKLIST.md`, WebSearch on Filmweb, kino-teatr.ua, Wikipedia): 189 decided
+  (`decisions.json`, `by: reviewer`, 17 from the reviewer's own knowledge, each noted). 18 are
+  unsure and stay drafts, so their original title stays until someone decides.
+- Sample **S-007** (25 of 579 checked titles) waits for the owner.
+
+### Decisions and why
+
+- **A distractor that is not a real work keeps its original title** (`uk/pl: null`, note "not a
+  real work"): no Ukrainian release exists to use.
+- **Wrong matches are fixed through decisions.** The lookup often matched a distractor to the
+  best-known work with that title (Roma → Cuarón instead of Fellini, Passion → De Palma
+  instead of the Buffy episode). The reviewers chose the work the question means and its titles.
+  The decision note names that work.
+
+### Verified
+
+- `titles.test.ts`: 27 passed (new cases for prompts that do and don't ask for a work); content-full,
+  titles-verify: passed.
+
+### Next
+
+- Owner: S-007 and the 18 undecided titles (`docs/content-review/titles.md`, drafts first).
+- Approved titles with a wrong work found by the film-001 reviewers ("Star Wars" matched to
+  another item, so «Зоряні війни» is missing; "Stand By Me" → 2019; "The Scarlet Letter" → 1926
+  film). They need the owner's decision, because she approved them in a sample.
+
+---
+
 ## 2026-12-31 · Spelling fixes of the English archive (branch `feat/en-spelling`)
 
 ### Done
