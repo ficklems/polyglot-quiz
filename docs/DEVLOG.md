@@ -4,6 +4,31 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · Rounds without giveaways (branch `feat/round-giveaways`)
+
+### Done
+
+- **Problem:** in one round, a question could name the answer of another ("…voiced by Eddie
+  Murphy in Shrek" next to "Who voiced Donkey?"). Across the archive there are about 14,000
+  such pairs inside the same subcategory: too many to rewrite, so the round avoids them.
+- **Fix:** after the balanced pick, `avoidGiveaways` swaps a question whose prompt names the
+  answer of a question already in the round (or the reverse) for another one from the same pool,
+  same category first; order and length stay. Short or trivial answers (years, true/false,
+  yes/no) don't count. Prompts and answers per language come from the loaded content.
+- **Measured:** 400 rounds (film, music, animation, literature, EN, seeds 1–100): 31 had a
+  giveaway pair before, 0 after.
+
+### Verified
+
+- Vitest: 7 unit tests (detection, both directions, word boundaries, trivial answers,
+  replacement order and category, no replacement); all API tests (388) pass.
+
+### Next
+
+- The same check for review-mistakes rounds (they take the player's own list).
+
+---
+
 ## 2026-12-31 · People's names in Ukrainian Cyrillic (branch `feat/names-cyrillic`)
 
 ### Done
