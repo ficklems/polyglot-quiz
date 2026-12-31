@@ -109,7 +109,7 @@ Errors always have the shape `{ statusCode, error, message, details? }`.
 | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Records                    | 24,256 imported + 92 written for this project (45 early ones, 15 retired as duplicates; 47 about Taylor Swift)                                             |
 | Categories                 | 31 (e.g. Music, History & Events, Movies & TV, Geography, Memes)                                                                                           |
-| Served in English / Polish | 23,991 each                                                                                                                                                |
+| Served in English / Polish | 23,976 each                                                                                                                                                |
 | Served in Ukrainian        | 2,913 (records with reviewed Ukrainian text; the rest is unrevised machine translation)                                                                    |
 | Verification               | **All drafts.** 499 answers externally confirmed, 22,571 still pending                                                                                     |
 | Explanations ("Why")       | Every Ukrainian question (2,913); 2,981 in English/Polish (the imported OpenTriviaQA set has none); 515 written for the project in `content/explanations/` |

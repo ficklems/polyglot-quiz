@@ -119,5 +119,42 @@
       "OPEN-210479421db72897a734",
       "OPEN-24b2ed6c13494a5f47b8"
     ]
+  },
+  {
+    "id": "S-004",
+    "target": "content/translations/uk/music-002.jsonl",
+    "size": 25,
+    "acceptMax": 1,
+    "seed": 1207198538,
+    "createdAt": "2026-12-31",
+    "kind": "translations",
+    "population": 447,
+    "items": [
+      "OPEN-06458d17a037e8d7ad43",
+      "OPEN-06f9cbe93b64f7eedd0f",
+      "OPEN-1e5113133247ea841e61",
+      "OPEN-205899163c8d3a989541",
+      "OPEN-27e6b4d016a872669a76",
+      "OPEN-2853867e64926a4378c8",
+      "OPEN-295ccb527b939a380094",
+      "OPEN-29e38ca88700ebbae633",
+      "OPEN-2bddffd690184eaba012",
+      "OPEN-2cf3c4fdd1517e891322",
+      "OPEN-2e404f8ac3dfe16cfbe6",
+      "OPEN-2f27559bba15ebd72a00",
+      "OPEN-2f817d56117cb6ef6cc1",
+      "OPEN-2fdae1b5ac4f2f7769c0",
+      "OPEN-3119d950f22877f218fc",
+      "OPEN-311ef96dbc58a82ef4ad",
+      "OPEN-316d8d862a9dc6a726ca",
+      "OPEN-33052c7c3542d097d171",
+      "OPEN-33e2d390b9c19092676d",
+      "OPEN-34136948ad80e392ac5a",
+      "OPEN-344e25dec74846f04d21",
+      "OPEN-3569228e7a64449f8f2b",
+      "OPEN-373156c0f558e04c4820",
+      "OPEN-39228c465dd27ff2c8f1",
+      "OPEN-39e675d1497cd66ebe7c"
+    ]
   }
 ]
