@@ -15,6 +15,12 @@ describe('loadConfig', () => {
     expect(config.corsOrigins).toEqual(['http://a.test', 'http://b.test']);
   });
 
+  it('allows 10 player reports per window unless REPORTS_PER_WINDOW says otherwise', () => {
+    expect(loadConfig({}).reportsPerWindow).toBe(10);
+    expect(loadConfig({ REPORTS_PER_WINDOW: '500' }).reportsPerWindow).toBe(500);
+    expect(() => loadConfig({ REPORTS_PER_WINDOW: '0' })).toThrow();
+  });
+
   it('fails fast on an invalid port', () => {
     expect(() => loadConfig({ PORT: 'abc' })).toThrow();
   });

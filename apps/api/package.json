@@ -7,6 +7,7 @@
   "scripts": {
     "dev": "tsx watch --disable-warning=ExperimentalWarning src/server.ts",
     "start": "tsx --disable-warning=ExperimentalWarning src/server.ts",
+    "reports:list": "tsx --disable-warning=ExperimentalWarning src/reports-cli.ts",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "test": "vitest run",
     "content:report": "tsx src/content/report-cli.ts",
