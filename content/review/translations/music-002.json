@@ -1,0 +1,1956 @@
+{
+  "file": "content/translations/uk/music-002.jsonl",
+  "reviewer": "Independent Claude agents (fresh context), three parts",
+  "checklist": "docs/content-review/TRANSLATION_REVIEW_CHECKLIST.md",
+  "reviewedAt": "2026-12-31",
+  "rows": [
+    {
+      "id": "OPEN-0019eefcc9b9910ad22e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-009719ddfa0da6d9a52d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00d9a032af628c5c8310",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0144148fb357dad49e01",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Pleonasm: 'народився ... уродженець' says 'born' twice; a plain sentence reads more naturally."
+      ]
+    },
+    {
+      "id": "OPEN-01738212bf0c51e4d0df",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01767dd116b9e92fd3e0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-021077c4e0b377f0d7a6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02aada12d744bfe397c2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02b99bdf94e0d2826672",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02ce939aed2ac602d42a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02e1f14ebafc29f3d6a5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03186965d0a272921cfb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-038001b703af2c64f909",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-043b2697ffe6836e36f1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04a8af1e972600c7d13a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-05fdee3e33237dfd815a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0601f3e7d06868c348b2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0603edc67b5242658dba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-061fca36f12948f3d98c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Song titles in the options are not in «…» (rule 3), unlike the other artist+title options in this batch.",
+        "Word order of the prompt is awkward: the question word comes in the middle of the sentence."
+      ]
+    },
+    {
+      "id": "OPEN-06458d17a037e8d7ad43",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-06a1acdb55811f2b2c18",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-06b4c9a7d910dce641f2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-06cd3c75a3044f2a3466",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-06f9cbe93b64f7eedd0f",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o3: 'Russell' is written with a single л in Ukrainian (Рассел, as in Рассел Кроу, Бертран Рассел)."
+      ]
+    },
+    {
+      "id": "OPEN-07704d5c4c93fa935c1e",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the English prompt ('What movie features a hit song by Bryan Adams?') has two right answers: Don Juan DeMarco (1995) also features Bryan Adams's hit 'Have You Ever Really Loved a Woman?'. The uk (and pl) prompts name '(Everything I Do) I Do It for You', which removes the ambiguity in those languages, but the English text served as is stays ambiguous; the English prompt needs the same fix or the record must be quarantined."
+      ],
+      "note": "Sent to the fact check (two agents must agree before quarantine)."
+    },
+    {
+      "id": "OPEN-078e776113d5d57f8711",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-079a60366228a910fd7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-079cb495d681f06f9c5e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-07a74fdf3f87625a4e9f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-07fb4a5ff45089c48f89",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-08c32e1e4b98a59f1585",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0935b26255b79332408d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-097854fdc7fa1466d890",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09ffe963809aca9ff77a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a0dfb7758bf5f787d5c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a4a587d1c857c1763fa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0adbb78835c7d6f62e68",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b17586a374e52aa4353",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c29931410ff347660ef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c5c70b982cfca8da54d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0d657f029cfdb3a66a12",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0dbcc45e72f30f3fc88b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e166565cf3e007cc289",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e5eae956bc64f6e8178",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e6729ccb24c82433a88",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "'з 1981 по 1983 рік' is a calque of Russian 'с ... по ...'; standard Ukrainian is 'з 1981 до 1983 року' (or 'у 1981–1983 роках')."
+      ]
+    },
+    {
+      "id": "OPEN-0eab46a30345a9ad6088",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ec13a485ba0cd5ea718",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ec457054cbad9ad86ed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f727eb582a304b1fe91",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1055804183dff0d143a7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-108d555bbefb9a7680e9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-10cb58910f1301c3dde1",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name spelling: Ukrainian Wikipedia writes Amy Winehouse as «Емі Вайнгаус» (-гаус, matching the pronunciation /haʊs/), not «Вайнгауз»; please verify against uk.wikipedia and use its form."
+      ]
+    },
+    {
+      "id": "OPEN-11412a30026a3ce9b8f3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1169f0576b085d9e1358",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11c33200ce48f8269be0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11ea991e2222b7f3b7e3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12969bf73ebbcde40eaf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12ca2be1bbae613f24e1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13650fe9fc619dbd54ef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1376c57f01262fa3ebf0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-14796ec25791ecbd9a10",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1550949eabeb7daeb7ae",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-164a281005fdeb556ac3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-16717f15065f247fc0bc",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o2 keeps the archive's misspelling 'CanCan'; the Cole Porter musical is 'Can-Can' (archive spelling errors may be fixed)."
+      ]
+    },
+    {
+      "id": "OPEN-169ebe967f538a9fdd7c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o3 'Hello Dolly' is written 'Hello, Dolly!' elsewhere in this batch (OPEN-0d657f029cfdb3a66a12); use the official title consistently."
+      ]
+    },
+    {
+      "id": "OPEN-16b10446f25e61eadfda",
+      "verdict": "ok",
+      "note": "Dismissed: «Ґреммі» kept for consistency with the approved music-001 batch."
+    },
+    {
+      "id": "OPEN-173be32e7b93553430ff",
+      "verdict": "ok",
+      "note": "Dismissed: «Ґреммі» kept for consistency with the approved music-001 batch."
+    },
+    {
+      "id": "OPEN-17a1b46bf12c3c551dad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17a7327dc02ced6e58a8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17cc5f12d89e141dc536",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17d008eade6c59e073c9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17ef5f97b0773787ba3c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-181212dbce8aec0ad336",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name spelling: Ukrainian Wikipedia writes Amy Winehouse as «Емі Вайнгаус» (-гаус, matching the pronunciation), not «Вайнгауз»; verify against uk.wikipedia and keep it consistent across the batch."
+      ]
+    },
+    {
+      "id": "OPEN-185a8103e9e55e09f625",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-189bf34ca200dcbe1a47",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18a432dd052251de3706",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-193833b0e948f530fb02",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-19794ca0700cf91ff4e4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a375520cc2172bc18f9",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o2 keeps the archive's misspelling 'Sweeny Todd'; the musical is 'Sweeney Todd' (archive spelling errors may be fixed)."
+      ]
+    },
+    {
+      "id": "OPEN-1a47a4e321171817b200",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1aef693d462e23af4172",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1b7eef3480bf8d9ef674",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1ba8d013c4a18fae8cd2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1bca46c762afe5c7da1f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1be4bdc08e3bd2f9f0ec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1be9c0f9adacf2d20954",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1bf43b163209f42605e6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c054f08d62bcff0aca9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c34a3a83399fddb7c9b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c3f4fcb7c43bd7174b8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c869aefb0d09d804a34",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1cbcff3da4eb1fe30d66",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1cf92b3e4b8b528b881e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d45209ea9a31f1992d7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d5560af382221c2493a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d56a2f4c8e5bd5273e7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1ddb0fa32baa548f86c3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e5113133247ea841e61",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e6c3316d4df4d440a8b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1fa876ed263a18afec68",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1fbd47407013e9cefd6e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20301cbab189cb52868d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20463b1a347158e54523",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-205899163c8d3a989541",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "'надихаючого' is an active participle in -ючий, a Russian-style form that Ukrainian style guides advise against; use 'надихального' or 'що надихає'."
+      ]
+    },
+    {
+      "id": "OPEN-205d190801d0e80a9d29",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20a01e7f0f51b1f671aa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20a26ad9f5ef23a1395a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20a4262c26faf59cca29",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-223dd4641282dcd932ce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-224fc919cb8643ea2386",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-225a8c959e7e72febbdf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22cbfbd9d6e5a5025ba1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2315b318bb8436b307ac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-23270e6e4da37da9f024",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-233cb4094c4cb9097fa1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-23e0bce5bd71521266cc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-24669944db8d332d81de",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-251a04dfb3bdd7971556",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-255354f5a5e78c50314a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-25d418ad593d6c5ee0ee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-26a4d7f019d59f8f2e14",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-26bc44a43222c0a8d5cc",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4 'Showboat' is the archive's spelling; the musical is 'Show Boat', as it is written elsewhere in this batch (OPEN-04a8af1e972600c7d13a)."
+      ]
+    },
+    {
+      "id": "OPEN-26cd6c2e9e8aa27babd0",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Giveaway: English 'his men' (PL 'swoim ludziom') is neutral, but 'своїх гравців' (his players) tells the player it is a sports team, which points straight to Damn Yankees (a baseball musical) and rules out The Pajama Game (factory workers)."
+      ]
+    },
+    {
+      "id": "OPEN-26d283b24df9f341dc6e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-26e0bc996a858d569210",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2772d425246260a23d45",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2788d80084de078c147f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-278b2755ac6336713ef8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2790492af96a9dead3a3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-27c11262feec05db83ee",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o1 stands out by form: 'Ірокез' is the one established term while the other options are 'Зачіска + people'; in English all four have the same pattern ('The X hairstyle'). Give all four the same shape."
+      ]
+    },
+    {
+      "id": "OPEN-27e6b4d016a872669a76",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-284472a96f0eba6405a7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2848ba0e024e5065bebf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-285342a7c2d96d52174c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2853867e64926a4378c8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-28583bdb5193457244da",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2867b9fdef3c29a521ff",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4 keeps the archive's misspelling 'Songs for the Shepard'; Keith Green's album is 'Songs for the Shepherd' (archive spelling errors may be fixed)."
+      ]
+    },
+    {
+      "id": "OPEN-2897ec99085856890d91",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-28b68da82cb342ded752",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-28c0fea8a90f7ccfefbb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-28cc0ea2a3add896c1a6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-28d07dffc4673f85cdd9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-290158c783b5ad624202",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-290c3679eaae0018fc6b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2914a046c87a9803aba7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-291672237befdd6308ca",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-29260a5ff43c1a112996",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-292c874e4dc0ab225006",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-295ccb527b939a380094",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2995750fa313501e929c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-29a1f82b464eedd6a80e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-29aff0686888dd570991",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-29b2dff203d1c5bce2a8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-29c75f2dcb5ba62ea682",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-29ca8f8660c5df2558a0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-29e38ca88700ebbae633",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-29f34e60c6b09915d01b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a10398ee1b4db4ba9fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a1911e27089a163474d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a2d99f57dfdb288bb55",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a3604034919d04487e0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a3ca3d819a61a0f709b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a6382830c779a85cbd5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2aa2fc93d202204ba247",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2aaba45364e6646f5433",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ad7d4ac7d729ff17abc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2adb1a387cff97530e01",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ade4742243e28ae98f2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b1cf27552451d9ca777",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b1f1c07ddeb8c00f6d8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b246e87af1a22a90573",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b303ec44d619173467c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b44923cff6cd41f9f19",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b48659f70a907b60778",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b580a6721dd306a6398",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b58277b821177ffb52f",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: \"Gypsies, Tramps and Thieves\" was Cher's first SOLO US #1, not her first ever: \"I Got You Babe\" (Sonny & Cher) topped the Billboard Hot 100 in 1965. The Ukrainian «першим у кар’єрі хітом №1» repeats the false claim (an English text edit to 'first solo #1' would make the record correct)."
+      ],
+      "note": "Sent to the fact check (two agents must agree before quarantine)."
+    },
+    {
+      "id": "OPEN-2b6f8396f1409ff03adb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b78081b98b62885b575",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b8a4a11f42f23c6f202",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b9f1dc90ab78ef0db9a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2bdc7cdcb339bcc3d779",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2bdde88e7cf5acfeeeb2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2bddffd690184eaba012",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2bea09b4e909c18c43ec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2c06d65aab8687a9e3d8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2c29bf6dd6f2d3c048e9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2c4cedd62123ea0d8883",
+      "verdict": "ok",
+      "note": "Dismissed: «Ґреммі» kept for consistency with the approved music-001 batch."
+    },
+    {
+      "id": "OPEN-2c72dee831bf870903f7",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "All four options are left in English, but they are genre labels built from generic words (soul, blues, pop, jazz), which the rules say are translated; a Ukrainian player sees 'Chocolate jazz'. Render them in Ukrainian (or keep Latin only if the project treats genre labels as names)."
+      ]
+    },
+    {
+      "id": "OPEN-2c9500cccfbf535381ea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ca0a002aa6dbecbca53",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2cbe3b481be47f97af7b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2cc5a30db4265cacfbbc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ccc6232a4d124ae96b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2cd89f79054266b5c01e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2cf3c4fdd1517e891322",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The English options carry a stray possessive 's' (Larry Vernes, Tommy Hartigans, B.B. Thompsons). The translation removes it only from the correct o1 (Ларрі Верн) and keeps it in o3/o4 (Гартіганс, Томпсонс), so the correct option is the only one without the artefact. Normalize the distractors too."
+      ]
+    },
+    {
+      "id": "OPEN-2d0b7bdcc4bd94efe8e6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d2373bf86021a9a8ed2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d423b48fb36500ecfa6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d717d44adeebf7527fa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d8e9170b9d5855bd52f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d952f97c618c84235b5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d9c0486641c3851b7e7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2db6d952da12badcd8e6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2dbff4e7a7a1f90d6b48",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2dcb39700f50008527ef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2de3fd1018af7df06d38",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: \"Tears in Heaven\" was released and charted in 1992 (No. 2 on the Billboard Hot 100 in early 1992); 1993 is the year of its Grammy wins, so 'had a major hit in 1993' is wrong. The answer (Eric Clapton) stays unique."
+      ],
+      "note": "Sent to the fact check (two agents must agree before quarantine)."
+    },
+    {
+      "id": "OPEN-2def6759ffbb32be6c21",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e14a68acb2555bf73bc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e1b239fc6a8a7bb5295",
+      "verdict": "ok",
+      "note": "Dismissed: «Ґреммі» kept for consistency with the approved music-001 batch."
+    },
+    {
+      "id": "OPEN-2e1c52fc107c180d9713",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e3523b22750b2c2c568",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e3944d80872d9676130",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e404f8ac3dfe16cfbe6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e44ce8438800020f50e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e48e5c4bef44d03e1b0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e4c07ae4fe3fa165aa2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e5e1ee7e120d3212f9f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e6f06a4847f3be37a25",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ecfca081d55fe497de1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2efe4cf7618a1eb46f8e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f1ab723cc4e1cb46d11",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f26ff23c529b23dbcee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f27559bba15ebd72a00",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Хто була»: the pronoun «хто» normally takes a masculine singular verb («Хто був…»); the most natural wording avoids the agreement problem."
+      ]
+    },
+    {
+      "id": "OPEN-2f27e33826ee223740b2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f334481621df3bc20e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f6b74722e8d92ba4df7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f6e5a5184d184f57d9d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f710765eadc5967aa7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f72254cfe4b14b56cbb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f817d56117cb6ef6cc1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f9d4c2c704a9bcc0c36",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2fbdbdf4538b5af57345",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2fc1bbd221363f89b3ef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2fcad85533c1bc9ec479",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2fcc6c7fefd94b6d4321",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2fdae1b5ac4f2f7769c0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2fe1bfdabffbc73e1348",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2fe9196f75ed1b1bbb8d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-300bbdd1f56897e6d8e7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3016aa6fc6147a0df7af",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-304893e90bc5006f40d0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-304b52d791a0765e6a50",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-304f85e0a3a9eca7553a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3052feb76d947a23350f",
+      "verdict": "ok",
+      "note": "Dismissed: «Ґреммі» kept for consistency with the approved music-001 batch."
+    },
+    {
+      "id": "OPEN-305710d5b4b5486b9ff8",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Яка зірка … її гастрольний автобус»: a feminine noun plus «її» while the options include Michael Jackson; the English is gender-neutral ('their'). «Зірка» is epicene, so it is not a real giveaway, but a neutral wording is safer (cf. the rule about feminine nouns when options include men)."
+      ]
+    },
+    {
+      "id": "OPEN-305b40fcbba96fe2e565",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-305feac9661b45ac5514",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-30643d39ae6b3f866f47",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-308aab3fc56a9311b02b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-308d04a446a992163ce1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3096f9296eeddab6d6b2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-30987122b0b9637311fb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-30a7e0caedc198229236",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-30c4e0bea588a64d310b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-30c6b98bae88ce780cbe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-30d38de9b1b04c8d0719",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-30d66d9485006f6936d0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-30d7aa1874d6a8b6318d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["Clumsy repetition «гурту одного хіта … стала хітом №1»."]
+    },
+    {
+      "id": "OPEN-30de316d49b2aef0e6b3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-30f9a94d04f3865482f2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3119d950f22877f218fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-311ef96dbc58a82ef4ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-312948db622f30c292c8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-313835a7999f75b4ae5b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-315246aab5a38339e4f4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-316d8d862a9dc6a726ca",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-317e3a2d4458246675ee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-319f4da0ef9623202f34",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31cc9b24bf904f6a1fc1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31cf6c099421a6492b89",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Giveaway: o1 «Leiber and Stoller» is the only Latin option while o2–o4 are people's names in Cyrillic, so the correct answer stands out (rule 3: options must not mix Latin and Cyrillic people's names). Leiber and Stoller is a songwriting team of two people (Jerry Leiber, Mike Stoller), not a performing band, so their names should be Cyrillic like the other options (check the spelling against Ukrainian Wikipedia)."
+      ]
+    },
+    {
+      "id": "OPEN-31dc80a6a2590ef56947",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31eb79341ae627dfb1ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31ecebf204cc2f87a68e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31fef87b1814b7349760",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Хто були п’ятьма учасниками»: «хто» with a plural verb and the instrumental phrase reads unnatural; a simpler wording keeps the meaning."
+      ]
+    },
+    {
+      "id": "OPEN-3220e49d1ba57868e554",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3237653ba8f45dc44ab0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3246a45b5c3b29f5b9bb",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«інвалідний візок» is the outdated term; current Ukrainian accessibility guidance recommends «крісло колісне»."
+      ]
+    },
+    {
+      "id": "OPEN-32814c919e44a6e74433",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32868524efd2f829c412",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32891a0113fa445129f2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-328a63f9ce604f4e3ff8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32906d7d1817a3a95064",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32a7bd10098810c11688",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32a85601978b6d6872c2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32b1839bad6577cfc24f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32edc8745002b18c5e2b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32ef1a8575821d13e968",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32f839c9538fed0380de",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-330445ff36317e2b1cb9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33052c7c3542d097d171",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-330e8c94e93dcb89d497",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-331420c547f6e62b4eb6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33167b5c4eff14d184bc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3318c747cfc49403aa1b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33218f30d86ac6a127d9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3323ed727044115631d3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33323e81c8d7362abee0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3333beda4652d8d41ffd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-333f0b651e0d4ae8d5bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33b3816e1fd5b03d6380",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33b54da7db523fca9c07",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33b6f81320f3a70ad7c1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33c081219c80f5ed3f18",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33c471de2622660151ee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33d746e4bc47e3a4d14f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33d9e13641736a39439d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33e2d390b9c19092676d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The series title is kept in English, but content/titles/titles.json has an approved Ukrainian title for \"South Park\": «Південний парк»."
+      ]
+    },
+    {
+      "id": "OPEN-33f228e984f903c2e0dc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33f3bdd5b89db8f81c0d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33f90cfcf74a221b8224",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33fb0ce171e1bbaaaa64",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33ffbaa8106e973fb676",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3401cea2f32f6b856ff5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34136948ad80e392ac5a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34161258e21147141d0c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3428c5d76280b9f7c5df",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The film title is kept in English, but content/titles/titles.json has an approved Ukrainian title for \"Spider-Man 3\": «Людина-павук 3: Ворог у тіні»."
+      ]
+    },
+    {
+      "id": "OPEN-3448fc2590ce37d0085f",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«симфо-метал-гурту» is slang; the standard Ukrainian term is «симфонічний метал» (гурт симфонічного металу). «з Epica» reads better as «з гурту Epica»."
+      ]
+    },
+    {
+      "id": "OPEN-344b635b9e5714efc835",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-344e25dec74846f04d21",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3454e5c893c726b2f7c2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-346e461a1de524e4d0b0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-348350b73a7fcc0066e9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3484ef892cb686f4e47b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3487bfed10ff559277c9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3487d9f8debff71617ef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34afee441312268b579b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34b09ffae4a8272141cd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34c39520992865ee87c7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34f2c6986f8db17a6fb1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35071ddf46bc7977d774",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3518717f7d314ab4f241",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-354070ef99667acbea4d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-354e4ce5ca3c3f9b0e79",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3555bc153f1f132fd1cd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3559ed50bd6e1809e551",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3561597eead2499b1b0f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3569228e7a64449f8f2b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-356e5558d67a603d8725",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35821cd953d70fab7e0e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3595aabb93d1e6b02c9d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-359fd710f34943edb1f3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-360af3098bbca7319f7d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3618936ad52d2291e84c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3629a9e42cc0557d91a3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3631e7b07b2a8f1d81d4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-363428633e49bddcef30",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-366c1431f307cf23b6f9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3675d19785c8fb45db73",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-367a02e5c80c28638197",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3686cdf3720e9319e37b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3692eda523ee828e008c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3697d2fce8244cd38e77",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-36d6b4e549eb68bbbc5d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-36db68bfa19261b71159",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-36de6c109b101d9c809a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-36f61ed639b94601a19a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3708af7329f9b9831e79",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3715c96881eaae989daa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3719a993388a7f45de41",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-373156c0f558e04c4820",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-378972cc29d8afd01f74",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37912e345f6177214fe9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37948d9ef1ecec4a5f55",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-379cf57fa53da105fd25",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37b15486839dab6c9543",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37e8b8a528b6c3d99ba6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37fddaaad511b18edfde",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3820f5e48f4a250ab1c3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-386721d8b8c956cc0c8f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-386e807eaed2c0989334",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-387e09c0a29dd1a8d21b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38a0221d2c3f101c32b4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38b5e29fdcc3f05e425f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38cd356b308fa936caed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38e634a4de5b7fd4df47",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38ea11e1ca795c994c83",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38ed03e0e0b92ba20f9c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38efc83728e51ac2b110",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38fa189612ae4d6b258d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38ff57941c21d8ff30cc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39006c9d50f3d3e5b357",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3904979bb4bee676c79c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-390e737a2cd75bf7e745",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39228c465dd27ff2c8f1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-393486edf9624dc42bac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39382cfe71d5a5bb63ad",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Ферґі» uses Ґ; Ukrainian Wikipedia writes the singer as «Фергі», and the rest of this batch writes the English G as Г (Гібсон, Гульд).",
+        "«весільний торт на весіллі» repeats the same root; «торт на весіллі» is enough."
+      ]
+    },
+    {
+      "id": "OPEN-393f970454ef2f0fece2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3949e2f1ec7422e864fb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-396848924437cedd9eed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-397741db13ce22eb65b9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3978c979b844b3561b8a",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "As a country name «Південна Африка» can be read as the region; the usual Ukrainian name of the country is «ПАР» / «Південно-Африканська Республіка» (the Polish also uses the full country name)."
+      ]
+    },
+    {
+      "id": "OPEN-3987b7776935a87ace77",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3998c2db1ae262ca9bff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39a2b32501afef88051e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39a3cfc90b36041886c1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39cac4629c913a026aeb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39cd936f2b001a87448c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39d235ecf760395b9386",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39e11c08c6d002a754bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39e675d1497cd66ebe7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39fed1d5b35c3895226a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3a3bb56cfe5f3df94ad2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3a82a6b2eb43c394d0ac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3aa8b733cfaa4a1d8439",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3aaeda6148bdbcf7d990",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3ab0a53a69dc49b2a542",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3ad245bd6a750649b049",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Ліза Леб» does not follow the pronunciation of Lisa Loeb's surname (/loʊb/, rhymes with \"robe\"); the usual Ukrainian rendering is «Ліза Лоб»."
+      ]
+    },
+    {
+      "id": "OPEN-3ad98e054b47f1fa815c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b1a133d2c6f2578abd0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b281ade0c1547987e7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b2bbaef81dcee923e7e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b2eef3cc6c38702df0a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b466a32ed5ddd627e3b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b4b4a2c66e5c7415407",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b5b0035bf63bc8a63a8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b6ac3ca68bda58025d6",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Джейк Овен» is a wrong transliteration of Jake Owen: Ukrainian writes Owen as «Оуен» (Клайв Оуен, Майкл Оуен), and «овен» is also a common Ukrainian noun."
+      ]
+    },
+    {
+      "id": "OPEN-3b76991329934ef09b2e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b81c4418c188b36425e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b8acb565b9de4cb950e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bc0c20aa6b8c8bb3cb0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bc391863694c579f9e1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bcb895fd5ee78e15535",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bd4597254c53fd7300d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bdf9b5f22430a113e0e",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«найбільше відомий» is not the standard form before an adjective; use «найбільш відомий» (or «найвідоміший»)."
+      ]
+    },
+    {
+      "id": "OPEN-3be9d4e6c03c431ee090",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3be9d6708ce82fda8b29",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bf8bb07069d6562919e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bfd547bb0e05381df10",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c0867c5f491831ec730",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c3dd6e62453bfc45062",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c3f4138644a1ac7fc14",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c5148ee82e2a14ca712",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c713fb3f4fbf794483a",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«перший реліз … з його новою творчою свободою» is a word-for-word calque of \"under his new creative control\" and reads awkwardly; say that he got creative freedom."
+      ]
+    },
+    {
+      "id": "OPEN-3c8af6c7d9586831b81f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c8c8651968fa910fffe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3cd9b8820dde797d7b06",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3cf091e16f0f59f3ec29",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Пісня … згадує Бреда Ноуелла» is a calque of \"references\" (a song as the subject of «згадувати»); the natural Ukrainian is «У пісні … згадано»."
+      ]
+    },
+    {
+      "id": "OPEN-3d021944837929b1819f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d050127b0bc2097f34b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d0a9bf9400a3d9fa480",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d35d4c9e0ad1ab2584c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d384f310f5854d11606",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d3a8dd7fcbd573cfb91",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d788e2f0f754b734efa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d985acdf46c888fef58",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3db864dc426cb926ed3c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3dc398b3fac85ec0727d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Яка пісня є офіційною піснею» repeats «пісня»; a shorter wording reads more naturally."
+      ]
+    },
+    {
+      "id": "OPEN-3ddc3820581ddc34ccf1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3dfc0a55589c18170b92",
+      "verdict": "ok"
+    }
+  ]
+}
