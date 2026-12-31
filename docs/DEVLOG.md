@@ -4,6 +4,29 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · «Греммі» and titles always in Ukrainian (branch `fix/titles-and-grammy`)
+
+### Done
+
+- **«Греммі», not «Ґреммі»**, everywhere: translations, name edits, explanations, guide. Правопис
+  2019, § 122: foreign [g] is written «г» (Гренландія, Чикаго); «ґ» is allowed only in people's
+  names. The award is not a person. Media use both spellings.
+- **Four approved titles fixed** (the lookup had matched another work): Star Wars → «Зоряні війни»
+  / «Gwiezdne wojny»; Stand By Me (1986) → «Залишся зі мною» / «Stań przy mnie»; The Scarlet
+  Letter → «Червона літера»; The Selfish Giant → «Хлопчик і Велетень» / «Samolubny olbrzym».
+  The three film-001 rows that quote them now use them.
+- **New rule (owner's decision):** film, series, cartoon and book titles are always Ukrainian:
+  the official title, or a faithful translation when there is none. Only band, song and album
+  titles stay original. Written into CLAUDE.md, the translation guide, the title checklist and
+  `original_name_policy.json`.
+
+### Next
+
+- 1,340 listed titles have no Ukrainian title yet: find the official one or translate, review,
+  then update film-001 (before the owner checks S-005).
+
+---
+
 ## 2026-12-31 · Titles from answer options (branch `feat/titles-options`)
 
 ### Done
