@@ -231,6 +231,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Uta Hagen's 1991 book; no Ukrainian edition; translated"
  },
  {
+  "title": "A Charlie Brown Christmas",
+  "uk": "Різдво Чарлі Брауна",
+  "pl": null,
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): 1965 Peanuts animated TV special; official: uk Wikipedia «Різдво Чарлі Брауна»; same as the reviewed question"
+ },
+ {
   "title": "A Christmas Carol",
   "uk": "Різдвяна пісня в прозі, або Різдвяне оповідання з привидами",
   "pl": "Opowieść wigilijna",
@@ -278,6 +285,13 @@
   "pl": "Dzień na wyścigach",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "A Dog's Tale",
+  "uk": "Розповідь собаки",
+  "pl": null,
+  "by": "reviewer",
+  "note": "translated (owner's rule of 2026-12-31): Mark Twain short story (1903); no Ukrainian edition found; translated; same as the reviewed question"
  },
  {
   "title": "A Few Good Men",
@@ -469,6 +483,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Cassavetes 1974 film; no uk article found; translated"
  },
  {
+  "title": "AaeEmonae",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Cheyenne New Year greeting"
+ },
+ {
   "title": "Abarembo Shogun",
   "uk": "Шалений сьогун",
   "pl": null,
@@ -488,6 +509,13 @@
   "pl": "Ta ostatnia noc",
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — 1986 film About Last Night... (per earlier note); no Ukrainian title; translated"
+ },
+ {
+  "title": "About Schmidt",
+  "uk": "Про Шмідта",
+  "pl": "Schmidt",
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): 2002 film (Jack Nicholson); official: uk Wikipedia «Про Шмідта»; same as the reviewed question"
  },
  {
   "title": "Accelerating America",
@@ -698,6 +726,13 @@
   "pl": null,
   "by": "reviewer",
   "note": "official: uk Wikipedia: «Все про Єву» — 1950 Mankiewicz film (distractor)"
+ },
+ {
+  "title": "All Along the Watchtower",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Bob Dylan song (Hendrix cover); song stays original"
  },
  {
   "title": "All Creatures Great and Small",
@@ -1232,6 +1267,27 @@
   "note": "official: uk Wikipedia: «Як вам це сподобається» — Shakespeare play"
  },
  {
+  "title": "Asi",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Native American ceremonial drink"
+ },
+ {
+  "title": "Assumption of Mary",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Christian holiday"
+ },
+ {
+  "title": "Aston Martin DB6",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: car model (product)"
+ },
+ {
   "title": "At the Mountains of Madness",
   "uk": "У горах божевілля",
   "pl": "W górach szaleństwa",
@@ -1286,6 +1342,13 @@
   "pl": "Augie Doggie i Doggie Daddy",
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Hanna-Barbera cartoon named after its two characters; names in Cyrillic"
+ },
+ {
+  "title": "Auld Lang Syne",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: song (Burns poem set to a traditional tune), sung at Hogmanay; song stays original"
  },
  {
   "title": "Austin Powers: International Man of Mystery",
@@ -1370,6 +1433,13 @@
   "pl": "Worek kości",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "Bai-Kul",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Tatar phrase, etymology of Baikal"
  },
  {
   "title": "Bambi",
@@ -1636,6 +1706,13 @@
   "pl": "Grzanie ławy",
   "by": "reviewer",
   "note": "The Benchwarmers (2006); both settled"
+ },
+ {
+  "title": "Benefits Supervisor Sleeping",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Lucian Freud painting (1995); paintings are not in the work list. If paintings get Ukrainian titles: uk Wikipedia «Соціальна працівниця спить»"
  },
  {
   "title": "Benji",
@@ -1967,6 +2044,13 @@
   "approved": true
  },
  {
+  "title": "Bliadhna mhath ùr",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Scottish Gaelic New Year greeting"
+ },
+ {
   "title": "Blood Brothers",
   "uk": "Брати по крові",
   "pl": null,
@@ -2028,6 +2112,13 @@
   "pl": "Błękitne Hawaje",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "Blue Skies",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Irving Berlin song; song stays original"
  },
  {
   "title": "Blue Sunrise",
@@ -2105,6 +2196,13 @@
   "pl": "Piorun",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "Bonne année",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: French New Year greeting"
  },
  {
   "title": "Book of the Dead",
@@ -2499,6 +2597,13 @@
   "note": "official: uk Wikipedia: «Керрі (роман)», «Стівен Кінг» — King's book + author"
  },
  {
+  "title": "Carrot Capital of the World",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: town's self-proclaimed nickname (slogan)"
+ },
+ {
   "title": "Cars",
   "uk": "Тачки",
   "pl": "Auta",
@@ -2751,6 +2856,20 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Series CHiPs (= California Highway Patrol); no uk article; translated"
  },
  {
+  "title": "Christmas",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: clue word in a password game"
+ },
+ {
+  "title": "Christmas tree",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: slang verb ('to Christmas tree a test')"
+ },
+ {
   "title": "Chrono Cross",
   "uk": null,
   "pl": null,
@@ -2989,6 +3108,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Distractor film title; translated"
  },
  {
+  "title": "Copycat",
+  "uk": "Імітатор",
+  "pl": "Psychopata",
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): 1995 thriller (Sigourney Weaver, Holly Hunter); official: uk Wikipedia «Імітатор (фільм, 1995)»; same as the reviewed question"
+ },
+ {
   "title": "Corinthia",
   "uk": "Коринфія",
   "pl": null,
@@ -3008,6 +3134,13 @@
   "pl": null,
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Invented distractor; translated"
+ },
+ {
+  "title": "Corpus Christi",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Christian holiday"
  },
  {
   "title": "Cory in the House",
@@ -3521,6 +3654,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Sitcom Dharma & Greg; names in Cyrillic"
  },
  {
+  "title": "Día de los Muertos",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Mexican holiday"
+ },
+ {
   "title": "Dial M for Murder",
   "uk": "У випадку вбивства набирайте «М»",
   "pl": "M jak morderstwo",
@@ -3736,6 +3876,13 @@
   "pl": "Donnie Brasco",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "Donovan's Reef",
+  "uk": "Риф Донована",
+  "pl": "Rafa Donovana",
+  "by": "reviewer",
+  "note": "translated (owner's rule of 2026-12-31): 1963 John Ford film (John Wayne); no Ukrainian release found; translated (literal); same as the reviewed question"
  },
  {
   "title": "Dons Plum",
@@ -4018,6 +4165,13 @@
   "note": "official: uk Wikipedia: «На схід від Едему (роман)» — Steinbeck's book + author"
  },
  {
+  "title": "Easter Parade",
+  "uk": "Великодній парад",
+  "pl": "Parada wielkanocna",
+  "by": "reviewer",
+  "note": "translated (owner's rule of 2026-12-31): 1948 musical film (Fred Astaire, Judy Garland); no Ukrainian release found; translated; same as the reviewed question"
+ },
+ {
   "title": "Eastern Visions",
   "uk": "Східні видіння",
   "pl": null,
@@ -4284,6 +4438,13 @@
   "approved": true
  },
  {
+  "title": "European",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: clue word in a password game"
+ },
+ {
   "title": "Evan Almighty",
   "uk": "Еван Всемогутній",
   "pl": "Evan Wszechmogący",
@@ -4543,6 +4704,13 @@
   "note": "UA from IMDb; PL settled"
  },
  {
+  "title": "Feliĉan novan jaron",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Esperanto New Year greeting"
+ },
+ {
   "title": "Felix",
   "uk": "Фелікс",
   "pl": null,
@@ -4746,6 +4914,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Dick Francis novel Flying Finish; translated"
  },
  {
+  "title": "Flying Santa",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Christmas tradition (gift drops to lighthouses)"
+ },
+ {
   "title": "For All Time",
   "uk": "На всі часи",
   "pl": "Magiczny zegar",
@@ -4865,6 +5040,13 @@
   "note": "official: uk.wikipedia (standard title; not re-opened this run): Франкенштейн — Shelley's 1818 novel; title + author kept in the same pattern"
  },
  {
+  "title": "Franksgiving",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: portmanteau term (Roosevelt's Thanksgiving)"
+ },
+ {
   "title": "Frasier",
   "uk": "Фрейзер",
   "pl": "Frasier",
@@ -4926,6 +5108,13 @@
   "pl": "Fringe: Na granicy światów",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "Frohliche Weihnachten",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: German Christmas greeting"
  },
  {
   "title": "From Dusk Till Dawn",
@@ -5031,6 +5220,13 @@
   "pl": null,
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "Gelukkige nuwe jaar",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Afrikaans New Year greeting"
  },
  {
   "title": "General Hospital",
@@ -5234,6 +5430,20 @@
   "pl": "Gladiator",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "Glaed Geol",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Old English Christmas greeting"
+ },
+ {
+  "title": "Glen or Glenda",
+  "uk": "Глен або Гленда",
+  "pl": "Glen czy Glenda",
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): 1953 Ed Wood film (distractor); official: uk Wikipedia «Глен або Гленда»; question not translated yet"
  },
  {
   "title": "Glengarry Glen Ross",
@@ -5502,6 +5712,20 @@
   "approved": true
  },
  {
+  "title": "Guinness Book of Records",
+  "uk": "Книга рекордів Гіннеса",
+  "pl": null,
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): the annual reference book (Guinness World Records); official: uk Wikipedia «Книга рекордів Гіннеса»; the reviewed question uses it declined («Книги рекордів Гіннеса»)"
+ },
+ {
+  "title": "Guinness Book of World Records",
+  "uk": "Книга рекордів Гіннеса",
+  "pl": "Księga rekordów Guinnessa",
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): the annual reference book (Guinness World Records); official: uk Wikipedia «Книга рекордів Гіннеса»; question not translated yet"
+ },
+ {
   "title": "Gulliver's Travels",
   "uk": "Мандри Гуллівера",
   "pl": "Podróże Guliwera",
@@ -5577,6 +5801,13 @@
   "pl": "Halloween",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "Halloween Capital of the World",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Anoka's self-proclaimed nickname (slogan)"
  },
  {
   "title": "Hamburger Hill",
@@ -5661,6 +5892,13 @@
   "pl": "Farciarz Gilmore",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "Happy New Year",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: English greeting (question asks the Portuguese one)"
  },
  {
   "title": "Hard Times",
@@ -5808,6 +6046,20 @@
   "pl": "Niebiosa mogą zaczekać",
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — 1978 Warren Beatty film; no UA title found; translated"
+ },
+ {
+  "title": "Heavenly Blue",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: morning glory cultivar name (plant)"
+ },
+ {
+  "title": "Heavens Gate",
+  "uk": "Брама небесна",
+  "pl": null,
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): Heaven's Gate, 1980 Michael Cimino western (archive drops the apostrophe); official: uk Wikipedia «Брама небесна», also the Ukrainian dub title (toloka.to); question not translated yet"
  },
  {
   "title": "Heavens Prisoners",
@@ -5992,11 +6244,25 @@
   "approved": true
  },
  {
+  "title": "Holiday for Strings",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: orchestral piece (David Rose); music stays original"
+ },
+ {
   "title": "Home Alone",
   "uk": "Сам удома",
   "pl": "Kevin sam w domu",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "Home for the Holidays",
+  "uk": "Додому на свята",
+  "pl": "Wakacje w domu",
+  "by": "reviewer",
+  "note": "translated (owner's rule of 2026-12-31): 1995 Jodie Foster film (Holly Hunter); faithful translation, also the title of Ukrainian-dub listings (lavakino) but no official UA release confirmed; question not translated yet"
  },
  {
   "title": "Home Improvement",
@@ -6032,6 +6298,13 @@
   "pl": "Wydział zabójstw Baltimore",
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — 1993–99 NBC police drama; translated"
+ },
+ {
+  "title": "Honeymoon",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: word (etymology question)"
  },
  {
   "title": "Honeymoon In Vegas",
@@ -6193,6 +6466,13 @@
   "pl": "I Dream of Jeannie",
   "by": "reviewer",
   "note": "Decided by the coordinator (owner's rule of 2026-12-31: titles always Ukrainian): translated."
+ },
+ {
+  "title": "I Like Ike",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Irving Berlin campaign song / slogan; stays original"
  },
  {
   "title": "I Married a Witch",
@@ -6494,6 +6774,13 @@
   "pl": null,
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Rumiko Takahashi anime named after its hero; Kovalenko transliteration as used by uk.wikipedia (Такахасі Руміко); fans also write Інуяша"
+ },
+ {
+  "title": "Irish Fest",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: festival (Milwaukee)"
  },
  {
   "title": "Ishtar",
@@ -6895,6 +7182,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — invented distractor; translated (earlier note said keep original)"
  },
  {
+  "title": "Kalí hroniá",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Greek New Year greeting"
+ },
+ {
   "title": "Kamichama Karin",
   "uk": "Богинька Карін",
   "pl": null,
@@ -6907,6 +7201,13 @@
   "pl": "Kanał",
   "by": "reviewer",
   "approved": true
+ },
+ {
+  "title": "Kansas City Bomber",
+  "uk": "Бомбардирниця з Канзас-Сіті",
+  "pl": null,
+  "by": "reviewer",
+  "note": "translated (owner's rule of 2026-12-31): 1972 roller-derby film (Raquel Welch), distractor; no Ukrainian release found (Russian «Сенсация Канзас-Сити» not used); translated; same as the reviewed question"
  },
  {
   "title": "Kath & Kim",
@@ -7138,6 +7439,13 @@
   "pl": "Księżyc",
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — 1979 Bertolucci film; translated"
+ },
+ {
+  "title": "La Tomatina",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: festival (Buñol, Spain)"
  },
  {
   "title": "Labyrinth",
@@ -7784,6 +8092,20 @@
   "approved": true
  },
  {
+  "title": "Macy's Day",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: parade (event)"
+ },
+ {
+  "title": "Macy's Thanksgiving Day Parade",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: parade (event)"
+ },
+ {
   "title": "MAD",
   "uk": "MAD",
   "pl": null,
@@ -8071,6 +8393,13 @@
   "approved": true
  },
  {
+  "title": "Meet Me in St. Louis",
+  "uk": "Зустрінь мене в Сент-Луїсі",
+  "pl": "Spotkamy się w St. Louis",
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): 1944 musical film (Judy Garland); official: uk Wikipedia «Зустрінь мене в Сент-Луїсі»; same as both reviewed questions"
+ },
+ {
   "title": "Meet the Fockers",
   "uk": "Знайомство з Факерами",
   "pl": "Poznaj moich rodziców",
@@ -8104,6 +8433,13 @@
   "pl": null,
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "Mele Kalikimaka me ka Hauʻoli Makahiki Hou",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Hawaiian holiday greeting"
  },
  {
   "title": "Memento",
@@ -8386,6 +8722,13 @@
   "approved": true
  },
  {
+  "title": "Monster Mash",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: song (Bobby 'Boris' Pickett); song stays original"
+ },
+ {
   "title": "Monsters, inc",
   "uk": "Корпорація монстрів",
   "pl": null,
@@ -8603,6 +8946,13 @@
   "approved": true
  },
  {
+  "title": "My Best Friend's Wedding",
+  "uk": "Весілля найкращого друга",
+  "pl": "Mój chłopak się żeni",
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): 1997 film (Julia Roberts, Dermot Mulroney); official: uk Wikipedia «Весілля найкращого друга»; same as the reviewed question"
+ },
+ {
   "title": "My Big Fat Greek Wedding",
   "uk": "Моє велике грецьке весілля",
   "pl": "Moje wielkie greckie wesele",
@@ -8771,6 +9121,13 @@
   "approved": true
  },
  {
+  "title": "National Thanksgiving Turkey Presentation",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: White House ceremony (event)"
+ },
+ {
   "title": "National Treasure",
   "uk": "Скарб нації",
   "pl": "Skarb narodów",
@@ -8790,6 +9147,13 @@
   "pl": null,
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "Navidad",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Spanish word for Christmas"
  },
  {
   "title": "NCIS",
@@ -8930,6 +9294,13 @@
   "pl": "To nie jest kraj dla starych ludzi",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "No Pants Day",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: informal holiday (event)"
  },
  {
   "title": "No Strings Attached",
@@ -9149,6 +9520,20 @@
   "note": "official: uk.wikipedia: Одного разу в Америці — Leone 1984, distractor"
  },
  {
+  "title": "Ondine",
+  "uk": "Ундіна",
+  "pl": "Ondine",
+  "by": "reviewer",
+  "note": "translated (owner's rule of 2026-12-31): Jean Giraudoux's play Ondine (Broadway 1954, Audrey Hepburn); established Ukrainian form of the name, no Ukrainian edition confirmed; translated; same as the reviewed question"
+ },
+ {
+  "title": "One Christmas",
+  "uk": "Одне Різдво",
+  "pl": "Tamta Gwiazdka",
+  "by": "reviewer",
+  "note": "translated (owner's rule of 2026-12-31): 1994 TV film of Truman Capote's story, Katharine Hepburn's last film; no Ukrainian release found; translated; same as the reviewed question"
+ },
+ {
   "title": "One Day at a Time",
   "uk": "День за днем",
   "pl": null,
@@ -9296,6 +9681,13 @@
   "note": "Work: Q26833. The Shakespeare play (second question); film adaptations share the title in UA and PL"
  },
  {
+  "title": "Oud en Nieuw",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Dutch name for New Year's Eve"
+ },
+ {
   "title": "Ouidas Signa",
   "uk": "Сігна — Уїда",
   "pl": null,
@@ -9364,6 +9756,13 @@
   "pl": "Pan Tadeusz",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "Pani Mloda",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Polish wedding dance/custom"
  },
  {
   "title": "Paradise Lost",
@@ -9679,6 +10078,13 @@
   "pl": null,
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Invented distractor (Ishtar question); Hilton is a brand, kept in Latin"
+ },
+ {
+  "title": "Plink, Plank, Plunk",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Leroy Anderson orchestral piece; music stays original"
  },
  {
   "title": "Pocahontas",
@@ -10507,6 +10913,13 @@
   "approved": true
  },
  {
+  "title": "Robot Monster",
+  "uk": "Робот-монстр",
+  "pl": "Przybysz z kosmosu",
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): 1953 Phil Tucker sci-fi film (distractor); official: uk Wikipedia «Робот-монстр»; question not translated yet"
+ },
+ {
   "title": "Rocket Singh: Salesman of the Year",
   "uk": "Рокет Сінгх: продавець року",
   "pl": null,
@@ -10554,6 +10967,13 @@
   "pl": "Rzym",
   "by": "reviewer",
   "note": "Work: Q18423. Fellini's Roma (1972) from the Fellini question, not Cuarón's 2018 film"
+ },
+ {
+  "title": "Roman Holiday",
+  "uk": "Римські канікули",
+  "pl": "Rzymskie wakacje",
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): 1953 film (Audrey Hepburn); official: uk Wikipedia «Римські канікули»; same as the reviewed question"
  },
  {
   "title": "Romeo and Juliet",
@@ -10864,6 +11284,13 @@
   "approved": true
  },
  {
+  "title": "Scarlet Sails",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: St Petersburg celebration (event), not Grin's novella here"
+ },
+ {
   "title": "Scary Movie",
   "uk": "Дуже страшне кіно",
   "pl": "Straszny film",
@@ -11158,6 +11585,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Carl Hiaasen novel (2000); no UA edition found; translated"
  },
  {
+  "title": "Silent Night",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Christmas carol (original German 'Stille Nacht'); song, no title decision"
+ },
+ {
   "title": "Silver Spoon",
   "uk": "Срібна ложка",
   "pl": null,
@@ -11296,6 +11730,13 @@
   "pl": "Bezsenność w Seattle",
   "by": "reviewer",
   "approved": true
+ },
+ {
+  "title": "Sleigh Ride",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Leroy Anderson orchestral piece; music stays original"
  },
  {
   "title": "Slices of Life",
@@ -11902,6 +12343,20 @@
   "note": "official: uk.wikipedia.org: Мандри Саллівана — Preston Sturges' Sullivan's Travels (1941)"
  },
  {
+  "title": "Summerfest",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: music festival (Milwaukee)"
+ },
+ {
+  "title": "Sundance Film Festival",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: film festival"
+ },
+ {
   "title": "Sunday Father",
   "uk": "Недільний тато",
   "pl": null,
@@ -12308,6 +12763,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Sitcom That '70s Show; translated"
  },
  {
+  "title": "That 70s Show",
+  "uk": "Шоу 70-х",
+  "pl": "Różowe lata siedemdziesiąte",
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): sitcom That '70s Show (1998–2006); official: uk Wikipedia «Шоу 70-х» (decisions.json already has it, marked translated); question not translated yet"
+ },
+ {
   "title": "That Girl",
   "uk": "Та дівчина",
   "pl": null,
@@ -12581,6 +13043,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — The Barefoot Contessa (1954) as distractor; translated"
  },
  {
+  "title": "The Barkleys of Broadway",
+  "uk": "Барклі з Бродвею",
+  "pl": "Przygoda na Broadwayu",
+  "by": "reviewer",
+  "note": "translated (owner's rule of 2026-12-31): 1949 musical film (Astaire & Rogers), distractor; no Ukrainian release found; translated; same as the reviewed question"
+ },
+ {
   "title": "The Beach",
   "uk": "Пляж",
   "pl": "Niebiańska plaża",
@@ -12600,6 +13069,13 @@
   "pl": null,
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Invented distractor from the King Kong quote; translated"
+ },
+ {
+  "title": "The Beast of Yucca Flats",
+  "uk": "Звір із Юкка-Флетс",
+  "pl": "Bestia z Yucca Flats",
+  "by": "reviewer",
+  "note": "translated (owner's rule of 2026-12-31): 1961 Coleman Francis film (Tor Johnson), distractor; no Ukrainian title found; translated"
  },
  {
   "title": "The Beatles A Hard Days Night",
@@ -12847,6 +13323,13 @@
   "approved": true
  },
  {
+  "title": "The Boy Next Door",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: song from Meet Me in St. Louis; song stays original"
+ },
+ {
   "title": "The Boyfriend",
   "uk": "Хлопець",
   "pl": null,
@@ -13013,6 +13496,13 @@
   "pl": null,
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Invented film distractor (echoes the song Cat's in the Cradle); translated"
+ },
+ {
+  "title": "The Celebrated Jumping Frog of Calaveras County",
+  "uk": "Славнозвісна жаба-стрибунка з Калаверасу",
+  "pl": null,
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): Mark Twain story (1865); official: published Ukrainian translation «Славнозвісна жаба-стрибунка з Калаверасу» (ukrlib.com.ua); the reviewed question uses «Знаменита жаба-стрибунка з округу Калаверас», which is not that title: change it"
  },
  {
   "title": "The Changeling",
@@ -13498,6 +13988,13 @@
   "approved": true
  },
  {
+  "title": "The Easter Bunny That Overslept",
+  "uk": "Великодній кролик, який проспав",
+  "pl": null,
+  "by": "reviewer",
+  "note": "translated (owner's rule of 2026-12-31): 1957 picture book by Priscilla and Otto Friedrich (basis of the 1971 TV special Here Comes Peter Cottontail); no Ukrainian edition; translated; same as the reviewed question"
+ },
+ {
   "title": "The Eclipse",
   "uk": "Затемнення",
   "pl": "Eklipsa",
@@ -13925,6 +14422,13 @@
   "approved": true
  },
  {
+  "title": "The Grateful Dead",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: band"
+ },
+ {
   "title": "The Great Debaters",
   "uk": "Великі полемісти",
   "pl": "Klub dyskusyjny",
@@ -14016,6 +14520,13 @@
   "note": "official: book-ye.com.ua — Atwood's novel, Ukrainian edition 'Оповідь служниці'; author as uk.wiki writes her"
  },
  {
+  "title": "The Hanukkah Song",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Adam Sandler song; song stays original"
+ },
+ {
   "title": "The Happy Return",
   "uk": "Щасливе повернення",
   "pl": null,
@@ -14105,6 +14616,13 @@
   "pl": "Hobbit, czyli tam i z powrotem",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "The Holiday",
+  "uk": "Відпочинок за обміном",
+  "pl": "Holiday",
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): 2006 romantic comedy (Cameron Diaz, Kate Winslet); official: uk Wikipedia «Відпочинок за обміном», also Megogo and Sweet.tv; question not translated yet"
  },
  {
   "title": "The Hollow Men",
@@ -15318,6 +15836,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — 1971 film; translated"
  },
  {
+  "title": "The Protection of the Mother of God",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Orthodox holiday (Pokrova)"
+ },
+ {
   "title": "The Proud Family",
   "uk": "Сімейка Прауд",
   "pl": null,
@@ -15817,6 +16342,13 @@
   "note": "official: book-ye.com.ua — Faulkner's novel, Ukrainian edition 'Шум і лють'"
  },
  {
+  "title": "The sound of Music",
+  "uk": "Звуки музики",
+  "pl": null,
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): The Sound of Music (musical/1965 film), distractor; official: uk Wikipedia «Звуки музики»; approved in decisions.json; same as the reviewed question"
+ },
+ {
   "title": "The Sound of Music",
   "uk": "Звуки музики",
   "pl": "Dźwięki muzyki",
@@ -16013,6 +16545,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — 1958-60 CBS western series; translated"
  },
  {
+  "title": "The Thanksgiving Song",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Adam Sandler song; song stays original"
+ },
+ {
   "title": "The Thief and the Cobbler",
   "uk": "Злодій і швець",
   "pl": "Złodziej z Bagdadu",
@@ -16067,6 +16606,13 @@
   "pl": null,
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — J. M. Synge play; translated"
+ },
+ {
+  "title": "The Toast of New Orleans",
+  "uk": "Улюбленець Нового Орлеана",
+  "pl": null,
+  "by": "reviewer",
+  "note": "translated (owner's rule of 2026-12-31): 1950 Mario Lanza film, distractor; no Ukrainian release found; translated ('toast of' = darling of; coincides with the Soviet release title in sense); same as the reviewed question"
  },
  {
   "title": "The Tommyknockers",
@@ -16132,6 +16678,13 @@
   "approved": true
  },
  {
+  "title": "The True Story",
+  "uk": "Правдива історія",
+  "pl": null,
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): Mark Twain's 'A True Story, Repeated Word for Word as I Heard It' (1874); official: Ukrainian translation «Правдива історія» (ukrlib.com.ua); same as the reviewed question"
+ },
+ {
   "title": "The True Story of Jesse James",
   "uk": "Справжня історія Джессі Джеймса",
   "pl": "Prawdziwa historia Jesse Jamesa",
@@ -16153,6 +16706,13 @@
   "approved": true
  },
  {
+  "title": "The Twelve Days of Christmas",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: carol; song stays original"
+ },
+ {
   "title": "The Twilight Zone",
   "uk": "Сутінкова зона",
   "pl": "Strefa mroku",
@@ -16165,6 +16725,13 @@
   "pl": null,
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — distractor novel title; translated"
+ },
+ {
+  "title": "The Typewriter",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Leroy Anderson orchestral piece; music stays original"
  },
  {
   "title": "The Tyra Banks Show",
@@ -16529,6 +17096,13 @@
   "pl": null,
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — distractor show title; translated"
+ },
+ {
+  "title": "Three-Handed",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: name of an icon of the Theotokos (Троєручиця)"
  },
  {
   "title": "Three's Company",
@@ -16958,6 +17532,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — M*A*S*H episode; name in Cyrillic"
  },
  {
+  "title": "Twelve Days of Christmas",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: the Christmas season period (Christmas to Epiphany)"
+ },
+ {
   "title": "Twiggy",
   "uk": "Твіггі",
   "pl": null,
@@ -17126,6 +17707,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — 1980 John Travolta film; translated, year kept"
  },
  {
+  "title": "Urn of Fate",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Italian Christmas tradition"
+ },
+ {
   "title": "Vacation",
   "uk": "Канікули",
   "pl": "W krzywym zwierciadle: Wakacje",
@@ -17187,6 +17775,13 @@
   "pl": null,
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — 1976 British series; translated"
+ },
+ {
+  "title": "Vienna Hour",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Sicilian wedding custom"
  },
  {
   "title": "Viva La Bam",
@@ -17343,6 +17938,13 @@
   "approved": true
  },
  {
+  "title": "Wedding Bells",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: morning glory cultivar name (plant)"
+ },
+ {
   "title": "Wedding Crashers",
   "uk": "Непрохані гості",
   "pl": "Polowanie na druhny",
@@ -17383,6 +17985,13 @@
   "pl": null,
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — 1975-79 ABC sitcom; translated"
+ },
+ {
+  "title": "West Side Story",
+  "uk": "Вестсайдська історія",
+  "pl": "West Side Story",
+  "by": "reviewer",
+  "note": "official (owner's rule of 2026-12-31): musical (1957) / films 1961, 2021, distractor; official: uk Wikipedia «Вестсайдська історія»; same as the reviewed question"
  },
  {
   "title": "What",
@@ -17497,6 +18106,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — Buffy episode (season 2 opener); translated"
  },
  {
+  "title": "Where the Day Takes You",
+  "uk": "Куди тебе приведе день",
+  "pl": "Dokąd zawiedzie cię dzień",
+  "by": "reviewer",
+  "note": "translated (owner's rule of 2026-12-31): 1992 film (Dermot Mulroney); no official Ukrainian release found (a pirate dub listing «День у Місті Ангелів» looks like a Russian-release calque, not used); translated; same as the reviewed question"
+ },
+ {
   "title": "Where the Truth Lies",
   "uk": "Де ховається правда",
   "pl": "Gdzie leży prawda",
@@ -17518,6 +18134,13 @@
   "approved": true
  },
  {
+  "title": "White Christmas",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Irving Berlin song; song stays original"
+ },
+ {
   "title": "White Heat",
   "uk": "Білий гарт",
   "pl": "Biały żar",
@@ -17530,6 +18153,13 @@
   "pl": null,
   "by": "reviewer",
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — 1995 film named after Kipling's poem; translated with the usual Ukrainian rendering"
+ },
+ {
+  "title": "White Nights Festival",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: festival (St Petersburg)"
  },
  {
   "title": "White Oleander",
@@ -17700,6 +18330,13 @@
   "approved": true
  },
  {
+  "title": "Witches' Spell",
+  "uk": "Заклинання відьом",
+  "pl": null,
+  "by": "reviewer",
+  "note": "translated (owner's rule of 2026-12-31): the witches' chant 'Double, double toil and trouble' from Shakespeare's Macbeth (IV.1), anthologised as a Halloween poem; poem → title translated; question not translated yet"
+ },
+ {
   "title": "Without a Trace",
   "uk": "Безслідно",
   "pl": null,
@@ -17754,6 +18391,13 @@
   "pl": "Mroczna Wieża V: Wilki z Calla",
   "by": "reviewer",
   "approved": true
+ },
+ {
+  "title": "Woman in White",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: nickname of Emily Dickinson (not the Wilkie Collins novel)"
  },
  {
   "title": "Women in Love",
@@ -17924,6 +18568,13 @@
   "note": "translated (owner's rule of 2026-12-31: titles always Ukrainian) — 1950-54 NBC variety show; translated"
  },
  {
+  "title": "Your Song",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Elton John song; song stays original"
+ },
+ {
   "title": "Youve Got Mail",
   "uk": "Вам лист",
   "pl": null,
@@ -17957,5 +18608,12 @@
   "pl": "Grek Zorba",
   "by": "sources",
   "approved": true
+ },
+ {
+  "title": "С Рождеством Христовым",
+  "uk": null,
+  "pl": null,
+  "by": "reviewer",
+  "note": "Not a work: Russian Christmas greeting"
  }
 ]

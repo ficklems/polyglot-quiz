@@ -477,6 +477,10 @@ const LOCALIZED_TITLES: Record<string, string> = {
   Rosie: 'Розі',
   'Mr. Bean': 'містера Біна',
   Iliad: 'Іліада',
+  // Festivals and customs, not works.
+  'Sundance Film Festival': 'Санденс',
+  'La Tomatina': 'Томатіна',
+  'Urn of Fate': 'урна долі',
   // The second part of an episode title quoted on its own.
   'Part 2': 'частина 2',
 };

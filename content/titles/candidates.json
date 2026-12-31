@@ -399,24 +399,44 @@
   ]
  },
  {
+  "title": "A Charlie Brown Christmas",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ecb29f800fbb68cd7f27"
+  ]
+ },
+ {
   "title": "A Christmas Carol",
   "kinds": [
    "book"
   ],
   "years": [],
   "questionIds": [
-   "OPEN-2920658da460b166d6d1"
+   "OPEN-2920658da460b166d6d1",
+   "OPEN-0c2c8b08becd9125b1c2",
+   "OPEN-4d75034f929728aadfb6",
+   "OPEN-ef4068728f09b9d0541b"
   ]
  },
  {
   "title": "A Christmas Story",
   "kinds": [
    "book",
-   "film"
+   "film",
+   "series"
   ],
   "years": [],
   "questionIds": [
-   "OPEN-6a37c6e17874c9a308fb"
+   "OPEN-6a37c6e17874c9a308fb",
+   "OPEN-1933d85ea07a4ab46eba",
+   "OPEN-2d68eb406df32e767a8d",
+   "OPEN-42bde024c31cb93d250b",
+   "OPEN-4629d813753f1ecd2b21",
+   "OPEN-498a45e5e4931b918762",
+   "OPEN-d27e0f66b54f148c363c",
+   "OPEN-e23ea2d5bf7aa0959f80",
+   "OPEN-fd6b0f361d73203c85d8"
   ]
  },
  {
@@ -473,6 +493,14 @@
   "years": [],
   "questionIds": [
    "OPEN-51016c16a445ffe4c053"
+  ]
+ },
+ {
+  "title": "A Dog's Tale",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ed71aa951ca0fa40baa7"
   ]
  },
  {
@@ -814,6 +842,14 @@
   ]
  },
  {
+  "title": "AaeEmonae",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-a0183703b4706429a813"
+  ]
+ },
+ {
   "title": "Abarembo Shogun",
   "kinds": [
    "film"
@@ -839,6 +875,16 @@
   "years": [],
   "questionIds": [
    "OPEN-a62b674e83e80b749b34"
+  ]
+ },
+ {
+  "title": "About Schmidt",
+  "kinds": [
+   "film"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-3fb10f7ca9b8e85c40b8"
   ]
  },
  {
@@ -1183,6 +1229,14 @@
   "years": [],
   "questionIds": [
    "OPEN-6e3cf54ca37b28d14e9f"
+  ]
+ },
+ {
+  "title": "All Along the Watchtower",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-2c769d4ebe2ac116eb76"
   ]
  },
  {
@@ -2067,6 +2121,30 @@
   ]
  },
  {
+  "title": "Asi",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-8b0dd20c33524fc46e64"
+  ]
+ },
+ {
+  "title": "Assumption of Mary",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-429b88a8a812d128cf06"
+  ]
+ },
+ {
+  "title": "Aston Martin DB6",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-589eba7534d4e3e1ea4e"
+  ]
+ },
+ {
   "title": "At the Mountains of Madness",
   "kinds": [],
   "years": [],
@@ -2144,6 +2222,14 @@
   "years": [],
   "questionIds": [
    "OPEN-6f143728d0ecb8860612"
+  ]
+ },
+ {
+  "title": "Auld Lang Syne",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-0fcba02bfabbd4fa476e"
   ]
  },
  {
@@ -2328,6 +2414,14 @@
   "years": [],
   "questionIds": [
    "OPEN-32b0f14ad44317ba66eb"
+  ]
+ },
+ {
+  "title": "Bai-Kul",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-04ff58572316a974d2ed"
   ]
  },
  {
@@ -2799,6 +2893,14 @@
   "years": [],
   "questionIds": [
    "OPEN-625fd1ff3d6f83e53d99"
+  ]
+ },
+ {
+  "title": "Benefits Supervisor Sleeping",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-87c770e753fec4ba5997"
   ]
  },
  {
@@ -3351,6 +3453,14 @@
   ]
  },
  {
+  "title": "Bliadhna mhath ùr",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-a506274295cc9d0bcad6"
+  ]
+ },
+ {
   "title": "Blood Brothers",
   "kinds": [],
   "years": [],
@@ -3444,6 +3554,14 @@
   "years": [],
   "questionIds": [
    "OPEN-b6379d8090e6fe453f03"
+  ]
+ },
+ {
+  "title": "Blue Skies",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-7a6bf86bc9214727a474"
   ]
  },
  {
@@ -3574,6 +3692,14 @@
   "questionIds": [
    "OPEN-99860391f0ad7aa2f4e3",
    "OPEN-7df2c8faa1075817d196"
+  ]
+ },
+ {
+  "title": "Bonne année",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-e4839d775eb4650dfe98"
   ]
  },
  {
@@ -4293,6 +4419,14 @@
   ]
  },
  {
+  "title": "Carrot Capital of the World",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-2dedd9a12f44377bde7a"
+  ]
+ },
+ {
   "title": "Cars",
   "kinds": [
    "film"
@@ -4628,7 +4762,8 @@
   "questionIds": [
    "OPEN-5407ec71855da346238b",
    "OPEN-a1d7b0fc6b620e052ede",
-   "OPEN-cef77ffccdbc6b2f1ded"
+   "OPEN-cef77ffccdbc6b2f1ded",
+   "OPEN-5941ee7e1bd7e6d63ecd"
   ]
  },
  {
@@ -4745,6 +4880,22 @@
   "questionIds": [
    "OPEN-f9e80e5396ee0639a0e1",
    "OPEN-009463b011eb55b1227e"
+  ]
+ },
+ {
+  "title": "Christmas",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-e1035144a339e9eda0ac"
+  ]
+ },
+ {
+  "title": "Christmas tree",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-096acf8e93dae436059c"
   ]
  },
  {
@@ -5207,6 +5358,14 @@
   ]
  },
  {
+  "title": "Copycat",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-3fb10f7ca9b8e85c40b8"
+  ]
+ },
+ {
   "title": "Corinthia",
   "kinds": [
    "film",
@@ -5233,6 +5392,14 @@
   "years": [],
   "questionIds": [
    "OPEN-8aaf208b76d8345adbe3"
+  ]
+ },
+ {
+  "title": "Corpus Christi",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-3af1c175c40b542cd086"
   ]
  },
  {
@@ -5784,7 +5951,8 @@
    "OPEN-8fbd536f0d9c8323ebac",
    "OPEN-caf34e5a08638832daee",
    "OPEN-d2ac8e811f7a5c53c798",
-   "OPEN-daeebc53bf28fe28493b"
+   "OPEN-daeebc53bf28fe28493b",
+   "OPEN-6f4a0ce0c986bc466a8c"
   ]
  },
  {
@@ -6084,6 +6252,14 @@
   "years": [],
   "questionIds": [
    "OPEN-949f01cab946c9712b52"
+  ]
+ },
+ {
+  "title": "Día de los Muertos",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-cbfe331a28b3a0ee6be5"
   ]
  },
  {
@@ -6450,6 +6626,16 @@
   "years": [],
   "questionIds": [
    "OPEN-5fbb69a49f21b31f8869"
+  ]
+ },
+ {
+  "title": "Donovan's Reef",
+  "kinds": [
+   "film"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-48f677a601c0e8abac21"
   ]
  },
  {
@@ -6920,6 +7106,18 @@
   ]
  },
  {
+  "title": "Easter Parade",
+  "kinds": [
+   "film"
+  ],
+  "years": [
+   1948
+  ],
+  "questionIds": [
+   "OPEN-8f46f285839761932ff5"
+  ]
+ },
+ {
   "title": "Eastern Visions",
   "kinds": [
    "book"
@@ -7373,6 +7571,14 @@
    "OPEN-0e9311bf59717568bdae",
    "OPEN-2f7c2759b3d540d6fca7",
    "OPEN-8de5d1af0dc535a25f91"
+  ]
+ },
+ {
+  "title": "European",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-e1035144a339e9eda0ac"
   ]
  },
  {
@@ -7838,6 +8044,14 @@
   ]
  },
  {
+  "title": "Feliĉan novan jaron",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-a9fb1265049280a42a5a"
+  ]
+ },
+ {
   "title": "Felix",
   "kinds": [
    "film",
@@ -8172,6 +8386,14 @@
   ]
  },
  {
+  "title": "Flying Santa",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-eb64a7cf88fa342e6246"
+  ]
+ },
+ {
   "title": "For All Time",
   "kinds": [
    "film"
@@ -8390,6 +8612,14 @@
   ]
  },
  {
+  "title": "Franksgiving",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-acfd1aae57153dbac88b"
+  ]
+ },
+ {
   "title": "Frasier",
   "kinds": [
    "series"
@@ -8505,7 +8735,8 @@
    "OPEN-e63f8d9944b3b3aa30ef",
    "OPEN-f37b0225b0c898abe37d",
    "OPEN-f67443896538cb45d3c2",
-   "OPEN-39f9d0dd42d7177dc87d"
+   "OPEN-39f9d0dd42d7177dc87d",
+   "OPEN-2368ddb03f300d5d28e7"
   ]
  },
  {
@@ -8527,6 +8758,14 @@
   "questionIds": [
    "OPEN-132ae18b7b8fdde6c579",
    "OPEN-6acf7d695040296d9181"
+  ]
+ },
+ {
+  "title": "Frohliche Weihnachten",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-79ea7330c4ea322d13ad"
   ]
  },
  {
@@ -8636,7 +8875,8 @@
    "OPEN-8e895bc675a747f47f6f",
    "OPEN-8eaa0e714a83447b8d46",
    "OPEN-90ba18900f3706224930",
-   "OPEN-ecf9ae91761fb0559f5e"
+   "OPEN-ecf9ae91761fb0559f5e",
+   "OPEN-42bde024c31cb93d250b"
   ]
  },
  {
@@ -8756,6 +8996,14 @@
   "years": [],
   "questionIds": [
    "OPEN-9e1c0b853c0f64497d0f"
+  ]
+ },
+ {
+  "title": "Gelukkige nuwe jaar",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-0aef6f0895897b46f142"
   ]
  },
  {
@@ -9071,6 +9319,24 @@
    "FILM_TV-EXT-00054",
    "FILM_TV-EXT-00082",
    "FILM_TV-EXT-00098"
+  ]
+ },
+ {
+  "title": "Glaed Geol",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-1a753f8684db8a96d094"
+  ]
+ },
+ {
+  "title": "Glen or Glenda",
+  "kinds": [
+   "film"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-82b8ffb2164a01b1add6"
   ]
  },
  {
@@ -9550,6 +9816,22 @@
   ]
  },
  {
+  "title": "Guinness Book of Records",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-fbc45f38267cf383f8d4"
+  ]
+ },
+ {
+  "title": "Guinness Book of World Records",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-96dd01ecc9bba5cd3271"
+  ]
+ },
+ {
   "title": "Gulliver's Travels",
   "kinds": [
    "book",
@@ -9662,11 +9944,21 @@
  {
   "title": "Halloween",
   "kinds": [
-   "film"
+   "film",
+   "series"
   ],
   "years": [],
   "questionIds": [
-   "OPEN-8bcb59d8f2e3ec59d64b"
+   "OPEN-8bcb59d8f2e3ec59d64b",
+   "OPEN-3dce5783839bbe220032"
+  ]
+ },
+ {
+  "title": "Halloween Capital of the World",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-336523b8a006a44a0d1c"
   ]
  },
  {
@@ -9732,10 +10024,13 @@
  },
  {
   "title": "Hannah and Her Sisters",
-  "kinds": [],
+  "kinds": [
+   "film"
+  ],
   "years": [],
   "questionIds": [
-   "OPEN-979dcf17bbd2d03db8fb"
+   "OPEN-979dcf17bbd2d03db8fb",
+   "OPEN-6e8761313163a9da27a5"
   ]
  },
  {
@@ -9777,7 +10072,9 @@
    "OPEN-6ef7009a2dbae8496124",
    "OPEN-79c3aa2a727c03352bc2",
    "OPEN-bbae8660c859e57af7d6",
-   "OPEN-d03d3daaa0365a92dca4"
+   "OPEN-d03d3daaa0365a92dca4",
+   "OPEN-42bde024c31cb93d250b",
+   "OPEN-bb857e5ab91ab7ad9953"
   ]
  },
  {
@@ -9802,6 +10099,14 @@
   "years": [],
   "questionIds": [
    "OPEN-e4e343a9235a1cd0f6d6"
+  ]
+ },
+ {
+  "title": "Happy New Year",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f292734e53913b454f00"
   ]
  },
  {
@@ -9884,15 +10189,19 @@
    "OPEN-732a7f16d3608ebec439",
    "OPEN-801b7edac089ba9e2ce9",
    "OPEN-806ae538d34f22f8a9da",
-   "OPEN-82fd5d0b5a265bc42989"
+   "OPEN-82fd5d0b5a265bc42989",
+   "OPEN-e4cf2fef6b357828fdb9"
   ]
  },
  {
   "title": "Harry Potter and the Chamber of Secrets",
-  "kinds": [],
+  "kinds": [
+   "book"
+  ],
   "years": [],
   "questionIds": [
-   "OPEN-6d5e124945b90a65e7ee"
+   "OPEN-6d5e124945b90a65e7ee",
+   "OPEN-aae045edae4d2d1bea1b"
   ]
  },
  {
@@ -9908,7 +10217,8 @@
    "OPEN-a2e3a43fb543cef629cb",
    "OPEN-b8d10014086c9ee746e6",
    "OPEN-170f7f2144dd5b29ca82",
-   "OPEN-67b1d34d651e4b996031"
+   "OPEN-67b1d34d651e4b996031",
+   "OPEN-696ce66abd85f13c2b64"
   ]
  },
  {
@@ -10081,6 +10391,24 @@
   "years": [],
   "questionIds": [
    "OPEN-20861d423431ce6fe59e"
+  ]
+ },
+ {
+  "title": "Heavenly Blue",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-03395226ced4c7e5399e"
+  ]
+ },
+ {
+  "title": "Heavens Gate",
+  "kinds": [
+   "film"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-82b8ffb2164a01b1add6"
   ]
  },
  {
@@ -10379,6 +10707,14 @@
   ]
  },
  {
+  "title": "Holiday for Strings",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-5a4d20f5785f6c420209"
+  ]
+ },
+ {
   "title": "Home Alone",
   "kinds": [
    "film"
@@ -10396,6 +10732,16 @@
    "OPEN-8a6a7236c7de4c8702de",
    "OPEN-c26a44eb1a3f244aa4c2",
    "OPEN-d3a5c1d63215351bf481"
+  ]
+ },
+ {
+  "title": "Home for the Holidays",
+  "kinds": [
+   "film"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-6e8761313163a9da27a5"
   ]
  },
  {
@@ -10449,6 +10795,14 @@
   ],
   "questionIds": [
    "OPEN-b3c34eb334a5a2ad946c"
+  ]
+ },
+ {
+  "title": "Honeymoon",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f7e744a7c575787376da"
   ]
  },
  {
@@ -10579,7 +10933,15 @@
    "OPEN-30dbf77caefd07003899",
    "OPEN-7b9dd734476f31560957",
    "OPEN-a8d345d69591715170b4",
-   "OPEN-b35184dee6d938ff5535"
+   "OPEN-b35184dee6d938ff5535",
+   "OPEN-63debae6cda9c76f838b",
+   "OPEN-81ea830cff4f4465837b",
+   "OPEN-96443d7efedbb52b61c1",
+   "OPEN-c10721ed96d0a465730b",
+   "OPEN-c2722212ffeb90743204",
+   "OPEN-d1c1695d3116a2455088",
+   "OPEN-e8bd0e6fbb8d55bbe8bd",
+   "OPEN-e8d3b0456233b26bf1b0"
   ]
  },
  {
@@ -10741,6 +11103,14 @@
    "OPEN-77c9ab77a37456e11c3e",
    "OPEN-79362d1cd8e6e214fbbe",
    "OPEN-b44f532c59197dfeabb9"
+  ]
+ },
+ {
+  "title": "I Like Ike",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-7a6bf86bc9214727a474"
   ]
  },
  {
@@ -11264,6 +11634,14 @@
   ]
  },
  {
+  "title": "Irish Fest",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-77c64d7b5a5dbe03dbe3"
+  ]
+ },
+ {
   "title": "Iron Eagle",
   "kinds": [
    "film"
@@ -11367,7 +11745,9 @@
    "OPEN-17c64519239eb958712d",
    "OPEN-4803c9acd1c572cb80d6",
    "OPEN-6c4cec73909ed7103610",
-   "OPEN-ba60e5262891185ca759"
+   "OPEN-ba60e5262891185ca759",
+   "OPEN-346451453cd80bbf56a4",
+   "OPEN-8caf08a7f37cdb7c739e"
   ]
  },
  {
@@ -11921,6 +12301,14 @@
   ]
  },
  {
+  "title": "Kalí hroniá",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-3cdf0e3164e50b2e6aa2"
+  ]
+ },
+ {
   "title": "Kamichama Karin",
   "kinds": [
    "series"
@@ -11940,6 +12328,16 @@
   "years": [],
   "questionIds": [
    "FILM_TV-00010"
+  ]
+ },
+ {
+  "title": "Kansas City Bomber",
+  "kinds": [
+   "film"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-5941ee7e1bd7e6d63ecd"
   ]
  },
  {
@@ -12355,6 +12753,14 @@
   "years": [],
   "questionIds": [
    "OPEN-cf4095e4352111f37687"
+  ]
+ },
+ {
+  "title": "La Tomatina",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-75b650f240d0023e7760"
   ]
  },
  {
@@ -12778,7 +13184,8 @@
   "questionIds": [
    "OPEN-7008ac3d2fd7dcc3bf64",
    "OPEN-83ccac0d500fd233dfba",
-   "OPEN-91c09649f3b5bb4e403e"
+   "OPEN-91c09649f3b5bb4e403e",
+   "OPEN-c8c45d15e673d2642f64"
   ]
  },
  {
@@ -13455,6 +13862,23 @@
   ]
  },
  {
+  "title": "Macy's Day",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-321573d0a3518b8531a4"
+  ]
+ },
+ {
+  "title": "Macy's Thanksgiving Day Parade",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-2c2faa828c87c3fecbff",
+   "OPEN-3de9bc5795592ff5d0ff"
+  ]
+ },
+ {
   "title": "MAD",
   "kinds": [
    "series"
@@ -13966,6 +14390,17 @@
   ]
  },
  {
+  "title": "Meet Me in St. Louis",
+  "kinds": [
+   "film"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-5941ee7e1bd7e6d63ecd",
+   "OPEN-f5c48f108b5886e2a8c0"
+  ]
+ },
+ {
   "title": "Meet the Fockers",
   "kinds": [
    "film"
@@ -14021,6 +14456,14 @@
   "years": [],
   "questionIds": [
    "OPEN-25c5c2f795f994941cd9"
+  ]
+ },
+ {
+  "title": "Mele Kalikimaka me ka Hauʻoli Makahiki Hou",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-d3b5a4a41b81cf15d513"
   ]
  },
  {
@@ -14477,6 +14920,14 @@
   ]
  },
  {
+  "title": "Monster Mash",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-0c9f169c2ea806b58ac9"
+  ]
+ },
+ {
   "title": "Monster-in-Law",
   "kinds": [
    "film"
@@ -14853,6 +15304,14 @@
   ]
  },
  {
+  "title": "My Best Friend's Wedding",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-3fb10f7ca9b8e85c40b8"
+  ]
+ },
+ {
   "title": "My Big Fat Greek Wedding",
   "kinds": [
    "film"
@@ -15141,7 +15600,19 @@
   "questionIds": [
    "OPEN-6eb21ba8b21c1cac7872",
    "OPEN-7438d9b52993c84a381d",
-   "OPEN-f53f71c1c82988ccd8b1"
+   "OPEN-f53f71c1c82988ccd8b1",
+   "OPEN-318c9e4bd70133b522fa",
+   "OPEN-4189cc1d56ae3373b9ac",
+   "OPEN-a7b6fb434d1a062b4179",
+   "OPEN-c972fbb03ee5b4749d17"
+  ]
+ },
+ {
+  "title": "National Thanksgiving Turkey Presentation",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-457e840d3f339e99e27f"
   ]
  },
  {
@@ -15174,6 +15645,14 @@
   "years": [],
   "questionIds": [
    "OPEN-bd10c16a080bdf657f52"
+  ]
+ },
+ {
+  "title": "Navidad",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-1a0959929c308a05b29b"
   ]
  },
  {
@@ -15330,7 +15809,8 @@
    "OPEN-611fa339ed0783339a21",
    "OPEN-7cba10022bbf97b802fe",
    "OPEN-9c8bda75815f3bca1fb2",
-   "OPEN-56f61dfcbe668926d3b0"
+   "OPEN-56f61dfcbe668926d3b0",
+   "OPEN-30f63bd57c0cd0b646d5"
   ]
  },
  {
@@ -15464,6 +15944,14 @@
    "FILM_TV-EXT-00083",
    "FILM_TV-EXT-00101",
    "OPEN-e007d21002e9004d3a1c"
+  ]
+ },
+ {
+  "title": "No Pants Day",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-7844efd8cac55e6b2ad7"
   ]
  },
  {
@@ -15835,6 +16323,26 @@
   ]
  },
  {
+  "title": "Ondine",
+  "kinds": [],
+  "years": [
+   1954
+  ],
+  "questionIds": [
+   "OPEN-a6dc39b01f9c26d13566"
+  ]
+ },
+ {
+  "title": "One Christmas",
+  "kinds": [
+   "film"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-e52952d449403d626a6d"
+  ]
+ },
+ {
   "title": "One Day at a Time",
   "kinds": [
    "series"
@@ -16076,6 +16584,14 @@
   ]
  },
  {
+  "title": "Oud en Nieuw",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-0011abbdf234305c870f"
+  ]
+ },
+ {
   "title": "Ouidas Signa",
   "kinds": [
    "book"
@@ -16192,6 +16708,14 @@
   "years": [],
   "questionIds": [
    "LITERATURE-00011"
+  ]
+ },
+ {
+  "title": "Pani Mloda",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-2d002ce255ab8ff7f52a"
   ]
  },
  {
@@ -16346,7 +16870,8 @@
   "years": [],
   "questionIds": [
    "OPEN-649e4e98544a534ac2bd",
-   "OPEN-c36a4f4b2075714cf0f3"
+   "OPEN-c36a4f4b2075714cf0f3",
+   "OPEN-66034513b1d700ffc21c"
   ]
  },
  {
@@ -16697,6 +17222,14 @@
   "years": [],
   "questionIds": [
    "OPEN-192a737a94431510496b"
+  ]
+ },
+ {
+  "title": "Plink, Plank, Plunk",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-5a4d20f5785f6c420209"
   ]
  },
  {
@@ -17992,6 +18525,16 @@
   ]
  },
  {
+  "title": "Robot Monster",
+  "kinds": [
+   "film"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-82b8ffb2164a01b1add6"
+  ]
+ },
+ {
   "title": "Rocket Singh: Salesman of the Year",
   "kinds": [
    "film"
@@ -18084,6 +18627,16 @@
   "years": [],
   "questionIds": [
    "OPEN-3ae956c93cda7a214a95"
+  ]
+ },
+ {
+  "title": "Roman Holiday",
+  "kinds": [],
+  "years": [
+   1953
+  ],
+  "questionIds": [
+   "OPEN-a6dc39b01f9c26d13566"
   ]
  },
  {
@@ -18257,7 +18810,8 @@
   "kinds": [],
   "years": [],
   "questionIds": [
-   "OPEN-5389c0755fb01325a0c0"
+   "OPEN-5389c0755fb01325a0c0",
+   "OPEN-9433657c12420803b642"
   ]
  },
  {
@@ -18636,6 +19190,14 @@
   ]
  },
  {
+  "title": "Scarlet Sails",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-cc7bcfcfd85b5efb9aa4"
+  ]
+ },
+ {
   "title": "Scary Movie",
   "kinds": [],
   "years": [],
@@ -18670,7 +19232,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-e7df8f6e457b1c75f61c"
+   "OPEN-e7df8f6e457b1c75f61c",
+   "OPEN-6e8761313163a9da27a5"
   ]
  },
  {
@@ -19211,6 +19774,14 @@
   ]
  },
  {
+  "title": "Silent Night",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-464c3103aa4371f2136a"
+  ]
+ },
+ {
   "title": "Silkwood",
   "kinds": [
    "film"
@@ -19471,6 +20042,14 @@
   "years": [],
   "questionIds": [
    "OPEN-398621f7767482fbb4fd"
+  ]
+ },
+ {
+  "title": "Sleigh Ride",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-5a4d20f5785f6c420209"
   ]
  },
  {
@@ -20525,6 +21104,22 @@
   ]
  },
  {
+  "title": "Summerfest",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-bb3f16923eb952fded31"
+  ]
+ },
+ {
+  "title": "Sundance Film Festival",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-3b32eb3a3cad1e0779ac"
+  ]
+ },
+ {
   "title": "Sunday Father",
   "kinds": [
    "film"
@@ -21216,6 +21811,16 @@
   ]
  },
  {
+  "title": "That 70s Show",
+  "kinds": [
+   "series"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-42bde024c31cb93d250b"
+  ]
+ },
+ {
   "title": "That Girl",
   "kinds": [
    "series"
@@ -21689,6 +22294,14 @@
   ]
  },
  {
+  "title": "The Barkleys of Broadway",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f5c48f108b5886e2a8c0"
+  ]
+ },
+ {
   "title": "The Beach",
   "kinds": [
    "film"
@@ -21720,6 +22333,16 @@
   "years": [],
   "questionIds": [
    "OPEN-aa2e900c76e093d794b2"
+  ]
+ },
+ {
+  "title": "The Beast of Yucca Flats",
+  "kinds": [
+   "film"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-82b8ffb2164a01b1add6"
   ]
  },
  {
@@ -22098,6 +22721,14 @@
   ]
  },
  {
+  "title": "The Boy Next Door",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-5941ee7e1bd7e6d63ecd"
+  ]
+ },
+ {
   "title": "The Boyfriend",
   "kinds": [],
   "years": [],
@@ -22372,6 +23003,16 @@
   "years": [],
   "questionIds": [
    "OPEN-ebd112f94a33ca9acaff"
+  ]
+ },
+ {
+  "title": "The Celebrated Jumping Frog of Calaveras County",
+  "kinds": [
+   "book"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-ed71aa951ca0fa40baa7"
   ]
  },
  {
@@ -23192,6 +23833,18 @@
   ]
  },
  {
+  "title": "The Easter Bunny That Overslept",
+  "kinds": [
+   "book"
+  ],
+  "years": [
+   1971
+  ],
+  "questionIds": [
+   "OPEN-4b88d3e67a31b58c8001"
+  ]
+ },
+ {
   "title": "The Eclipse",
   "kinds": [
    "film"
@@ -23790,7 +24443,8 @@
    "OPEN-53c62d8ffc4a676109cc",
    "OPEN-e30f906af3776e40496c",
    "OPEN-eca832f4d4a02705a435",
-   "OPEN-f1cb218c4121df412771"
+   "OPEN-f1cb218c4121df412771",
+   "OPEN-40aea57fa4b58e550f9d"
   ]
  },
  {
@@ -23984,6 +24638,16 @@
   ]
  },
  {
+  "title": "The Grateful Dead",
+  "kinds": [],
+  "years": [
+   1967
+  ],
+  "questionIds": [
+   "OPEN-70b0df860c8b00573ee5"
+  ]
+ },
+ {
   "title": "The Great Debaters",
   "kinds": [
    "film"
@@ -24147,6 +24811,14 @@
   ]
  },
  {
+  "title": "The Hanukkah Song",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ebc79b4dc41911de1e11"
+  ]
+ },
+ {
   "title": "The Happy Return",
   "kinds": [
    "book"
@@ -24278,6 +24950,18 @@
   "questionIds": [
    "FILM_TV-00022",
    "LITERATURE-00006"
+  ]
+ },
+ {
+  "title": "The Holiday",
+  "kinds": [
+   "film"
+  ],
+  "years": [
+   2006
+  ],
+  "questionIds": [
+   "OPEN-6547da28cc3f20e7388b"
   ]
  },
  {
@@ -24449,7 +25133,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-e8bf5586ba07e0c436ad"
+   "OPEN-e8bf5586ba07e0c436ad",
+   "OPEN-6e8761313163a9da27a5"
   ]
  },
  {
@@ -26417,6 +27102,14 @@
   ]
  },
  {
+  "title": "The Protection of the Mother of God",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-df31fd9dfcac342ed004"
+  ]
+ },
+ {
   "title": "The Proud Family",
   "kinds": [
    "series"
@@ -27349,6 +28042,14 @@
   ]
  },
  {
+  "title": "The sound of Music",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f5c48f108b5886e2a8c0"
+  ]
+ },
+ {
   "title": "The Sound of Music",
   "kinds": [
    "film"
@@ -27432,7 +28133,8 @@
   "years": [],
   "questionIds": [
    "OPEN-b9b7d76fcf1fcd1737fd",
-   "OPEN-45089f2c9fe7e3e9a345"
+   "OPEN-45089f2c9fe7e3e9a345",
+   "OPEN-2c769d4ebe2ac116eb76"
   ]
  },
  {
@@ -27564,7 +28266,8 @@
   ],
   "years": [],
   "questionIds": [
-   "OPEN-ae55b0814f7d4158ed22"
+   "OPEN-ae55b0814f7d4158ed22",
+   "OPEN-97a5cd84291c857afbb9"
   ]
  },
  {
@@ -27685,6 +28388,14 @@
   ]
  },
  {
+  "title": "The Thanksgiving Song",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-9aa4e742d1e7a805edac"
+  ]
+ },
+ {
   "title": "The Thief and the Cobbler",
   "kinds": [
    "film"
@@ -27785,6 +28496,16 @@
   ]
  },
  {
+  "title": "The Toast of New Orleans",
+  "kinds": [
+   "film"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-5941ee7e1bd7e6d63ecd"
+  ]
+ },
+ {
   "title": "The Tommyknockers",
   "kinds": [
    "book"
@@ -27878,6 +28599,14 @@
   ]
  },
  {
+  "title": "The True Story",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-ed71aa951ca0fa40baa7"
+  ]
+ },
+ {
   "title": "The True Story of Jesse James",
   "kinds": [
    "book",
@@ -27913,6 +28642,14 @@
   ]
  },
  {
+  "title": "The Twelve Days of Christmas",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-56eff3b7005d8a87e45c"
+  ]
+ },
+ {
   "title": "The Twilight Zone",
   "kinds": [
    "series"
@@ -27932,6 +28669,14 @@
   "years": [],
   "questionIds": [
    "OPEN-9f56145429a750569f95"
+  ]
+ },
+ {
+  "title": "The Typewriter",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-5a4d20f5785f6c420209"
   ]
  },
  {
@@ -28118,7 +28863,14 @@
   "questionIds": [
    "OPEN-741ba4a86b33250ab66e",
    "OPEN-7897314e299df8fe14a1",
-   "OPEN-e6f0a6c33c7acdfd5ee1"
+   "OPEN-e6f0a6c33c7acdfd5ee1",
+   "OPEN-4e689cb8bdcd2e1afa17",
+   "OPEN-762982ea5841d2cf5991",
+   "OPEN-a116010caf7e9abc2d21",
+   "OPEN-b51baf8b7bd4f86c8f0f",
+   "OPEN-bdefa699dca27b2b85ff",
+   "OPEN-c56a8f83de50a27046c6",
+   "OPEN-f550a9c83b267f1c9ff0"
   ]
  },
  {
@@ -28313,7 +29065,8 @@
   "years": [],
   "questionIds": [
    "OPEN-2bc6128c0b7bdb565cd4",
-   "OPEN-8187a41256609a0f722b"
+   "OPEN-8187a41256609a0f722b",
+   "OPEN-42bde024c31cb93d250b"
   ]
  },
  {
@@ -28572,6 +29325,14 @@
   "years": [],
   "questionIds": [
    "OPEN-633e13838d940550a4a0"
+  ]
+ },
+ {
+  "title": "Three-Handed",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-05dc8205bb5b99360364"
   ]
  },
  {
@@ -29055,7 +29816,8 @@
    "OPEN-a9e0ee7f328535439a1e",
    "OPEN-dc27a64f420587a3f437",
    "OPEN-27b9ee5305c1c49137f7",
-   "OPEN-93d1900d12a8a8f11ad0"
+   "OPEN-93d1900d12a8a8f11ad0",
+   "OPEN-a8b71ecc1fb80000c0f2"
   ]
  },
  {
@@ -29285,6 +30047,14 @@
   ]
  },
  {
+  "title": "Twelve Days of Christmas",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-fb4c2aa60fd657365fdd"
+  ]
+ },
+ {
   "title": "Twenty Thousand Leagues Under the Sea",
   "kinds": [
    "book"
@@ -29421,7 +30191,8 @@
   "questionIds": [
    "OPEN-14667ed6435bd051e9a9",
    "OPEN-92f9a48ba036c8bf887d",
-   "OPEN-9dab48f264e9cab2fa82"
+   "OPEN-9dab48f264e9cab2fa82",
+   "OPEN-c9dd4f023bbbd2f204ce"
   ]
  },
  {
@@ -29560,6 +30331,14 @@
   ]
  },
  {
+  "title": "Urn of Fate",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f6ad8a86116c16db5c0e"
+  ]
+ },
+ {
   "title": "Vacation",
   "kinds": [
    "film",
@@ -29675,6 +30454,14 @@
   "years": [],
   "questionIds": [
    "OPEN-79236ee72066a0363723"
+  ]
+ },
+ {
+  "title": "Vienna Hour",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-cc630eced8572b53812b"
   ]
  },
  {
@@ -29939,7 +30726,16 @@
    1952
   ],
   "questionIds": [
-   "OPEN-882f04790b691d8221ec"
+   "OPEN-882f04790b691d8221ec",
+   "OPEN-e5b023424176783de8be"
+  ]
+ },
+ {
+  "title": "Wedding Bells",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-03395226ced4c7e5399e"
   ]
  },
  {
@@ -30008,6 +30804,14 @@
   "questionIds": [
    "OPEN-18d83799120e8c65b2cc",
    "OPEN-f4287c22942c0da311ce"
+  ]
+ },
+ {
+  "title": "West Side Story",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-f5c48f108b5886e2a8c0"
   ]
  },
  {
@@ -30178,6 +30982,16 @@
   ]
  },
  {
+  "title": "Where the Day Takes You",
+  "kinds": [
+   "film"
+  ],
+  "years": [],
+  "questionIds": [
+   "OPEN-3fb10f7ca9b8e85c40b8"
+  ]
+ },
+ {
   "title": "Where the Truth Lies",
   "kinds": [
    "film"
@@ -30209,6 +31023,14 @@
   ]
  },
  {
+  "title": "White Christmas",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-7a6bf86bc9214727a474"
+  ]
+ },
+ {
   "title": "White Heat",
   "kinds": [
    "film"
@@ -30228,6 +31050,14 @@
   "years": [],
   "questionIds": [
    "OPEN-3d3bf7d3898ce8501f59"
+  ]
+ },
+ {
+  "title": "White Nights Festival",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-cc7bcfcfd85b5efb9aa4"
   ]
  },
  {
@@ -30525,6 +31355,14 @@
   ]
  },
  {
+  "title": "Witches' Spell",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-e51efb0d4c1224c06e66"
+  ]
+ },
+ {
   "title": "Without a Trace",
   "kinds": [
    "film"
@@ -30609,6 +31447,14 @@
    "OPEN-177499cbe3a764189302",
    "OPEN-3591a3e8238931666d70",
    "OPEN-3eb9ef495032f2e248ff"
+  ]
+ },
+ {
+  "title": "Woman in White",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-5291435c76499187ab32"
   ]
  },
  {
@@ -30849,6 +31695,14 @@
   ]
  },
  {
+  "title": "Your Song",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-e21f357bd1a5dde4e5e9"
+  ]
+ },
+ {
   "title": "Youve Got Mail",
   "kinds": [
    "film"
@@ -30898,6 +31752,14 @@
   ],
   "questionIds": [
    "OPEN-759739f7077edaddf4ec"
+  ]
+ },
+ {
+  "title": "С Рождеством Христовым",
+  "kinds": [],
+  "years": [],
+  "questionIds": [
+   "OPEN-4133176cbd53bfc901bc"
   ]
  }
 ]

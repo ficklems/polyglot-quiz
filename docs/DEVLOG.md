@@ -80,6 +80,34 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · Holidays and world records in Ukrainian (branch `feat/traditions-001`)
+
+### Done
+
+- **413 questions translated** (`content/translations/uk/traditions-001.jsonl`, now `checked`):
+  every untranslated Holidays & Traditions and World Records question with options. Before this,
+  Ukrainian had only 6 and 5 playable questions in these categories. 1 skipped (English
+  wordplay).
+- **Independent review with the owner's new rules** (titles in Ukrainian, rappers and DJs in
+  Latin): 347 ok, 54 fixed (mostly film and book titles the translators had kept in English),
+  12 source defects. 11 were confirmed by an independent fact check with web search, 1 by the
+  reviewer (e.g. Modugno won Sanremo four times, not twice). All 12 quarantined (BUG-002).
+- **Titles:** extraction now also reads Holidays and Records (94 new). An agent decided them:
+  30 works got Ukrainian titles («Різдво Чарлі Брауна», «Книга рекордів Гіннеса»), and 64 are
+  not works (songs, greetings, festivals).
+- Hunspell allowlist (зарубіжних, новолуння, заручальна…). Sample **S-008** (25 of 401) waits
+  for the owner. Translator notes and the fact-check table: `docs/content-review/traditions-001-notes.md`.
+
+### Overnight session summary (2026-12-31)
+
+- Merged: #25 report a mistake, #26 names in Cyrillic, #27 music-002 + 15 quarantined,
+  #28 giveaway check in rounds, #29 film-001 + 16 quarantined, #30 English spelling fixes,
+  #31 titles from answer options.
+- Samples waiting for the owner: S-003 (names), S-004 (music-002), S-005 (film-001),
+  S-006 (English spelling), S-007 (titles).
+
+---
+
 ## 2026-12-31 · Titles from answer options (branch `feat/titles-options`)
 
 ### Done

@@ -20,7 +20,15 @@ export type TitleCandidate = {
   questionIds: string[];
 };
 
-const CATEGORIES = new Set(['film_tv', 'animation', 'literature', 'pop_culture']);
+// Holidays and records quote Christmas films and books (A Christmas Story, The Wedding Singer).
+const CATEGORIES = new Set([
+  'film_tv',
+  'animation',
+  'literature',
+  'pop_culture',
+  'traditions',
+  'records',
+]);
 
 const KIND_WORDS: [TitleKind, RegExp][] = [
   ['film', /\b(film|movie|motion picture|feature)s?\b/i],

@@ -84,6 +84,26 @@ independent reviewer:
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `OPEN-3646b0ee08ee43003648` | The correct option is "The Gunfighter", the film's own title, not a character (Gregory Peck plays Jimmy Ringo); the other options mix titles and names. |
 
+### Found in the traditions-001 batch (2026-12-31)
+
+Flagged by translators and confirmed by an independent fact check with web search, or by the
+independent reviewer:
+
+| Record                      | Problem                                                                                                                                                  |
+| --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `OPEN-0e221e14aca504ea6bb0` | Two right answers: France-Germany truces also happened in Dec 1914 (and Belgian-German): en.wikipedia 'Christmas truce' says French, German and Britis   |
+| `OPEN-0f307361dd5853142e6e` | Two right answers: German bedroom pranks are real (Culture Trip 'Unusual Wedding Traditions From Germany'; The Local DE), but Chinese nao dongfang (闹洞 |
+| `OPEN-34450e77914d90cf7d74` | the key 'Egypt' rests on the 1908 Catholic Encyclopedia (Clement of Alexandria, c. 200, reports Egyptian speculation about the date of Christ's birth,   |
+| `OPEN-39fe0b970392f6cbcf08` | Two right answers: No single 'Native American tradition'. Black = West = death in Cherokee formulas (Mooney, 'The Sacred Formulas of the Cherokees', 1   |
+| `OPEN-5932f251cec51a6fc010` | Wrong answer key: Statement is false as a US-wide tradition: Santa's arrival that ushers in the season ends the Macy's Thanksgiving Day Parade on Than   |
+| `OPEN-5a4d20f5785f6c420209` | False fact in the prompt: 'Holiday for Strings' (1943) is by David Rose (en.wikipedia 'Holiday for Strings (song)', 'David Rose (songwriter)'). Leroy    |
+| `OPEN-79af430c1fcad6f37480` | Wrong answer key: K2 was first climbed on 31 July 1954 by Compagnoni and Lacedelli (en.wikipedia '1954 Italian expedition to K2'; Guinness World Recor   |
+| `OPEN-7b1a3c238f3dc5ce4bfd` | False fact in the prompt: At Innsbruck 1976 Piet Kleine won the 10,000 m in 14:50.59, an Olympic record but slower than Sten Stensen's world record 14   |
+| `OPEN-80486336df427bf7ac46` | Wrong answer key: Pierce's tree is an unsubstantiated story; credible sources give Benjamin Harrison, 1889, as the first White House Christmas tree (e   |
+| `OPEN-8e4603783e9e6737b7cf` | False fact in the prompt: Andersen's 'The Little Match Girl' is set on 'the last evening of the year', New Year's Eve, not Christmas Eve (story text a   |
+| `OPEN-be2bd8c0d6314fa8e68b` | False fact in the prompt: Modugno won Sanremo four times (1958, 1959, 1962, 1966), a record shared with Claudio Villa (Guinness World Records 'Most wi   |
+| `OPEN-eb04fcadfa11ae2729e8` | Two right answers: Czech Jezisek is right, but in Costa Rica el Nino Dios brings the presents on Christmas Eve (Tico Times 20 Dec 2015 'Holidays in Co   |
+
 ## Evidence
 
 Reviewer findings with the reasoning: `content/review/translations/music-001.json`

@@ -1,0 +1,1949 @@
+{
+  "file": "content/translations/uk/traditions-001.jsonl",
+  "reviewer": "Independent Claude agents (fresh context), three parts",
+  "checklist": "docs/content-review/TRANSLATION_REVIEW_CHECKLIST.md + owner's rules of 2026-12-31 (titles in Ukrainian, rappers and DJs in Latin)",
+  "reviewedAt": "2026-12-31",
+  "rows": [
+    {
+      "id": "OPEN-0011abbdf234305c870f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0048883f22489e6dbe91",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00547c857a546d1251da",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0061856d340ea94cb5f3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01acbd63ee411f77ab1e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-039e2cc0a7e8c8837abe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03a036374c177c2964d5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03b30cd012bd3b9cba15",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03f50c502250137791d4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-052d4782ceed42f85b09",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-05dc8205bb5b99360364",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-05fbb485ac71716776d1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-096acf8e93dae436059c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09d57015d26aec00bbb6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ab4006b79521fdab095",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«зловредні» sounds like a Russism (зловредный); natural Ukrainian for 'malicious' is «злостиві» (or «підступні»)."
+      ]
+    },
+    {
+      "id": "OPEN-0aef6f0895897b46f142",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c2c8b08becd9125b1c2",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Book title kept in English; owner's rule: book titles are Ukrainian. titles.json has the approved title 'A Christmas Carol' → «Різдвяна пісня в прозі, або Різдвяне оповідання з привидами».",
+        "Cross-question giveaway (same in English, not a translation issue): OPEN-4d75034f929728aadfb6 (Tiny Tim) reveals this answer."
+      ]
+    },
+    {
+      "id": "OPEN-0c42d2746d2e2ab49d0f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c9f169c2ea806b58ac9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0d8557e076a6063f847d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e221e14aca504ea6bb0",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the 1914 Christmas truce was not only Anglo-German: English Wikipedia ('Christmas truce') says French, German and British soldiers crossed the trenches, and German-French fraternisation is documented, so o4 'France and Germany' is also correct (truces with Russians on the Eastern Front are reported too). Two right answers; agree with the translator's note. Ukrainian wording itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-0ee3f83235917dcbf37f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f307361dd5853142e6e",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: o3 'China' is also defensible: the Chinese nao dongfang (闹洞房) custom is friends and relatives teasing the newlyweds with games and pranks in the bridal chamber on the wedding night, which fits 'make the wedding night as difficult as possible' as well as the German custom. Two right answers; agree with the translator's note. Ukrainian wording itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-0fbf6cfe14fe0faaba88",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-108367831c9bff025d9f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11911095f63318621551",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12be56eb30efe800b8bd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12c90f42be1b4d6e12be",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13534132269820f86d6d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-138d6eb35c10328c3e41",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1390c59e875f0e4baae1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-139233e141b00574a985",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13c7b344ab60dea6ed8a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-141bd68db6cf019685ec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-14e96643090f1ac9071a",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Діамантовий ювілей … відзначав 60-ту річницю» is a calque ('the jubilee celebrated the anniversary'); 'marked' is «ознаменував» (or «Діамантовий ювілей … — це 60-та річниця…»)."
+      ]
+    },
+    {
+      "id": "OPEN-155ce92c08368b9ebdb3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18793acae928ee104f0c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18d49238b9f2a8883797",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1933d85ea07a4ab46eba",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film title kept in English; owner's rule: film titles are Ukrainian. titles.json has the approved title 'A Christmas Story' → «Різдвяна історія»."
+      ]
+    },
+    {
+      "id": "OPEN-19eba1d3532eaf52f26e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a0959929c308a05b29b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a6c076521dc0de9ee51",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1ba99739e6ea70a81648",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d674dcde71d2f428c3b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e8de6eaff5b036bdbe5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1ed55340879a896b6df7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1f2ad4a81d966e0ef004",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20c28dbfe69529da1c93",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-218910767e206f2a0a25",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-21c1a7912b6b1bef6e0c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-21ef5902d4669a09166a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-233160f8bde8760ebe9c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-233eff87f60a53ca2604",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-23553c890bfa26f73c24",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-23dde7a43d3e73ebe337",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Dangling adverbial participle: «пов’язують …, натякаючи» makes the people who associate the phrase do the hinting; in English the phrase implies the choice. Attach it to the phrase."
+      ]
+    },
+    {
+      "id": "OPEN-24fcb8a8cba2a14e7c11",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-252ff7b516b7c13fee67",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-254dec951c0af808a55b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-267800f2b3c683f215b8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-27291c144b17f813a66f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2773f09f16840c67b753",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-279b79d252a9e95fc82f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2851da92d8b8a401d0a5",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«який Джордж Вашингтон оголосив у грудні 1777 року» says the proclamation was made in December; the English (as in English Wikipedia, 'proclaimed a Thanksgiving in December 1777') means a Thanksgiving held in December (Washington's general orders date from 30 November 1777). Attach the date to the Thanksgiving. Not a source-fact error: the English follows Wikipedia and the key (Saratoga) is right."
+      ]
+    },
+    {
+      "id": "OPEN-2886711c5b3d09b78aa5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-29357cc05fa64b4eb6fe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2973dc1e1e819f9e2868",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b056b9a0598fec76c0b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b8ceb80a3d345845e5b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2be5841865e516d8e256",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2c23aaea6e34544a13e4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2c769d4ebe2ac116eb76",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2c9f80fe1a4c71c5a474",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d1b5e8040934a5c05fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2dedd9a12f44377bde7a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ea087caf62c5693e381",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2eaec575d70f7581dafc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2efe9822064c49404609",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f4d124826e59ab1cce4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-30ae3af0a0068323911b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-30f63bd57c0cd0b646d5",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Series title kept in English; owner's rule: series titles are Ukrainian. titles.json has the checked title 'Newhart' → «Ньюгарт»."
+      ]
+    },
+    {
+      "id": "OPEN-310df7b98cbb561891dc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-314a6193cd0024d22291",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31915c59fa2365ebaa29",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-321573d0a3518b8531a4",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«славнозвісно пов’язаний» is an unnatural word-for-word rendering of 'famously associated'; say «асоціюється знаменитий … парад»."
+      ]
+    },
+    {
+      "id": "OPEN-336523b8a006a44a0d1c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34450e77914d90cf7d74",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the key 'Egypt' rests on the 1908 Catholic Encyclopedia (Clement of Alexandria, c. 200, reports Egyptian speculation about the date of Christ's birth, not a celebration of Christmas). Current references (English Wikipedia 'Christmas', Britannica) give the earliest recorded Christmas celebration as Rome, 336 (Chronograph of 354), which is option o2. Two defensible answers; agree with the translator's note. Ukrainian wording itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-346451453cd80bbf56a4",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film title kept in English; owner's rule: film titles are Ukrainian. titles.json has the approved title 'It's a Wonderful Life' → «Це дивовижне життя».",
+        "'town' is better «містечко» (Bedford Falls is a small town; the Polish has 'miasteczko')."
+      ]
+    },
+    {
+      "id": "OPEN-3468c39dd34b7c669ebd",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o3: Houston with г, «Г’юстон» (Правопис 2019 § 122, owner's g/h → г rule; the project's other Ukrainian translations already use «Г’юстон» 27 times).",
+        "Prompt word order «Парад до Дня подяки в якому місті вважають…» is clumsy; put the question word first."
+      ]
+    },
+    {
+      "id": "OPEN-36a278484140a87c1ff2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-36c482bd2479aebdc548",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-377477ea26cda25edbb0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38729af5795e82c9ce29",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38dd065cdad862f0b407",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39fe0b970392f6cbcf08",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: 'Native American tradition' is not one tradition, and o4 'Death' is a documented meaning of black (e.g. Cherokee: black = west = death, Mooney, 'Sacred Formulas of the Cherokees'); black is also linked to war (war paint) and, for the Lakota, to the west and the thunder beings (storms). The key 'Soil' is not supported by a clear source. Ambiguous or wrong key; agree with the translator's note. Ukrainian wording itself is fine («Ґрунт» with ґ is correct)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-3af1c175c40b542cd086",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b32eb3a3cad1e0779ac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b5b07aa37dae5e43896",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bede9d06ebe4251d95a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3cb850540b23b2b05369",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3cdf0e3164e50b2e6aa2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3dce5783839bbe220032",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film series title kept in English; owner's rule: film titles are Ukrainian. titles.json has 'Halloween' (approved) → «Хелловін», but that spelling breaks the owner's g/h → г rule and the holiday is «Гелловін» everywhere else in the batch; use «Гелловін» and correct the titles.json entry.",
+        "«найбільше відомий» → analytic superlative «найбільш відомий» or simply «найвідоміший»."
+      ],
+      "note": "After review: «Хелловін» kept, the reviewed title of the film (the holiday is «Гелловін»)."
+    },
+    {
+      "id": "OPEN-3e6a738534cbb05d17f1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3e7ebaf71a4fa3012e73",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3e8e934a6c802b9d0c29",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3ed0dab8ca56de5de919",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3fb10f7ca9b8e85c40b8",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Four film titles kept in English; owner's rule: film titles are Ukrainian. None is in titles.json. Official Ukrainian titles: «Про Шмідта» (About Schmidt), «Імітатор» (Copycat; confirmed on mediacast.ua), «Весілля найкращого друга» (My Best Friend's Wedding); 'Where the Day Takes You' has no Ukrainian title I could find: faithful translation «Куди тебе приведе день» (mark it in the titles decision note). Please run them through the titles workflow.",
+        "«Цей уродженець Вірджинії, американський актор, …» is clumsy; «Цей американський актор, уродженець Вірджинії, …»."
+      ]
+    },
+    {
+      "id": "OPEN-40a30d59cb36e65dbd32",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4133176cbd53bfc901bc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4189cc1d56ae3373b9ac",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film title kept in English; owner's rule: film titles are Ukrainian. titles.json has the approved title 'National Lampoon's Christmas Vacation' → «Різдвяні канікули»."
+      ]
+    },
+    {
+      "id": "OPEN-4198c73f4daf3e8331af",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-429b88a8a812d128cf06",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Giveaway beyond the English: the Ukrainian feast name «Внебовзяття» literally means 'taken into heaven' and echoes o1 «Вознесіння Діви Марії до неба», while the English 'Assumption' is opaque to most players (the translator notes this). Possible neutral wording: describe the feast by its date instead of its transparent name (suggestion below); otherwise accept as is."
+      ]
+    },
+    {
+      "id": "OPEN-4421391c63cace24fa0f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-44a7d3d49e054c03b5dc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-451d5e4b06a378c4dab4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-457e840d3f339e99e27f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-457ffa7e96b7840a36f4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-45c20cfbf913c367d5e3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-464c3103aa4371f2136a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-48b0be5c1c28ef7be6bd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-48f677a601c0e8abac21",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film title kept in English; owner's rule: film titles are Ukrainian. Not in titles.json; the Ukrainian title of John Ford's 1963 film is «Риф Донована» (a faithful translation in any case). Please add it via the titles workflow."
+      ]
+    },
+    {
+      "id": "OPEN-4a72bde242c26107c3f8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4a840ee7577e006cf70a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4afb0a65330d5070dc7a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4b88d3e67a31b58c8001",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "TV special and book titles kept in English; owner's rule: film, series, cartoon and book titles are Ukrainian (only band, song and album titles stay original), and translating them does not break this question. None is in titles.json and none has an official Ukrainian title I know of: faithful translations, same «Ось іде …» pattern for o1, o3, o4 so the correct one does not stand out; character names transliterated (Коттонтейл, Сассафрас). Mark them as translations in the titles decision notes."
+      ]
+    },
+    {
+      "id": "OPEN-4d4a5e8037315ba6189a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4d74f44897479931308c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4d75034f929728aadfb6",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Book title kept in English; owner's rule: book titles are Ukrainian. titles.json has the approved title 'A Christmas Carol' → «Різдвяна пісня в прозі, або Різдвяне оповідання з привидами».",
+        "Cross-question giveaway (same in English): this row reveals the answer of OPEN-0c2c8b08becd9125b1c2 (Tim)."
+      ]
+    },
+    {
+      "id": "OPEN-4f8f8ab01fd8dba13416",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-501b6b9e1a9563c6b32f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5216effc3765885ae059",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-523caba911a7dba53e8c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-538005e7a1326ba94a6e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-53ebfbc6564e4ad5cadf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5442b6af046365bb21fe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-54f934d1ad6d1deff7be",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5527866787642923919e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56354ce95a29e9613fba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56eff3b7005d8a87e45c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56fc533d3110c3eafb9b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5728d891f9230d2a1ae9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-57ddf119c566bb98065e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5932f251cec51a6fc010",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the claim is unsupported. Santa's traditional arrival that opens the Christmas season is at the end of Macy's Thanksgiving Day Parade on Thanksgiving Day itself (Thursday), and the shopping season traditionally starts on Black Friday; no general US tradition puts it on the Saturday after Thanksgiving. Agree with the translator's note. The Ukrainian wording itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-593facf18b14dd67de53",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5941ee7e1bd7e6d63ecd",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film titles left in English. Owner's rule: every film title is in Ukrainian. «Chicago» → «Чикаго» (content/titles/titles.json, approved); «Meet Me in St. Louis» → «Зустрінь мене в Сент-Луїсі» (Ukrainian Wikipedia article title).",
+        "«The Toast of New Orleans» (1950) and «Kansas City Bomber» (1972): no official Ukrainian title found, so faithful translations «Улюбленець Нового Орлеана» and «Бомбардирниця з Канзас-Сіті» (the heroine is a roller-derby skater of the Kansas City Bombers); record them as translated titles in the titles decisions.",
+        "The prompt (St. Louis not named, songs kept in English in «…») is fine."
+      ]
+    },
+    {
+      "id": "OPEN-59546656058a1433475f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5a4d20f5785f6c420209",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: «Holiday for Strings» (1943) was composed by David Rose, not Leroy Anderson, so the prompt states a false fact (the key Anderson still fits the other three pieces). Agree with the translator's note. The Ukrainian wording and names are fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-5cb10b15bf25466fccf4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5da1e65d94b26e89e778",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5f0d0743e89b02571794",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5f28dd0f1dd44dd215b0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5f84acd8ea434a809a47",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-601be936f442a3893f7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-60538607cf168d75dfb1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-60c807fa9454c1edb582",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-613db101208f42715a93",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-615322a4943c06b97bb7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-619b1df408dd22759a30",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-619f3537ddf8d763eef9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-61c5bed8000dd7d9eb6c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-61c97a05a6eed99b1e3e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6208319f9ffdfbc009af",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-625ac4d71ee7e32f83a0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-625bb24b9cce2e38f50d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-63debae6cda9c76f838b",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Title left in English. Under the owner's rule a 'checked' entry of content/titles/titles.json counts: «How the Grinch Stole Christmas» → «Як Ґрінч украв Різдво».",
+        "The added «тексти» and «мультфільм … 1966 року» are a justified clarification (Seuss wrote the lyrics of the 1966 special, Albert Hague the music; the key True holds only for the 1966 special), so keep them."
+      ]
+    },
+    {
+      "id": "OPEN-63e81b64b61a6b0601e1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-63f348e3458496d1b082",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6456f01e1edc91df91f0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-66f19bff0bf4c7122050",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-66f640f806f91ecc3172",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Ambiguity: in Ukraine 1 May is officially called «День праці» (renamed in 2017), so for a Ukrainian player o2 «День праці» also names the 1 May holiday and competes with the key o1 «Першотравень». Make clear o2 is the US Labor Day (September)."
+      ]
+    },
+    {
+      "id": "OPEN-67247fe859f19f1b4bda",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Яка з цих страв була традиційною різдвяною вечерею» (a dish was a dinner) reads awkwardly; rephrase."
+      ]
+    },
+    {
+      "id": "OPEN-6788874c7882f186231c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-67e7d6d7c86374788e73",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-67ec37b9106c058c22ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-69735831676044496d12",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6a727d2af5a6d46c49e1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6aa96df5b5a8ad4478c2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6d20f13bc06de915596b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6d538441ebe3ef4f2061",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6ec42be6b7629fec302f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6f2d69e2906ed6229062",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6fe8e5058f28fe7a7e1b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-70409abbb60e9f1fcf42",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-709a514219701f134837",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-70b0df860c8b00573ee5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-720793db881cf53b8b48",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7305b0be589c62227dc0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-73486bcc9d53ce9c8b06",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-744067c8952531f5f0fa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-74f835c91ef365cbc31d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-75b650f240d0023e7760",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-75d45533dee9506485e8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-76360ef653060d41ad27",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-765df5bcb9cd1508ac15",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-76cf7b1a15ee38658bc5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-779f1b96240ff95b8ad3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-77c64d7b5a5dbe03dbe3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-77c8226bcf6d734f2b56",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7844efd8cac55e6b2ad7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-78e9528493c35bf15080",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-79929651cf5b0db3463c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-79af430c1fcad6f37480",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: K2 was first climbed on 31 July 1954 (Lacedelli and Compagnoni), not 29 July; every option carries the wrong day. Agree with the translator's note. The Ukrainian wording is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-79ea7330c4ea322d13ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7a6bf86bc9214727a474",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7a7a62941f8a5ed748f0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7aaaf29d4a7afedda0af",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7ae96c9b8005bdc3aa21",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7b1a3c238f3dc5ce4bfd",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: at Innsbruck 1976 Piet Kleine won the 10,000 m with an Olympic record (14:50.59), not a world record; his world records came after the Games, in Inzell. He was also given a job as a mailman only after that season (Olympedia, athlete 88020), so 'a postman by profession' at the time is inaccurate. Agree with the translator's note; the Ukrainian wording and names are fine (Piete → Піт is correct)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-7c08bf3c9c463f5354b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7ce39dbdfca5cdb583b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7d56edd66ce43005a2d8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7d869334e69401823db4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7db09e94196bdd4e0434",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7ee64fc83c74d99323ec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7ef835309c870b0686d6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7f284c0596ffa6aa1bb1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-80486336df427bf7ac46",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Franklin Pierce's White House Christmas tree is an unsubstantiated legend; the first documented White House tree was Benjamin Harrison's (1889), and Harrison is not among the options, so the key rests on a claim presented as fact. Agree with the translator's note. The Ukrainian wording is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-81279ba5d7cfb62cbd98",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-81a8cbc91ac4a2b8662e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-82c5733179eedb142943",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-832a7830d29bdc1bb664",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-834f6c23396a6ef0c8ce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-837ad2096ea57a79477c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-83d64d7d60462e0904c4",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Лише на які дні тижня може припадати…» is an unnatural word order; split the 'only' into a statement and a question."
+      ]
+    },
+    {
+      "id": "OPEN-8425a506da8220b0c2b8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-84d501cef34f868d88ea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-856c6bfdaa768b570664",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-883ef8739554118c171e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-88abf2037cdf1416c9aa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-88c67306d933b53b76f8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8a59d8ef09b91fdf69af",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8b045cd2a169e64ab65c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8c9c4e967a8b32825e1d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8e4603783e9e6737b7cf",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: in Andersen's «The Little Match Girl» the girl freezes on New Year's Eve ('the last evening of the year'), not on Christmas Eve. Andersen is still the only fitting option, but the prompt states a false detail. Agree with the translator's note. The Ukrainian wording and names are fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-8f46f285839761932ff5",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film title left in English. «Easter Parade» (1948) has no official Ukrainian title found, so use the faithful translation «Великодній парад» (record as translated). Names are fine."
+      ]
+    },
+    {
+      "id": "OPEN-900577ef7d7d6e23b816",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-914c1749d849d8683411",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-91ef1c345ad8812a55f3",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film title left in English. Under the owner's rule a 'checked' entry of content/titles/titles.json counts: «E.T. the Extra-Terrestrial» → «Іншопланетянин»."
+      ]
+    },
+    {
+      "id": "OPEN-91fbfcce6a381f99e938",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-92b8d8be8e91100e409d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-93185182e25112e35cdf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-937a90b9492a933ce479",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9433657c12420803b642",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Title of the TV special left in English. content/titles/titles.json (checked): «Rudolph the Red-Nosed Reindeer» → «Рудольф — червононосий північний олень»."
+      ]
+    },
+    {
+      "id": "OPEN-952fb235c0c6f1909c56",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-95a0e60f05aad8dfa928",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-96443d7efedbb52b61c1",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Title left in English. content/titles/titles.json (checked): «How the Grinch Stole Christmas» → «Як Ґрінч украв Різдво». Options («Печений звір» vs «Ростбіф», «Хтовіль») are fine."
+      ]
+    },
+    {
+      "id": "OPEN-971d8c6003c2d17d8e87",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-98d562571082738e7238",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9959f02c998f082d0277",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-999329ff72b641aacc5b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9a4d56496e5046ae4d94",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9a7e3c9ad4faab54b623",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9aa4e742d1e7a805edac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9ba3d981797cd66fa3b8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9c9afcc9b4e1e5296d3b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9cd0ffc9f81c8f551147",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9d4993d266ae79ee363b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9e70194f2957df23401f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a131229ccdda4b41c86b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a18c9a2f3dd78d84c6fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a1d8d5528bbae6897053",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a2d4bfa66fd12e370183",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a3078f94aa1933944bf6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a506274295cc9d0bcad6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a545939775b54636006b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a5ad9a2637f0082411ec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a5d0ba58d944225684b3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a6dc39b01f9c26d13566",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Titles left in English. «Roman Holiday» → «Римські канікули» (official Ukrainian title, Ukrainian Wikipedia). The owner's rule leaves only band, song and album titles in the original, so Giraudoux's play «Ondine» is also translated: «Ундіна» (no Ukrainian edition found; faithful rendering, record as translated)."
+      ]
+    },
+    {
+      "id": "OPEN-a7b6fb434d1a062b4179",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film title left in English although content/titles/titles.json has an approved Ukrainian title: «National Lampoon's Christmas Vacation» → «Різдвяні канікули»."
+      ]
+    },
+    {
+      "id": "OPEN-a7c6bd48e5527dcfe464",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a87addfa63a9466723c6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a8b71ecc1fb80000c0f2",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film title left in English although content/titles/titles.json has an approved Ukrainian title: «Toy Story» → «Історія іграшок». Options are fine (Вуді as in the Ukrainian dub; Tinkertoy is a brand)."
+      ]
+    },
+    {
+      "id": "OPEN-a9962e88c1a79473dcd1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a9e30ab0101aaa9ff437",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a9fb1265049280a42a5a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aae045edae4d2d1bea1b",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Novel title left in English although content/titles/titles.json has an approved Ukrainian title: «Гаррі Поттер і таємна кімната». Also «книжка … в «…»» → «у романі …».",
+        "The options are book titles too, so under the owner's rule they are Ukrainian: o3 «Фантастичні звірі і де їх шукати» and o4 «Квідич крізь віки» are the Ukrainian edition titles (А-БА-БА-ГА-ЛА-МА-ГА); o1 and o2 have no edition title outside the novel, so faithful translations (check o1 against Morozov's translation of the novel if available). All four in Ukrainian, so none stands out."
+      ]
+    },
+    {
+      "id": "OPEN-ab1d73ca8530c5bff2a5",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "TV-film titles left in English. Owner's rule: titles in Ukrainian. «The Tailor of Gloucester» → «Кравець із Глостера» (Beatrix Potter's tale; foreign g → г); «Get Smart, Again!» → «Будь кмітливим знову!» (content/titles/titles.json has «Будь кмітливим», checked, for Get Smart); «The Day After» → «Наступного дня»; «Return to Mayberry» → «Повернення в Мейберрі». The last three are faithful translations; record them as such.",
+        "Minor: «телефільм … став першою телевізійною роллю» (a film becomes a role) is illogical; rephrase."
+      ]
+    },
+    {
+      "id": "OPEN-ab2a8a13714a852415fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ab5bf2a52d7157ce84e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ab74b12baa633ea67697",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-abe7d9a9d88c44e60438",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ac4f4d7f5f2dd3f3e3c3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ac53b196b74056e8f3ea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-acfd1aae57153dbac88b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ad86048e6e7556f5f52e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ad92d19710d8d390a631",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ae4c9e1b3d28ea565dff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-afae6aaed4934d73d90b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b14ab08b21c469ea0c03",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o3 «Озеро Верхнє» is unnatural: the standard Ukrainian name is «Верхнє озеро» (Ukrainian Wikipedia), which also matches the pattern of o1/o4 («Велике Ведмеже озеро», «Велике Невільниче озеро»)."
+      ]
+    },
+    {
+      "id": "OPEN-b27d725b4b26491c16bb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b38737f22533ee83f0f6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b3b7d682eb7174c2833d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b4b9dcfd695f8ebebf31",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b51baf8b7bd4f86c8f0f",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: «The Wedding Singer» → approved title «Співак на весіллі» (titles.json, review approved). The translator's note says the title is not linked to the id, but the new rule applies to every title.",
+        "«яким стало б її ім’я» suggests only the first name (ім’я) would change; the options are full names and only the surname changes. «як би її звали» is natural and covers it."
+      ]
+    },
+    {
+      "id": "OPEN-b5a2c47bbd909b6b5be2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b692269955e6e10e5c88",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b6cbf1637219166edf74",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b7e580ee80655e0f57e0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bb3f16923eb952fded31",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bb857e5ab91ab7ad9953",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: series «Happy Days» → «Щасливі дні» (titles.json, review checked); add «серіалу»."
+      ]
+    },
+    {
+      "id": "OPEN-bb8ead258a8e143fb315",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bc8b0c53b9d11e28c41a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bdefa699dca27b2b85ff",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: «The Wedding Singer» → approved title «Співак на весіллі»."
+      ]
+    },
+    {
+      "id": "OPEN-be2bd8c0d6314fa8e68b",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the prompt says Domenico Modugno won the Sanremo Music Festival twice; he won it four times (1958 «Nel blu, dipinto di blu», 1959 «Piove», 1962 «Addio... addio...», 1966 «Dio, come ti amo»). The translator flagged the same; the record should be quarantined rather than reworded."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-bf229a7e4bf0447b54b7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bf3bfab778a659ae1b9c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bf6b6a0aa3fba8738b10",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c10721ed96d0a465730b",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: «How the Grinch Stole Christmas!» → «Як Ґрінч украв Різдво» (titles.json, review checked; the Ґ in Ґрінч follows that title)."
+      ]
+    },
+    {
+      "id": "OPEN-c10d5c490b6715e91174",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c1681b3e0ecd26b66b47",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c1c12166af6199e7216b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c24b756591ef22b096eb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c3d4730586a13f129e56",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c4316f162b771ac5197a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c47c3a49a57069da3616",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c566477ad849e1fb0322",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c5fc2272931ccf39d952",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Яка з цих назв — інша назва…» repeats «назв/назва» and reads clumsily; «жнива» is narrowly the grain harvest, «збір урожаю» fits «the harvest» better."
+      ]
+    },
+    {
+      "id": "OPEN-c64ad1b1d7ec70cb8ce4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c677527ecd45993ac873",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c689b547dcdf148b1669",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c8220575dae4b40f2821",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c8c45d15e673d2642f64",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: book «Life on the Mississippi» → «Життя на Міссісіпі» (titles.json, review checked; also the Ukrainian Wikipedia title).",
+        "Minor: «ухвалити … добрі рішення» loses Twain's allusion to «благими намірами вимощена дорога до пекла», which the second sentence («мостити ними пекло») relies on; «добрі наміри» keeps it."
+      ]
+    },
+    {
+      "id": "OPEN-c8f4f9ed8355da80f84a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c9dd4f023bbbd2f204ce",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: novel «Ulysses» → approved title «Улісс»."
+      ]
+    },
+    {
+      "id": "OPEN-ca5265b159e792390901",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cac6bdb7cfc2988caade",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cbdbe9566534b0cdf975",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cbfe331a28b3a0ee6be5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cc630eced8572b53812b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cc7bcfcfd85b5efb9aa4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cdee5bd7a76acf2dbfb1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ce2c7225c5b340dd5374",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cf348e05a39300f80728",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cf37968f5ca2cf014dfd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d1c1695d3116a2455088",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: «How the Grinch Stole Christmas!» → «Як Ґрінч украв Різдво» (titles.json, review checked)."
+      ]
+    },
+    {
+      "id": "OPEN-d225f67524f1857bc72e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d37bdfe7b40a894e31cc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d3b5a4a41b81cf15d513",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d42814febd18cac6a64e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d497d9d363ba5ca8b2a5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d5848be00853585b0eb6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d585885113e714967c6c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d6d0e628a4876bd9745d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d7e468bf79b1b09289e6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d8b8459dc4976ca2203b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d8db9a6ff15ad1be1d1c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dcb93929f9c7ae816a4c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dedb5c71c5eceec1c9e7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-df31fd9dfcac342ed004",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-df52a06e4364efd6e609",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e0c360a7f6471e5107b6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e14b2e611d27711f6d77",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e1750d0b1f6fe083e347",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e21abfa5b9e7a137740c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e21f357bd1a5dde4e5e9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e23b85f4679b60c5c752",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e29e29312aa76734f640",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e2b477b4dbd6678d0fc7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e433b32eba96b2dcbd38",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e45d5b19deb658610da5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e4839d775eb4650dfe98",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e52952d449403d626a6d",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: TV film «One Christmas» (1994) is not in titles.json and no official Ukrainian title was found; use a faithful translation «Одне Різдво» and mark it as translated in the title decision."
+      ]
+    },
+    {
+      "id": "OPEN-e539519ff7d446889b88",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e5b023424176783de8be",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: «We’re Not Married!» → approved title «Ми не одружені!»."
+      ]
+    },
+    {
+      "id": "OPEN-e61f8285eed4932b2ba2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e68dd30b9727ceb2ef40",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e6abf856449fa5c4a2c5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e6e4a37d1f5ddc811939",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e760d7360304c09d946d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e790c570474a78c7bb61",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e7c9783047da2af8230a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e816e41a2c008ab59cd5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e8bd0e6fbb8d55bbe8bd",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: «How the Grinch Stole Christmas!» → «Як Ґрінч украв Різдво» (titles.json, review checked); «книжки» makes clear Dr. Seuss is the author of the book."
+      ]
+    },
+    {
+      "id": "OPEN-e8d3b0456233b26bf1b0",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: «How the Grinch Stole Christmas!» → «Як Ґрінч украв Різдво» (titles.json, review checked)."
+      ]
+    },
+    {
+      "id": "OPEN-e9aad9f0159e188f7e85",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ea442d8a80f1e6fbe38c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ea5e62e8dc044601bfe5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ea61973a721fb0b5c405",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eafcb4c9b6627448d99e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eb04fcadfa11ae2729e8",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: more than one option is correct. Besides the Czech Republic (Ježíšek), the Christ Child (el Niño Dios / Niño Jesús) traditionally brings children's Christmas presents in Costa Rica (o2) and Venezuela (o4). The translator flagged the same; quarantine, no wording can fix it."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-eb64a7cf88fa342e6246",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Літаючий» is a non-normative active participle; the Ukrainian adjective is «летючий» (летюча миша, «Летючий голландець»)."
+      ]
+    },
+    {
+      "id": "OPEN-ec4abac6c58df2e4117d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ecb29f800fbb68cd7f27",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: TV special «A Charlie Brown Christmas» → «Різдво Чарлі Брауна» (the Ukrainian Wikipedia title); add «мультфільму»."
+      ]
+    },
+    {
+      "id": "OPEN-ed71aa951ca0fa40baa7",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: Mark Twain's stories are literary works, so their titles are Ukrainian too. No reviewed titles exist; faithful translations: «A Dog’s Tale» → «Розповідь собаки», «The Celebrated Jumping Frog of Calaveras County» → «Знаменита жаба-стрибунка з округу Калаверас», «The True Story» (A True Story, Repeated Word for Word as I Heard It) → «Правдива історія»; mark them as translated in the title decisions."
+      ],
+      "note": "After review: «Славнозвісна жаба-стрибунка з Калаверасу», the title of the published Ukrainian translation."
+    },
+    {
+      "id": "OPEN-ee8b6a19110e809ce6f6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ef4068728f09b9d0541b",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: «A Christmas Carol» → approved title «Різдвяна пісня в прозі, або Різдвяне оповідання з привидами»; «у повісті» avoids declining the long title."
+      ]
+    },
+    {
+      "id": "OPEN-f069a3822308b641c051",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f091222fee5201c9ec70",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f0caf9978307d39d4b4d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f1e375926521844d633a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f245ee63b9503e855947",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["o1: Ukrainian Wikipedia writes the name «Річі Гевенс», not «Річі Гейвенс»."]
+    },
+    {
+      "id": "OPEN-f26d14231ca15841ebbe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f358e67024f4221a2998",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f498b27402972f4f536c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f4caa7d04c0c3afb8bc2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f52c7726d8bc6cb7cebc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f54e3df2714de37b66d1",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: all four film titles must be Ukrainian: «The Lion in Winter» → «Лев узимку», «Lion of the Desert» → «Лев пустелі», «The Young Lions» → «Молоді леви» (Ukrainian Wikipedia titles), «The Wind and the Lion» → «Вітер і лев» (titles.json, checked). All four keep «лев», so none stands out."
+      ]
+    },
+    {
+      "id": "OPEN-f550a9c83b267f1c9ff0",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: «The Wedding Singer» → approved title «Співак на весіллі»."
+      ]
+    },
+    {
+      "id": "OPEN-f5c48f108b5886e2a8c0",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: the translator kept all four musicals in English so none stands out; under the new rule all four are translated, which also keeps them even: «Meet Me in St. Louis» → «Зустрінь мене в Сент-Луїсі», «West Side Story» → «Вестсайдська історія» (Ukrainian Wikipedia titles), «The Sound of Music» → «Звуки музики» (titles.json, approved), «The Barkleys of Broadway» → «Барклі з Бродвею» (no Ukrainian title found; faithful translation, mark it as such)."
+      ]
+    },
+    {
+      "id": "OPEN-f6031860702c7f5291b9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f69d45c3f13d51050797",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f6ad8a86116c16db5c0e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f6ff195744dc085882b3",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«проводять альтернативу параду» is an unnatural collocation (you cannot «проводити альтернативу»); «альтернативний парад» reads naturally. «Надувні фігури, які вже не використовують на параді Macy’s» can be shortened to «списані з параду Macy’s» (retired)."
+      ]
+    },
+    {
+      "id": "OPEN-f7e744a7c575787376da",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f82693e342fe8206217a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f8e77b402bf283b97e51",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fa9f7ee9f7693b18d809",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fb4c2aa60fd657365fdd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fbc45f38267cf383f8d4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fbd5d7ff728640ad1125",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fbf5bdb3fb7f353a3b09",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fd090908da39840615a1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fd6b0f361d73203c85d8",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Film/series/book title kept in English; owner's rule of 2026-12-31: titles are always Ukrainian: «A Christmas Story» → approved title «Різдвяна історія»."
+      ]
+    },
+    {
+      "id": "OPEN-ff7bf5daa01acb0064d0",
+      "verdict": "ok"
+    }
+  ]
+}
