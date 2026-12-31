@@ -4,6 +4,34 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · Holidays and world records in Ukrainian, parked (branch `feat/traditions-001`)
+
+### Done
+
+- **413 questions translated** (`content/translations/uk/traditions-001.jsonl`, status `draft`):
+  all untranslated Holidays & Traditions and World Records questions with options. In
+  Ukrainian these categories have only 6 and 5 playable questions, so no round can start yet.
+  1 skipped (English wordplay). Translator notes: `docs/content-review/traditions-001-notes.md`.
+- **Fact check:** translators flagged 12 questions. An independent agent with web search
+  confirmed 11 defects: 4 with two right answers, 3 wrong keys, 4 false statements (e.g. Modugno
+  won Sanremo four times, not twice). The table is in the notes file.
+
+### Parked
+
+- The independent review did not run: the reviewer agents stopped at the usage limit. Drafts
+  are not served, so the game is unchanged. Next: independent review → apply fixes → quarantine
+  the 11 (BUG-002) → Hunspell → `content:mark-checked` → sample → merge.
+
+### Overnight session summary (2026-12-31)
+
+- Merged: #25 report a mistake, #26 names in Cyrillic, #27 music-002 + 15 quarantined,
+  #28 giveaway check in rounds, #29 film-001 + 16 quarantined, #30 English spelling fixes,
+  #31 titles from answer options.
+- Samples waiting for the owner: S-003 (names), S-004 (music-002), S-005 (film-001),
+  S-006 (English spelling), S-007 (titles).
+
+---
+
 ## 2026-12-31 · Titles from answer options (branch `feat/titles-options`)
 
 ### Done
