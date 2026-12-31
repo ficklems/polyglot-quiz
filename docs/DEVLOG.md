@@ -4,6 +4,38 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · Report a mistake (branch `feat/report-mistake`)
+
+### Done
+
+- **Owner's decision:** players can report a question they think is wrong. After an answer,
+  "Report a mistake" opens a dialog: reason (wrong answer, translation, typo, other), optional
+  comment (500 characters), Send. The button then reads "Reported ✓" for that question.
+- **API** `POST /api/reports` (shared Zod schema `createReportSchema`): 201 with an id; 400 for
+  invalid input, 404 for a question not in the content, 429 after 10 reports per client in 10
+  minutes (`REPORTS_PER_WINDOW`; the Playwright server raises it since all its browsers share one
+  address). Stored in Postgres in production next to the leaderboard, SQLite locally;
+  `npm run reports:list` prints them with the question text. The API now trusts the host's
+  proxy, so the limit keys on the player's address.
+
+### Decisions and why
+
+- **No admin screen and no secret in the app:** the owner reads reports with `reports:list`
+  against the production database URL on her own machine.
+- **A small limiter instead of a plugin:** no new dependency; the fake clock tests the window.
+
+### Verified
+
+- Vitest: 12 report tests (both stores, validation, 404, rate limit with a fake clock), config
+  test. Playwright: `report.spec.ts` (6 tests) and `reports.api.spec.ts` (3) with
+  `--repeat-each=5` on Chromium: 40 passed. Test cases TC-RP-01…13.
+
+### Next
+
+- Feed reports into the content review (a report sheet per batch).
+
+---
+
 ## 2026-12-31 · Review without reading everything: independent review and sampling (branch `feat/auto-review`)
 
 ### Done
