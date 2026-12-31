@@ -8,6 +8,8 @@ export type ReportsRoutesOptions = {
   now: Clock;
   /** Whether a question id exists in the content (reports for unknown ids are refused). */
   knownQuestion: (id: string) => boolean;
+  /** Reports per client per window; REPORTS_PER_WINDOW by default. */
+  perWindow?: number;
 };
 
 /** At most 10 reports per client in 10 minutes: plenty for a player, little for a script. */
@@ -16,9 +18,9 @@ export const REPORT_WINDOW_MS = 10 * 60 * 1000;
 
 export async function reportsRoutes(
   app: FastifyInstance,
-  { now, knownQuestion }: ReportsRoutesOptions,
+  { now, knownQuestion, perWindow = REPORTS_PER_WINDOW }: ReportsRoutesOptions,
 ): Promise<void> {
-  const limiter = new RateLimiter(REPORTS_PER_WINDOW, REPORT_WINDOW_MS);
+  const limiter = new RateLimiter(perWindow, REPORT_WINDOW_MS);
 
   app.post('/reports', async (request, reply): Promise<ReportCreated> => {
     const body = createReportSchema.parse(request.body ?? {});

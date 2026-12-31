@@ -20,17 +20,15 @@ import { roundsRoutes } from './routes/rounds';
 import type { Clock } from './routes/rounds/service';
 import { topicsRoutes } from './routes/topics';
 
-export type BuildAppOptions = Pick<
-  Config,
-  'dbPath' | 'corsOrigins' | 'logLevel' | 'databaseUrl'
-> & {
-  /** Questions and categories. Defaults to the repository's content/ folder. */
-  content?: ContentBundle;
-  /** Current time in ms. Tests inject a fake clock to check the time limit. */
-  now?: Clock;
-  /** Seed used when a round request doesn't send one. */
-  randomSeed?: () => number;
-};
+export type BuildAppOptions = Pick<Config, 'dbPath' | 'corsOrigins' | 'logLevel' | 'databaseUrl'> &
+  Partial<Pick<Config, 'reportsPerWindow'>> & {
+    /** Questions and categories. Defaults to the repository's content/ folder. */
+    content?: ContentBundle;
+    /** Current time in ms. Tests inject a fake clock to check the time limit. */
+    now?: Clock;
+    /** Seed used when a round request doesn't send one. */
+    randomSeed?: () => number;
+  };
 
 /**
  * Builds the app without listening on a port, so tests can call it with `app.inject()`.
@@ -80,7 +78,11 @@ export async function buildApp(options: BuildAppOptions): Promise<FastifyInstanc
       });
       await api.register(leaderboardRoutes, { now });
       const questionIds = new Set(content.questions.map((q) => q.record.id));
-      await api.register(reportsRoutes, { now, knownQuestion: (id) => questionIds.has(id) });
+      await api.register(reportsRoutes, {
+        now,
+        knownQuestion: (id) => questionIds.has(id),
+        ...(options.reportsPerWindow ? { perWindow: options.reportsPerWindow } : {}),
+      });
     },
     { prefix: '/api' },
   );

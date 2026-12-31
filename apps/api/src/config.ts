@@ -8,6 +8,9 @@ const envSchema = z.object({
   // Postgres for leaderboard entries and player reports (production). Without it they go to the
   // SQLite file.
   DATABASE_URL: z.string().url().optional(),
+  // Player reports one client may send per 10 minutes (the Playwright server raises it: all its
+  // browsers share one address).
+  REPORTS_PER_WINDOW: z.coerce.number().int().min(1).default(10),
   LOG_LEVEL: z.enum(['fatal', 'error', 'warn', 'info', 'debug', 'trace', 'silent']).default('info'),
 });
 
@@ -17,6 +20,7 @@ export type Config = {
   dbPath: string;
   corsOrigins: string[];
   databaseUrl?: string;
+  reportsPerWindow: number;
   logLevel: z.infer<typeof envSchema>['LOG_LEVEL'];
 };
 
@@ -31,6 +35,7 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): Config {
       .map((origin) => origin.trim())
       .filter(Boolean),
     logLevel: parsed.LOG_LEVEL,
+    reportsPerWindow: parsed.REPORTS_PER_WINDOW,
     ...(parsed.DATABASE_URL ? { databaseUrl: parsed.DATABASE_URL } : {}),
   };
 }
