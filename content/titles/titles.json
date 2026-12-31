@@ -531,7 +531,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "Altman 1977 film; UA from IMDb is the plain Ukrainian title; PL settled"
   ],
   "wikidata": "Q669622",
   "year": 1977,
@@ -544,9 +544,7 @@
     "Три жінки"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Три жінки"
   },
   "pl": {
@@ -556,10 +554,7 @@
     "Trzy kobiety"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Trzy kobiety"
   },
   "alternatives": [
@@ -568,7 +563,8 @@
     "links": 0
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "3:10 to Yuma",
@@ -871,7 +867,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Fellini 1963; both settled"
   ],
   "wikidata": "Q12018",
   "year": 1963,
@@ -886,10 +882,7 @@
     "Вісім з половиною"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Вісім з половиною"
   },
   "pl": {
@@ -900,14 +893,12 @@
     "Osiem i pół"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "8½"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "8 Mile",
@@ -958,8 +949,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title",
-   "PL: only IMDb gives a title"
+   "Real 1986 film (correct answer, Dafoe not in it); PL confirmed as Filmweb main title; UA from IMDb"
   ],
   "wikidata": "Q274904",
   "year": 1986,
@@ -972,9 +962,7 @@
     "8 мільйонів способів померти"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "8 мільйонів способів померти"
   },
   "pl": {
@@ -983,12 +971,11 @@
     "Śmierć na wiele sposobów"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "8 milionów sposobów, aby umrzeć"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "8 Simple Rules",
@@ -1001,7 +988,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only Wikipedia gives a title"
+   "Sitcom; UA Wikidata label is the natural short title; PL settled"
   ],
   "wikidata": "Q1111300",
   "ids": {
@@ -1011,9 +998,7 @@
   "uk": {
    "label": "8 простих правил",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "8 простих правил"
   },
   "pl": {
@@ -1023,13 +1008,11 @@
     "8 prostych zasad"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "8 prostych zasad"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "8mm",
@@ -1042,7 +1025,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA: uk.wikipedia article over IMDb variant; PL settled"
   ],
   "wikidata": "Q274973",
   "year": 1999,
@@ -1057,9 +1040,7 @@
     "Вісім міліметрів"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "8 міліметрів"
   },
   "pl": {
@@ -1070,13 +1051,11 @@
     "Osiem milimetrów"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Osiem milimetrów"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "A Backward Peach",
@@ -1854,7 +1833,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Verne novel (option in a Burroughs question); Wikipedia titles"
   ],
   "wikidata": "Q219457",
   "year": 1864,
@@ -1862,22 +1841,19 @@
    "label": "Подорож до центру Землі",
    "article": "Подорож до центру Землі",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Подорож до центру Землі"
   },
   "pl": {
    "label": "Podróż do wnętrza Ziemi",
    "article": "Podróż do wnętrza Ziemi",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Podróż do wnętrza Ziemi"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "A League of Their Own",
@@ -2669,7 +2645,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Reviewer's own knowledge. Work: Q1535888. Question is about 1986, so the 1986 film About Last Night... (Zwick), not the 2014 remake; PL per Filmweb (1986); no Ukrainian title known"
   ],
   "wikidata": "Q13522795",
   "year": 2014,
@@ -2685,12 +2661,11 @@
     "Ta ostatnia noc"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Ta ostatnia noc"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Accelerating America",
@@ -2989,7 +2964,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "The African Queen (1951); both settled"
   ],
   "wikidata": "Q384397",
   "year": 1951,
@@ -3003,10 +2978,7 @@
     "Африканська королева"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Африканська королева"
   },
   "pl": {
@@ -3016,10 +2988,7 @@
     "Afrykańska królowa"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Afrykańska królowa"
   },
   "alternatives": [
@@ -3030,7 +2999,8 @@
    }
   ],
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Agatha",
@@ -3843,23 +3813,22 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only Wikipedia gives a title"
+   "Reviewer's own knowledge. Herriot omnibus; Ukrainian edition (Книга 1-2) is sold as Усі створіння – великі й малі, not the label's Про всі...; Polish edition of this omnibus not confirmed, keep original"
   ],
   "wikidata": "Q21189980",
   "year": 1972,
   "uk": {
    "label": "Про всі створіння – великі й малі",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Про всі створіння – великі й малі"
+   "agreeing": [],
+   "title": "Усі створіння – великі й малі"
   },
   "pl": {
    "check": "none",
    "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "All Dogs Go to Heaven",
@@ -4308,8 +4277,8 @@
     "Амелі",
     "Неймовірна доля Амелі Пулен"
    ],
-   "kinoteatr": "Амелі",
    "agreeing": [],
+   "kinoteatr": "Амелі",
    "title": "Амелі"
   },
   "pl": {
@@ -4979,7 +4948,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "UA from IMDb, natural title; PL settled"
   ],
   "wikidata": "Q238858",
   "year": 2005,
@@ -4991,9 +4960,7 @@
     "Незакінчене життя"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Незакінчене життя"
   },
   "pl": {
@@ -5003,13 +4970,11 @@
     "Niedokończone życie"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Niedokończone życie"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Anastasia",
@@ -5337,7 +5302,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA: uk.wikipedia article over IMDb Серце Ангела; PL settled (Harry Angel)"
   ],
   "wikidata": "Q493807",
   "year": 1987,
@@ -5352,9 +5317,7 @@
     "Серце Ангела"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Янгольське серце"
   },
   "pl": {
@@ -5364,10 +5327,7 @@
     "Harry Angel"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Harry Angel"
   },
   "alternatives": [
@@ -5377,7 +5337,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Angels and Demons",
@@ -5390,7 +5351,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "UA release title per kino-teatr; settled value had wrong capital Д"
   ],
   "wikidata": "Q192934",
   "year": 2009,
@@ -5405,13 +5366,10 @@
    "imdb": [
     "Янголи та Демони"
    ],
-   "kinoteatr": "Янголи та демони",
    "check": "confirmed",
-   "agreeing": [
-    "IMDb",
-    "kino-teatr.ua"
-   ],
-   "title": "Янголи та Демони"
+   "agreeing": [],
+   "kinoteatr": "Янголи та демони",
+   "title": "Янголи та демони"
   },
   "pl": {
    "label": "Anioły i demony",
@@ -5420,17 +5378,15 @@
     "Anioły i demony"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Anioły i demony"
   },
   "matchedBy": "alias",
   "kinoteatrPage": {
    "h1": "Янголи та демони (2009)"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Animal",
@@ -5443,8 +5399,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles",
-   "UA: sources disagree"
+   "Reviewer's own knowledge. Work: Q2712826. Terrence Howard film = Animal (2005, Ving Rhames), not the 1977 Belmondo film; PL per Filmweb; no Ukrainian title known"
   ],
   "wikidata": "Q475286",
   "year": 1977,
@@ -5459,10 +5414,7 @@
     "Чудовисько"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Потвора"
+   "agreeing": []
   },
   "pl": {
    "label": "Dubler",
@@ -5471,11 +5423,8 @@
     "Dubler"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
-   "title": "Dubler"
+   "agreeing": [],
+   "title": "Zwierzę"
   },
   "alternatives": [
    {
@@ -5494,7 +5443,8 @@
     "links": 5
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Animal Farm",
@@ -5960,7 +5910,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "Reviewer's own knowledge. IMDb UA Апполуза is a misspelling; Аппалуза is the standard Ukrainian form (breed, 1966 film article); PL kept original"
   ],
   "wikidata": "Q620655",
   "year": 2008,
@@ -5973,10 +5923,8 @@
     "Апполуза"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Апполуза"
+   "agreeing": [],
+   "title": "Аппалуза"
   },
   "pl": {
    "label": "Appaloosa",
@@ -5985,13 +5933,10 @@
     "Appaloosa"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
-   "title": "Appaloosa"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Apprentice Adept",
@@ -6474,8 +6419,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work",
-   "UA: only IMDb gives a title"
+   "The Art of War (2000, Snipes); UA from IMDb; PL settled"
   ],
   "wikidata": "Q466348",
   "year": 2000,
@@ -6488,9 +6432,7 @@
     "Мистецтво війни"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Мистецтво війни"
   },
   "pl": {
@@ -6500,14 +6442,12 @@
     "Zasady walki"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Zasady walki"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Arthur",
@@ -6520,8 +6460,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles",
-   "UA: only IMDb gives a title"
+   "1981 film with Liza Minnelli; UA from IMDb; PL settled"
   ],
   "wikidata": "Q627438",
   "year": 1981,
@@ -6534,9 +6473,7 @@
     "Артур"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Артур"
   },
   "pl": {
@@ -6546,10 +6483,7 @@
     "Artur"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Artur"
   },
   "alternatives": [
@@ -6570,7 +6504,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "As a Cartoon",
@@ -6950,8 +6885,8 @@
    "imdb": [
     "Аватар"
    ],
-   "kinoteatr": "Аватар",
    "agreeing": [],
+   "kinoteatr": "Аватар",
    "title": "Аватар"
   },
   "pl": {
@@ -7273,8 +7208,8 @@
    "imdb": [
     "Назад у майбутнє"
    ],
-   "kinoteatr": "Назад у майбутнє",
    "agreeing": [],
+   "kinoteatr": "Назад у майбутнє",
    "title": "Назад у майбутнє"
   },
   "pl": {
@@ -7336,8 +7271,8 @@
    "imdb": [
     "Назад у майбутнє 2"
    ],
-   "kinoteatr": "Назад у майбутнє. Частина друга",
    "agreeing": [],
+   "kinoteatr": "Назад у майбутнє. Частина друга",
    "title": "Назад у майбутнє 2"
   },
   "pl": {
@@ -8229,7 +8164,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA: uk.wikipedia article over long IMDb variant; PL settled"
   ],
   "wikidata": "Q811023",
   "year": 2000,
@@ -8244,9 +8179,7 @@
     "Поле битви Земля: Сага 3000 року"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Поле битви — Земля"
   },
   "pl": {
@@ -8256,13 +8189,11 @@
     "Bitwa o Ziemię"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Bitwa o Ziemię"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Battlestar Galactica",
@@ -8506,7 +8437,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles"
+   "1939 Gary Cooper film as the question says; no Ukrainian title for it; PL settled"
   ],
   "wikidata": "Q1257031",
   "year": 1939,
@@ -8525,10 +8456,7 @@
     "Braterstwo krwi"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Braterstwo krwi"
   },
   "alternatives": [
@@ -8544,7 +8472,8 @@
     "uk": "Красунчик Жест"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Beautiful Mind",
@@ -8558,7 +8487,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "A Beautiful Mind (2001); both settled"
   ],
   "wikidata": "Q164103",
   "year": 2001,
@@ -8573,10 +8502,7 @@
     "Ігри розуму"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Ігри розуму"
   },
   "pl": {
@@ -8586,14 +8512,12 @@
     "Piękny umysł"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Piękny umysł"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Beauty and the Beast",
@@ -8640,8 +8564,8 @@
    "imdb": [
     "Красуня і чудовисько"
    ],
-   "kinoteatr": "Красуня і чудовисько 3D",
    "agreeing": [],
+   "kinoteatr": "Красуня і чудовисько 3D",
    "title": "Красуня і Чудовисько"
   },
   "pl": {
@@ -8898,7 +8822,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "1958 film (correct answer); UA only IMDb, awkward but the only Ukrainian title found; PL settled"
   ],
   "wikidata": "Q1731060",
   "year": 1958,
@@ -8911,9 +8835,7 @@
     "Дзвінок, книга, свічка"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Дзвінок, книга, свічка"
   },
   "pl": {
@@ -8923,13 +8845,11 @@
     "Czarna magia na Manhattanie"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Czarna magia na Manhattanie"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Belle de Jour",
@@ -9025,8 +8945,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles",
-   "UA: sources disagree"
+   "Reviewer's own knowledge. Work: Q180098. Option among classic films = Ben-Hur (1959, Wyler), not the 2010 miniseries or 2003 cartoon; standard UA/PL titles"
   ],
   "wikidata": "Q327985",
   "year": 2010,
@@ -9041,19 +8960,15 @@
     "Бен Гур"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Бен-Гур"
   },
   "pl": {
    "label": "Ben-Hur",
    "article": "Ben Hur",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Ben Hur"
+   "agreeing": [],
+   "title": "Ben-Hur"
   },
   "alternatives": [
    {
@@ -9064,7 +8979,8 @@
     "pl": "Ben Hur – Opowieść o Chrystusie"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Benchwarmers",
@@ -9077,7 +8993,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "The Benchwarmers (2006); both settled"
   ],
   "wikidata": "Q998219",
   "year": 2007,
@@ -9092,10 +9008,7 @@
     "Лава запасних"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Лава запасних"
   },
   "pl": {
@@ -9105,14 +9018,12 @@
     "Grzanie ławy"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Grzanie ławy"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Benji",
@@ -9652,7 +9563,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: sources disagree"
+   "1999 Sandler film; PL Filmweb title Super tata (two words); UA settled"
   ],
   "wikidata": "Q509025",
   "year": 1999,
@@ -9667,10 +9578,7 @@
     "Великий тато"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Великий тато"
   },
   "pl": {
@@ -9680,9 +9588,7 @@
     "Supertata"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Super tata"
   },
   "alternatives": [
@@ -9692,7 +9598,8 @@
     "links": 2
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Big Dumb Monkey-Man Keeps Whacking Tree With Genitals",
@@ -9997,7 +9904,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "1964 film (option); UA from IMDb; no Polish title"
   ],
   "wikidata": "Q604860",
   "year": 1964,
@@ -10010,9 +9917,7 @@
     "Пляж Бікіні"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Пляж Бікіні"
   },
   "pl": {
@@ -10026,7 +9931,8 @@
     "links": 0
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Bill & Ted",
@@ -10135,8 +10041,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles",
-   "PL: only IMDb gives a title"
+   "Work: Q3824831. Val Kilmer options, so the 1989 TV film (Gore Vidal's Billy the Kid), not the 1941 film; Filmweb keeps Billy the Kid; no Ukrainian title"
   ],
   "wikidata": "Q1199345",
   "year": 1941,
@@ -10153,10 +10058,7 @@
     "Billy Kid"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Billy Kid"
+   "agreeing": []
   },
   "alternatives": [
    {
@@ -10176,7 +10078,8 @@
     "links": 2
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Biloxi Blues",
@@ -10189,7 +10092,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "UA from IMDb (transliteration); PL kept original"
   ],
   "wikidata": "Q863335",
   "year": 1988,
@@ -10202,21 +10105,17 @@
     "Білоксі блюз"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Білоксі блюз"
   },
   "pl": {
    "label": "Biloxi Blues",
    "article": "Biloxi Blues",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Biloxi Blues"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Bionic Ever After",
@@ -10250,7 +10149,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles"
+   "Eastwood 1988 (Forest Whitaker); UA settled; PL kept original"
   ],
   "wikidata": "Q865056",
   "year": 1988,
@@ -10265,20 +10164,14 @@
     "Птах"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Птах"
   },
   "pl": {
    "label": "Bird",
    "article": "Bird",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Bird"
+   "agreeing": []
   },
   "alternatives": [
    {
@@ -10292,7 +10185,8 @@
     "links": 5
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Bizarro",
@@ -10709,7 +10603,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA: uk.wikipedia article; PL settled"
   ],
   "wikidata": "Q159638",
   "year": 2002,
@@ -10724,9 +10618,7 @@
     "Блейд 2"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Блейд II"
   },
   "pl": {
@@ -10736,13 +10628,11 @@
     "Blade: Wieczny łowca II"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Blade: Wieczny łowca II"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Blade III",
@@ -11026,7 +10916,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "1989 film; UA uk.wikipedia article (label truncated); PL Filmweb keeps original"
   ],
   "wikidata": "Q885136",
   "year": 1989,
@@ -11038,9 +10928,7 @@
    "label": "Червоний",
    "article": "Червоний, як кров",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Червоний, як кров"
   },
   "pl": {
@@ -11048,10 +10936,7 @@
     "Blood Red"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Blood Red"
+   "agreeing": []
   },
   "alternatives": [
    {
@@ -11060,7 +10945,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Blood Sport",
@@ -11815,7 +11701,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA: uk.wikipedia article over IMDb variant; PL settled"
   ],
   "wikidata": "Q308984",
   "ids": {
@@ -11829,9 +11715,7 @@
     "Бостонське правосуддя"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Юристи Бостона"
   },
   "pl": {
@@ -11841,13 +11725,11 @@
     "Orły z Bostonu"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Orły z Bostonu"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Bounce",
@@ -12106,8 +11988,8 @@
    "imdb": [
     "Відважна"
    ],
-   "kinoteatr": "Відважна",
    "agreeing": [],
+   "kinoteatr": "Відважна",
    "title": "Відважна"
   },
   "pl": {
@@ -12267,8 +12149,8 @@
    "imdb": [
     "Бразилія"
    ],
-   "kinoteatr": "Бразилія",
    "agreeing": [],
+   "kinoteatr": "Бразилія",
    "title": "Бразилія"
   },
   "pl": {
@@ -12446,7 +12328,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA: uk.wikipedia article over IMDb variant; PL settled"
   ],
   "wikidata": "Q1539062",
   "year": 1987,
@@ -12461,9 +12343,7 @@
     "В ефірі новини"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Теленовини"
   },
   "pl": {
@@ -12473,13 +12353,11 @@
     "Telepasja"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Telepasja"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Brokeback Mountain",
@@ -12540,7 +12418,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles"
+   "Work: Q3209024. Q1 names the 1956 TV series (Cochise); in Q2 it is a bare distractor where the series/1950 film title also fits; no Ukrainian title for the series (1996 film is Зламана стріла)"
   ],
   "wikidata": "Q392915",
   "year": 1996,
@@ -12555,11 +12433,7 @@
     "Зламана стріла"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
-   "title": "Зламана стріла"
+   "agreeing": []
   },
   "pl": {
    "label": "Tajna broń",
@@ -12568,11 +12442,8 @@
     "Tajna broń"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
-   "title": "Tajna broń"
+   "agreeing": [],
+   "title": "Złamana strzała"
   },
   "alternatives": [
    {
@@ -12587,7 +12458,8 @@
     "pl": "Złamana strzała"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Broken Flowers",
@@ -12600,7 +12472,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA: uk.wikipedia article over IMDb Зламані квіти; PL settled (original)"
   ],
   "wikidata": "Q192301",
   "year": 2005,
@@ -12615,9 +12487,7 @@
     "Зламані квіти"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Поламані квіти"
   },
   "pl": {
@@ -12626,13 +12496,10 @@
     "Broken Flowers"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
-   "title": "Broken Flowers"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Brother Bear",
@@ -12718,8 +12585,8 @@
    "imdb": [
     "Братство вовка"
    ],
-   "kinoteatr": "Братство Вовка",
    "agreeing": [],
+   "kinoteatr": "Братство Вовка",
    "title": "Братство вовка"
   },
   "pl": {
@@ -13420,7 +13287,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles"
+   "1992 film fits a 1995 question; both settled"
   ],
   "wikidata": "Q1033108",
   "year": 1992,
@@ -13435,10 +13302,7 @@
     "Кендімен"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Кендімен"
   },
   "pl": {
@@ -13448,11 +13312,7 @@
     "Candyman"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
-   "title": "Candyman"
+   "agreeing": []
   },
   "alternatives": [
    {
@@ -13471,7 +13331,8 @@
     "links": 2
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Cannery Row",
@@ -13484,7 +13345,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only Wikipedia gives a title"
+   "Steinbeck novel; Ulica Nadbrzeżna is the Polish translation title; no Ukrainian edition confirmed, keep original"
   ],
   "wikidata": "Q1216542",
   "year": 1945,
@@ -13495,12 +13356,11 @@
   "pl": {
    "label": "Ulica Nadbrzeżna",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Ulica Nadbrzeżna"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Cannonball Run",
@@ -13513,7 +13373,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "The Cannonball Run (1981); both settled"
   ],
   "wikidata": "Q759359",
   "year": 1981,
@@ -13528,10 +13388,7 @@
     "Перегони Гарматне ядро"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Перегони «Гарматне ядро»"
   },
   "pl": {
@@ -13542,14 +13399,12 @@
     "Wyścig Cannonball"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Wyścig armatniej kuli"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Cant Stop the Music",
@@ -14141,13 +13996,13 @@
    "imdb": [
     "Казино"
    ],
-   "kinoteatr": "Казино",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Казино",
    "title": "Казино"
   },
   "pl": {
@@ -14257,7 +14112,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "1989 Ferrara film; UA uk.wikipedia article; PL confirmed as Filmweb title"
   ],
   "wikidata": "Q289106",
   "year": 1989,
@@ -14269,9 +14124,7 @@
    "label": "Переслідувач кішок",
    "article": "Переслідувач кішок",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Переслідувач кішок"
   },
   "pl": {
@@ -14279,12 +14132,11 @@
     "Kocur"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Kocur"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Catch Me If You Can",
@@ -14604,7 +14456,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only Wikipedia gives a title"
+   "UA label Клопоти Чарльза has no trace of a broadcast (Russian title differs), likely invented; no Polish title; keep original"
   ],
   "wikidata": "Q2529189",
   "ids": {
@@ -14613,16 +14465,14 @@
   "uk": {
    "label": "Клопоти Чарльза",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Клопоти Чарльза"
+   "agreeing": []
   },
   "pl": {
    "check": "none",
    "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Charlie and the Chocolate Factory",
@@ -14820,7 +14670,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "2003 film; UA uk.wikipedia article (also 2022 remake title) over Russian-style IMDb Оптом; PL settled"
   ],
   "wikidata": "Q822930",
   "year": 2003,
@@ -14835,9 +14685,7 @@
     "Оптом дешевше"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Гуртом дешевше"
   },
   "pl": {
@@ -14847,10 +14695,7 @@
     "Fałszywa dwunastka"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Fałszywa dwunastka"
   },
   "alternatives": [
@@ -14866,7 +14711,8 @@
     "uk": "Гуртом дешевше"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Cheech and Chong's Next Movie",
@@ -14974,8 +14820,8 @@
    "imdb": [
     "Чикаго"
    ],
-   "kinoteatr": "Чикаґо",
    "agreeing": [],
+   "kinoteatr": "Чикаґо",
    "title": "Чикаго"
   },
   "pl": {
@@ -15800,7 +15646,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: sources disagree"
+   "PL: pl.wikipedia article form; UA settled"
   ],
   "wikidata": "Q747877",
   "year": 1994,
@@ -15815,10 +15661,7 @@
     "Клерки"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Клерки"
   },
   "pl": {
@@ -15828,12 +15671,11 @@
     "Clerks: Sprzedawcy"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Clerks – Sprzedawcy"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Close Encounters of the Third Kind",
@@ -16292,13 +16134,13 @@
    "imdb": [
     "Холодна гора"
    ],
-   "kinoteatr": "Холодна гора",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Холодна гора",
    "title": "Холодна гора"
   },
   "pl": {
@@ -16393,7 +16235,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "The Color of Money (1986); both settled"
   ],
   "wikidata": "Q470916",
   "year": 1986,
@@ -16408,10 +16250,7 @@
     "Колір грошей"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Колір грошей"
   },
   "pl": {
@@ -16421,14 +16260,12 @@
     "Kolor pieniędzy"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Kolor pieniędzy"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Colors",
@@ -16671,7 +16508,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA: uk.wikipedia article over IMDb variant; PL settled"
   ],
   "wikidata": "Q607910",
   "year": 1997,
@@ -16686,9 +16523,7 @@
     "Повітряна в'язниця"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Повітряна тюрма"
   },
   "pl": {
@@ -16699,13 +16534,11 @@
     "Lot skazańców"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Con Air – lot skazańców"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Conan the Barbarian",
@@ -17131,7 +16964,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA: uk.wikipedia article title preferred (label/IMDb give боягузливий пес); PL settled"
   ],
   "wikidata": "Q641486",
   "ids": {
@@ -17145,9 +16978,7 @@
     "Кураж: боягузливий пес"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Кураж — пес-страхопуд"
   },
   "pl": {
@@ -17157,13 +16988,11 @@
     "Chojrak - tchórzliwy pies"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Chojrak – tchórzliwy pies"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Cow and Chicken",
@@ -17389,7 +17218,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "Bergman 1972; UA uk.wikipedia article over IMDb variant; PL settled"
   ],
   "wikidata": "Q830874",
   "year": 1972,
@@ -17403,9 +17232,7 @@
     "Шепоти і крики"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Шепіт і крик"
   },
   "pl": {
@@ -17415,13 +17242,11 @@
     "Szepty i krzyki"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Szepty i krzyki"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Crime and Punishment",
@@ -18127,7 +17952,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "UA from IMDb, the title used in Ukraine; PL settled"
   ],
   "wikidata": "Q980223",
   "year": 2003,
@@ -18140,9 +17965,7 @@
     "Черговий тато"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Черговий тато"
   },
   "pl": {
@@ -18152,10 +17975,7 @@
     "Małolaty u taty"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Małolaty u taty"
   },
   "alternatives": [
@@ -18164,7 +17984,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Dallas",
@@ -18280,7 +18101,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "1993 Ferrara film; UA article; PL confirmed as Filmweb title"
   ],
   "wikidata": "Q2337429",
   "year": 1993,
@@ -18292,9 +18113,7 @@
    "label": "Небезпечна гра",
    "article": "Небезпечна гра",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Небезпечна гра"
   },
   "pl": {
@@ -18302,9 +18121,7 @@
     "Niebezpieczna gra"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Niebezpieczna gra"
   },
   "alternatives": [
@@ -18323,7 +18140,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Dangerous Liaisons",
@@ -18445,8 +18263,8 @@
    "imdb": [
     "Шибайголова"
    ],
-   "kinoteatr": "Шабайголова",
    "agreeing": [],
+   "kinoteatr": "Шабайголова",
    "title": "Шибайголова"
   },
   "pl": {
@@ -19425,7 +19243,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "The Deer Hunter (1978); both settled"
   ],
   "wikidata": "Q201674",
   "year": 1978,
@@ -19440,10 +19258,7 @@
     "Мисливець на оленів"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Мисливець на оленів"
   },
   "pl": {
@@ -19453,14 +19268,12 @@
     "Łowca jeleni"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Łowca jeleni"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Degrassi: The Next Generation",
@@ -19548,7 +19361,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "1990 film; Wikipedia titles"
   ],
   "wikidata": "Q1184895",
   "year": 1990,
@@ -19560,9 +19373,7 @@
    "label": "Загін «Дельта» 2",
    "article": "Загін «Дельта» 2",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Загін «Дельта» 2"
   },
   "pl": {
@@ -19572,14 +19383,12 @@
     "Oddział Delta 2"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Oddział Delta 2"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Demon Slayer",
@@ -19919,8 +19728,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree",
-   "PL: sources disagree"
+   "UA and PL Wikipedia article titles over IMDb variants"
   ],
   "wikidata": "Q496255",
   "year": 1954,
@@ -19935,9 +19743,7 @@
     "У випадку вбивства телефонуйте «М»"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "У випадку вбивства набирайте «М»"
   },
   "pl": {
@@ -19947,9 +19753,7 @@
     "M - jak morderca"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "M jak morderstwo"
   },
   "alternatives": [
@@ -19958,7 +19762,8 @@
     "links": 0
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Diamonds Are Forever",
@@ -20595,7 +20400,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "Reviewer's own knowledge. Work: Q663014. Eddie Murphy options, so Dr. Dolittle (1998), not the 1967 film; same UA/PL titles"
   ],
   "wikidata": "Q950865",
   "year": 1967,
@@ -20608,9 +20413,7 @@
     "Доктор Дуліттл"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Доктор Дуліттл"
   },
   "pl": {
@@ -20620,13 +20423,11 @@
     "Doktor Dolittle"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Doktor Dolittle"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Doctor Faustus",
@@ -20639,7 +20440,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "1967 Burton/Taylor film; UA article; PL confirmed as Filmweb title"
   ],
   "wikidata": "Q1235065",
   "year": 1967,
@@ -20650,9 +20451,7 @@
   "uk": {
    "article": "Доктор Фауст",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Доктор Фауст"
   },
   "pl": {
@@ -20660,9 +20459,7 @@
     "Doktor Faust"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Doktor Faust"
   },
   "alternatives": [
@@ -20676,7 +20473,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Doctor Zhivago",
@@ -21247,7 +21045,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Reviewer's own knowledge. 1990 film (Forest Whitaker); Filmweb main title Śródmieście, IMDb lists other variants; no Ukrainian title"
   ],
   "wikidata": "Q903459",
   "year": 1990,
@@ -21265,10 +21063,8 @@
     "Posterunek w centrum miasta"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Centrum miasta"
+   "agreeing": [],
+   "title": "Śródmieście"
   },
   "alternatives": [
    {
@@ -21287,7 +21083,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Dr. No",
@@ -21300,7 +21097,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA: uk.wikipedia article; PL settled"
   ],
   "wikidata": "Q102754",
   "year": 1962,
@@ -21315,9 +21112,7 @@
     "007: Доктор Ноу"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Доктор Ноу"
   },
   "pl": {
@@ -21327,13 +21122,11 @@
     "Doktor No"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Doktor No"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Dracula",
@@ -21850,7 +21643,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA: uk.wikipedia article over IMDb variant; PL settled"
   ],
   "wikidata": "Q1263501",
   "year": 1990,
@@ -21865,9 +21658,7 @@
     "Качині історії: Скарби загубленої лампи"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Качині історії: Скарб чарівної лампи"
   },
   "pl": {
@@ -21877,13 +21668,11 @@
     "Kacze opowieści: Poszukiwacze zaginionej lampy"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Kacze opowieści. Poszukiwacze zaginionej lampy"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Due South",
@@ -22102,7 +21891,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "2009 film; Gra dla dwojga is the Polish release title; UA settled"
   ],
   "wikidata": "Q1165516",
   "year": 2009,
@@ -22117,10 +21906,7 @@
     "Подвійна гра"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Подвійна гра"
   },
   "pl": {
@@ -22128,9 +21914,7 @@
     "Gra dla dwojga"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Gra dla dwojga"
   },
   "alternatives": [
@@ -22150,7 +21934,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Dynamutt",
@@ -23123,7 +22908,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "UA from IMDb (transliteration); PL kept original"
   ],
   "wikidata": "Q113052",
   "year": 2005,
@@ -23136,20 +22921,16 @@
     "Елізабеттаун"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Елізабеттаун"
   },
   "pl": {
    "article": "Elizabethtown",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Elizabethtown"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Elmer Gantry",
@@ -23601,7 +23382,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "The English Patient (1996); both settled"
   ],
   "wikidata": "Q63026",
   "year": 1996,
@@ -23616,10 +23397,7 @@
     "Англійський пацієнт"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Англійський пацієнт"
   },
   "pl": {
@@ -23629,14 +23407,12 @@
     "Angielski pacjent"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Angielski pacjent"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Enough",
@@ -23707,7 +23483,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Star Trek: Enterprise (titled Enterprise in seasons 1-2); both settled"
   ],
   "wikidata": "Q380519",
   "ids": {
@@ -23721,10 +23497,7 @@
     "Зоряний шлях: Ентерпрайз"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Зоряний шлях: Ентерпрайз"
   },
   "pl": {
@@ -23734,14 +23507,12 @@
     "Star Trek: Enterprise"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Star Trek: Enterprise"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Entertainment Weekly",
@@ -23959,13 +23730,13 @@
    "imdb": [
     "Ерін Брокович"
    ],
-   "kinoteatr": "Ерін Брокович",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Ерін Брокович",
    "title": "Ерін Брокович"
   },
   "pl": {
@@ -24055,8 +23826,8 @@
    "imdb": [
     "Еван Всемогутній"
    ],
-   "kinoteatr": "Еван Всемогутній",
    "agreeing": [],
+   "kinoteatr": "Еван Всемогутній",
    "title": "Еван Всемогутній"
   },
   "pl": {
@@ -24293,8 +24064,8 @@
    "imdb": [
     "Усе завжди і водночас"
    ],
-   "kinoteatr": "Все завжди і водночас",
    "agreeing": [],
+   "kinoteatr": "Все завжди і водночас",
    "title": "Все завжди і водночас"
   },
   "pl": {
@@ -25081,7 +24852,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "1977-84 series; UA settled; PL Filmweb keeps original (1998 series is Wyspa Fantazji)"
   ],
   "wikidata": "Q1395913",
   "ids": {
@@ -25093,10 +24864,7 @@
     "Острів фантазій"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Острів фантазій"
   },
   "pl": {
@@ -25104,10 +24872,7 @@
     "Fantasy Island"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Fantasy Island"
+   "agreeing": []
   },
   "alternatives": [
    {
@@ -25122,7 +24887,8 @@
     "uk": "Острів фантазій"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Far and Away",
@@ -25475,7 +25241,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "UA from IMDb; PL settled"
   ],
   "wikidata": "Q1937392",
   "year": 1996,
@@ -25488,9 +25254,7 @@
     "Відчуваючи Міннесоту"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Відчуваючи Міннесоту"
   },
   "pl": {
@@ -25500,13 +25264,11 @@
     "Piętno Minnesoty"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Piętno Minnesoty"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Felix",
@@ -25736,7 +25498,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "1984 Lester film; PL confirmed as Filmweb title; no Ukrainian title"
   ],
   "wikidata": "Q2539202",
   "year": 1984,
@@ -25753,9 +25515,7 @@
     "Kto znalazł, to jego"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Kto pierwszy, ten lepszy"
   },
   "alternatives": [
@@ -25775,7 +25535,8 @@
     "links": 4
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Finding Forrester",
@@ -25937,7 +25698,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: sources disagree"
+   "PL: pl.wikipedia article form; UA settled"
   ],
   "wikidata": "Q244963",
   "year": 1982,
@@ -25952,10 +25713,7 @@
     "Рембо: Перша кров"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Рембо: Перша кров"
   },
   "pl": {
@@ -25965,12 +25723,11 @@
     "Rambo: Pierwsza krew"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Rambo – Pierwsza krew"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "First Blood Part II",
@@ -26324,7 +26081,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA: uk.wikipedia article over IMDb transliteration; PL settled (original)"
   ],
   "wikidata": "Q1325217",
   "year": 1997,
@@ -26339,9 +26096,7 @@
     "Флаббер"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Аерогума"
   },
   "pl": {
@@ -26350,13 +26105,10 @@
     "Flubber"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
-   "title": "Flubber"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Fly",
@@ -26369,7 +26121,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Not a real work or not a work. not a real work: invented insect-themed distractor in an animated-film question (matched 1970 film is unrelated)"
   ],
   "wikidata": "Q104863118",
   "year": 1970,
@@ -26385,10 +26137,7 @@
     "Mucha"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Mucha"
+   "agreeing": []
   },
   "alternatives": [
    {
@@ -26402,7 +26151,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Fly Away Home",
@@ -26760,8 +26510,8 @@
    "imdb": [
     "В прольоті"
    ],
-   "kinoteatr": "У прольоті",
    "agreeing": [],
+   "kinoteatr": "У прольоті",
    "title": "В прольоті"
   },
   "pl": {
@@ -26924,13 +26674,13 @@
    "imdb": [
     "Кров за кров"
    ],
-   "kinoteatr": "Кров за кров",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Кров за кров",
    "title": "Кров за кров"
   },
   "pl": {
@@ -27556,13 +27306,13 @@
    "imdb": [
     "Друзі по сексу"
    ],
-   "kinoteatr": "Друзі по сексу",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Друзі по сексу",
    "title": "Друзі по сексу"
   },
   "pl": {
@@ -27663,7 +27413,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA: uk.wikipedia article without the 007 prefix; PL settled"
   ],
   "wikidata": "Q106571",
   "year": 1963,
@@ -27678,9 +27428,7 @@
     "007: З Росії з любов'ю"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "З Росії з любов'ю"
   },
   "pl": {
@@ -27691,10 +27439,7 @@
     "Pozdrowienia z Rosji"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Pozdrowienia z Rosji"
   },
   "alternatives": [
@@ -27704,7 +27449,8 @@
     "links": 4
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "From Russia With Love",
@@ -28110,7 +27856,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA: uk.wikipedia article over IMDb variant; PL settled"
   ],
   "wikidata": "Q1474737",
   "year": 1988,
@@ -28125,9 +27871,7 @@
     "Весела ферма"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Кумедна ферма"
   },
   "pl": {
@@ -28138,13 +27882,11 @@
     "Wesoły domek"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Rozkoszny domek"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Futurama",
@@ -28367,13 +28109,13 @@
    "imdb": [
     "Ґаттака"
    ],
-   "kinoteatr": "Ґаттака",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Ґаттака",
    "title": "Гаттака"
   },
   "pl": {
@@ -28550,8 +28292,8 @@
    "imdb": [
     "Пастка"
    ],
-   "kinoteatr": "Пастка",
    "agreeing": [],
+   "kinoteatr": "Пастка",
    "title": "Пастка"
   },
   "pl": {
@@ -28841,8 +28583,8 @@
    "imdb": [
     "Примарний вершник"
    ],
-   "kinoteatr": "Примарний вершник",
    "agreeing": [],
+   "kinoteatr": "Примарний вершник",
    "title": "Примарний вершник"
   },
   "pl": {
@@ -28996,7 +28738,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA Wikipedia title; matches the franchise's current official UA naming (Мисливці на привидів: З того світу); PL settled"
   ],
   "wikidata": "Q492214",
   "year": 1989,
@@ -29011,9 +28753,7 @@
     "Мисливці за привидами 2"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Мисливці на привидів 2"
   },
   "pl": {
@@ -29024,13 +28764,11 @@
     "Pogromcy duchów II"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Pogromcy duchów II"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Giant",
@@ -29405,7 +29143,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "UA IMDb title is a plain transliteration of the original, no translation risk; PL settled (original kept)"
   ],
   "wikidata": "Q844068",
   "year": 1992,
@@ -29418,9 +29156,7 @@
     "Ґленґаррі Ґлен Росс"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Ґленґаррі Ґлен Росс"
   },
   "pl": {
@@ -29430,13 +29166,11 @@
     "Glengarry Glen Ross"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Glengarry Glen Ross"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Godzilla",
@@ -29466,8 +29200,8 @@
    "imdb": [
     "Ґодзилла"
    ],
-   "kinoteatr": "Ґодзілла",
    "agreeing": [],
+   "kinoteatr": "Ґодзілла",
    "title": "Ґодзілла"
   },
   "pl": {
@@ -29717,7 +29451,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA Wikipedia and kino-teatr.ua agree; IMDb Щасти, Чаку! is a variant; PL settled"
   ],
   "wikidata": "Q467251",
   "year": 2007,
@@ -29732,9 +29466,7 @@
     "Щасти, Чаку!"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Хай щастить, Чаку!"
   },
   "pl": {
@@ -29744,13 +29476,11 @@
     "Facet pełen uroku"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Facet pełen uroku"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Good Morning, Vietnam",
@@ -29825,7 +29555,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Title covers two works (1967 Friedkin film, 1974-79 CBS sitcom); neither has a known UA/PL release title (filmweb keeps Good Times for the sitcom; Хороші часи / Dobre czasy are translations for an unreleased film); keep original for both"
   ],
   "wikidata": "Q3282962",
   "year": 1967,
@@ -29836,22 +29566,17 @@
    "label": "Хороші часи",
    "article": "Хороші часи",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Хороші часи"
+   "agreeing": []
   },
   "pl": {
    "imdb": [
     "Dobre czasy"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Dobre czasy"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Good Will Hunting",
@@ -30004,8 +29729,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles",
-   "UA: title in Latin letters"
+   "1995-98 TV series; PL settled; no known UA release title for the series (the films were released as Страшилки); keep original in UA"
   ],
   "wikidata": "Q32824",
   "ids": {
@@ -30015,10 +29739,7 @@
   "uk": {
    "label": "Goosebumps",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Goosebumps"
+   "agreeing": []
   },
   "pl": {
    "label": "Gęsia skórka",
@@ -30027,10 +29748,7 @@
     "Gęsia skórka"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Gęsia skórka"
   },
   "alternatives": [
@@ -30039,7 +29757,8 @@
     "links": 12
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Gopher",
@@ -30333,8 +30052,8 @@
    "imdb": [
     "Гравітація"
    ],
-   "kinoteatr": "Гравітація",
    "agreeing": [],
+   "kinoteatr": "Гравітація",
    "title": "Гравітація"
   },
   "pl": {
@@ -30617,7 +30336,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Correct series (Grey's Anatomy); settled titles are right"
   ],
   "wikidata": "Q438406",
   "ids": {
@@ -30631,10 +30350,7 @@
     "Анатомія Грей"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Анатомія Грей"
   },
   "pl": {
@@ -30644,14 +30360,12 @@
     "Chirurdzy"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Chirurdzy"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Groomer Has It",
@@ -30886,7 +30600,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Real 1997 Harmony Korine film used as a distractor; filmweb confirms Skrawki; no UA title"
   ],
   "wikidata": "Q332334",
   "year": 1997,
@@ -30903,12 +30617,11 @@
     "Skrawki"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Skrawki"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Gun Crazy",
@@ -31639,7 +31352,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "2001 Keanu Reeves film; filmweb confirms Krótka piłka; UA settled"
   ],
   "wikidata": "Q1585062",
   "year": 2001,
@@ -31653,10 +31366,7 @@
     "Хардбол"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Хардбол"
   },
   "pl": {
@@ -31664,12 +31374,11 @@
     "Krótka piłka"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Krótka piłka"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Hardcastle and McCormick",
@@ -32144,7 +31853,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "2004 Orlando Bloom film; filmweb confirms Przystań; UA settled"
   ],
   "wikidata": "Q94284",
   "year": 2004,
@@ -32159,10 +31868,7 @@
     "Гавань"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Гавань"
   },
   "pl": {
@@ -32170,9 +31876,7 @@
     "Przystań"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Przystań"
   },
   "alternatives": [
@@ -32192,7 +31896,8 @@
     "links": 0
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Hawaii Five-O",
@@ -32845,24 +32550,24 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Reviewer's own knowledge. Work: Q1305705. Option names a Disney film: The Love Bug (1968) starring Herbie, not the franchise item matched; UA Wikipedia Любий «Жук», PL filmweb and Wikipedia Kochany Chrabąszcz"
   ],
   "wikidata": "Q15613977",
   "uk": {
    "label": "Гербі",
    "article": "Гербі",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Гербі"
+   "agreeing": [],
+   "title": "Любий «Жук»"
   },
   "pl": {
    "check": "none",
-   "agreeing": []
+   "agreeing": [],
+   "title": "Kochany Chrabąszcz"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Hercules",
@@ -33930,7 +33635,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "UA: only IMDb Захоплення Стелли, a calque of the Russian release title; no sign of a UA release, keep original; PL settled"
   ],
   "wikidata": "Q2090779",
   "year": 1998,
@@ -33943,10 +33648,7 @@
     "Захоплення Стелли"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Захоплення Стелли"
+   "agreeing": []
   },
   "pl": {
    "label": "Jak Stella zdobyła miłość",
@@ -33955,13 +33657,11 @@
     "Jak Stella zdobyła miłość"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Jak Stella zdobyła miłość"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "How the Grinch Stole Christmas",
@@ -33983,7 +33683,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA Wikipedia title, also used by Ukrainian press for the 2000 film; filmweb gives the same PL title to the 1966 cartoon, so both questions fit"
   ],
   "wikidata": "Q131864",
   "year": 2000,
@@ -33998,9 +33698,7 @@
     "Як Ґрінч викрав Різдво"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Як Ґрінч украв Різдво"
   },
   "pl": {
@@ -34010,13 +33708,11 @@
     "Grinch: Świąt nie będzie"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Grinch: Świąt nie będzie"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "How the Leopard Got Its Spots",
@@ -34060,12 +33756,12 @@
    "imdb": [
     "Як вийти за мільйонера"
    ],
-   "kinoteatr": "Як вийти заміж за мільйонера",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Як вийти заміж за мільйонера",
    "title": "Як вийти заміж за мільйонера"
   },
   "pl": {
@@ -34545,8 +34241,8 @@
    "imdb": [
     "Іда"
    ],
-   "kinoteatr": "Іда",
    "agreeing": [],
+   "kinoteatr": "Іда",
    "title": "Іда"
   },
   "pl": {
@@ -35467,7 +35163,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: sources disagree"
+   "1992 Landis film; filmweb and IMDb both give the Polish release title Krwawa Maria; Wikipedia's Niewinna krew is literal; UA settled"
   ],
   "wikidata": "Q885284",
   "year": 1992,
@@ -35482,10 +35178,7 @@
     "Невинна кров"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Невинна кров"
   },
   "pl": {
@@ -35495,12 +35188,11 @@
     "Krwawa Maria"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Niewinna krew"
+   "agreeing": [],
+   "title": "Krwawa Maria"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Innocents Abroad",
@@ -35513,7 +35205,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Reviewer's own knowledge. Twain's book; UA main title of the Wikipedia article without the subtitle (quiz omits it too); PL edition title Prostaczkowie za granicą (lubimyczytac, biblionetka)"
   ],
   "wikidata": "Q1211101",
   "year": 1869,
@@ -35521,17 +35213,17 @@
    "label": "Простаки за кордоном, або шлях нових паломників",
    "article": "Простаки за кордоном, або Шлях нових паломників",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Простаки за кордоном, або Шлях нових паломників"
+   "agreeing": [],
+   "title": "Простаки за кордоном"
   },
   "pl": {
    "check": "none",
-   "agreeing": []
+   "agreeing": [],
+   "title": "Prostaczkowie za granicą"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Inside Moves",
@@ -35755,8 +35447,8 @@
    "imdb": [
     "Інтерстеллар"
    ],
-   "kinoteatr": "Інтерстеллар",
    "agreeing": [],
+   "kinoteatr": "Інтерстеллар",
    "title": "Інтерстеллар"
   },
   "pl": {
@@ -35933,7 +35625,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "UA IMDb title is a transliteration of the name; PL kept the original"
   ],
   "wikidata": "Q2215067",
   "year": 1987,
@@ -35945,16 +35637,15 @@
     "Іштар"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Іштар"
   },
   "pl": {
    "check": "none",
    "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Islands in the Stream",
@@ -36008,8 +35699,8 @@
    "imdb": [
     "Острів собак"
    ],
-   "kinoteatr": "Острів собак",
    "agreeing": [],
+   "kinoteatr": "Острів собак",
    "title": "Острів собак"
   },
   "pl": {
@@ -36446,7 +36137,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA IMDb title matches the published Ukrainian translation of Dahl's book; Wikidata label is a variant; PL settled"
   ],
   "wikidata": "Q1131380",
   "year": 1996,
@@ -36460,10 +36151,8 @@
     "Джеймс і гігантський персик"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Джеймс і велетенський персик"
+   "agreeing": [],
+   "title": "Джеймс і гігантський персик"
   },
   "pl": {
    "label": "Jakubek i brzoskwinia olbrzymka",
@@ -36472,13 +36161,11 @@
     "Jakubek i brzoskwinia olbrzymka"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Jakubek i brzoskwinia olbrzymka"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "James at Sixteen",
@@ -36656,7 +36343,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Means Jaws 2 (1978); settled titles are right"
   ],
   "wikidata": "Q1199834",
   "year": 1978,
@@ -36671,10 +36358,7 @@
     "Щелепи 2"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Щелепи 2"
   },
   "pl": {
@@ -36685,14 +36369,12 @@
     "Szczęki II"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Szczęki 2"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Jay Leno",
@@ -37660,8 +37342,8 @@
    "imdb": [
     "Джуно"
    ],
-   "kinoteatr": "Джуно",
    "agreeing": [],
+   "kinoteatr": "Джуно",
    "title": "Джуно"
   },
   "pl": {
@@ -37842,7 +37524,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only Wikipedia gives a title"
+   "Not a real work or not a work. Not a real work: no NBC sitcom of this name found (likely invented distractor); matched Wikidata item is unrelated; keep original"
   ],
   "wikidata": "Q3512229",
   "ids": {
@@ -37855,12 +37537,10 @@
   "pl": {
    "label": "Just the Two of Us",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Just the Two of Us"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Kamichama Karin",
@@ -38040,7 +37720,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Reviewer's own knowledge. Work: Q284086. Means Kicking & Screaming (2005, Will Ferrell, produced by Judd Apatow) given the Apatow question, not the 1995 Baumbach film; PL filmweb Tygrysy murawy; no UA title found"
   ],
   "wikidata": "Q3196361",
   "year": 1995,
@@ -38056,12 +37736,11 @@
     "Tupiąc i wrzeszcząc"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Tupiąc i wrzeszcząc"
+   "agreeing": [],
+   "title": "Tygrysy murawy"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Kidnapped",
@@ -38595,7 +38274,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA Wikipedia title (IMDb variant Лицарі-наїзники); PL settled"
   ],
   "wikidata": "Q2673630",
   "year": 1981,
@@ -38610,9 +38289,7 @@
     "Лицарі-наїзники"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Лицарі на колесах"
   },
   "pl": {
@@ -38622,13 +38299,11 @@
     "Rycerze na motorach"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Rycerze na motorach"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Knocked Up",
@@ -38656,8 +38331,8 @@
     "Трішки вагітна",
     "Трошки вагітна"
    ],
-   "kinoteatr": "Трошки вагітна",
    "agreeing": [],
+   "kinoteatr": "Трошки вагітна",
    "title": "Трошки вагітна"
   },
   "pl": {
@@ -39176,8 +38851,8 @@
    "imdb": [
     "Ла Ла Ленд"
    ],
-   "kinoteatr": "Ла Ла Ленд",
    "agreeing": [],
+   "kinoteatr": "Ла Ла Ленд",
    "title": "Ла Ла Ленд"
   },
   "pl": {
@@ -39204,7 +38879,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Bertolucci's 1979 film; filmweb confirms Księżyc; no UA title"
   ],
   "wikidata": "Q612628",
   "year": 1979,
@@ -39221,9 +38896,7 @@
     "Księżyc"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Księżyc"
   },
   "alternatives": [
@@ -39233,7 +38906,8 @@
     "links": 7
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "La Strada",
@@ -39514,7 +39188,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles"
+   "1974 Krofft series (Rick, Will and Holly Marshall); no UA/PL release title; Zaginiony ląd belongs to another work"
   ],
   "wikidata": "Q451943",
   "ids": {
@@ -39535,7 +39209,8 @@
     "pl": "Zaginiony ląd"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Larry Crowne",
@@ -39870,7 +39545,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Law & Order series; settled titles are right"
   ],
   "wikidata": "Q321423",
   "ids": {
@@ -39884,10 +39559,7 @@
     "Закон і порядок"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Закон і порядок"
   },
   "pl": {
@@ -39897,14 +39569,12 @@
     "Prawo i porządek"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Prawo i porządek"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Law and Order :Criminal Intent",
@@ -39966,8 +39636,8 @@
    "imdb": [
     "Лоуренс Аравійський"
    ],
-   "kinoteatr": "Лоуренс Аравійський",
    "agreeing": [],
+   "kinoteatr": "Лоуренс Аравійський",
    "title": "Лоуренс Аравійський"
   },
   "pl": {
@@ -41110,7 +40780,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "Real 2000 Sandler film (Dangerfield appears); UA Wikipedia title; PL settled"
   ],
   "wikidata": "Q267866",
   "year": 2000,
@@ -41125,9 +40795,7 @@
     "Ніккі, молодший із роду Люциферів"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Ніккі-диявол молодший"
   },
   "pl": {
@@ -41137,13 +40805,11 @@
     "Mały Nicky"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Mały Nicky"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Little Shop of Horrors",
@@ -41156,7 +40822,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "1986 musical film; UA Wikipedia title; PL settled"
   ],
   "wikidata": "Q1199259",
   "year": 1986,
@@ -41171,9 +40837,7 @@
     "Крамничка жахів"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Маленька крамничка жахів"
   },
   "pl": {
@@ -41185,13 +40849,11 @@
     "Sklepik z horrorami"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Krwiożercza roślina"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Little Wars",
@@ -41354,7 +41016,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA Wikipedia spelling (also used for the film Кіно про Ліззі Макгвайр); PL settled"
   ],
   "wikidata": "Q635717",
   "ids": {
@@ -41368,9 +41030,7 @@
     "Ліззі Магуайр"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Ліззі Макгвайр"
   },
   "pl": {
@@ -41380,13 +41040,11 @@
     "Lizzie McGuire"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Lizzie McGuire"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Lois Kills Stewie",
@@ -41807,7 +41465,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "kino-teatr.ua and IMDb agree on Збройний барон (also used in UA news on the sequel); Wikipedia variant Збройовий барон; PL settled"
   ],
   "wikidata": "Q308681",
   "year": 2005,
@@ -41822,10 +41480,8 @@
     "Збройний барон"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Збройовий барон"
+   "agreeing": [],
+   "title": "Збройний барон"
   },
   "pl": {
    "label": "Pan życia i śmierci",
@@ -41834,13 +41490,11 @@
     "Pan życia i śmierci"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Pan życia i śmierci"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Lost",
@@ -42067,13 +41721,13 @@
    "imdb": [
     "Труднощі перекладу"
    ],
-   "kinoteatr": "Труднощі перекладу",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Труднощі перекладу",
    "title": "Труднощі перекладу"
   },
   "pl": {
@@ -42150,7 +41804,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "Woody Allen 1975; kino-teatr.ua and IMDb agree on Кохання і смерть; PL settled"
   ],
   "wikidata": "Q1218888",
   "year": 1975,
@@ -42164,10 +41818,8 @@
     "Кохання і смерть"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Любов і смерть"
+   "agreeing": [],
+   "title": "Кохання і смерть"
   },
   "pl": {
    "label": "Miłość i śmierć",
@@ -42176,10 +41828,7 @@
     "Miłość i śmierć"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Miłość i śmierć"
   },
   "alternatives": [
@@ -42194,7 +41843,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Love Canal",
@@ -42475,8 +42125,8 @@
    "imdb": [
     "Щасливе число Слевіна"
    ],
-   "kinoteatr": "Щасливе число Слевіна",
    "agreeing": [],
+   "kinoteatr": "Щасливе число Слевіна",
    "title": "Щасливе число Слевіна"
   },
   "pl": {
@@ -43446,8 +43096,8 @@
    "imdb": [
     "Лють"
    ],
-   "kinoteatr": "Гнів",
    "agreeing": [],
+   "kinoteatr": "Гнів",
    "title": "Лють"
   },
   "pl": {
@@ -43951,7 +43601,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA Wikipedia title; IMDb Реальні дівчата mirrors the Russian title; PL settled"
   ],
   "wikidata": "Q93868",
   "year": 2006,
@@ -43966,9 +43616,7 @@
     "Реальні дівчата"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Матеріальні дівчата"
   },
   "pl": {
@@ -43978,13 +43626,11 @@
     "Dziedziczki"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Dziedziczki"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Maude",
@@ -44806,8 +44452,8 @@
    "imdb": [
     "Опівнічний експрес"
    ],
-   "kinoteatr": "Опівнічний експрес",
    "agreeing": [],
+   "kinoteatr": "Опівнічний експрес",
    "title": "Опівнічний експрес"
   },
   "pl": {
@@ -45347,7 +44993,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles"
+   "Original 1966-73 series (Nimoy was a regular); UA Wikipedia title; PL settled"
   ],
   "wikidata": "Q369111",
   "ids": {
@@ -45357,9 +45003,7 @@
    "label": "Місія нездійсненна",
    "article": "Місія нездійсненна",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Місія нездійсненна"
   },
   "pl": {
@@ -45369,10 +45013,7 @@
     "Mission: Impossible"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Mission: Impossible"
   },
   "alternatives": [
@@ -45382,7 +45023,8 @@
     "pl": "Mission: Impossible"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Mister Ed",
@@ -45395,7 +45037,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: sources disagree"
+   "Reviewer's own knowledge. filmweb title (series had a Polish dub), IMDb near-identical Ed - koń, który mówi; Wikipedia shortens it; no UA title"
   ],
   "wikidata": "Q1185758",
   "ids": {
@@ -45413,12 +45055,11 @@
     "Ed - koń, który mówi"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Koń, który mówi"
+   "agreeing": [],
+   "title": "Ed, koń, który mówi"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Mitford",
@@ -45530,7 +45171,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "Work: Q3283817. Means Hanna-Barbera's Moby Dick cartoon (1967, Moby Dick and Mighty Mightor), not the 1998 miniseries; no UA/PL title, keep original"
   ],
   "wikidata": "Q512137",
   "year": 1998,
@@ -45542,10 +45183,7 @@
     "Мобі Дік"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Мобі Дік"
+   "agreeing": []
   },
   "pl": {
    "check": "none",
@@ -45562,7 +45200,8 @@
     "links": 3
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Moby-Dick",
@@ -45742,8 +45381,8 @@
    "imdb": [
     "Посмішка Мони Лізи"
    ],
-   "kinoteatr": "Посмішка Мони Лізи",
    "agreeing": [],
+   "kinoteatr": "Посмішка Мони Лізи",
    "title": "Посмішка Мони Лізи"
   },
   "pl": {
@@ -46386,7 +46025,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "1983 film; filmweb confirms Pan mamuśka; UA Wikipedia title"
   ],
   "wikidata": "Q1373570",
   "year": 1983,
@@ -46398,9 +46037,7 @@
    "label": "Містер мама",
    "article": "Містер мама",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Містер мама"
   },
   "pl": {
@@ -46409,9 +46046,7 @@
     "Tata-mama"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Pan mamuśka"
   },
   "alternatives": [
@@ -46420,7 +46055,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Mr. Rogers Neighborhood",
@@ -46449,7 +46085,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA Wikipedia article title; PL settled"
   ],
   "wikidata": "Q866120",
   "year": 1939,
@@ -46464,9 +46100,7 @@
     "Містер Сміт їде до Вашингтона"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Містер Сміт вирушає до Вашингтона"
   },
   "pl": {
@@ -46476,13 +46110,11 @@
     "Pan Smith jedzie do Waszyngtonu"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Pan Smith jedzie do Waszyngtonu"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Mr. Soul",
@@ -46550,13 +46182,13 @@
    "imdb": [
     "Місіс Даутфайр"
    ],
-   "kinoteatr": "Місіс Даутфайр",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Місіс Даутфайр",
    "title": "Місіс Даутфайр"
   },
   "pl": {
@@ -46808,8 +46440,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles",
-   "PL: sources disagree"
+   "1974 Lumet film (Finney nominated); UA settled; PL Wikipedia spelling, as also used for the 2017 release"
   ],
   "wikidata": "Q3241699",
   "year": 1974,
@@ -46824,10 +46455,7 @@
     "Вбивство у Східному експресі"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Убивство у «Східному експресі»"
   },
   "pl": {
@@ -46837,9 +46465,7 @@
     "Morderstwo w Orient Ekspresie"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Morderstwo w Orient Expressie"
   },
   "alternatives": [
@@ -46862,7 +46488,8 @@
     "pl": "Morderstwo w Orient Expressie"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Murderball",
@@ -47432,7 +47059,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "kino-teatr.ua and IMDb agree on Мій особистий штат Айдахо; Wikipedia variant власний; PL settled"
   ],
   "wikidata": "Q1125451",
   "year": 1991,
@@ -47447,10 +47074,8 @@
     "Мій особистий штат Айдахо"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Мій власний штат Айдахо"
+   "agreeing": [],
+   "title": "Мій особистий штат Айдахо"
   },
   "pl": {
    "label": "Moje własne Idaho",
@@ -47459,13 +47084,11 @@
     "Moje własne Idaho"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Moje własne Idaho"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "My Own True Love",
@@ -47690,7 +47313,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA Wikipedia title (IMDb Супер Начо is the same title spaced; kino-teatr.ua transliterates); PL release kept the original"
   ],
   "wikidata": "Q909767",
   "year": 2006,
@@ -47706,21 +47329,17 @@
     "Борець Начо"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Суперначо"
   },
   "pl": {
    "label": "Nacho Libre",
    "article": "Nacho Libre",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Nacho Libre"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Napoleon Dynamite",
@@ -48206,7 +47825,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Reviewer's own knowledge. Work: Q132863. Option means Finding Nemo (2003 Disney/Pixar), not the 1984 film Nemo; official UA and PL release titles"
   ],
   "wikidata": "Q3338014",
   "year": 1984,
@@ -48216,7 +47835,8 @@
   },
   "uk": {
    "check": "none",
-   "agreeing": []
+   "agreeing": [],
+   "title": "У пошуках Немо"
   },
   "pl": {
    "imdb": [
@@ -48224,12 +47844,11 @@
     "Był sobie sen"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Planeta Snów"
+   "agreeing": [],
+   "title": "Gdzie jest Nemo?"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Nero Wolfe",
@@ -48779,7 +48398,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Rod Serling's Night Gallery; no UA title; PL kept the original"
   ],
   "wikidata": "Q639433",
   "ids": {
@@ -48794,12 +48413,10 @@
     "Night Gallery"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Night Gallery"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Night of the Comet",
@@ -48848,8 +48465,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles",
-   "Found by another English name: check the work"
+   "1984 film; settled titles, kino-teatr.ua also gives Жах на вулиці В'язів"
   ],
   "wikidata": "Q329434",
   "year": 1984,
@@ -48864,10 +48480,7 @@
     "Жах на вулиці В'язів"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Жах на вулиці В'язів"
   },
   "pl": {
@@ -48877,10 +48490,7 @@
     "Koszmar z ulicy Wiązów"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Koszmar z ulicy Wiązów"
   },
   "alternatives": [
@@ -48900,7 +48510,8 @@
    }
   ],
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Nineteen Eighty-Four",
@@ -49155,7 +48766,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: sources disagree"
+   "Standard PL title (Wikipedia); UA settled"
   ],
   "wikidata": "Q223139",
   "year": 1959,
@@ -49170,10 +48781,7 @@
     "На північ через північний захід"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "На північ через північний захід"
   },
   "pl": {
@@ -49184,12 +48792,11 @@
     "Północ - północny zachód"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Północ, północny zachód"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Northanger Abbey",
@@ -49236,7 +48843,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles"
+   "1922 film (fits the Shadow of the Vampire option); settled titles"
   ],
   "wikidata": "Q151895",
   "year": 1922,
@@ -49251,10 +48858,7 @@
     "Носферату, Симфонія жаху"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Носферату. Симфонія жаху"
   },
   "pl": {
@@ -49265,10 +48869,7 @@
     "Nosferatu - symfonia grozy"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Nosferatu – symfonia grozy"
   },
   "alternatives": [
@@ -49285,7 +48886,8 @@
     "links": 2
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Not Another Teen Movie",
@@ -49336,7 +48938,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: sources disagree"
+   "PL title of the book and the film; no UA title"
   ],
   "wikidata": "Q1750118",
   "year": 1991,
@@ -49355,12 +48957,11 @@
     "Nie bez mojej córki"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Tylko razem z córką"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Notorious",
@@ -49588,8 +49189,8 @@
    "imdb": [
     "Одинадцять друзів Оушена"
    ],
-   "kinoteatr": "Одинадцять друзів Оушена",
    "agreeing": [],
+   "kinoteatr": "Одинадцять друзів Оушена",
    "title": "Одинадцять друзів Оушена"
   },
   "pl": {
@@ -49631,8 +49232,8 @@
    "imdb": [
     "Дванадцять друзів Оушена"
    ],
-   "kinoteatr": "Дванадцять друзів Оушена",
    "agreeing": [],
+   "kinoteatr": "Дванадцять друзів Оушена",
    "title": "Дванадцять друзів Оушена"
   },
   "pl": {
@@ -49848,7 +49449,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Balzac's Le Père Goriot; standard UA and PL titles"
   ],
   "wikidata": "Q240617",
   "year": 1835,
@@ -49856,22 +49457,19 @@
    "label": "Батько Горіо",
    "article": "Батько Горіо",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Батько Горіо"
   },
   "pl": {
    "label": "Ojciec Goriot",
    "article": "Ojciec Goriot",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Ojciec Goriot"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Old Possums Books of Cats",
@@ -49900,7 +49498,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "kino-teatr.ua and IMDb agree on Стара школа; Wikipedia's Старе загартування calques the Russian title; PL settled"
   ],
   "wikidata": "Q782955",
   "year": 2003,
@@ -49915,10 +49513,8 @@
     "Стара школа"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Старе загартування"
+   "agreeing": [],
+   "title": "Стара школа"
   },
   "pl": {
    "label": "Old School: Niezaliczona",
@@ -49927,10 +49523,7 @@
     "Old School: Niezaliczona"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Old School: Niezaliczona"
   },
   "alternatives": [
@@ -49940,7 +49533,8 @@
     "links": 2
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Old Yeller",
@@ -51014,7 +50608,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles"
+   "Work: Q26833. The Shakespeare play (second question); film adaptations share the title in UA and PL"
   ],
   "wikidata": "Q2704454",
   "year": 1951,
@@ -51029,10 +50623,7 @@
     "Отелло"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Отелло"
   },
   "pl": {
@@ -51042,10 +50633,7 @@
     "Otello"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Otello"
   },
   "alternatives": [
@@ -51069,7 +50657,8 @@
     "pl": "Otello"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Ouidas Signa",
@@ -51449,8 +51038,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work",
-   "PL: only IMDb gives a title"
+   "The Pajama Game (1957); filmweb title, also listed by IMDb; no UA title"
   ],
   "wikidata": "Q1298926",
   "year": 1957,
@@ -51468,13 +51056,12 @@
     "Piżamowa rozgrywka"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Piknik w piżamach"
+   "agreeing": [],
+   "title": "Piżamowa rozgrywka"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Pajama Party",
@@ -51487,8 +51074,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title",
-   "PL: only IMDb gives a title"
+   "PL: filmweb and IMDb agree; UA only an IMDb literal translation, keep original"
   ],
   "wikidata": "Q12126853",
   "year": 1964,
@@ -51500,22 +51086,18 @@
     "Піжамна вечірка"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Піжамна вечірка"
+   "agreeing": []
   },
   "pl": {
    "imdb": [
     "Przyjęcie"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Przyjęcie"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Pan Tadeusz",
@@ -51676,8 +51258,8 @@
    "imdb": [
     "Паразити"
    ],
-   "kinoteatr": "Паразити",
    "agreeing": [],
+   "kinoteatr": "Паразити",
    "title": "Паразити"
   },
   "pl": {
@@ -51739,8 +51321,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles",
-   "Found by another English name: check the work"
+   "1998 remake (same Disney era as the other options); settled; UA title is the same for 1961"
   ],
   "wikidata": "Q729782",
   "year": 1998,
@@ -51755,10 +51336,7 @@
     "Пастка для батьків"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Пастка для батьків"
   },
   "pl": {
@@ -51768,10 +51346,7 @@
     "Nie wierzcie bliźniaczkom"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Nie wierzcie bliźniaczkom"
   },
   "alternatives": [
@@ -51784,7 +51359,8 @@
    }
   ],
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Paris, Texas",
@@ -51814,8 +51390,8 @@
    "imdb": [
     "Париж, Техас"
    ],
-   "kinoteatr": "Париж, Техас",
    "agreeing": [],
+   "kinoteatr": "Париж, Техас",
    "title": "Париж, Техас"
   },
   "pl": {
@@ -51942,8 +51518,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles",
-   "UA: only IMDb gives a title"
+   "Work: Q3206788. Buffy the Vampire Slayer season 2 episode (Wikidata Q3206788), not the 2012 De Palma film whose PL title Namiętność was settled; no known UA/PL episode title, keep original"
   ],
   "wikidata": "Q3016883",
   "year": 2012,
@@ -51956,10 +51531,7 @@
     "Пристрасть"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Пристрасть"
+   "agreeing": []
   },
   "pl": {
    "label": "Namiętność",
@@ -51968,11 +51540,7 @@
     "Namiętność"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
-   "title": "Namiętność"
+   "agreeing": []
   },
   "alternatives": [
    {
@@ -51991,7 +51559,8 @@
     "links": 7
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Passion of Christ",
@@ -53501,7 +53070,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "UA only IMDb; no UA release known, keep original; PL settled"
   ],
   "wikidata": "Q3047084",
   "year": 1959,
@@ -53514,10 +53083,7 @@
     "Висота Порк Чоп Гілл"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Висота Порк Чоп Гілл"
+   "agreeing": []
   },
   "pl": {
    "label": "Wzgórze Pork Chop",
@@ -53526,13 +53092,11 @@
     "Wzgórze Pork Chop"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Wzgórze Pork Chop"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Porky's",
@@ -53893,8 +53457,8 @@
    "imdb": [
     "Красуня"
    ],
-   "kinoteatr": "Красуня",
    "agreeing": [],
+   "kinoteatr": "Красуня",
    "title": "Красуня"
   },
   "pl": {
@@ -54030,7 +53594,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "UA only an IMDb literal translation; no UA release known, keep original; PL settled"
   ],
   "wikidata": "Q1480617",
   "year": 1998,
@@ -54043,10 +53607,7 @@
     "Основні кольори"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Основні кольори"
+   "agreeing": []
   },
   "pl": {
    "label": "Barwy kampanii",
@@ -54055,13 +53616,11 @@
     "Barwy kampanii"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Barwy kampanii"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Princess Protection Program",
@@ -54163,8 +53722,8 @@
    "imdb": [
     "Втеча з в'язниці"
    ],
-   "kinoteatr": "Втеча з в’язниці",
    "agreeing": [],
+   "kinoteatr": "Втеча з в’язниці",
    "title": "Втеча з в'язниці"
   },
   "pl": {
@@ -54463,8 +54022,8 @@
    "imdb": [
     "Кримінальне чтиво"
    ],
-   "kinoteatr": "Кримінальне чтиво",
    "agreeing": [],
+   "kinoteatr": "Кримінальне чтиво",
    "title": "Кримінальне чтиво"
   },
   "pl": {
@@ -54652,7 +54211,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Dumas novel La Reine Margot; standard titles"
   ],
   "wikidata": "Q2020094",
   "year": 1845,
@@ -54660,22 +54219,19 @@
    "label": "Королева Марго",
    "article": "Королева Марго",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Королева Марго"
   },
   "pl": {
    "label": "Królowa Margot",
    "article": "Królowa Margot",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Królowa Margot"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Queer",
@@ -55292,7 +54848,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA Wikipedia title; IMDb Суперзірка mirrors the Russian title; PL settled"
   ],
   "wikidata": "Q258847",
   "year": 2004,
@@ -55307,9 +54863,7 @@
     "Суперзірка"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Піднеси свій голос"
   },
   "pl": {
@@ -55319,13 +54873,11 @@
     "Szansa na sukces"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Szansa na sukces"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Raising Arizona",
@@ -55436,8 +54988,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree",
-   "PL: sources disagree"
+   "UA Wikipedia title with Latin Roman numerals (Wikipedia types Cyrillic І); PL title is the original"
   ],
   "wikidata": "Q392355",
   "year": 1988,
@@ -55452,10 +55003,8 @@
     "Рембо III"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Рембо ІІІ"
+   "agreeing": [],
+   "title": "Рембо III"
   },
   "pl": {
    "label": "Rambo III",
@@ -55464,12 +55013,10 @@
     "Rambo 3"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Rambo III"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Rambo: First Blood Part II",
@@ -55482,8 +55029,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree",
-   "PL: sources disagree"
+   "UA Wikipedia title; PL release title Rambo II"
   ],
   "wikidata": "Q319783",
   "year": 1985,
@@ -55498,9 +55044,7 @@
     "Рембо: Перша кров. Частина друга"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Рембо: Перша кров, частина II"
   },
   "pl": {
@@ -55510,12 +55054,11 @@
     "Rambo 2"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Rambo II"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Random Harvest",
@@ -56014,7 +55557,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "kino-teatr.ua and IMDb agree on Бунтівник без причини; PL settled"
   ],
   "wikidata": "Q426346",
   "year": 1955,
@@ -56028,10 +55571,8 @@
     "Бунтівник без причини"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Бунт без причини"
+   "agreeing": [],
+   "title": "Бунтівник без причини"
   },
   "pl": {
    "label": "Buntownik bez powodu",
@@ -56040,10 +55581,7 @@
     "Buntownik bez powodu"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Buntownik bez powodu"
   },
   "alternatives": [
@@ -56053,7 +55591,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Red Dawn",
@@ -56160,8 +55699,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work",
-   "PL: sources disagree"
+   "PL: filmweb and IMDb keep Reno 911!; Wikipedia's Posterunek w Reno is unconfirmed; UA settled"
   ],
   "wikidata": "Q1849170",
   "ids": {
@@ -56175,10 +55713,7 @@
     "Ріно 911!"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Ріно 911!"
   },
   "pl": {
@@ -56188,13 +55723,11 @@
     "Reno 911!"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Posterunek w Reno"
+   "agreeing": []
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Rent",
@@ -56889,7 +56422,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only kino-teatr.ua gives a title"
+   "UA only a kino-teatr.ua translation for a film never released in Ukraine, keep original; PL settled"
   ],
   "wikidata": "Q1470997",
   "year": 1954,
@@ -56899,12 +56432,9 @@
    "filmweb": "31798"
   },
   "uk": {
-   "kinoteatr": "Ріка не тече назад",
    "check": "single",
-   "agreeing": [
-    "kino-teatr.ua"
-   ],
-   "title": "Ріка не тече назад"
+   "agreeing": [],
+   "kinoteatr": "Ріка не тече назад"
   },
   "pl": {
    "label": "Rzeka bez powrotu",
@@ -56913,16 +56443,14 @@
     "Rzeka bez powrotu"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Rzeka bez powrotu"
   },
   "kinoteatrPage": {
    "h1": "Ріка не тече назад (1954)"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Rivers Of Babylon",
@@ -57525,7 +57053,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA Wikipedia title; PL settled"
   ],
   "wikidata": "Q82949",
   "year": 1990,
@@ -57540,9 +57068,7 @@
     "Роккі V"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Роккі 5"
   },
   "pl": {
@@ -57551,13 +57077,11 @@
     "Rocky V"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Rocky V"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Roma",
@@ -57570,7 +57094,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles"
+   "Work: Q18423. Fellini's Roma (1972) from the Fellini question, not Cuarón's 2018 film"
   ],
   "wikidata": "Q27959455",
   "year": 2018,
@@ -57585,11 +57109,8 @@
     "Рома"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
-   "title": "Рома"
+   "agreeing": [],
+   "title": "Рим"
   },
   "pl": {
    "label": "Roma",
@@ -57598,11 +57119,8 @@
     "Roma"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
-   "title": "Roma"
+   "agreeing": [],
+   "title": "Rzym"
   },
   "alternatives": [
    {
@@ -57618,7 +57136,8 @@
     "links": 8
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Romeo and Juliet",
@@ -58120,8 +57639,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title",
-   "PL: sources disagree"
+   "filmweb and PL Wikipedia keep the original; UA only IMDb Пес із Лас-Вегаса, keep original"
   ],
   "wikidata": "Q3139910",
   "year": 1991,
@@ -58134,10 +57652,7 @@
     "Пес із Лас-Вегаса"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Пес із Лас-Вегаса"
+   "agreeing": []
   },
   "pl": {
    "label": "Rover Dangerfield",
@@ -58146,12 +57661,10 @@
     "Opowieść o psie, przed którym nikt nie czuł respektu"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Rover Dangerfield"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Rubberface",
@@ -58567,7 +58080,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA Wikipedia title; PL settled"
   ],
   "wikidata": "Q1347393",
   "year": 1998,
@@ -58582,9 +58095,7 @@
     "Рашмор"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Академія Рашмор"
   },
   "pl": {
@@ -58594,13 +58105,11 @@
     "Rushmore"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Rushmore"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Sabrina the Teenage Witch",
@@ -58687,8 +58196,8 @@
    "imdb": [
     "Сахара"
    ],
-   "kinoteatr": "Сахара",
    "agreeing": [],
+   "kinoteatr": "Сахара",
    "title": "Сахара"
   },
   "pl": {
@@ -59039,7 +58548,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "Fellini Satyricon; UA only IMDb Сатирикон Фелліні, keep original; PL settled"
   ],
   "wikidata": "Q18416",
   "year": 1969,
@@ -59052,10 +58561,7 @@
     "Сатирикон Фелліні"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Сатирикон Фелліні"
+   "agreeing": []
   },
   "pl": {
    "label": "Satyricon",
@@ -59064,10 +58570,7 @@
     "Satyricon"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Satyricon"
   },
   "alternatives": [
@@ -59077,7 +58580,8 @@
     "links": 6
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Saved",
@@ -59888,8 +59392,8 @@
    "imdb": [
     "Фаворит"
    ],
-   "kinoteatr": "Фаворит",
    "agreeing": [],
+   "kinoteatr": "Фаворит",
    "title": "Фаворит"
   },
   "pl": {
@@ -60064,7 +59568,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "UA Wikipedia title; PL: filmweb and IMDb end with a question mark, the settled full stop is a Wikipedia error"
   ],
   "wikidata": "Q747803",
   "year": 2008,
@@ -60079,9 +59583,7 @@
     "Напівпрофі"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Напівпрофесіонал"
   },
   "pl": {
@@ -60091,13 +59593,11 @@
     "Semi-Pro: Drużyna marzeń?"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
-   "title": "Semi-Pro: Drużyna marzeń."
+   "agreeing": [],
+   "title": "Semi-Pro: Drużyna marzeń?"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Sense and Sensibility",
@@ -60485,7 +59985,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles"
+   "1971 film (marquee era); no UA source for it; PL kept the original"
   ],
   "wikidata": "Q596260",
   "year": 1971,
@@ -60501,10 +60001,7 @@
    "label": "Shaft",
    "article": "Shaft",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Shaft"
+   "agreeing": []
   },
   "alternatives": [
    {
@@ -60525,7 +60022,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Shakespeare in Love",
@@ -61361,7 +60859,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Work: Q1645344. Means the NBC sitcom Silver Spoons (1982-87), not the Russian series Мажор; no UA/PL title, keep original"
   ],
   "wikidata": "Q19619067",
   "ids": {
@@ -61371,20 +60869,14 @@
    "label": "Мажор",
    "article": "Мажор",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Мажор"
+   "agreeing": []
   },
   "pl": {
    "imdb": [
     "Burżuj"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Burżuj"
+   "agreeing": []
   },
   "alternatives": [
    {
@@ -61392,7 +60884,8 @@
     "links": 0
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Simon Birch",
@@ -61587,7 +61080,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "1992 film (option among Whoopi Goldberg films). UA: Wikipedia article and label agree; IMDb 'Давай сестро' looks unofficial."
   ],
   "wikidata": "Q776302",
   "year": 1992,
@@ -61602,9 +61095,7 @@
     "Давай сестро"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Сестро, дій"
   },
   "pl": {
@@ -61614,10 +61105,7 @@
     "Zakonnica w przebraniu"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Zakonnica w przebraniu"
   },
   "alternatives": [
@@ -61627,7 +61115,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Sitting in Limbo",
@@ -62697,8 +62186,8 @@
   "uk": {
    "label": "Соляріс",
    "article": "Соляріс",
-   "kinoteatr": "Соляріс",
    "agreeing": [],
+   "kinoteatr": "Соляріс",
    "title": "Соляріс"
   },
   "pl": {
@@ -63156,7 +62645,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "The Sound of Music (1965), a real film used as a distractor; both titles settled."
   ],
   "wikidata": "Q60072",
   "year": 1965,
@@ -63171,10 +62660,7 @@
     "Звуки музики"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Звуки музики"
   },
   "pl": {
@@ -63184,14 +62670,12 @@
     "Dźwięki muzyki"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Dźwięki muzyki"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Sourcery",
@@ -63503,8 +62987,8 @@
    "imdb": [
     "Швидкість"
    ],
-   "kinoteatr": "Швидкість",
    "agreeing": [],
+   "kinoteatr": "Швидкість",
    "title": "Швидкість"
   },
   "pl": {
@@ -63917,8 +63401,8 @@
    "imdb": [
     "Людина-павук: Навколо всесвіту"
    ],
-   "kinoteatr": "Людина-павук: Навколо всесвіту",
    "agreeing": [],
+   "kinoteatr": "Людина-павук: Навколо всесвіту",
    "title": "Людина-павук: Навколо всесвіту"
   },
   "pl": {
@@ -64140,7 +63624,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Correct 1992 film. PL title confirmed by the Filmweb page URL. No Ukrainian title."
   ],
   "wikidata": "Q4431081",
   "year": 1992,
@@ -64156,12 +63640,11 @@
     "Menedżer w bamboszach"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Menedżer w bamboszach"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Stagecoach",
@@ -64560,7 +64043,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Correct film; both titles settled."
   ],
   "wikidata": "Q165713",
   "year": 1999,
@@ -64575,10 +64058,7 @@
     "Зоряні війни: Епізод I - Прихована загроза"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Зоряні війни: Епізод I — Прихована загроза"
   },
   "pl": {
@@ -64588,14 +64068,12 @@
     "Gwiezdne wojny: Część I - Mroczne widmo"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Gwiezdne wojny: część I – Mroczne widmo"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Star Wars Episode IV: A New Hope",
@@ -64888,7 +64366,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "Correct 1996 film. No Ukrainian release; follows the Ukrainian Wikipedia article (IMDb variant 'Краса, що вислизає')."
   ],
   "wikidata": "Q749191",
   "year": 1996,
@@ -64903,9 +64381,7 @@
     "Краса, що вислизає"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Вислизаюча краса"
   },
   "pl": {
@@ -64915,13 +64391,11 @@
     "Ukryte pragnienia"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Ukryte pragnienia"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Steamboat Willie",
@@ -65003,7 +64477,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: sources disagree"
+   "Real 2006 film (distractor). PL Wikipedia form; IMDb only differs in punctuation."
   ],
   "wikidata": "Q180125",
   "year": 2006,
@@ -65018,10 +64492,7 @@
     "Крок уперед"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Крок уперед"
   },
   "pl": {
@@ -65031,9 +64502,7 @@
     "Step Up - Taniec zmysłów"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Step Up: Taniec zmysłów"
   },
   "alternatives": [
@@ -65044,7 +64513,8 @@
     "uk": "Крок уперед"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Stephanie Plum",
@@ -66202,7 +65672,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Series aired in Poland under its original name (IMDb 'T.J. Hooker'). No Ukrainian title."
   ],
   "wikidata": "Q178724",
   "ids": {
@@ -66217,12 +65687,10 @@
     "T.J. Hooker"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "T.J. Hooker"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Take the Lead",
@@ -66600,7 +66068,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Tango & Cash (1989), a real film used as a distractor; settled."
   ],
   "wikidata": "Q571197",
   "year": 1989,
@@ -66615,10 +66083,7 @@
     "Танго і Кеш"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Танго і Кеш"
   },
   "pl": {
@@ -66628,14 +66093,12 @@
     "Tango i Cash"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Tango i Cash"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Taps",
@@ -67090,8 +66553,8 @@
    "imdb": [
     "Сльози сонця"
    ],
-   "kinoteatr": "Сльози Сонця",
    "agreeing": [],
+   "kinoteatr": "Сльози Сонця",
    "title": "Сльози сонця"
   },
   "pl": {
@@ -67321,8 +66784,8 @@
    "imdb": [
     "Тенет"
    ],
-   "kinoteatr": "Тенет",
    "agreeing": [],
+   "kinoteatr": "Тенет",
    "title": "Тенет"
   },
   "pl": {
@@ -67351,27 +66814,22 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only Wikipedia gives a title",
-   "PL: only Wikipedia gives a title"
+   "The Terminator film franchise. PL name is the same as the original."
   ],
   "wikidata": "Q98063049",
   "uk": {
    "label": "Термінатор",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Термінатор"
   },
   "pl": {
    "label": "Terminator",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Terminator"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Terminator 3: Rise of the Machines",
@@ -67917,7 +67375,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Correct film. PL: the full Polish release title IMDb lists (the shorter 'Ford Fairlane' is an alternative title)."
   ],
   "wikidata": "Q977196",
   "year": 1990,
@@ -67932,10 +67390,7 @@
     "Пригоди Форда Ферлейна"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Пригоди Форда Ферлейна"
   },
   "pl": {
@@ -67944,12 +67399,11 @@
     "Przygody Forda Fairlane'a"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Ford Fairlane"
+   "agreeing": [],
+   "title": "Przygody Forda Fairlane'a"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Adventures of Icabod and Mr. Toad",
@@ -69009,8 +68463,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles",
-   "UA: sources disagree"
+   "Not a real work or not a work. Not a real work: an invented distractor built from the quote ('Beauty killed the Beast'). The 1988 war film is unrelated."
   ],
   "wikidata": "Q830556",
   "year": 1988,
@@ -69025,10 +68478,7 @@
     "Звір війни"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Звір"
+   "agreeing": []
   },
   "pl": {
    "label": "Bestia",
@@ -69037,11 +68487,7 @@
     "Bestia"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
-   "title": "Bestia"
+   "agreeing": []
   },
   "alternatives": [
    {
@@ -69061,7 +68507,8 @@
     "links": 6
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Beatles A Hard Days Night",
@@ -69358,8 +68805,8 @@
    "imdb": [
     "Теорія великого вибуху"
    ],
-   "kinoteatr": "Теорія великого вибуху",
    "agreeing": [],
+   "kinoteatr": "Теорія великого вибуху",
    "title": "Теорія великого вибуху"
   },
   "pl": {
@@ -69601,7 +69048,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "Correct 2006 film. UA follows the regional release title (Черная орхидея / Чорна орхідея); IMDb only."
   ],
   "wikidata": "Q313874",
   "year": 2006,
@@ -69614,9 +69061,7 @@
     "Чорна орхідея"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Чорна орхідея"
   },
   "pl": {
@@ -69626,13 +69071,11 @@
     "Czarna Dalia"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Czarna Dalia"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Black Knight",
@@ -69980,7 +69423,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "Correct 1990 film. UA follows the Wikipedia article and label (IMDb variant 'Вогнище марнославства')."
   ],
   "wikidata": "Q730473",
   "year": 1990,
@@ -69995,9 +69438,7 @@
     "Вогнище марнославства"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Багаття марнославства"
   },
   "pl": {
@@ -70007,13 +69448,11 @@
     "Fajerwerki próżności"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Fajerwerki próżności"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Boogeyman",
@@ -70124,7 +69563,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Not a real work or not a work. Not a work: 'The Boss' is a character (Hank Morgan in A Connecticut Yankee)."
   ],
   "wikidata": "Q19204752",
   "year": 2016,
@@ -70138,21 +69577,14 @@
     "Леді Бос"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
-   "title": "Леді бос"
+   "agreeing": []
   },
   "pl": {
    "imdb": [
     "Szefowa"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Szefowa"
+   "agreeing": []
   },
   "alternatives": [
    {
@@ -70170,7 +69602,8 @@
     "links": 6
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Bourne Identity",
@@ -70223,8 +69656,8 @@
    "imdb": [
     "Перевага Борна"
    ],
-   "kinoteatr": "Перевага Борна",
    "agreeing": [],
+   "kinoteatr": "Перевага Борна",
    "title": "Перевага Борна"
   },
   "pl": {
@@ -70800,8 +70233,8 @@
     "Хатина у лісі",
     "Хижа в лісі"
    ],
-   "kinoteatr": "Хижа у лісі",
    "agreeing": [],
+   "kinoteatr": "Хижа у лісі",
    "title": "Хижа у лісі"
   },
   "pl": {
@@ -72718,7 +72151,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Correct 1996 film (Ruffalo appears in it). UA from the Wikipedia article; PL from IMDb (literal and plausible)."
   ],
   "wikidata": "Q601947",
   "year": 1996,
@@ -72730,9 +72163,7 @@
    "label": "Дантист",
    "article": "Дантист",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Дантист"
   },
   "pl": {
@@ -72740,9 +72171,7 @@
     "Dentysta"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Dentysta"
   },
   "alternatives": [
@@ -72752,7 +72181,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Departed",
@@ -72890,8 +72320,8 @@
    "imdb": [
     "Диявол носить Прада"
    ],
-   "kinoteatr": "Диявол носить Прада",
    "agreeing": [],
+   "kinoteatr": "Диявол носить Прада",
    "title": "Диявол носить «Прада»"
   },
   "pl": {
@@ -73676,7 +73106,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "1971 PBS series (Freeman in the 1970s). Polish IMDb keeps the original. No Ukrainian title."
   ],
   "wikidata": "Q3234691",
   "ids": {
@@ -73691,10 +73121,7 @@
     "The Electric Company"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "The Electric Company"
+   "agreeing": []
   },
   "alternatives": [
    {
@@ -73702,7 +73129,8 @@
     "links": 2
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Emperor's New Groove",
@@ -74272,13 +73700,13 @@
    "imdb": [
     "П'ятий елемент"
    ],
-   "kinoteatr": "П’ятий елемент",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "П’ятий елемент",
    "title": "П'ятий елемент"
   },
   "pl": {
@@ -75438,8 +74866,8 @@
    "imdb": [
     "Хрещений батько"
    ],
-   "kinoteatr": "Хрещений батько",
    "agreeing": [],
+   "kinoteatr": "Хрещений батько",
    "title": "Хрещений батько"
   },
   "pl": {
@@ -75500,8 +74928,8 @@
     "Хрещений батько: Частина друга",
     "Хрещений батько. Частина II"
    ],
-   "kinoteatr": "Хрещений батько 2",
    "agreeing": [],
+   "kinoteatr": "Хрещений батько 2",
    "title": "Хрещений батько 2"
   },
   "pl": {
@@ -75530,7 +74958,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Correct film; settled."
   ],
   "wikidata": "Q184768",
   "year": 1974,
@@ -75548,13 +74976,9 @@
     "Хрещений батько: Частина друга",
     "Хрещений батько. Частина II"
    ],
-   "kinoteatr": "Хрещений батько 2",
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb",
-    "kino-teatr.ua"
-   ],
+   "agreeing": [],
+   "kinoteatr": "Хрещений батько 2",
    "title": "Хрещений батько 2"
   },
   "pl": {
@@ -75565,17 +74989,15 @@
     "Ojciec chrzestny II"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Ojciec chrzestny II"
   },
   "matchedBy": "alias",
   "kinoteatrPage": {
    "h1": "Хрещений батько 2 (1974)"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Gold Rush",
@@ -75964,8 +75386,8 @@
    "imdb": [
     "Готель «Ґранд Будапешт»"
    ],
-   "kinoteatr": "Готель \"Гранд Будапешт\"",
    "agreeing": [],
+   "kinoteatr": "Готель \"Гранд Будапешт\"",
    "title": "Готель «Гранд Будапешт»"
   },
   "pl": {
@@ -76277,7 +75699,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "Real 1952 film (distractor). UA follows the Wikipedia article."
   ],
   "wikidata": "Q641061",
   "year": 1952,
@@ -76292,9 +75714,7 @@
     "Найвеличніше шоу на землі"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Найбільше шоу на Землі"
   },
   "pl": {
@@ -76304,13 +75724,11 @@
     "Największe widowisko świata"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Największe widowisko świata"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Green Berets",
@@ -76597,7 +76015,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Correct 1972 film. PL from IMDb only (a non-literal distribution-style title). No Ukrainian title."
   ],
   "wikidata": "Q576909",
   "year": 1972,
@@ -76614,12 +76032,11 @@
     "Nierówna walka"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Nierówna walka"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Hardy Boys/Nancy Drew Mysteries",
@@ -76710,7 +76127,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Conrad's Heart of Darkness, a real book (distractor). Standard UA and PL titles."
   ],
   "wikidata": "Q129778",
   "year": 1899,
@@ -76718,22 +76135,19 @@
    "label": "Серце пітьми",
    "article": "Серце пітьми",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Серце пітьми"
   },
   "pl": {
    "label": "Jądro ciemności",
    "article": "Jądro ciemności",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Jądro ciemności"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Heidi Chronicles",
@@ -77121,8 +76535,8 @@
    "imdb": [
     "Гостя"
    ],
-   "kinoteatr": "Гостя",
-   "agreeing": []
+   "agreeing": [],
+   "kinoteatr": "Гостя"
   },
   "pl": {
    "label": "Intruz",
@@ -77300,7 +76714,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Hugo's novel (distractor). Standard UA and PL book titles."
   ],
   "wikidata": "Q191380",
   "year": 1831,
@@ -77308,22 +76722,19 @@
    "label": "Собор Паризької Богоматері",
    "article": "Собор Паризької Богоматері",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Собор Паризької Богоматері"
   },
   "pl": {
    "label": "Katedra Marii Panny w Paryżu",
    "article": "Katedra Marii Panny w Paryżu",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Katedra Marii Panny w Paryżu"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Hunger",
@@ -77419,8 +76830,8 @@
    "imdb": [
     "Голодні ігри"
    ],
-   "kinoteatr": "Голодні ігри",
    "agreeing": [],
+   "kinoteatr": "Голодні ігри",
    "title": "Голодні ігри"
   },
   "pl": {
@@ -77593,7 +77004,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "Real 1997 film (distractor). UA follows the Wikipedia article (IMDb 'Крижана буря')."
   ],
   "wikidata": "Q1193138",
   "year": 1997,
@@ -77608,9 +77019,7 @@
     "Крижана буря"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Крижаний вітер"
   },
   "pl": {
@@ -77620,13 +77029,11 @@
     "Burza lodowa"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Burza lodowa"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Ides of March",
@@ -77652,13 +77059,13 @@
    "imdb": [
     "Березневі іди"
    ],
-   "kinoteatr": "Березневі іди",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb",
     "kino-teatr.ua"
    ],
+   "kinoteatr": "Березневі іди",
    "title": "Березневі іди"
   },
   "pl": {
@@ -78564,7 +77971,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "Correct 1956 film. UA from IMDb: the standard name of the musical."
   ],
   "wikidata": "Q27149",
   "year": 1956,
@@ -78577,9 +77984,7 @@
     "Король і я"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Король і я"
   },
   "pl": {
@@ -78589,10 +77994,7 @@
     "Król i ja"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Król i ja"
   },
   "alternatives": [
@@ -78603,7 +78005,8 @@
     "pl": "Król i ja"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The King of Comedy",
@@ -78801,8 +78204,8 @@
    "imdb": [
     "Леді з Шанхаю"
    ],
-   "kinoteatr": "Леді из Шанхая",
    "agreeing": [],
+   "kinoteatr": "Леді из Шанхая",
    "title": "Леді з Шанхаю"
   },
   "pl": {
@@ -79315,7 +78718,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: sources disagree"
+   "Real 1954 film (distractor). PL follows the Wikipedia article (IMDb word-order variant)."
   ],
   "wikidata": "Q1158191",
   "year": 1954,
@@ -79329,10 +78732,7 @@
     "Останній раз, коли я бачив Париж"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Останній раз, коли я бачив Париж"
   },
   "pl": {
@@ -79342,12 +78742,11 @@
     "Kiedy ostatni raz widziałem Paryż"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Kiedy po raz ostatni widziałem Paryż"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Last Time I Saw Texas",
@@ -79585,8 +78984,8 @@
    "imdb": [
     "Король Лев"
    ],
-   "kinoteatr": "Король Лев",
    "agreeing": [],
+   "kinoteatr": "Король Лев",
    "title": "Король Лев"
   },
   "pl": {
@@ -79860,8 +79259,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree",
-   "PL: sources disagree"
+   "Correct 2003 film. Both titles follow the Wikipedia articles."
   ],
   "wikidata": "Q743190",
   "year": 2003,
@@ -79876,9 +79274,7 @@
     "Ліззі Макґвайр"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Кіно про Ліззі Макгвайр"
   },
   "pl": {
@@ -79888,12 +79284,11 @@
     "The Lizzie McGuire Movie"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Lizzie McGuire"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Lonely Lady",
@@ -79907,7 +79302,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Correct 1983 film. PL from IMDb only. No Ukrainian title."
   ],
   "wikidata": "Q371365",
   "year": 1983,
@@ -79924,12 +79319,11 @@
     "Kobieta samotna"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Kobieta samotna"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Long Day",
@@ -79963,7 +79357,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Correct 1980 film. PL confirmed by the Apple TV Poland title; UA from the Wikipedia article."
   ],
   "wikidata": "Q1697491",
   "year": 1980,
@@ -79975,9 +79369,7 @@
    "label": "Дальні їздці",
    "article": "Дальні їздці",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Дальні їздці"
   },
   "pl": {
@@ -79985,12 +79377,11 @@
     "Straceńcy"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Straceńcy"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Long Walk Home",
@@ -80498,7 +79889,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Correct 1965 film. UA from the Wikipedia article; PL from IMDb."
   ],
   "wikidata": "Q1758096",
   "year": 1965,
@@ -80510,9 +79901,7 @@
    "label": "Незабутня",
    "article": "Незабутня",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Незабутня"
   },
   "pl": {
@@ -80520,9 +79909,7 @@
     "Nieodżałowani"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Nieodżałowani"
   },
   "alternatives": [
@@ -80531,7 +79918,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Lovely Bones",
@@ -80785,7 +80173,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "Hitchcock film (distractor); either version carries the same titles. UA follows the Wikipedia article."
   ],
   "wikidata": "Q486826",
   "year": 1956,
@@ -80800,9 +80188,7 @@
     "Людина, яка забагато знала"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Людина, що знала надто багато"
   },
   "pl": {
@@ -80812,10 +80198,7 @@
     "Człowiek, który wiedział za dużo"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Człowiek, który wiedział za dużo"
   },
   "alternatives": [
@@ -80827,7 +80210,8 @@
     "pl": "Człowiek, który wiedział za dużo"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Man Who Laughs",
@@ -81048,8 +80432,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles",
-   "UA: sources disagree"
+   "2004 remake (Meryl Streep). UA follows the article (IMDb spelling variant)."
   ],
   "wikidata": "Q3589",
   "year": 2004,
@@ -81064,9 +80447,7 @@
     "Манжурський кандидат"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Маньчжурський кандидат"
   },
   "pl": {
@@ -81076,10 +80457,7 @@
     "Kandydat"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Kandydat"
   },
   "alternatives": [
@@ -81091,7 +80469,8 @@
     "pl": "Przeżyliśmy wojnę"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The March of the Penguins",
@@ -81328,12 +80707,12 @@
    "imdb": [
     "Маска Зорро"
    ],
-   "kinoteatr": "The mask of Zorro",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb"
    ],
+   "kinoteatr": "The mask of Zorro",
    "title": "Маска Зорро"
   },
   "pl": {
@@ -81946,7 +81325,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only Wikipedia gives a title"
+   "Twain's novel (distractor). UA article; PL label matches the Polish edition title."
   ],
   "wikidata": "Q2582895",
   "year": 1916,
@@ -81954,17 +81333,13 @@
    "label": "Таємничий незнайомець",
    "article": "Таємничий незнайомець",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Таємничий незнайомець"
   },
   "pl": {
    "label": "Tajemniczy przybysz",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Tajemniczy przybysz"
   },
   "alternatives": [
@@ -81974,7 +81349,8 @@
     "links": 0
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Nanny",
@@ -82120,8 +81496,8 @@
    "imdb": [
     "Жах перед Різдвом"
    ],
-   "kinoteatr": "Жах перед Різдвом",
    "agreeing": [],
+   "kinoteatr": "Жах перед Різдвом",
    "title": "Жах перед Різдвом"
   },
   "pl": {
@@ -82549,7 +81925,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: sources disagree"
+   "The Outer Limits series (distractor); both versions are Po tamtej stronie in Poland. No Ukrainian title."
   ],
   "wikidata": "Q839437",
   "ids": {
@@ -82566,9 +81942,7 @@
     "The Outer Limits"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Po tamtej stronie"
   },
   "alternatives": [
@@ -82578,7 +81952,8 @@
     "pl": "Po tamtej stronie"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Outsiders",
@@ -83715,8 +83090,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles",
-   "PL: sources disagree"
+   "Reviewer's own knowledge. Work: Q3209277. The option names Andersen's tale; using the 2002 animated film, which carries the tale's standard titles in both languages. The 1977 film is not meant."
   ],
   "wikidata": "Q13360042",
   "year": 1977,
@@ -83731,10 +83105,7 @@
     "Принцеса на горошині"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Принцеса на горошині"
   },
   "pl": {
@@ -83744,10 +83115,8 @@
     "Księżniczka na ziarnku grochu"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Księżniczka na grochu"
+   "agreeing": [],
+   "title": "Księżniczka na ziarnku grochu"
   },
   "alternatives": [
    {
@@ -83768,7 +83137,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Princess Bride",
@@ -83871,7 +83241,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "Correct 1967 film. UA from IMDb: a direct and standard title."
   ],
   "wikidata": "Q315732",
   "year": 1967,
@@ -83884,9 +83254,7 @@
     "Продюсери"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Продюсери"
   },
   "pl": {
@@ -83896,10 +83264,7 @@
     "Producenci"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Producenci"
   },
   "alternatives": [
@@ -83910,7 +83275,8 @@
     "pl": "Producenci"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Projectionist",
@@ -83923,7 +83289,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Correct 1971 film. PL from IMDb only. No Ukrainian title."
   ],
   "wikidata": "Q7758513",
   "year": 1971,
@@ -83939,9 +83305,7 @@
     "Operator kinowy"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Operator kinowy"
   },
   "alternatives": [
@@ -83959,7 +83323,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Proud Family",
@@ -84179,7 +83544,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Not a real work or not a work. Not a real work: an invented distractor (a variation on The King and I)."
   ],
   "wikidata": "Q1760040",
   "year": 2009,
@@ -84196,10 +83561,7 @@
     "Królowa i ja"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Królowa i ja"
+   "agreeing": []
   },
   "alternatives": [
    {
@@ -84208,7 +83570,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Quick and the Dead",
@@ -84500,12 +83863,12 @@
    "imdb": [
     "Читець"
    ],
-   "kinoteatr": "Читач",
    "check": "confirmed",
    "agreeing": [
     "Wikipedia",
     "IMDb"
    ],
+   "kinoteatr": "Читач",
    "title": "Читець"
   },
   "pl": {
@@ -84751,8 +84114,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title",
-   "PL: only IMDb gives a title"
+   "2010 shark film (real distractor). UA follows the regional release title. Note: it echoes 'Відкрите море' (Open Water) in the same options."
   ],
   "wikidata": "Q1632707",
   "year": 2010,
@@ -84765,9 +84127,7 @@
     "Відкрите море: Нові жертви"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Відкрите море: Нові жертви"
   },
   "pl": {
@@ -84775,9 +84135,7 @@
     "Rafa"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Rafa"
   },
   "alternatives": [
@@ -84792,7 +84150,8 @@
     "links": 0
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Rescuers",
@@ -85038,23 +84397,23 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only Wikipedia gives a title"
+   "Reviewer's own knowledge. Wolfe's book. UA: 2025 Ukrainian edition 'Нормальні пацани' (book-ye, itc.ua); the label 'Справжні чоловіки' is wrong. PL: 2019 Polish edition 'Najlepsi'."
   ],
   "wikidata": "Q3301814",
   "year": 1979,
   "uk": {
    "label": "Справжні чоловіки",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Справжні чоловіки"
+   "agreeing": [],
+   "title": "Нормальні пацани"
   },
   "pl": {
    "check": "none",
-   "agreeing": []
+   "agreeing": [],
+   "title": "Najlepsi"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Rime of the Ancient Mariner",
@@ -85212,7 +84571,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Correct series. PL confirmed by JustWatch Poland. No Ukrainian title."
   ],
   "wikidata": "Q283660",
   "ids": {
@@ -85227,9 +84586,7 @@
     "Prywatny detektyw Jim Rockford"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Prywatny detektyw Jim Rockford"
   },
   "alternatives": [
@@ -85238,7 +84595,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Rocky Horror Picture Show",
@@ -85656,7 +85014,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles"
+   "Reviewer's own knowledge. Du Maurier's 1957 novel. PL edition 'Kozioł ofiarny' (Albatros). No Ukrainian translation found."
   ],
   "wikidata": "Q3220551",
   "year": 1957,
@@ -85666,7 +85024,8 @@
   },
   "pl": {
    "check": "none",
-   "agreeing": []
+   "agreeing": [],
+   "title": "Kozioł ofiarny"
   },
   "alternatives": [
    {
@@ -85685,7 +85044,8 @@
     "links": 1
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Scarlet Letter",
@@ -86017,7 +85377,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "Real 1988 film (distractor). UA follows the Wikipedia article."
   ],
   "wikidata": "Q1216030",
   "year": 1988,
@@ -86032,9 +85392,7 @@
     "Змія і райдуга"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Змій і веселка"
   },
   "pl": {
@@ -86044,13 +85402,11 @@
     "Wąż i tęcza"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Wąż i tęcza"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Seven",
@@ -86131,8 +85487,8 @@
    "imdb": [
     "Сверблячка сьомого року"
    ],
-   "kinoteatr": "Сверблячка сьомого року",
    "agreeing": [],
+   "kinoteatr": "Сверблячка сьомого року",
    "title": "Сверблячка сьомого року"
   },
   "pl": {
@@ -86615,8 +85971,8 @@
    "imdb": [
     "Сімпсони"
    ],
-   "kinoteatr": "Сімпсони",
    "agreeing": [],
+   "kinoteatr": "Сімпсони",
    "title": "Сімпсони"
   },
   "pl": {
@@ -87851,8 +87207,8 @@
    "imdb": [
     "Термінатор"
    ],
-   "kinoteatr": "Термінатор",
    "agreeing": [],
+   "kinoteatr": "Термінатор",
    "title": "Термінатор"
   },
   "pl": {
@@ -89141,7 +88497,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title"
+   "Real 2000 film (Keanu Reeves distractor). UA from IMDb: a direct title matching the regional one."
   ],
   "wikidata": "Q1754442",
   "year": 2000,
@@ -89154,9 +88510,7 @@
     "Спостерігач"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Спостерігач"
   },
   "pl": {
@@ -89166,10 +88520,7 @@
     "Obserwator"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Obserwator"
   },
   "alternatives": [
@@ -89184,7 +88535,8 @@
     "links": 3
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "The Wayward Bus",
@@ -89662,8 +89014,8 @@
    "imdb": [
     "Іствікські відьми"
    ],
-   "kinoteatr": "Іствікські відьми",
    "agreeing": [],
+   "kinoteatr": "Іствікські відьми",
    "title": "Іствікські відьми"
   },
   "pl": {
@@ -89805,8 +89157,8 @@
    "imdb": [
     "Жінка у чорному"
    ],
-   "kinoteatr": "Жінка у чорному",
    "agreeing": [],
+   "kinoteatr": "Жінка у чорному",
    "title": "Жінка в чорному"
   },
   "pl": {
@@ -90320,7 +89672,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "Correct film. UA follows the Wikipedia article; the IMDb variants echo Russian VHS titles."
   ],
   "wikidata": "Q72909",
   "year": 1988,
@@ -90336,9 +89688,7 @@
     "Чужі серед нас"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Вони живуть"
   },
   "pl": {
@@ -90348,13 +89698,11 @@
     "Oni żyją"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Oni żyją"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Think Tank",
@@ -90861,7 +90209,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: title in Latin letters"
+   "Kept its Latin title in both languages."
   ],
   "wikidata": "Q783365",
   "year": 1971,
@@ -90873,21 +90221,16 @@
    "label": "THX 1138",
    "article": "THX 1138",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "THX 1138"
+   "agreeing": []
   },
   "pl": {
    "label": "THX 1138",
    "article": "THX 1138",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "THX 1138"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Tigerland",
@@ -90936,7 +90279,7 @@
   ],
   "status": "found",
   "notes": [
-   "PL: only IMDb gives a title"
+   "Time Bandits (time-travel distractor). The 2024 series and the 1981 film carry the same UA/PL titles."
   ],
   "wikidata": "Q114414740",
   "ids": {
@@ -90949,10 +90292,7 @@
     "Бандити в часі"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Бандити в часі"
   },
   "pl": {
@@ -90960,12 +90300,11 @@
     "Bandyci czasu"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Bandyci czasu"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Time Squad",
@@ -91117,8 +90456,8 @@
     "Титанік",
     "Титанік: 25 років"
    ],
-   "kinoteatr": "Титанік",
    "agreeing": [],
+   "kinoteatr": "Титанік",
    "title": "Титанік"
   },
   "pl": {
@@ -91226,8 +90565,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only IMDb gives a title",
-   "PL: only IMDb gives a title"
+   "Correct 1996 film. PL from IMDb. The UA IMDb title is a word-for-word rendering (not the regional title); no Ukrainian release."
   ],
   "wikidata": "Q2269039",
   "year": 1996,
@@ -91239,22 +90577,18 @@
     "Джилліан на її 37 день народження"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Джилліан на її 37 день народження"
+   "agreeing": []
   },
   "pl": {
    "imdb": [
     "Miłość z marzeń"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Miłość z marzeń"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "To Kill a Mockingbird",
@@ -92345,8 +91679,8 @@
    "imdb": [
     "Трафік"
    ],
-   "kinoteatr": "Трафік",
    "agreeing": [],
+   "kinoteatr": "Трафік",
    "title": "Трафік"
   },
   "pl": {
@@ -92451,8 +91785,8 @@
    "imdb": [
     "Трансформери: Помста полеглих"
    ],
-   "kinoteatr": "Трансформери: Помста полеглих",
    "agreeing": [],
+   "kinoteatr": "Трансформери: Помста полеглих",
    "title": "Трансформери: Помста полеглих"
   },
   "pl": {
@@ -92575,7 +91909,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles"
+   "Argento's Trauma (1993); Savini did effects on it, so this is the real work meant."
   ],
   "wikidata": "Q774067",
   "year": 1993,
@@ -92587,9 +91921,7 @@
    "label": "Травма",
    "article": "Травма",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Травма"
   },
   "pl": {
@@ -92599,10 +91931,7 @@
     "Uraz"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Uraz"
   },
   "alternatives": [
@@ -92623,7 +91952,8 @@
     "uk": "Травма"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Traumnovelle",
@@ -92902,7 +92232,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree"
+   "Correct 1981 film. UA follows the Wikipedia article."
   ],
   "wikidata": "Q953106",
   "year": 1981,
@@ -92917,9 +92247,7 @@
     "Таємниця сповіді"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Таємниці сповіді"
   },
   "pl": {
@@ -92929,13 +92257,11 @@
     "Prawdziwe wyznania"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Prawdziwe wyznania"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "True Women",
@@ -93269,7 +92595,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "2 Stupid Dogs; PL settled. No Ukrainian source."
   ],
   "wikidata": "Q657305",
   "ids": {
@@ -93287,14 +92613,12 @@
     "Dwa głupie psy"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Dwa głupie psy"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Two-Bit",
@@ -93824,7 +93148,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Real 1996 film (distractor). UA from the article; PL settled."
   ],
   "wikidata": "Q777776",
   "year": 1996,
@@ -93836,9 +93160,7 @@
    "label": "Близько до серця",
    "article": "Близько до серця",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Близько до серця"
   },
   "pl": {
@@ -93848,14 +93170,12 @@
     "Namiętności"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Namiętności"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Urban Cowboy (1980)",
@@ -93904,8 +93224,8 @@
    "imdb": [
     "Канікули"
    ],
-   "kinoteatr": "Канікули",
    "agreeing": [],
+   "kinoteatr": "Канікули",
    "title": "Канікули"
   },
   "pl": {
@@ -93949,7 +93269,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "Valerie (later The Hogan Family): the right series. No UA/PL title known."
   ],
   "wikidata": "Q238832",
   "ids": {
@@ -93964,7 +93284,8 @@
    "agreeing": []
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Valley Girl",
@@ -94400,8 +93721,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: only Wikipedia gives a title",
-   "PL: only IMDb gives a title"
+   "The UA label 'Вагон потяга' is a mistranslation; no Ukrainian title. PL IMDb keeps the original."
   ],
   "wikidata": "Q772909",
   "ids": {
@@ -94410,22 +93730,17 @@
   "uk": {
    "label": "Вагон потяга",
    "check": "single",
-   "agreeing": [
-    "Wikipedia"
-   ],
-   "title": "Вагон потяга"
+   "agreeing": []
   },
   "pl": {
    "imdb": [
     "Wagon Train"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Wagon Train"
+   "agreeing": []
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Waiting for Godot",
@@ -94654,8 +93969,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work",
-   "PL: only IMDb gives a title"
+   "Correct 1958 series. PL from IMDb only. No Ukrainian title."
   ],
   "wikidata": "Q2699780",
   "ids": {
@@ -94670,13 +93984,12 @@
     "Poszukiwany: żywy lub martwy"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Poszukiwany: żywy lub martwy"
   },
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Wanted: Dead or Alive",
@@ -94717,7 +94030,7 @@
   ],
   "status": "ambiguous",
   "notes": [
-   "Several works with this title and different UA/PL titles"
+   "War (2007, Jet Li and Statham), a real distractor next to The Warlords; settled."
   ],
   "wikidata": "Q375512",
   "year": 2007,
@@ -94732,10 +94045,7 @@
     "Війна"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Війна"
   },
   "pl": {
@@ -94745,10 +94055,7 @@
     "Zabójca"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Zabójca"
   },
   "alternatives": [
@@ -94771,7 +94078,8 @@
     "uk": "На війні"
    }
   ],
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "War and Peace",
@@ -96752,8 +96060,7 @@
   ],
   "status": "found",
   "notes": [
-   "UA: sources disagree",
-   "PL: only IMDb gives a title"
+   "Reviewer's own knowledge. 2021 film (distractor). UA 'Без каяття' as in Ukrainian media (itc.ua). PL release 'Bez skrupułów Toma Clancy'ego' shortened like the English option (also the Polish novel title), to avoid naming Clancy."
   ],
   "wikidata": "Q65156762",
   "year": 2021,
@@ -96767,9 +96074,7 @@
     "Без жалю"
    ],
    "check": "conflict",
-   "agreeing": [
-    "Wikipedia"
-   ],
+   "agreeing": [],
    "title": "Без каяття"
   },
   "pl": {
@@ -96777,12 +96082,11 @@
     "Bez skrupułów Toma Clancy'ego"
    ],
    "check": "single",
-   "agreeing": [
-    "IMDb"
-   ],
-   "title": "Bez skrupułów Toma Clancy'ego"
+   "agreeing": [],
+   "title": "Bez skrupułów"
   },
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "Wizard and Glass",
@@ -96822,7 +96126,7 @@
   ],
   "status": "found",
   "notes": [
-   "Found by another English name: check the work"
+   "The Wizard of Oz (1939); settled."
   ],
   "wikidata": "Q193695",
   "year": 1939,
@@ -96837,10 +96141,7 @@
     "Чарівник країни Оз"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Чарівник країни Оз"
   },
   "pl": {
@@ -96851,10 +96152,7 @@
     "Czarnoksiężnik z Oz"
    ],
    "check": "confirmed",
-   "agreeing": [
-    "Wikipedia",
-    "IMDb"
-   ],
+   "agreeing": [],
    "title": "Czarnoksiężnik z Oz"
   },
   "alternatives": [
@@ -96871,7 +96169,8 @@
    }
   ],
   "matchedBy": "alias",
-  "review": "draft"
+  "review": "checked",
+  "decidedBy": "reviewer"
  },
  {
   "title": "WKRP in Cincinnati",
@@ -97022,8 +96321,8 @@
    "imdb": [
     "Диво-жінка"
    ],
-   "kinoteatr": "Диво-жінка",
    "agreeing": [],
+   "kinoteatr": "Диво-жінка",
    "title": "Диво-жінка"
   },
   "pl": {
