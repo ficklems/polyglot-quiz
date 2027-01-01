@@ -341,5 +341,42 @@
       "OPEN-9820309226c794a3db24",
       "OPEN-984eeaed79cb0237be24"
     ]
+  },
+  {
+    "id": "S-010",
+    "target": "content/translations/uk/pop-002.jsonl",
+    "size": 25,
+    "acceptMax": 1,
+    "seed": 1720195127,
+    "createdAt": "2027-01-01",
+    "kind": "translations",
+    "population": 387,
+    "items": [
+      "OPEN-997777416bfaf16cf3df",
+      "OPEN-9a869f8c7691f2f06db2",
+      "OPEN-9b88479fc3c68cb4db86",
+      "OPEN-a776f44c8f4b87847d3e",
+      "OPEN-ace118c3382aa27d675b",
+      "OPEN-af2deb747e040aaedd8b",
+      "OPEN-aff5e2e8afbedf636df4",
+      "OPEN-b4ff0294afb29e76531a",
+      "OPEN-baf2e059b69aec8577af",
+      "OPEN-bd257f83577b56f974cd",
+      "OPEN-c0f6dc9c7714373d062a",
+      "OPEN-c131d86304652a3a0a81",
+      "OPEN-c1df4e88d2e6b2bf44e4",
+      "OPEN-c5f088f5aaec8fb520db",
+      "OPEN-c6bff21b1120030e54d6",
+      "OPEN-c9474c2aea0b3bd22652",
+      "OPEN-cb4d9cdc44b5ff2657ea",
+      "OPEN-ccdedfb76b0dc1fd5ab7",
+      "OPEN-de649fd7da9b3f4c1718",
+      "OPEN-e4db2677eff97dc40973",
+      "OPEN-e939bc57e44d78ad7f0e",
+      "OPEN-f3d6cb79b94c2e8bcc3f",
+      "OPEN-fadb8d573ffb71979b7f",
+      "OPEN-fca982cb9e6515a395f7",
+      "OPEN-ff6d68dbaf351062ae3e"
+    ]
   }
 ]

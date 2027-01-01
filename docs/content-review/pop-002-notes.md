@@ -1,0 +1,163 @@
+# pop-002: translator notes (Pop Culture, part 2)
+
+405 questions translated by three translator agents on 2027-01-01; 7 skipped.
+
+## Skipped
+
+- `OPEN-14095018a80c2437d871`: Built on song lyrics (Steely Dan 'Glamour Profession'; the English does not even name the song): lyrics questions are not translated (TRANSLATION_GUIDE rule 9; CLAUDE.md: no lyrics). Same reason as in pop-001.
+- `OPEN-36949d4f2537253dcaa0`: Built on film quotes: the options are English catchphrases from Eddie Murphy's films, which do not work translated (TRANSLATION_GUIDE rule 9). Same reason as in pop-001.
+- `OPEN-3b78f9ee1c4c8f168a40`: Built on song lyrics: Hoops McCann is a character in Steely Dan's song 'Glamour Profession'; the question tests the lyrics (TRANSLATION_GUIDE rule 9). Same reason as in pop-001.
+- `OPEN-4ea5cfd1febf75e1ab09`: No standalone subject ('they') and built on song lyrics (Steely Dan 'Glamour Profession'); the places are from the song (TRANSLATION_GUIDE rule 9). Same reason as in pop-001.
+- `OPEN-53edefe637662431cc08`: Built on song lyrics: Jive Miguel and Hoops McCann are characters in Steely Dan's song 'Glamour Profession' (TRANSLATION_GUIDE rule 9). Same reason as in pop-001.
+- `OPEN-610785d23bb83943de62`: Options differ only in English spelling (Paige / Piage / Page); in Cyrillic Paige and Page are both «Пейдж», so the question cannot work in Ukrainian. Same reason as in pop-001.
+- `OPEN-6a0fef4b6a42177dfb32`: Built on song lyrics: 'Special delivery for Hoops McCann' is a line of Steely Dan's 'Glamour Profession' (TRANSLATION_GUIDE rule 9). Same reason as in pop-001.
+
+## Translator notes
+
+- `OPEN-997777416bfaf16cf3df`: The English is a question with True/False options; rephrased as a statement so «Правда»/«Неправда» fit.
+- `OPEN-99e7cbf802bd2822c3da`: Hero names in Ukrainian for all options, so no option stands out: The Tick = «Кліщ» and Thor = «Тор» as in content/titles; The Shadow («Тінь») and Darkman («Людина темряви») are not in the list: translated faithfully.
+- `OPEN-9a869f8c7691f2f06db2`: Archive 'Kelly Osborne' is Kelly Osbourne (Келлі Осборн).
+- `OPEN-9b00163fb93170728029`: English and Polish say only 'Larry'; surname added so the question stands alone (Larry David graduated from the University of Maryland; cf. OPEN-a375181b8884b19bd63d in the same set).
+- `OPEN-9b7caff980413cc5b03d`: Pointy-haired boss rendered as in pop-001 («бос із гострим волоссям»).
+- `OPEN-9b88479fc3c68cb4db86`: English says only 'Paris'; surname added as in the Polish (Paris Hilton). Nicknames translated.
+- `OPEN-9bb75758ca8720d11594`: Move names kept in English, as in the Polish: they are the moves' proper names (RKO, TKO are initials).
+- `OPEN-9d338cf292a1f3ca2e8b`: Title not in the row list: approved «Черепашки-ніндзя» from content/titles. The distractors are names of parody comics without Ukrainian editions: translated faithfully, one pattern for all options.
+- `OPEN-9da5dd9a9f3a91b84ed5`: Title not in the row list: Freddy's Nightmares has no Ukrainian title found, translated faithfully («Кошмари Фредді»); the subtitle follows «Жах на вулиці В'язів» in content/titles.
+- `OPEN-9e400ef9e545a5595a4f`: 'English actors' rendered «британських», as in the Polish (Hopkins is Welsh, Gilliam American-born). The comedy troupe is written in Cyrillic, as in Ukrainian Wikipedia and content/titles («Літаючий цирк Монті Пайтона»).
+- `OPEN-9ee9a04fbbeebd9812b4`: Whitaker himself played Jack Pismo (Stakeout) and Edward Garlick (Good Morning, Vietnam); the English is ambiguous and the Polish gives the roles to Estevez and Williams, so the Ukrainian is worded by the facts. Titles not in the row list: «Доброго ранку, В'єтнаме» is approved in content/titles; the others (Stakeout, Young Guns, Cadillac Man, Repo Man, Club Paradise, Maximum Overdrive, Bicentennial Man) translated faithfully (no Ukrainian title confirmed). Quotes kept because each option names two titles.
+- `OPEN-9f0fbaa4f4620215fa17`: All options are women, so the feminine «акторка» gives nothing away.
+- `OPEN-9fbe92fafd181172aea1`: SOURCE FACT (please confirm): the key False is doubtful. Felton was a chorister as a boy (classicfm.com 'tom-felton-harry-potter-chorister'), and a search for "Tom Felton" "Guildford Cathedral" matches his biographies (en.wikipedia.org/wiki/Tom_Felton, harrypotter.fandom.com, tvmaze.com); if they say he sang in the Guildford Cathedral choir, the right answer is True. Full text not verified here.
+- `OPEN-a0c0e27953bee355b8c8`: Titles not in the row list: Ocean's 11 (1960) → «Одинадцять друзів Оушена», the approved Ukrainian title of Ocean's Eleven in content/titles; Young at Heart, On the Town and The Tender Trap have no Ukrainian title found: translated faithfully (the Soviet «Звільнення на берег» for On the Town avoided as a Russian release title).
+- `OPEN-a18bb01730a6c23072ce`: Hero names in Ukrainian for all options («Бетмен», «Тор» as in content/titles).
+- `OPEN-a219e16078b25dbffa61`: SOURCE FACT: the key False looks wrong. Halle Berry won Miss Teen All-American (1985) and Miss Ohio USA (1986) and was first runner-up at Miss USA 1986 (en.wikipedia.org/wiki/Miss_USA_1986; face2faceafrica.com 'Ever knew Halle Berry was Miss Ohio, Miss USA runner-up and first Black USA Miss World entrant?'), so the statement is true.
+- `OPEN-a270b3d03f042523f9ba`: The English is a question with True/False options; rephrased as a statement so «Правда»/«Неправда» fit (they starred together in Legend of the Lost, 1957).
+- `OPEN-a28bb5003721afafbfc9`: Catchphrases translated (no Ukrainian version to follow); the Polish keeps them in English.
+- `OPEN-a42eea6c4d7998b85452`: The English is a question with True/False options; rephrased as a statement so «Правда»/«Неправда» fit.
+- `OPEN-a4d0961f979df60b7b83`: SOURCE FACT (please confirm): biographies say Clooney studied broadcast journalism (Northern Kentucky University, University of Cincinnati); I found no source for law, and no option is journalism. Not verified in full text.
+- `OPEN-a4fa3b1e95a5862eda05`: Archive 'Dave Atell' is Dave Attell (Дейв Аттелл).
+- `OPEN-a68b0cf4aaeee3938ceb`: SOURCE FACT (minor): Sea Hunt (Ziv) ran in first-run syndication from 1958 to 1961, not on CBS (en.wikipedia.org/wiki/Sea_Hunt); the key is still the only right option.
+- `OPEN-a6f47553dbf8c2baeb9a`: SOURCE FACT (minor): the English key 'Jerry Louise' garbles Burt Young's birth name, Gerald Tommaso DeLouise (en.wikipedia.org/wiki/Burt_Young); the Ukrainian follows the Polish option.
+- `OPEN-a709d61c1053552c5407`: Titles not in the row list: «Вам лист» (You've Got Mail) from content/titles; Joe Versus the Volcano, I.Q., Courage Under Fire and Addicted to Love have no Ukrainian title confirmed: translated faithfully. Quotes kept because each option names two titles.
+- `OPEN-a753f9d69b492a823de3`: «Першій дитині» instead of «первістку», because the options mix boys' and girls' names.
+- `OPEN-a790c57aae226f016c76`: The code name translated, with the original in brackets, as Ukrainian sources render the film's colour names.
+- `OPEN-aa6821e2c28c1dc5b6a8`: The English is a question with True/False options; rephrased as a statement so «Правда»/«Неправда» fit.
+- `OPEN-ab13763ba7957815b5eb`: Title not in the row list: approved «Повернення джедая» from content/titles.
+- `OPEN-ab3f5c61c2b23e56a08e`: 'Sibling' kept neutral («рідна людина»), because one option is a brother.
+- `OPEN-acdfe0f28707336bc80f`: Fan-club names kept in the original, as in the Polish (proper names, partly English puns).
+- `OPEN-ad37a6895d5379979924`: Slogans translated (no Ukrainian version exists); the Polish keeps them in English.
+- `OPEN-ae3a62305395258f4b97`: The ring name The Rock given as «Скеля», Dwayne Johnson's usual Ukrainian nickname, as in pop-001. «Знаменитості, що народилася» agrees with the noun, not with a gender.
+- `OPEN-aea3ecc3dc47044a93b1`: English and Polish say only 'Hilary'; surname added so the question stands alone (Hilary Duff, whose parents are Bob and Susan Duff). Archive typo 'Bob nad Sally' fixed.
+- `OPEN-aeac0fcdfd8f4d235a0c`: Title not in the row list: approved «Подарунок на Різдво» (Jingle All the Way) from content/titles.
+- `OPEN-aee9837f9a7964b9020a`: Character names in Ukrainian for all options, following content/titles («Білосніжка», «Хто підставив кролика Роджера», «Русалонька», «Попелюшка»).
+- `OPEN-af1405abd7dfab1dcd88`: Catchphrases translated (a comics catchphrase with a natural Ukrainian form; Grud is the god of the Dredd comics, archive 'Grudd'); the store name S-Mart kept. Judge Dredd as in content/titles («Суддя Дредд»).
+- `OPEN-af2deb747e040aaedd8b`: Video game title kept in the original.
+- `OPEN-af4c89d3e2b0376d317a`: Title not in the row list: «Нові часи», the Ukrainian title of Modern Times (Ukrainian Wikipedia; also the literal translation).
+- `OPEN-af869fedb165e32ab0d8`: Professions in the feminine for all options: the question is about his mother.
+- `OPEN-b02d5d98f1d8942a8af3`: MC Hammer is a rapper: name kept in Latin (owner's rule); he is a wrong option, so the mixed script does not point to the answer. «Зірки» fits men and women alike.
+- `OPEN-b05c4897fccb5464d65b`: SOURCE FACT: two right answers. Lopez attended Preston High School in the Bronx, a private Catholic all-girls school (en.wikipedia.org/wiki/Jennifer_Lopez; en.wikipedia.org/wiki/Preston_High_School_(New_York)), so o3 'Catholic high school' is as right as the key o1. English says only 'Lopez'; first name added.
+- `OPEN-b1296437ce5651e2cf29`: The Junkies kept in the original, as content/titles decided (not a work: the collective name of the show's hosts, treated like a band name).
+- `OPEN-b15b6d12e78160dec1c9`: Artwork titles translated, one pattern for all options (Siren = «Сирена»; the surname and first name stay names).
+- `OPEN-b170abe1cbc7e0f2fbbb`: Archive 'Group Theater' is the Group Theatre («Груповий театр», as in Ukrainian sources); names translated for all options.
+- `OPEN-b18d5f841ffaf28cf48a`: Newspaper names kept in the original, as in the Polish (proper names).
+- `OPEN-b191e90d73ea6f0a4e2d`: Archive 'One OClock Jump' written with its apostrophe, as in the Polish.
+- `OPEN-b1d628de60adc57fd805`: Ring names kept in the original, as in the Polish: three are English puns on his name (Hope, Robert).
+- `OPEN-b20e04dc4129d7198dcc`: Titles not in the row list: «Сніги Кіліманджаро», «Острови поміж течій», «Прощавай, зброє» from content/titles; The Macomber Affair, The Paradine Case, A Walk in the Sun, The Bullfighter and A Year in Spain have no Ukrainian title confirmed: translated faithfully. Quotes kept because each option names two titles.
+- `OPEN-b3e0a8ff429881eb1a6d`: SOURCE FACT: Eleanor Norris (born 1918) was 23 years younger than Keaton (born 1895), not 23 years his senior (en.wikipedia.org/wiki/Buster_Keaton, en.wikipedia.org/wiki/Eleanor_Keaton); the key is still the only right option. Translated as in the English; «молодшою» would fix it.
+- `OPEN-b40636d81c12d854f743`: Archive typo 'Max Flescher' is Max Fleischer (Макс Флейшер), as in the Polish.
+- `OPEN-b62cf3d493d167ae8f6a`: The X-Men not in the row list: «Люди Ікс», approved in content/titles for X-Men; the other options from the row.
+- `OPEN-b700b7f553b07c5a76f9`: Perfume names are brands: kept in the original.
+- `OPEN-b70d7bff00742817374b`: Ring name CM Punk kept in Latin (letters as a name, like Triple H in pop-001); event and match names kept as brands.
+- `OPEN-b71e51da6495d179080c`: 'Father' rendered «рідних дітей»: he also adopted a daughter, so a plain «скільки дітей» would not fit the key 5.
+- `OPEN-b80d8d1beac61938ce0f`: «Бетмен» as in content/titles (approved).
+- `OPEN-b8d4fd71fd3d21a83148`: Subtitles of the Law & Order series: «Злочинні наміри» from content/titles (approved «Закон і порядок: Злочинні наміри»); «Спеціальний корпус» is the Ukrainian title of Law & Order: SVU as I know it (not in content/titles, please confirm); «Життя на вулицях» is a faithful translation of the English distractor "Life on the Streets".
+- `OPEN-bace0a823cc465ccfc10`: SOURCE FACT: the prompt has no context and cannot be answered or verified: "The Caribe Cannibal" (a vessel?) is not a known ship, show or work; web searches find nothing, and the wording looks like it was cut out of a story-based quiz. Vessel name kept in the original. Recommend quarantine.
+- `OPEN-bb01f9419e83d00147bc`: Comic characters transliterated (Бакі = Bucky Barnes).
+- `OPEN-bcbba2b5556caa6dba66`: «Вцілілий: Острови Кука»: season title built from the approved series title «Вцілілий» (same pattern as «Вцілілий: Палау» in content/titles).
+- `OPEN-bcf20055a173c002b9f1`: Show titles: «Сюрреалістичне життя» from content/titles; «Гоган знає краще» (Hogan Knows Best), «Гламурний бог» (Glam God), «Я люблю гроші» (I Love Money) are faithful translations, no official Ukrainian titles found. Гоган as in «Галк Гоган».
+- `OPEN-bd3fe940d23c7b70c2e9`: SOURCE FACT: Ben Johnson is not in the cast of Rio Lobo (1970) (cast: John Wayne, Jorge Rivero, Jennifer O'Neill, Jack Elam, Christopher Mitchum, Victor French …; Wikipedia/AFI cast lists), so the keyed triple o1 is not right; his Wayne films include She Wore a Yellow Ribbon, Rio Grande, The Undefeated, Chisum, The Train Robbers, so o2, o3 and o4 are also partly right. Titles: «Зелені берети», «Форт Апачі» from content/titles; the others are faithful translations/transliterations (no official Ukrainian titles found): Ріо Лобо, Вона носила жовту стрічку, Непереможені, Пекельні бійці (Hellfighters), Великий Джейк, Чісум, Грабіжники поїздів, Піски Іводзіми, Ріо-Гранде, Маклінток! (the English "McClintock" is McLintock!).
+- `OPEN-bd6dfc17c180209f71d5`: Book titles translated faithfully (no Ukrainian editions): The Original Sin, The Miracle, The Forbidden Fruit, The Arms of a Man.
+- `OPEN-bdf055b87f62250290ff`: SOURCE FACT: Steve Martin attended three schools: Santa Ana College, California State University, Long Beach, and then UCLA (he transferred to UCLA to study theater and dropped out; Wikipedia, Steve Martin, Early life), so o2 (Santa Ana College and UCLA) is also true. (o3 and o4 are the same pair in a different order in the English too.)
+- `OPEN-beb91335d41faf257056`: «Друзі» from content/titles (approved).
+- `OPEN-bfe672e3e5ea2453de0f`: «Люди Ікс» as in content/titles (X-Men, approved).
+- `OPEN-c01a7f92dc190c0b5102`: The Long Hot Summer (1958) is not in content/titles: «Довге спекотне літо» is a faithful translation; please confirm the official Ukrainian title.
+- `OPEN-c03fd9b065009c0bf137`: The son's name in Cyrillic as a person's name; the meaning of each English name added in brackets so the 'unusual name' still makes sense. All options follow the same pattern.
+- `OPEN-c156316d653a6efa935a`: «Нотс-Лендінг», «Дні нашого життя», «Головний госпіталь» from content/titles; Ryan's Hope is not there: «Надія Раяна» is a faithful translation.
+- `OPEN-c35d4d392486f89b2d13`: Reworded so no masculine 'friend' hints at the answer (options include Marilyn Monroe).
+- `OPEN-c6bff21b1120030e54d6`: The archive spells the word "Shaternian"; the adjective from Shatner is "Shatnerian", written correctly here (with a Ukrainian gloss).
+- `OPEN-c6f153b6282cae58a7e9`: o2: the English has the typo "Ammy Award" (Emmy), translated as «Еммі».
+- `OPEN-c725f8031b8f1b235d39`: "Cold Ones" (slang for cold beers) translated as «пляшки холодного пива».
+- `OPEN-c73c0bc96f2b910be21f`: Park names are brand names, kept in the original; places translated.
+- `OPEN-c8a37c59d804e0ecd165`: Character name Weary Willie translated as «Утомлений Віллі».
+- `OPEN-c9617adf2aa844e94288`: The English is a question with True/False options; rephrased as a statement so «Правда»/«Неправда» fit. Check: Meriwether Lewis had no known children, so the Arquettes can only be collateral relatives, although many sources call them descendants.
+- `OPEN-cacfef36587c61c14a57`: Check: by the dates (Chanel born 19 August 1883, her mother died in February 1895) she was 11, though many biographies say 12; the answer is not affected.
+- `OPEN-cb51b8879e4f8b7c82b6`: Film title «Аферисти Дік та Джейн розважаються» from content/titles (approved).
+- `OPEN-cd438d7e1650375e64e5`: The English is a question with True/False options; rephrased as a statement so «Правда»/«Неправда» fit (Jason Alexander).
+- `OPEN-cd6568e8f7eed3d98419`: Selena (1997) is not in content/titles: «Селена» (the film's name is the singer's name, the same in Ukrainian).
+- `OPEN-cdc6866eff129a51dd20`: Titles: «Військовий фургон», «У небезпеці», «Ріо Браво», «Найдовший день» from content/titles; «Маклінток!» (English "McClintock" = McLintock!) and «Команчерос» are transliterations, no official Ukrainian titles found.
+- `OPEN-ce3a4a677476b9507779`: "Who was he?" rendered neutrally («Хто це був?») so the prompt does not exclude Uta Hagen by gender.
+- `OPEN-cf2e7c3ec46e63c4c76c`: «Суддя Дредд» as in content/titles; the magazine name 2000 AD kept in the original (a periodical's name).
+- `OPEN-d01cdf571198c1a71321`: SOURCE FACT: Bernie Mac was born on 5 October 1957 in Chicago (Wikipedia, Bernie Mac; Encyclopedia.com "Mac, Bernie 1957–"), so the keyed statement o1 (1958) is false and no option is true.
+- `OPEN-d42f699356ed14af57a2`: The English is a question with True/False options; rephrased as a statement so «Правда»/«Неправда» fit. Title «Корпорація «Безсмертя»» from content/titles, inner quotes as „…“.
+- `OPEN-d4eeeaf66f624046d785`: o2: the English "Stanford Meisner" is a misspelling of Sanford Meisner (Сенфорд Майснер).
+- `OPEN-d5d0610723f1674074ee`: Ride and park names kept in the original (names of attractions), places translated; all options follow one pattern.
+- `OPEN-d7e2b53df0ad3dd5cb5b`: Options kept in English: the question asks what the English acronym stands for.
+- `OPEN-d8987dcef7895cc116af`: Options kept as English words, because the question is about a tattoo written in English (as in the Polish).
+- `OPEN-d8b2d5d5209dd8ada77a`: «Королева» moved from the options to the prompt (Cleopatra and Nefertiti are usually «цариця» in Ukrainian).
+- `OPEN-da4152da3f8d6c3a872a`: Titles: «Крила орлів», «Тиха людина», «Зелені берети» from content/titles; the others are faithful translations/transliterations (no official Ukrainian titles found), the same as in OPEN-bd3fe940d23c7b70c2e9: Маклінток!, Великий Джейк, Вона носила жовту стрічку, Ріо-Гранде, Червона ріка, Пекельні бійці (Hellfighters), Непереможені, Ріо Лобо, Людина, яка застрелила Ліберті Веланса.
+- `OPEN-db4d5092dff6cf40b884`: Pun names (a parody of the televangelist Oral Roberts, Орал Робертс): «Орал» kept as the name, all four options built the same way.
+- `OPEN-db778c060254caa4cb77`: Reworded so no past-tense verb reveals the gender (options include Christian Dior).
+- `OPEN-dbb9e89b7ec3831d82f8`: Show titles: «Реальний світ» from content/titles (The Real World); the rest are faithful translations, no official Ukrainian titles found: Remote Control, Real World/Road Rules Challenge, Singled Out, Lip Service.
+- `OPEN-ddae082a2ae3c974f607`: The event name is translated, with the original in brackets.
+- `OPEN-de79bf5e06e1c271652f`: Judd Hirsch spelled as in Ukrainian Wikipedia («Джадд Хірш»). Keebler is a brand, kept in Latin.
+- `OPEN-df202d01e44a9bfb2265`: The English pun (Shanda Lear ~ chandelier) is lost in Ukrainian; the fact asked is unaffected.
+- `OPEN-dfbf215ea6881cd3da50`: Organization name kept in the original.
+- `OPEN-e08a2758ba4af9f36616`: Karl Malden spelled as in Ukrainian Wikipedia («Карл Молден»).
+- `OPEN-e09b151e30cd0ae97940`: The English is a question with True/False options; rephrased as a statement.
+- `OPEN-e1130781043cbfbbba01`: Sid Haig spelled as in Ukrainian Wikipedia («Сід Гейґ»).
+- `OPEN-e1c2f4e0b735dd86351a`: Morris Chestnut spelled as in Ukrainian Wikipedia («Моріс Честнат»). Lil Bow Wow is a rapper: name kept in Latin, not declined.
+- `OPEN-e2c1d02da79fab0c62b1`: English typo 'Bucelosis' translated as brucellosis («Бруцельоз»), as in the Polish.
+- `OPEN-e2c4b0b8551eba477ef1`: Steve McQueen spelled as in Ukrainian Wikipedia («Стів Макквін»).
+- `OPEN-e31d6253baab01465b65`: Title not in the row list: approved «Вулиця Сезам» from content/titles.
+- `OPEN-e39f9a0912047d179573`: Names as in Ukrainian Wikipedia («Ніколь Браун-Сімпсон», the Polish also gives her full name). 'Their home' rendered as her home: the murders happened outside Nicole Brown Simpson's home, Goldman did not live there. The Night Stalker (Richard Ramirez) given by his nickname.
+- `OPEN-e50b41aa484300de8af0`: Ride and park names kept in the original (brands); places translated. 'Knotts' corrected to Knott’s as in the Polish.
+- `OPEN-e5388bf6319c06e87c47`: The options are first names, transcribed in Cyrillic; the question asks about a character, not the lyrics.
+- `OPEN-e67ee8ec8098308f7e1e`: 'John Baker Saunder' corrected to Saunders («Сондерс») as in the Polish. Jeff Ament spelled as in Ukrainian Wikipedia («Джеф Амент»).
+- `OPEN-e761d0cb2c024f6007f0`: The names are transcribed in Cyrillic as first names; the sound play of Kyd ('kid') is lost, the fact asked is unaffected.
+- `OPEN-e78f4cae816165008190`: Organization names kept in the original (all four options alike). The source gives only the first name 'Lindsay' (the Polish too); kept as is.
+- `OPEN-e827468c7708160d64bf`: All options are women, so the feminine forms give nothing away.
+- `OPEN-e9772f7350dc3c32cd95`: Uta Hagen spelled as in Ukrainian Wikipedia («Ута Гаґен»). Titles not in the row list: «Лише одне життя» from content/titles; «Путівне світло» and «Усі мої діти» as in pop-001 (no Ukrainian release, translated faithfully); As the Stomach Turns (a parody of As the World Turns, «Як обертається світ» in pop-001) translated faithfully.
+- `OPEN-ea2e366816755a586f7c`: Corey Haim spelled as in Ukrainian Wikipedia («Корі Хаїм»). Title not in the row list and with no Ukrainian release found: The Two Coreys translated faithfully («Двоє Корі»).
+- `OPEN-ea59101f95bf768bedcb`: Mickey Rooney spelled as in Ukrainian Wikipedia («Мікі Руні»).
+- `OPEN-eb30458ea3260a021b21`: Title not in the row list: approved «Крик» from content/titles. Neutral «персонажа», because one option is a man.
+- `OPEN-ebcd89f27d201c505ad1`: Title not in the row list: 'I, Clowns' is apparently Fellini's I clowns (1970), in Ukrainian «Клоуни» ('I' is the Italian article). The statement is false either way.
+- `OPEN-eda981e7040accfc0536`: Ring name given as in Ukrainian Wikipedia («Скеля»), with the original in brackets.
+- `OPEN-ee1c877c706d8decedd0`: SOURCE FACT: key wrong. Sharon Stone has married twice: Michael Greenburg (1984, divorced 1990) and Phil Bronstein (1998, divorced 2004; Wikipedia, IMDb biography). The marriage to Bronstein was her second (o3), not the third (key o1). Newspaper name kept in the original.
+- `OPEN-ee7981a6f56079f53caa`: Title not in the row list: approved «Остін Паверс: Міжнародна людина-загадка» from content/titles.
+- `OPEN-eeb2f4bf571a64be214c`: English typo 'Califonia' corrected, as in the Polish.
+- `OPEN-ef3b18742a66f5f9ec2a`: Ring names kept in the original (the wrestler's stage personas; all four options alike), as the Polish does.
+- `OPEN-ef8736b42a3cd270bbe7`: Title not in the row list: approved «Погані дівчиська» from content/titles.
+- `OPEN-f0eeaa0b49a98ac7534b`: All options are women, so the feminine forms give nothing away.
+- `OPEN-f12d5f707025837f9808`: Character names translated as in Ukrainian (Каратель, Ворон, Суддя Дредд); The Scourge translated («Бич»).
+- `OPEN-f2a15175189d392fe62c`: David Carradine spelled as in Ukrainian Wikipedia («Девід Керрадін»).
+- `OPEN-f3d6cb79b94c2e8bcc3f`: Title not in the row list: «Зачарований» from content/titles (the same title as in OPEN-eb525b57317bf086987c).
+- `OPEN-f437bedeb2337280e774`: SOURCE FACT: the statement (key True) is doubtful. The Kirk–Uhura kiss in Star Trek ('Plato's Stepchildren', November 1968) is often called the first interracial kiss on US television, but earlier ones aired, e.g. on British TV in 1962 (You in Your Small Corner) and Sammy Davis Jr. and Nancy Sinatra on US TV (Movin' with Nancy, December 1967; English Wikipedia, 'Plato's Stepchildren'). As a plain 'first on TV' claim it is not true; check before serving.
+- `OPEN-f4beb5b0efc7ffe6d342`: The English says only 'Tom'; the surname (Tom Cruise) added from the Polish, otherwise the question cannot be answered. All options are women.
+- `OPEN-f5079c44439537e9ccf1`: Troupe and theatre names kept in the original (proper names; all four options alike), as the Polish does.
+- `OPEN-f5b97c9097304df41e1c`: A comedian's joke, not lyrics or a film quote; its sense survives translation, so the row is translated.
+- `OPEN-f6d75c14833f27e239c5`: Titles not in the row list: «Сім самураїв» from content/titles; Throne of Blood is «Замок інтриг» in Ukrainian Wikipedia. 'Kurasawa' (English and Polish) written «Куросава» as Ukrainian Wikipedia spells Akira Kurosawa; the invented distractor 'Clyde Kurasawa' follows it.
+- `OPEN-f7049367c3abf6745979`: The real Group Theatre and the invented distractors are all translated, so no option stands out.
+- `OPEN-f70d7b60d6737723ecd0`: 'Bandage' rendered «Бандаж», which keeps the sound-alike distractor.
+- `OPEN-f7168e292d9bcb0a4c34`: 'Marine biologist' put in the plural like the other options, so the number does not single it out.
+- `OPEN-f754ee93deb58b0260a4`: Title not in the row list: approved «Брюс Всемогутній» from content/titles.
+- `OPEN-f7aabce113732a8df121`: SOURCE FACT: the prompt has no subject ('she', in the Polish too), so the question cannot be answered on its own; translated as is, check before serving.
+- `OPEN-f8765ffb93ed4fca5b7d`: The English and the Polish say only 'Tom'; the surname added as in OPEN-f4beb5b0efc7ffe6d342 (same source quiz on Tom Cruise, who wore braces in 2002), otherwise the question cannot be answered.
+- `OPEN-f8fc837ea446848fa7ac`: The English is a question with True/False options; rephrased as a statement.
+- `OPEN-f93754c01c85a35b1187`: English typo 'Kaknsas' corrected.
+- `OPEN-f9d34791c023b1c027ba`: Voytek Frykowski written as in Ukrainian Wikipedia («Войцех Фриковський»). Split into two sentences, so no case ending answers the question.
+- `OPEN-fadb8d573ffb71979b7f`: Move names kept in English (proper names). The Undertaker given as in Ukrainian Wikipedia («Трунар»).
+- `OPEN-fc5eeae5188a31f5d415`: Titles not in the row list, all from Ukrainian Wikipedia: «Ромео + Джульєтта» (the 1996 film, Romeo + Juliet), «Дій, сестро 2: Знову за старе» (Sister Act 2: Back in the Habit), «Я досі знаю, що ви скоїли минулого літа», «Не можу дочекатися» (Can't Hardly Wait).
+- `OPEN-fc6670e4efa5beb05cb6`: The joke distractor 'actor / attractor' kept with «атрактор», which sounds alike in Ukrainian too.
+- `OPEN-fd148afbf494401e5b39`: 'Gary Coopers' corrected to the possessive, as in the Polish.
+- `OPEN-fdf79f84a24e7e2da794`: All four names given in Ukrainian (HB Studio as «Студія HB»), so the answer is not the only Latin option.
+- `OPEN-fe1394f84e5688b477ea`: English typo 'Verz Cruz' corrected to Veracruz, as in the Polish. Title not in the row list, no Ukrainian release found: Portrait of Billy Joe translated faithfully («Портрет Біллі Джо»).
+- `OPEN-ff6d68dbaf351062ae3e`: Shop names kept in the original (brands; all four options alike).

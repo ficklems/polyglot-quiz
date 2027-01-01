@@ -139,6 +139,31 @@ reviewer and confirmed by the coordinator:
 | `OPEN-925646c882e0a3211b67` | Two right answers: Three options fit. Ben Affleck: Casey. Tom Hanks: younger brother Jim Hanks (b. 1961), an actor and the voice of Woody in games and |
 | `OPEN-96180fc3c11b20519474` | False fact in the prompt: Shean's partner was Ed Gallagher (Edward Gallagher), not 'Al Gallagher'. The key Al Shean (the Marx Brothers' maternal uncle |
 
+### Found in the pop-002 batch (2027-01-01)
+
+Flagged by translators and confirmed by an independent fact check or the independent reviewer:
+
+| Record                      | Problem                                                                                                                                                |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `OPEN-9fbe92fafd181172aea1` | Wrong answer key: Felton sang in choirs as a boy (classicfm.com 'tom-felton-harry-potter-chorister'); his English Wikipedia early-life section says he |
+| `OPEN-a219e16078b25dbffa61` | Wrong answer key: Halle Berry was Miss Teen All-American 1985, Miss Ohio USA 1986 and first runner-up at Miss USA 1986 (won by Christy Fichtner): en.w |
+| `OPEN-a4d0961f979df60b7b83` | Wrong answer key: Clooney studied broadcast journalism at Northern Kentucky University (1979-81) and briefly the University of Cincinnati, following h |
+| `OPEN-a68b0cf4aaeee3938ceb` | False fact in the prompt: Sea Hunt was produced by Ziv Television and aired in first-run syndication 1958-1961 after the networks passed on it, not on |
+| `OPEN-a6f47553dbf8c2baeb9a` | Wrong answer key: Burt Young was born Gerald Tommaso DeLouise (en.wikipedia.org/wiki/Burt_Young; IMDb bio nm0949350; Hollywood Reporter obituary 2023) |
+| `OPEN-b05c4897fccb5464d65b` | Two right answers: Jennifer Lopez attended Preston High School in the Bronx, a private Roman Catholic all-girls school (en.wikipedia.org/wiki/Jennifer |
+| `OPEN-b3e0a8ff429881eb1a6d` | False fact in the prompt: Keaton was born 4 Oct 1895, Eleanor Norris 29 Jul 1918; she was 23 years younger, not his senior (en.wikipedia.org/wiki/Elea |
+| `OPEN-bace0a823cc465ccfc10` | Options do not answer the question: No ship, show or work called "The Caribe Cannibal" is findable (exact-phrase web search returns only pages on the  |
+| `OPEN-bd3fe940d23c7b70c2e9` | Wrong answer key: Ben Johnson is not in Rio Lobo (1970) (cast per en.wikipedia.org/wiki/Rio_Lobo and AFI catalog 20676: Wayne, Rivero, O'Neill, Elam,  |
+| `OPEN-bdf055b87f62250290ff` | Two right answers: Steve Martin attended Santa Ana College, California State University, Long Beach (philosophy) and then transferred to UCLA (theater |
+| `OPEN-c9617adf2aa844e94288` | Meriwether Lewis never married and had no known children, so the Arquettes cannot literally be his descendants (at most collateral relatives of his fa |
+| `OPEN-d01cdf571198c1a71321` | Wrong answer key: Bernie Mac was born 5 October 1957 in Chicago (en.wikipedia.org/wiki/Bernie_Mac; encyclopedia.com 'Mac, Bernie 1957-'; biography.com |
+| `OPEN-e78f4cae816165008190` | missing subject: 'Lindsay' has no surname in the English, Polish or Ukrainian, so in a mixed round a player can't tell who is meant. The translator's  |
+| `OPEN-ee1c877c706d8decedd0` | Wrong answer key: Sharon Stone has married twice: Michael Greenburg (1984, divorced 1990) and Phil Bronstein (1998, divorced 2004) (en.wikipedia.org/w |
+| `OPEN-f437bedeb2337280e774` | Wrong answer key: The Kirk-Uhura kiss ('Plato's Stepchildren', aired 22 Nov 1968) is a popular but false 'first': earlier TV kisses include You in You |
+| `OPEN-f4beb5b0efc7ffe6d342` | missing subject (English only): the English prompt says only 'Tom', so it can't be answered in a mixed round. The Polish and the Ukrainian name Tom Cr |
+| `OPEN-f7aabce113732a8df121` | Options do not answer the question: Checked the prompt text itself: 'she' has no antecedent and no person is named in the prompt or options, so the qu |
+| `OPEN-f8765ffb93ed4fca5b7d` | missing subject: the English and the Polish say only 'Tom', so the question can't be answered in a mixed round. The Ukrainian adds «Том Круз», which i |
+
 ## Evidence
 
 Reviewer findings with the reasoning: `content/review/translations/music-001.json`

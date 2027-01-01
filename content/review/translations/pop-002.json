@@ -1,0 +1,1867 @@
+{
+  "file": "content/translations/uk/pop-002.jsonl",
+  "reviewer": "Independent Claude agents (fresh context), three parts",
+  "checklist": "docs/content-review/TRANSLATION_REVIEW_CHECKLIST.md + owner's rules of 2026-12-31 (titles in Ukrainian, rappers and DJs in Latin)",
+  "reviewedAt": "2027-01-01",
+  "rows": [
+    {
+      "id": "OPEN-98d4d2eac8c16cbfee72",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-98f786686183c1e9e4c2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-993cc0cf6b356a149e85",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-997777416bfaf16cf3df",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Repetition: «знаменитостей» right after the title «Фітнес-клуб знаменитостей» reads clumsily; «зірок» says the same."
+      ]
+    },
+    {
+      "id": "OPEN-99e7cbf802bd2822c3da",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Darkman (1990 film) has an official Ukrainian title: Ukrainian Wikipedia «Людина пітьми», not «Людина темряви».",
+        "«(The City)» in Latin brackets is unnecessary: «до Міста» with a capital already names the place."
+      ]
+    },
+    {
+      "id": "OPEN-9a869f8c7691f2f06db2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9af10641c3318cef2208",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Ukrainian Wikipedia writes Ashley Judd as «Ешлі Джад» (single д; also «Вайнонна Джад»); use the same for Naomi Judd."
+      ]
+    },
+    {
+      "id": "OPEN-9b00163fb93170728029",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9b163022b4c2c56ffcbb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9b1c6093fcbb8cbf628a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9b1d4108a24991b49138",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9b7caff980413cc5b03d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9b88479fc3c68cb4db86",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9bb0c278e060c067212a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9bb75758ca8720d11594",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9cf41cd07281b0dbe282",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9d338cf292a1f3ca2e8b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9da5dd9a9f3a91b84ed5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9dffe8cd938cda20bbc6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9e23e2d610a2db305f03",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9e400ef9e545a5595a4f",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Names not as Ukrainian Wikipedia writes them: Graham Chapman is «Грехем Чепмен», Terry Gilliam is «Террі Ґілліам» (uk.wikipedia uses ґ here, allowed by the owner's rule for people's names)."
+      ]
+    },
+    {
+      "id": "OPEN-9ee9a04fbbeebd9812b4",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Cadillac Man has an official Ukrainian title: Ukrainian Wikipedia «Людина кадилак» (the note says no title was confirmed). Stakeout «Стеження», Young Guns «Молоді стрільці», Repo Man «Конфіскатор», Maximum Overdrive «Максимальне прискорення», Bicentennial Man «Двохсотлітня людина» match uk.wikipedia: fine.",
+        "Role attribution is right (Whitaker played Jack Pismo and Edward Garlick); note for the owner that the Polish prompt wrongly gives these roles to Estevez and Williams."
+      ]
+    },
+    {
+      "id": "OPEN-9eec9851d14fcb2bfad5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9f0fbaa4f4620215fa17",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9f43c3256e5891d48980",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9fbe92fafd181172aea1",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the key False is likely wrong. Tom Felton's biographies (en.wikipedia.org/wiki/Tom_Felton, early life; classicfm.com 'tom-felton-harry-potter-chorister') say he sang in choirs as a boy and earned a place in the Guildford Cathedral choir, which makes the statement True. Confirm before quarantine. The Ukrainian wording itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-a043b4f05a5a2d451c20",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a0508e76fbecba654809",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a0c0e27953bee355b8c8",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "On the Town (1949) has an official Ukrainian title: Ukrainian Wikipedia «Звільнення у місто», not the translator's «Гуляння містом». Ocean's 11 (1960) = «Одинадцять друзів Оушена» is confirmed by uk.wikipedia («Одинадцять друзів Оушена (фільм, 1960)»)."
+      ]
+    },
+    {
+      "id": "OPEN-a0fa80694881cfac0f7b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a10cad5ba33cb9cc2c17",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a18bb01730a6c23072ce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a19ed3cd9d442081e72e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a1a083c60d2a3d5edd00",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a1f578321e162e5507a6",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Ukrainian Wikipedia names W. C. Handy «Вільям Генді»; the initials «В. К. Генді» are not how the name is written there."
+      ]
+    },
+    {
+      "id": "OPEN-a216e747cf8d8212848d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a219e16078b25dbffa61",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the key False is wrong. Halle Berry won Miss Teen All-American (1985) and Miss Ohio USA (1986) and was first runner-up at Miss USA 1986, so the statement is True (as the translator notes).",
+        "Secondary: «Miss Teen All-American» is left in Latin while «Міс Огайо США» and «Міс США» are in Cyrillic; if the record is fixed, write «Міс Тін Олл-Американ» or similar, consistently."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-a270b3d03f042523f9ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a28bb5003721afafbfc9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a2d0663fcab534642843",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a321fb39322d932e2a14",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Joe Rogan is «Джо Роґан» in Ukrainian Wikipedia (ґ, allowed for people's names where uk.wikipedia uses it)."
+      ]
+    },
+    {
+      "id": "OPEN-a375181b8884b19bd63d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a3defb009536a65a0572",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a3e363ede8c86a8de6e6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a41e329942dc92f77b0d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a4259f58f77010446387",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a42eea6c4d7998b85452",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a4af8463c8309317b274",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a4d0961f979df60b7b83",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT (please confirm): no source found that Clooney intended to study law; his biographies (biography.com, cheatsheet.com 'George Clooney studied broadcast journalism in college') say broadcast journalism at Northern Kentucky University and the University of Cincinnati, which is not among the options. The Ukrainian wording itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-a4fa3b1e95a5862eda05",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a50673ab5ac63aa439cd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a56a9024f601d662d971",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a57cff34c8b60f71edf9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a5af2a7be5b96160279e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a5b9937adee32db5e0f4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a68b0cf4aaeee3938ceb",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Sea Hunt (Ziv) ran in first-run syndication from 1958 to 1961, not on CBS (en.wikipedia.org/wiki/Sea_Hunt; ctva.biz). The key is still the only right option, so an English edit dropping 'on CBS' would save the record; the Ukrainian wording and titles are otherwise fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-a6f47553dbf8c2baeb9a",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the English key 'Jerry Louise' garbles Burt Young's birth name, Gerald Tommaso DeLouise (en.wikipedia.org/wiki/Burt_Young). The Ukrainian option o1 already follows the corrected Polish («Джеральд Томмазо Делуїз») and needs no change; the English needs an edit (content/edits/en)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-a709d61c1053552c5407",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Addicted to Love (1997) has an official Ukrainian title: Ukrainian Wikipedia «Дурман кохання», not «Залежні від кохання». «Джо проти вулкана», «Коефіцієнт інтелекту» and «Мужність під вогнем» match uk.wikipedia: fine."
+      ]
+    },
+    {
+      "id": "OPEN-a7303ba40837c2df9b42",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a7360adb4a2b095d8b5c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a753f9d69b492a823de3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a763c93cbed919bdb444",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a776f44c8f4b87847d3e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a77c30347cf2ce126037",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a790c57aae226f016c76",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a7cc53f44240c05b1d95",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Ukrainian Wikipedia writes Sanford Meisner as «Сенфорд Мейснер» (also «Техніка Мейснера»), not «Майснер»."
+      ]
+    },
+    {
+      "id": "OPEN-a879c0206cb008498fa7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a87c7e4b8691246b216c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a8c3eab05476686ad298",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a9f2084dfabc61bbecb4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aa265ceabc61a9f25c4c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aa47605c7cb3be4b62d8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aa6821e2c28c1dc5b6a8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aa79f3be903033a9ddc1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aa8a8a1d8c87e5fa87b3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ab13763ba7957815b5eb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ab3f5c61c2b23e56a08e",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«рідна людина» loses 'sibling': it means any close relative (could be a parent) and sounds unnatural here. «її брат чи сестра» keeps the meaning and stays neutral (one option is a brother)."
+      ]
+    },
+    {
+      "id": "OPEN-ac0131a1c675b3e57db1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-acdfe0f28707336bc80f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ace118c3382aa27d675b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-acfe6f9ece39b641edd4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ad37a6895d5379979924",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-add4740ff249ef11148c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-add69332628446bc64fd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ae3a62305395258f4b97",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Names not as Ukrainian Wikipedia writes them: Vince McMahon is «Вінс Макмен», Grant Hill is «Ґрант Гілл» (ґ per uk.wikipedia). «Скеля» for The Rock is acceptable."
+      ]
+    },
+    {
+      "id": "OPEN-aea3ecc3dc47044a93b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aeac0fcdfd8f4d235a0c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aec7af4313e6f06a698a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aee9837f9a7964b9020a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-af1405abd7dfab1dcd88",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-af2deb747e040aaedd8b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-af4c89d3e2b0376d317a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-af869fedb165e32ab0d8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-af87ea3c45bb6d35185a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-afaed009d40162420b87",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Spelling: Ukrainian writes an apostrophe, not ь, after м before ю: «М’юзіал», not «Мьюзіал»."
+      ]
+    },
+    {
+      "id": "OPEN-afcdf1f1d2c9e72ea81a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aff5e2e8afbedf636df4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b02d5d98f1d8942a8af3",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«У шоу якої відомої зірки» adds a 'show' the English does not have (she was a backup dancer for the artist, e.g. in a video and on tour)."
+      ]
+    },
+    {
+      "id": "OPEN-b05c4897fccb5464d65b",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: two right answers. Lopez attended Preston High School in the Bronx, a private Catholic all-girls school, so o3 'Catholic high school' is as right as the key o1 'All-girl high school'. The Ukrainian wording itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-b05ea26986cd5671da7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b0c6f99c277f8a3769b4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b0c8d3e2fc49f9f0120f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b0dcf3f551b47bd7dff8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b0ed9e326df6e14c6b83",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b11e673bce2da59fb326",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b1296437ce5651e2cf29",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b12a3b7d44266fda2630",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["Ukrainian Wikipedia writes Don Rickles as «Дон Ріклс», not «Ріклз»."]
+    },
+    {
+      "id": "OPEN-b15b6d12e78160dec1c9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b162208989bbb3b8b04b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b170abe1cbc7e0f2fbbb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b18d5f841ffaf28cf48a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b191e90d73ea6f0a4e2d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b1936a954e03fdb887c3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b1d628de60adc57fd805",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b1e279bd1108e9a35997",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b2035f6b951fb012f7e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b2036d5d6e425264e2c3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b20e04dc4129d7198dcc",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Ukrainian Wikipedia writes «Ернест Гемінґвей» (with ґ, allowed for people's names where uk.wikipedia uses it): «Гемінґвея». Titles are fine: «Сніги Кіліманджаро», «Острови поміж течій», «Прощавай, зброє» from titles.json; «Справа Парадайна» matches uk.wikipedia."
+      ]
+    },
+    {
+      "id": "OPEN-b31e0c4a8b3114432739",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b35184dee6d938ff5535",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Rule conflict for the owner: titles.json (checked) gives «Як Ґрінч украв Різдво», but the owner's rule allows «ґ» only in people's names; the Grinch is a character, so by that rule «Як Грінч украв Різдво». If the rule wins, change titles.json too (also «Ґрінч», 2018)."
+      ]
+    },
+    {
+      "id": "OPEN-b3ddf213a66a3b5fa333",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b3e0a8ff429881eb1a6d",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Eleanor Norris (born 1918) was 23 years younger than Keaton (born 1895), not 23 years his senior (en.wikipedia.org/wiki/Eleanor_Keaton). The key is still the only right option; an English edit ('23 years his junior'; Ukrainian «на 23 роки молодшою за нього») would fix it."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-b40636d81c12d854f743",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b44e15a6fe954613e8a5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b4f2f858ef91b642f07e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b4ff0294afb29e76531a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b62cf3d493d167ae8f6a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b6cd9d84d924d49f6e84",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b700b7f553b07c5a76f9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b70d7bff00742817374b",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Name script: CM Punk is not a rapper or DJ, and Ukrainian Wikipedia writes him in Cyrillic, «СМ Панк»; the owner's rule wants people's names (stage names included) as uk.wikipedia writes them. Optional: uk.wikipedia also writes the event as «Реслманія»."
+      ]
+    },
+    {
+      "id": "OPEN-b71e51da6495d179080c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "McMahon is pronounced /məkˈmæn/; Ukrainian Wikipedia gives Vince McMahon as «Вінс Макмен» (Linda «Мак-Мен»), so «Ед Макмен» rather than «Макмехон». «рідних дітей» correctly renders 'fathered'."
+      ]
+    },
+    {
+      "id": "OPEN-b723ee116bd787bf3c2e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b75b8ce400ea2db26f09",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b76ddbd4549e43b52c14",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b7b84bd662820a2836a3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b7da2e8e0dba2bd7b221",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b80d8d1beac61938ce0f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b8d4fd71fd3d21a83148",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ba0017133216ef71c04e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bace0a823cc465ccfc10",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the English prompt cannot be answered or checked on its own: \"The Caribe Cannibal\" is a boat named in a song lyric (titles.json note: Steely Dan 'Glamour Profession' set), so the row is built on lyrics and has no context; guide rule 9 says skip such rows. Agree with the translator: withhold/quarantine, no wording can fix it."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-baf2e059b69aec8577af",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bb01f9419e83d00147bc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bb1c43796ba20e85683f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bb69902ab8b38bed590b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bbf75e408bad9f013838",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bc1bcc7c54cf91fb8df4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bc25f38445e83d0060a0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bcbba2b5556caa6dba66",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bce7f4a749600cd50086",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bce95a15bef4452dc98a",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "«На кому одружився» is a Russian calque (одружитися на кому); Ukrainian norm is «одружитися з ким».",
+        "CHECK (not confirmed, no SOURCE FACT claimed): in the strip Opus and Lola Granola were, as far as I recall, engaged but the wedding did not take place; worth a fact check of the English key."
+      ]
+    },
+    {
+      "id": "OPEN-bcf20055a173c002b9f1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bd257f83577b56f974cd",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«заробляв на оплату навчання» narrows 'help pay his tuition' to earning money, which does not fit the scholarship options o2/o3; a neutral verb keeps all four options grammatical and equal."
+      ]
+    },
+    {
+      "id": "OPEN-bd3fe940d23c7b70c2e9",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Ben Johnson is not in the cast of Rio Lobo (1970), so the keyed triple o1 is wrong; his John Wayne films include She Wore a Yellow Ribbon, Rio Grande, The Undefeated, Chisum, The Train Robbers (and uncredited Fort Apache), so no option is fully right. Confirm the translator's note; quarantine. The Ukrainian wording itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-bd6dfc17c180209f71d5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bdf055b87f62250290ff",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Steve Martin studied at Santa Ana College, Cal State Long Beach and then transferred to UCLA (theatre), so o2 (Santa Ana College and UCLA) is also true; o3 and o4 are the same pair in a different order. Two right answers; quarantine. Ukrainian wording is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-bdf5ec92e55a48c00c62",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-be290bb45836b91e6d9c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-be3fefb6937a28bd4b78",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-beb045e5c23f247ed47a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-beb91335d41faf257056",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bebf01314210a84a57e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bf2efb756d4a1245929d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bf82913197c554e1371c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bf930a88226b4c742ed7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bfe672e3e5ea2453de0f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c01a7f92dc190c0b5102",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c0227dd802cc51f89b52",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c03fd9b065009c0bf137",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c0f6dc9c7714373d062a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c131d86304652a3a0a81",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c13aee232e5d8a31f39a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c156316d653a6efa935a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c18e547dc4286129430e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c19cc6b414a186a1b7f1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c1d8011f73dd452b92c6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c1df4e88d2e6b2bf44e4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c211bfaa7bffc668092f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c23233f0f7e3c4871efc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c2cc7d1cdc9385f7d665",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c3073a35eb245e13ab19",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«колега по серіалу» is a Russian-style construction (по + dative); «колега із серіалу» is more natural."
+      ]
+    },
+    {
+      "id": "OPEN-c35d4d392486f89b2d13",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c37a5ab3786d1a977d0c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c3a2882314ea7dab4bc3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c40a463a3b3e6769a386",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c4197825ce6a2d0f5046",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c4510f6f5a7de3d99068",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c4a228f584dbf32cf0b7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c4b0a0ac4e3453b020b4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c4f8eb26b58c291ea807",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c5725e77e0f5bf398116",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c57a0c6cd87c701cb1e4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c5f088f5aaec8fb520db",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c60cd5e42ead6a58841f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c62117ee289f100dccde",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c6bff21b1120030e54d6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c6ed6054fff93041c25d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c6f153b6282cae58a7e9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c725f8031b8f1b235d39",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["o3: word order «змусити на стінах з’явитися чорну крапку» is unnatural."]
+    },
+    {
+      "id": "OPEN-c738a09cb10ad8025661",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c73c0bc96f2b910be21f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c73c106d547f8033a36e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c78310d0ded2a12d3b71",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c80b2142b3925072a67e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c8a37c59d804e0ecd165",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c8e2597366b1cf1989da",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c920fe1f9781dac57f0c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c9474c2aea0b3bd22652",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c9617adf2aa844e94288",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Meriwether Lewis never married and had no known children, so the Arquettes cannot literally be his descendants (at most collateral relatives of his family); the 'True' key rests on a loose popular claim. The translator noticed it but still translated; recommend a second fact check and quarantine if confirmed. The Ukrainian statement form (question rephrased for «Правда»/«Неправда») is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-ca5e46b70cf16b9b6889",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ca647355798d7d8b07bd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cacfef36587c61c14a57",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cb4d9cdc44b5ff2657ea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cb51b8879e4f8b7c82b6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cb5dc0c770c932e3012a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cb86999172f5c6f4b734",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cbd525ab5038ca3fa1d7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cbdafd709dac14a4d24e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ccc09683d74e985248ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ccc3ce072f1dc6773517",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cccc37e89ceb8866ee28",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ccdedfb76b0dc1fd5ab7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cd438d7e1650375e64e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cd6568e8f7eed3d98419",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cd9f4bf2ce1ed4e595ce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cda322df5bbd5d49c0fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cdc6866eff129a51dd20",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ce08f4694b2a2b9b6e80",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ce3a4a677476b9507779",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cea506a2a7551523551e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cede434bebc7cddfded6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cef77ffccdbc6b2f1ded",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cf2e7c3ec46e63c4c76c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«персонаж журналу 2000 AD, який виходить там найдовше»: «який» can refer to the magazine, and a character does not «виходить»; 'longest-running character' is clearer as «найдовговічніший персонаж»."
+      ]
+    },
+    {
+      "id": "OPEN-cf311cb7f53b60ddda79",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d01cdf571198c1a71321",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Bernie Mac was born on 5 October 1957 in Chicago, not 1958, so the keyed o1 is false and no option is true. Confirm the translator's note; quarantine. Ukrainian wording is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-d029bbf5f4c5efd8b362",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d15f8f69df58bdf5362e",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o2: «Гумор, побудований на образах» is ambiguous (образах = 'insults' or 'images'); say it plainly."
+      ]
+    },
+    {
+      "id": "OPEN-d245048f70d74b150687",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d27c211c51306d5d2664",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d3270989f4578b921717",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d394cf0236650e6a2c48",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d42f699356ed14af57a2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d447149a69560ea0e89d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d4eeeaf66f624046d785",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d580effa118af3082d59",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d5b88f82d4a4189a70ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d5d0610723f1674074ee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d6032a5c4700f661924b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d63221e5d64342990962",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d766e6f141d7c2c97d7f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d780eba0e87b8890433b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d7e2b53df0ad3dd5cb5b",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«очолив понад 60 … турів» is a calque of 'headlined' (he was the star of the tours, not their leader/organiser)."
+      ]
+    },
+    {
+      "id": "OPEN-d8987dcef7895cc116af",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d8a1284acae97ad79207",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d8b2d5d5209dd8ada77a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d8e4a6a3976c55d3551f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d8f93289024319419b72",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d925dc039e4857a49fe9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d928b5fad30dff5319c4",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Spelling: «Фьюрей» is not possible in Ukrainian (no soft sign after ф); before ю after a labial the apostrophe is written (Правопис 2019, cf. комп’ютер, інтерв’ю): «Ф’юрей»."
+      ]
+    },
+    {
+      "id": "OPEN-d943bb7d851b4771a022",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-da4152da3f8d6c3a872a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dade6f83f124dc9eeece",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«у двох його появах у серіалі» is a calque of 'in his two appearances'; more natural: «у двох епізодах …, у яких він з’явився»."
+      ]
+    },
+    {
+      "id": "OPEN-dae4d34a1418b84af1a1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-db4d5092dff6cf40b884",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-db778c060254caa4cb77",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dbb9e89b7ec3831d82f8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dbf788bde3619d5b066f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dc0bd09a0509f41414c7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dd12954f441863884aeb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dd29c27d68ab9c05a95a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dd61302de63ae9c09343",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dd961e4c9a245540ac73",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ddae082a2ae3c974f607",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ddc1e1a037225120d6c6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ddd50b4b258a04657e57",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«уособлює» (personifies) is the wrong verb for a zodiac sign 'representing' (ruling) a body part; astrology texts say a sign «відповідає за» / «керує» a part of the body."
+      ]
+    },
+    {
+      "id": "OPEN-de30121f6bfdb692413c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-de649fd7da9b3f4c1718",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-de79bf5e06e1c271652f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-df202d01e44a9bfb2265",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«назвав свою доньку Шанда Лір»: after «назвати» the name goes in the instrumental in standard Ukrainian (назвав доньку Шандою); the nominative here is colloquial."
+      ]
+    },
+    {
+      "id": "OPEN-df48c75d3ffef45d0970",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dfa5577d0f67d2b059c7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dfba28a925ca4e72bf74",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dfbf215ea6881cd3da50",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e0479f825cc05f41c512",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e0637f5c01eed7c6d238",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e08a2758ba4af9f36616",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e09b151e30cd0ae97940",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e0f8e445e6f2ac009d6a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e1130781043cbfbbba01",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e13b6d881e413e7116b7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e1c2f4e0b735dd86351a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e2c1d02da79fab0c62b1",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Якою хворобою … страждав» is a Russian-influenced government; Ukrainian uses «страждати на» + accusative for an illness (as the project's other translations do: «страждав на»)."
+      ]
+    },
+    {
+      "id": "OPEN-e2c4b0b8551eba477ef1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e2fc220523821252df28",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e31d6253baab01465b65",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e3322a603e5a5aeda51d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e39f9a0912047d179573",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e3e5d08dd9d5588ef6c0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e425c0435350749e00e2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e4db2677eff97dc40973",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e4ef971df6f8cbdbdcfc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e50b41aa484300de8af0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e5388bf6319c06e87c47",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e53d96169c26bfa22e99",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e54ba1752283bf079299",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e5c2e55c47e7b8bbcc85",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e61eced324a66a634ceb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e64a566a3498030363cd",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Name spelling: Ukrainian Wikipedia writes the surname Rivera as «Рівера» (Дієго Рівера, the disambiguation page «Рівера», Маріано Рівера Пас), not «Ривера»."
+      ]
+    },
+    {
+      "id": "OPEN-e67ee8ec8098308f7e1e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e708847df1aa53202d41",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e7347568950612cbbda9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e747eb2daa0be9576d4a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e761d0cb2c024f6007f0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e78f4cae816165008190",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: missing subject: 'Lindsay' has no surname in the English, Polish or Ukrainian, so in a mixed round a player can't tell who is meant. The translator's note points this out too. Name her in the source (content/edits) or hold the record. The Ukrainian wording is otherwise fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-e827468c7708160d64bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e89c008768bbf78d5537",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«партнерки по сцені» is a calque («по» + dative) and not accurate either: Astaire and Rogers were film and dance partners, not stage partners. «багаторічної партнерки» says what the English says ('long-time professional partner')."
+      ]
+    },
+    {
+      "id": "OPEN-e939bc57e44d78ad7f0e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e97549be129760ffbafc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e9772f7350dc3c32cd95",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ea028619806b42d0d950",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«залишив по собі доньку» sounds odd: «залишити по собі» goes with a legacy or a memory. For 'is survived by a daughter' Ukrainian says «після нього залишилася донька»."
+      ]
+    },
+    {
+      "id": "OPEN-ea2e366816755a586f7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ea43882d98c7b3ea7c4f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ea59101f95bf768bedcb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ea6ae7b74fe45fa78af6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eaf0e0fa6de864c593ed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eb0adb0bff6b354c378a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eb30458ea3260a021b21",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eb329f5c54daa4710de2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eb525b57317bf086987c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ebcd89f27d201c505ad1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ec0fb27758afb5aada7e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eca37c4e3be56eaf8e8b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ecdba6317fc075f5e356",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ed4800589793d5f333d5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eda981e7040accfc0536",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-edcfebd0af3f6e221e72",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-edfd1ef34bb06b93b3f4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ee1c877c706d8decedd0",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the key o1 (Third) is wrong. Sharon Stone has married twice: Michael Greenburg (1984, divorced 1990) and Phil Bronstein (1998–2004), so the Bronstein marriage was her second (o3). The translator's note says the same. The Ukrainian wording is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-ee2dbe99dcafa9f11774",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ee592ac693a21e26293e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ee7981a6f56079f53caa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eeb2f4bf571a64be214c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ef3b18742a66f5f9ec2a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ef8736b42a3cd270bbe7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f01ae0df170a36147049",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f039c68b0ef85d47de48",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f0eeaa0b49a98ac7534b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f110cbd9fa52e54106cb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f12d5f707025837f9808",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f15128cc34dc3befe07a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f1a0bcf03e5fa3af1e7e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f26cc466f630513d4b7f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f2a15175189d392fe62c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f2af214416dad84dc02a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f32232e0569e4f2d21c2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f36d8092079061f513d2",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Style: every option says «При народженні його звали …, він народився в …». Repeating «народженні … народився» is clumsy. «Справжнє ім’я — …; народився в …» is more natural and keeps all four options parallel.",
+        "SOURCE FACT (premise only, the answer is unaffected): current references (e.g. English Wikipedia) give Danny Thomas's birth date as 6 January 1912. 1914 is an older claim. Better fix or drop the year in the English (content/edits/en) than quarantine."
+      ]
+    },
+    {
+      "id": "OPEN-f3b73179009bf417f60b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f3d6cb79b94c2e8bcc3f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f3ef123a927d49f0f054",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f3fa24a7a82aa384a874",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f437bedeb2337280e774",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the statement (key True) repeats a popular myth. The Kirk–Uhura kiss in Star Trek ('Plato's Stepchildren', 1968) is often called the first interracial kiss on (US scripted) TV, but earlier ones had been broadcast: British TV in 1962 ('You in Your Small Corner'), and Nancy Sinatra kissing Sammy Davis Jr. on US TV ('Movin' with Nancy', December 1967). See English Wikipedia, 'First interracial kiss on television'. As worded ('the first interracial kiss on TV') it is not true. The translator's note says the same. The Ukrainian wording is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-f4beb5b0efc7ffe6d342",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: missing subject (English only): the English prompt says only 'Tom', so it can't be answered in a mixed round. The Polish and the Ukrainian name Tom Cruise. Fix the English via content/edits/en ('Tom Cruise's sisters'). The Ukrainian is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-f5079c44439537e9ccf1",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«партнером по комедійному дуету» is a calque («по» + dative). «своїм комедійним партнером» is natural and says what the English says ('his comedy partner')."
+      ]
+    },
+    {
+      "id": "OPEN-f5273886828fe7fe44df",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f5797f13418e5e35c128",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f5b97c9097304df41e1c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«…що сума на лічильнику таксі — це котра година» is ungrammatical: «котра година» is a question phrase and can't be used as a noun. The joke is that you read the fare as the current time."
+      ]
+    },
+    {
+      "id": "OPEN-f5fb80d87936df9bd322",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f657c78fae780ff714fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f686ba7b203665f8950c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f6940b10293510976cf9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f6a405f417bd9447b03f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f6d75c14833f27e239c5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f7049367c3abf6745979",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f70d7b60d6737723ecd0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f7168e292d9bcb0a4c34",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f73738041d82c6cd1109",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f754ee93deb58b0260a4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f7aabce113732a8df121",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: missing subject: the prompt has only 'she' (the Polish too), so the question can't be answered on its own. The translator's note says the same. Name the person in the source or quarantine. The Ukrainian wording is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-f848d27f9d98cba27731",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f8765ffb93ed4fca5b7d",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: missing subject: the English and the Polish say only 'Tom', so the question can't be answered in a mixed round. The Ukrainian adds «Том Круз», which is justified and consistent with OPEN-f4beb5b0efc7ffe6d342. The English and Polish need the same edit (content/edits/en, pl), otherwise the record must be held."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-f8fc837ea446848fa7ac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f93754c01c85a35b1187",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f97f54a08b16d85e4877",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f9c9806741f7c00b9b31",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f9d34791c023b1c027ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fa1f683aa88877e67848",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fadb8d573ffb71979b7f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fb7d1424b29a0bef59da",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fb9b8b23c7579f05d1d1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fba7474c33e792d9d05e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fc5ed7c63c9833d5eaad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fc5eeae5188a31f5d415",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fc6670e4efa5beb05cb6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fca982cb9e6515a395f7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fcb1dbcd0f6e25040db6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fcf7825d4c9e8edfa9a8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fd046cbd652e4d2829b0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fd148afbf494401e5b39",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fd2631ea60b53f7ea902",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fd585963e5723ba3c3cb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fdf79f84a24e7e2da794",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fe1394f84e5688b477ea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fe5d8d3209b08d722fb6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ff1abe0abc0050aa614e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ff6d68dbaf351062ae3e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fffdf78bfee84af53c1d",
+      "verdict": "ok"
+    }
+  ]
+}

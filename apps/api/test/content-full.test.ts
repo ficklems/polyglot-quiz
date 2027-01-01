@@ -504,6 +504,20 @@ const LOCALIZED_TITLES: Record<string, string> = {
   "America's Most Talented Kid": 'Найталановитіша дитина Америки',
   'Over the Edge': 'За межею',
   Glitter: 'Блиск',
+  "Freddy's Nightmares: A Nightmare on Elm Street": 'Кошмари Фредді: Жах на вулиці В’язів',
+  'Modern Times': 'Нові часи',
+  'Survivor: Cook Islands': 'Вцілілий: Острови Кука',
+  'The Long Hot Summer': 'Довге спекотне літо',
+  Selena: 'Селена',
+  'The Two Coreys': 'Двоє Корі',
+  'I, Clowns': 'Клоуни',
+  // pop-002: names and a theme week (not works), and the archive's misspelling of "Shatnerian".
+  'Monty Python': 'Монті Пайтон',
+  'Olive Oyl': 'Олів Ойл',
+  Bluto: 'Блуто',
+  Astaire: 'Астер',
+  'Best Friends': 'Найкращі друзі',
+  Shaternian: 'Shatnerian',
 };
 
 /**

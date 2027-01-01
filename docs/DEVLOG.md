@@ -4,6 +4,29 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2027-01-01 · The rest of Pop Culture in Ukrainian (branch `feat/pop-002`)
+
+### Done
+
+- **405 more Pop Culture questions translated** (`content/translations/uk/pop-002.jsonl`,
+  `checked`). Together with pop-001 that is nearly the whole category. 7 skipped (lyric
+  puzzles, spelling options), the same 7 as in pop-001.
+- **Independent review** (three agents, owner's rules): 350 ok, 37 fixed, 18 source defects
+  quarantined (BUG-002). 14 were confirmed by an independent fact check (e.g. Halle Berry was
+  first runner-up at Miss USA 1986; Bernie Mac was born in 1957). The other 4 were flagged by
+  both the translator and the reviewer: prompts with no subject ("Tom", "she") and the Arquettes
+  as Lewis's descendants.
+- Names follow Ukrainian Wikipedia: «СМ Панк», «Грехем Чепмен», «Террі Ґілліам» (ґ where
+  Ukrainian Wikipedia writes it). Titles missing from the list that the translators found are
+  listed in content-full.
+- Sample **S-010** waits for the owner. Notes: `docs/content-review/pop-002-notes.md`.
+
+### Next
+
+- film-002: 600 more film and TV questions (translations in progress).
+
+---
+
 ## 2026-12-31 · Pop Culture in Ukrainian (branch `feat/pop-001`)
 
 ### Done
