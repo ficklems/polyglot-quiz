@@ -110,3 +110,10 @@
 ток
 хоумранів
 юніт
+# pop-002: sports and show-business terms, parts of hyphenated words
+аутфілдера
+вебсеріалі
+ракетно
+флоу
+чтиво
+шатнерівський
