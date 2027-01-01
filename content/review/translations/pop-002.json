@@ -14,7 +14,11 @@
     },
     {
       "id": "OPEN-993cc0cf6b356a149e85",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Пачіно» → «Пачино»."
+      ]
     },
     {
       "id": "OPEN-997777416bfaf16cf3df",
@@ -1426,7 +1430,11 @@
     },
     {
       "id": "OPEN-e708847df1aa53202d41",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Пачіно» → «Пачино»."
+      ]
     },
     {
       "id": "OPEN-e7347568950612cbbda9",

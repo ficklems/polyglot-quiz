@@ -5636,10 +5636,10 @@
  },
  {
   "title": "Glengarry Glen Ross",
-  "uk": "Ґленґаррі Ґлен Росс",
+  "uk": "Гленгаррі Глен Росс",
   "pl": "Glengarry Glen Ross",
   "by": "reviewer",
-  "note": "UA IMDb title is a plain transliteration of the original, no translation risk; PL settled (original kept)"
+  "note": "Transliteration as on UA IMDb, with г for the foreign g (Правопис 2019 §122; ґ is allowed only in people's names): the film-002 review"
  },
  {
   "title": "Godzilla",
@@ -9066,10 +9066,10 @@
  },
  {
   "title": "Monty Python and the Holy Grail",
-  "uk": "Монті Пайтон і Священний Ґрааль",
+  "uk": "Монті Пайтон і Священний Грааль",
   "pl": "Monty Python i Święty Graal",
-  "by": "sources",
-  "approved": true
+  "by": "reviewer",
+  "note": "Ukrainian Wikipedia writes «Ґрааль»; «Грааль» by Правопис 2019 §122 (ґ only in people's names) and the usual «Святий Грааль»: the film-002 review"
  },
  {
   "title": "Monty Python Live at the Hollywood Bowl",

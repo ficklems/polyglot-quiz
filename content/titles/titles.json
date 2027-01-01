@@ -32024,7 +32024,7 @@
   "review": "checked",
   "status": "found",
   "notes": [
-   "UA IMDb title is a plain transliteration of the original, no translation risk; PL settled (original kept)"
+   "Transliteration as on UA IMDb, with г for the foreign g (Правопис 2019 §122; ґ is allowed only in people's names): the film-002 review"
   ],
   "wikidata": "Q844068",
   "year": 1992,
@@ -32037,7 +32037,7 @@
     "Ґленґаррі Ґлен Росс"
    ],
    "agreeing": [],
-   "title": "Ґленґаррі Ґлен Росс"
+   "title": "Гленгаррі Глен Росс"
   },
   "pl": {
    "label": "Glengarry Glen Ross",
@@ -50745,9 +50745,11 @@
    "OPEN-5778eeead950630dd724",
    "OPEN-77f7c1b75acd8b641d55"
   ],
-  "review": "approved",
+  "review": "checked",
   "status": "found",
-  "notes": [],
+  "notes": [
+   "Ukrainian Wikipedia writes «Ґрааль»; «Грааль» by Правопис 2019 §122 (ґ only in people's names) and the usual «Святий Грааль»: the film-002 review"
+  ],
   "wikidata": "Q25043",
   "year": 1975,
   "ids": {
@@ -50762,7 +50764,7 @@
     "Монті Пайтон і Священний Ґрааль"
    ],
    "agreeing": [],
-   "title": "Монті Пайтон і Священний Ґрааль"
+   "title": "Монті Пайтон і Священний Грааль"
   },
   "pl": {
    "label": "Monty Python i Święty Graal",
@@ -50773,7 +50775,7 @@
    "agreeing": [],
    "title": "Monty Python i Święty Graal"
   },
-  "decidedBy": "sources"
+  "decidedBy": "reviewer"
  },
  {
   "title": "Monty Python Live at the Hollywood Bowl",

@@ -1150,7 +1150,11 @@
     },
     {
       "id": "OPEN-0096985502a7495544aa",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Марвін Гей» → «Марвін Ґей»."
+      ]
     },
     {
       "id": "OPEN-00a6c98e374d079b59e7",
@@ -1174,7 +1178,11 @@
     },
     {
       "id": "OPEN-00d80a77572be18df0bf",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Марвін Гей» → «Марвін Ґей»."
+      ]
     },
     {
       "id": "OPEN-011ffdc197aeea8bedf6",
@@ -1201,7 +1209,8 @@
       "verdict": "fixed",
       "severity": "error",
       "problems": [
-        "Rules 3/5: the question asks for a vocalist and all options are singers, but Meat Loaf (a solo performer's stage name, Ukrainian Wikipedia «Міт Лоуф») and Bon Jovi (here the singer Jon Bon Jovi; the project's explanation of MUSIC-EXT-00210 writes «Джон Бон Джові») stay in Latin, while «Ексл Роуз» (the answer) and «Боно» are Cyrillic. The Latin pair reads like band names, which narrows the choice to the two Cyrillic options. Neither option was part of the edit."
+        "Rules 3/5: the question asks for a vocalist and all options are singers, but Meat Loaf (a solo performer's stage name, Ukrainian Wikipedia «Міт Лоуф») and Bon Jovi (here the singer Jon Bon Jovi; the project's explanation of MUSIC-EXT-00210 writes «Джон Бон Джові») stay in Latin, while «Ексл Роуз» (the answer) and «Боно» are Cyrillic. The Latin pair reads like band names, which narrows the choice to the two Cyrillic options. Neither option was part of the edit.",
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Міт Лоуф» → «Міт Лоф»."
       ]
     },
     {
@@ -1364,8 +1373,12 @@
     },
     {
       "id": "OPEN-05b5895bfd0ef06fc435",
-      "verdict": "ok",
-      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31)."
+      "verdict": "fixed",
+      "note": "Rapper/DJ names restored to the original spelling (owner's decision of 2026-12-31).",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Марвін Гей» → «Марвін Ґей»."
+      ]
     },
     {
       "id": "OPEN-05da04d036b7e7a6c7db",
@@ -1807,7 +1820,11 @@
     },
     {
       "id": "OPEN-14a28aaf5ef8fac685b2",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Марвін Гей» → «Марвін Ґей»."
+      ]
     },
     {
       "id": "OPEN-14d5007cb5e8e1c6fcac",

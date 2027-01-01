@@ -309,7 +309,11 @@
     },
     {
       "id": "OPEN-2b8ceb80a3d345845e5b",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Роуен Аткінсон» → «Ровен Аткінсон»."
+      ]
     },
     {
       "id": "OPEN-2be5841865e516d8e256",
@@ -1430,7 +1434,11 @@
     },
     {
       "id": "OPEN-bf3bfab778a659ae1b9c",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Роуен Аткінсон» → «Ровен Аткінсон»."
+      ]
     },
     {
       "id": "OPEN-bf6b6a0aa3fba8738b10",

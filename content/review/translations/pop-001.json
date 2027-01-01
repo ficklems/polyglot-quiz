@@ -243,7 +243,11 @@
     },
     {
       "id": "OPEN-0ae8069e75f9d053ba06",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Корі Гейм» → «Корі Хаїм»."
+      ]
     },
     {
       "id": "OPEN-0b6297172d73cb0083a3",
@@ -1029,7 +1033,11 @@
     },
     {
       "id": "OPEN-38fa61647fa7fd0c7552",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Пачіно» → «Пачино»."
+      ]
     },
     {
       "id": "OPEN-398621f7767482fbb4fd",
@@ -1211,7 +1219,11 @@
     },
     {
       "id": "OPEN-4367dd4ec2de6bf9cb83",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Расселл» → «Рассел»."
+      ]
     },
     {
       "id": "OPEN-436cd863501c5457a766",
@@ -1287,7 +1299,8 @@
       "verdict": "fixed",
       "severity": "minor",
       "problems": [
-        "Prompt mixes forms: «премію Drama Desk і Theatre World Award» keeps the English word 'Award' for one prize only; generic word 'award' is translated."
+        "Prompt mixes forms: «премію Drama Desk і Theatre World Award» keeps the English word 'Award' for one prize only; generic word 'award' is translated.",
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Пачіно» → «Пачино»."
       ]
     },
     {
@@ -1392,7 +1405,11 @@
     },
     {
       "id": "OPEN-4a612a09ede196135f17",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Пачіно» → «Пачино»."
+      ]
     },
     {
       "id": "OPEN-4a8d828495b92ee1ef2f",
@@ -1773,7 +1790,11 @@
     },
     {
       "id": "OPEN-5fab33148c6cefbb1a9e",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Пачіно» → «Пачино»."
+      ]
     },
     {
       "id": "OPEN-5ff5677d6190d3206859",
@@ -1857,7 +1878,11 @@
     },
     {
       "id": "OPEN-67a47882590cf83c957a",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Метью Перрі» → «Меттью Перрі»."
+      ]
     },
     {
       "id": "OPEN-68461ef7764c09cd4774",
