@@ -4,6 +4,39 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2027-01-01 · More film and TV in Ukrainian (branch `feat/film-002`)
+
+### Done
+
+- **563 more film and TV questions translated** (`content/translations/uk/film-002.jsonl`,
+  `checked`), so 1,045 film and TV questions now wait for the owner's samples. 37 were skipped:
+  lyrics, film quotes, audio, and options that only work in English.
+- **Independent review** (three agents, owner's rules): 491 ok, 60 fixed, 12 source defects
+  quarantined (BUG-002). 10 were confirmed by an independent fact check, for example
+  DiCaprio's film debut was «Critters 3», and Johnny, not Ponyboy, kills Bob in «The Outsiders».
+  The other 2 have two defensible answers, flagged by both the translator and the reviewer.
+- **One rule for film quotes:** two translators translated seven rows built on film or TV lines;
+  they were dropped, as TRANSLATION_GUIDE rule 9 and the owner's note say.
+- **Names follow the article titles of Ukrainian Wikipedia.** I checked them through uk.wikipedia
+  search results: «Аль Пачино», «Меттью Перрі», «Марвін Ґей», «Міт Лоф», «Ровен Аткінсон»,
+  «Роберт Альтман», «Корі Хаїм», «Рассел». The same fix went into 24 rows of earlier checked
+  files, and their review records say so. Sample S-004 was re-rendered because one of its rows
+  changed.
+- **Titles use г for a foreign g** (Правопис 2019 §122), as «Греммі» does: «Гленгаррі Глен Росс»,
+  «Монті Пайтон і Священний Грааль».
+- **Will Smith stays «Вілл Сміт».** In film questions he appears as an actor, and the rappers rule
+  covers rap stage names.
+- Titles missing from the list, nicknames and quotes are listed in content-full.
+- Sample **S-011** waits for the owner. Notes: `docs/content-review/film-002-notes.md`.
+- Local Hunspell needs a UTF-8 locale (`LANG=C.UTF-8`); without it, it silently accepts every word.
+
+### Next
+
+- The rest of film and TV, then the next category with Ukrainian machine translation.
+- The owner's samples S-003…S-011.
+
+---
+
 ## 2027-01-01 · The rest of Pop Culture in Ukrainian (branch `feat/pop-002`)
 
 ### Done
