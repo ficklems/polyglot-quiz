@@ -1,0 +1,2672 @@
+{
+  "file": "content/translations/uk/pop-001.jsonl",
+  "reviewer": "Independent Claude agents (fresh context), three parts",
+  "checklist": "docs/content-review/TRANSLATION_REVIEW_CHECKLIST.md + owner's rules of 2026-12-31 (titles in Ukrainian, rappers and DJs in Latin)",
+  "reviewedAt": "2026-12-31",
+  "rows": [
+    {
+      "id": "OPEN-007c16439a0105dd5bf3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00d8c83b0ab9ae239f67",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00e9773f13788ac0eff8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00e99aba57a3058f29dc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-012d30497cad118fef07",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0167306d9bde7b066581",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01bef6bbce4c4690066b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01c453957d3e8c66a819",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«прожити без води» reads as 'live without (drinking) water'; 'out of water' is «поза водою»."
+      ]
+    },
+    {
+      "id": "OPEN-021f000a3232f19bcedd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-025d78519d702ecafae2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02887d093ef113febcae",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02d412e07e10a77a33ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0322b81c7b44f8f6a559",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«цирківської» is non-standard (Hunspell rejects it); the adjective is «цирковий»."
+      ]
+    },
+    {
+      "id": "OPEN-033ea1dd94db37a7b512",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0391c30fdbf493a01333",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03a571bc04b48d21f787",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03bae67719c596284005",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03d4e96e8b59a54e3875",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0401f8c4aeef09b98d86",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04372c541fba5a55de83",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0444fd53694864b0805f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04bf4b99c0626d4efc20",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04fdc354b5d3b5e7fe75",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0547510a4e7f6e6d483c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-058ef8e4a61393c06942",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-05be18a48099ba5214c4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0613a3db423e579d8ff0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0619e4621c3af490d3ab",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-066829c58bd11a2c453d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-066d4c47164e4d9b3ea6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-06d494c45d4681d29eac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0726b7afdabd6b278846",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4 «Дриллер»: in personal names [ɪ] after р is written «і» (as the row itself does in «Конкріт»): «Дріллер»."
+      ]
+    },
+    {
+      "id": "OPEN-0772494498428fdba37a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-079a685680202fc8ea88",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-07d31b45e84af674ff68",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-07d9d049754679c4484d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«ініціали» in Ukrainian are a person's initials; for the letters of an organisation's name the word is «абревіатура»."
+      ]
+    },
+    {
+      "id": "OPEN-07eb3dc3e374f6153a30",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0822c9b1c30f005b1753",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the key «Italian and black» is not supported: biographies give Vin Diesel's mother as of English, German and Scottish ancestry and say he never met his biological father; no Italian ancestry is documented (a common myth), so no option is reliably correct. The translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-08708cb6f01b37f1a933",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-08a799ff271c39c78d97",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-08b82298a48afc342412",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-08ed7f06bd6aa04b7619",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Missing commas around the apposition: «Найстарша донька Галка Гогана Кессіді» reads as if «Кессіді» were part of Hogan's name; write «…Галка Гогана, Кессіді, …»."
+      ]
+    },
+    {
+      "id": "OPEN-095312d7d917c961079e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09d137fb5e0ad93254a3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09ed056915dbcf51c456",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a05d642c0f5f979eb43",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a3426f2d1d9cd23603d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a4e4382194c9d75af1e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a53fe248e652e2ce092",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a794d0ec3769e01d477",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a9aeddc00e2713a4716",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Чий голос постійно звучав» drops 'vocalist': the host's and announcer's voices were heard regularly too. «Чий спів» keeps the meaning and stays gender-neutral."
+      ]
+    },
+    {
+      "id": "OPEN-0ae33d15a14f3c95a533",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ae8069e75f9d053ba06",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b6297172d73cb0083a3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b6862c4a706c0ae54d4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b6febad2d59dd6c9523",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0bad944bcd7d4447b1fa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0bd5a02353b57ec01e87",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c0a23de5cd8e1ccdba2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c332000502fc8d3a9a4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c6e5476057fd5e3ffcb",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the Hollywood blacklist grew out of the House Un-American Activities Committee hearings and was kept by the studios; Senator Joseph McCarthy (a Senate subcommittee) never investigated Hollywood, so the key reflects the 'McCarthyism' label, not the fact. Translation fine (Alan → «Аллен Даллес» correctly fixed)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-0c80638040c7885d12c6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0cc62f7dbfdaf383fd7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0cf577b35967c398a1ff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0d101b1fc073ac0b330b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0d219efab39783a9b838",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0d3b568d783c337b9e48",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0dc54150f6de4c2e8d27",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0ef2241e75f796aa9af5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f2db19d6260957e03ab",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«мала просте й безтурботне дитинство» is a calque of 'had a … childhood'; natural Ukrainian: «провела … дитинство»."
+      ]
+    },
+    {
+      "id": "OPEN-0f3338325352fe12bca6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f65a28f5aca8c65e77f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0fa945db30b74a4cc3fb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0fbdbff0a3408b26e6b3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-114b164d1631e3782c05",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-116bd918e22f4058e1d3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-117c03620da745d89067",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-117ed1fc4cd79a4c66cd",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Victor Herbert was born in Dublin, Ireland (1859) and only grew up and trained in Germany (Stuttgart); 'German-born' is false, although the key itself is right. Translation fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-1254cba863effa7d86f2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-125d096ddddb1d8cd8da",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1293a405355a71d00284",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-129eb81d35ad3f38b23a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12a82d092982c240f06b",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the sheep figure is outdated: Australia now has roughly 3 sheep per person (about 75–80 million sheep for about 27 million people); about nine per person held only decades ago. So o3 is untrue today and the key «They are all true» is wrong. Translation fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-130ac617a9aa8245fd33",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-132144746d71fb3d5594",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13262aea0d1926bc0685",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-137d5b157acd71e95f2a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13ac3582acc0cc65d9e0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13cb46ab68939e2d16d0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13fc51f30c92018a8fa4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-14463bc13fc0bbae6333",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1476ea6c2ee8fe10a7ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-14c51062eb6c1aeea4c6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-14e50d483db71130abe7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-14fa4a7dddbb062c7555",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-151b35471788331cc731",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Mikal Gilmore's Shot in the Heart was published in 1994 (it won the National Book Critics Circle Award for 1994, presented in 1995), not in 1995; the answer (Gary Gilmore) is unaffected. Translation fine, including the gender-neutral «рідна людина»."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-1530e108eff437e63cde",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-15e4f98fdd58d42a5634",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-160f1f310b0239322150",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-16653c37d7e8a5e97f4c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1672e82e1d5a63caf3b7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-16babf29bdf43f4c184c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«найсексуальнішим чоловіком серед живих» is a literal calque of 'Sexiest Man Alive'; Ukrainian media render People's title as «найсексуальніший чоловік планети»."
+      ]
+    },
+    {
+      "id": "OPEN-1723919a746469565b03",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17662f62d9c1f31c89dd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1789e34a58425ad30865",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-187620b4d0fb685214ae",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1895fdf5a66e8d70e730",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-198716a8ef1349c318b6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-19d63e649a39648e7864",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["o2 «Грисман»: in personal names [ɪ] after р is «і» (Кріс, Гріффін): «Грісман»."]
+    },
+    {
+      "id": "OPEN-1a069e43ca7a592cfbce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a1500a00c59117413cc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a2a07215943c6562a5f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a2b2a476efab3ae1401",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a3f7894c3b2eff2b63b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a7a9f02b45c4fa4d150",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1ad1e574df45f4b2f2cf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1af837dc482e751f3264",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c1b265a67d408e40573",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c2880934a0ffc87af54",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c398a027f53302988ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c61d95a339c3eb354b8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c8cda531955e8fd1fb5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1cc6b23c0b31cf403bf5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d6a9ea7fd9dde98db59",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e3c5e461bc75c6f89aa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e54dfa3b015a80db21d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1f27f465714bb8fa0f62",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1f7de88007668f329644",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1f7e22057968f6aa0328",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2000936b064f9da71f09",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-201ce5575c990acd0fea",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«отримує роздвоєння особистості» is a calque of 'develops/gets'; natural Ukrainian: «у нього розвивається роздвоєння особистості»."
+      ]
+    },
+    {
+      "id": "OPEN-2059964e2414b7d8c42d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-206a0847485d8f5a95fe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2180852835343e73064a",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Vanessa Minnillo did not begin her career on Entertainment Tonight: she was Miss Teen USA 1998 and an MTV VJ (from 2003) and joined ET as a correspondent only in 2007; the birthday clue (she and Nick Lachey were both born on 9 November) still points to her.",
+        "Minor: «Мінілло» drops the double n of Minnillo; Ukrainian keeps doubled consonants in foreign names (the row already writes «Ванесса»): «Міннілло»."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-21991dbaa1cf403e5df2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-21d0c0c1afc2ddf32d5b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-21f638ae2112fac30461",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-225cb3528652297f7aed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22975636f70c0035eaff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22a0a3e29fd4feceb260",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22eb2fec561a6ef3a46a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-231c5dcec39aad841627",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2326df374391b6d4fdca",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-244c910c133e40445c79",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-24573b4957aa87033592",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2494c93e995913739a4a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-25524cc3baf95f530b12",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2560bed8b14ad6bb3462",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2562994f3d7b1bfc06f6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-256e8522b80d29990839",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Capitalization: the proper name is «Голлівудська алея слави» (first word capitalized), not «голлівудська Алея слави»."
+      ]
+    },
+    {
+      "id": "OPEN-2577abdd8d857f5b60a2",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«цікавими перехожими» first reads as 'interesting passers-by'; 'curious' is «допитливими»."
+      ]
+    },
+    {
+      "id": "OPEN-25880a51c41043ceaccd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-25b395146dc340f8ada1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-25d37ce977dc8189370d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-26005e46dd5a93eb83b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2620f50f519146ff9217",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2692056a446e029d2d5d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2701634ea6924a600ce3",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Capitalization: the proper name is «Голлівудська алея слави» (first word capitalized), not «голлівудська Алея слави»."
+      ]
+    },
+    {
+      "id": "OPEN-2721db119f5149bfea72",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2726a354e22ce7d8169f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-27b2b4f7550174dfec64",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-282bbac7164837a0b995",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-28be96efe84e293c7288",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2911720bc00956144f3e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-29674e5547d053cf6709",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-298960dc988fb92fe5dd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-298d3e42f6654ef0442c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-29d023266cd02654d673",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a0fa05c2d885b17b960",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: wrong key: the Joker first appeared in Batman #1 (spring 1940), i.e. option o4; Detective Comics #168 (1951) is the Red Hood origin story. Translation fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-2a17c26ca1f231a6e7ff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a2725ed857d81d78e75",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a288a69ffb341c7df6c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a36d6c8378746c52a3f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a3e3970dd9e7b9a8030",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a4b2aaccea9c0d31bb0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2abee39e4f4798a27c36",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ad84c010b433ca8c2ed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ae4d3707312e895c58c",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: wrong key: Lenny Bruce married only once, to the stripper Honey Harlow (1951, divorced 1957), so o2 is true and the key o1 («married and divorced twice») is false. Translation fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-2b4da174ae181d353754",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ba880e3338e8bb2ab40",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2c266f53563f326e6672",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2c416ac3c78de1798343",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2cb6b088860489475bda",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ccbe870b23c9f34653b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2cd775a71d0e11cf7e40",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2cfb88e2dbfe30421866",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d003da352c1b5cc1c41",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d1adb3c873b76e1304b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d4724f9ad2f000dffb4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d8309eeb67f5f6b219b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d8c0ce3753ad3438e1d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2da93b65f7af7daa6a8e",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: two right answers: Ritter entered USC as a psychology major (minor in architecture) but switched and graduated in 1971 in theatre/drama, so o3 «Драматичне мистецтво» is also right. Translation fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-2df0ca29700b1dfe8189",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e041a830428e65baa95",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: wrong key, no correct option: Hank Williams Jr.'s first wife was Gwen Yeargain (mother of Hank Williams III); no wife named June is recorded, and Audrey was his mother. Translation fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-2ef2cd51dd7884d116f5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2f6cba1c2708a86e39af",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3015bc93111e78d9ceb7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3029a8cf7c324b5d762d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-308ef1ce3d9556870462",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-30f59998c094c3d3287b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-316c0e622ac911608db6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31819d5936154d19e657",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31929c6561e01febebc2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31c63fa240b2eba4ae33",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31d5f287e2d2fbac4d1f",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4: «Він мав дуже стабільне дитинство» is an English calque ('had a childhood'); say it the Ukrainian way."
+      ]
+    },
+    {
+      "id": "OPEN-324c765db0e42147bc93",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-324ff4f822c3008a1738",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Options are titles of (fictional) TV talk shows but are left in English. Owner's rule of 2026-12-31: series titles are always Ukrainian, translated faithfully when there is no official title; the guide keeps the original only when Ukrainian would break the question, which it does not here (the pun can be approximated). Polish keeping English is not a reason under the new rule."
+      ]
+    },
+    {
+      "id": "OPEN-32f2c94a64aba2aec42c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-331a6fd04b53a662c5f2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-334a61016d89d7f2cea2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33e588558ff3d5d34239",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Matthew Broderick's parents were actor James Broderick and writer/painter Patricia Biow, not vaudeville performers; the key and o2 ('Crawford was an orphan') belong to a question about Broderick Crawford, whose parents Lester Crawford and Helen Broderick were vaudevillians. Translator's flag confirmed."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-34139f75f1f89d90e345",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3419b542add1c8084d21",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-342bbb0855dc5d242ac0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-345565d64c5e0b3cea74",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34f8913f9832205d4302",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35983c5a306e3f882034",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35ba05628097e7c5cb5d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-362830faff3fef7a713e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-365ef91c91f6982dee21",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-36a7a00187eb42f36a36",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Ric Flair's career did not end in 2008. His WWE retirement match was at WrestleMania XXIV on 30 March 2008 (31 March 2008 is the farewell ceremony on Raw); he later wrestled again (TNA from 2010) and had 'Ric Flair's Last Match' in July 2022. The premise and key are wrong/outdated."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-36acc9e5a32a8126ad38",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3714ef0cf9e9371a62ed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37eb77346b69793bfc87",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-381a2d94d1e06663fd68",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3857e8ebde4daedb7a9f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38fa61647fa7fd0c7552",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-398621f7767482fbb4fd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-398b26649b18e8301f0b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39f9e96248f565f300f2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3a2bfc99c47f579c2374",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3af522277b3aed470d57",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b11fc1f00f4f374074f",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: English key o1 reads 'Ashley', which contradicts the prompt (a name starting with M); the twin is Mary-Kate Olsen. The Ukrainian o1 «Мері-Кейт» (as the Polish) is right; the English record needs an edit (content/edits/en) or quarantine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-3b20d351a0fb822b9e8a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bd12a6154f63ef1f3e3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bdf9ef2b7db6ec10882",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c70f10f56480333c651",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c8449acff5e455eecc7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d3068fa26d0d7406cb5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d5149c13edb3b705ebb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d8c5a163a2bebb0f6aa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d8e2c9067fcb427ed01",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3dbde0d03f11f39d8a4a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3e15bcb54a2100facc3d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3e1f429d35f633f5d653",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3e43d4224e919f4b6f06",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3e5e6ce796e74e0e814a",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "o2: «Цілла» is a wrong transliteration of Cilla (pronounced 'Silla', cf. Cilla Black, «Сілла Блек»); English C before i/e is «С»."
+      ]
+    },
+    {
+      "id": "OPEN-3e6af7f484d1c1212baa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3e7f73aa2b3343e23242",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3eae27301084d6e3ed0a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3ecacdadf388ce166244",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Elizabeth Taylor did campaign across Virginia for John Warner in his 1978 Senate race (widely reported, e.g. the chicken-bone incident at a Big Stone Gap campaign stop), so the key False is wrong. Translator's flag confirmed."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-3fa0a252b6374d9fd617",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4094f30edb1dda7a5c04",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o2: «покінчив життя самогубством» is a pleonastic calque of Russian «покончил жизнь самоубийством»; natural Ukrainian: «скоїв самогубство» / «наклав на себе руки»."
+      ]
+    },
+    {
+      "id": "OPEN-40cd27f92295a68bc357",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Name: Halle Berry is «Геллі Беррі» in Ukrainian (Halle = /ˈhæli/); «Голлі» comes from the Russian «Холли»."
+      ]
+    },
+    {
+      "id": "OPEN-40e2e4562ff7598d181c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4109106ae73aeced9304",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-41ea86b410cc4ba57e4f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-422ee253a4ae079ed7f4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-42315597eee5d784be1d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4279b918ffd4eafa4961",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4285f18a3baed075ad17",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-42c02de6b3e8a8b2ea0b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4322fa4076d8648cf1b9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4330466fd98057e534fb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4349487c36eb58088ca3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4356a578347bbcaeafbb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4367dd4ec2de6bf9cb83",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-436cd863501c5457a766",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-436da0f9f0cf891f736a",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the English options are Pfeiffer film titles (White Oleander, Into the Night, The Story of Us, What Lies Beneath), not characters, and o1 repeats the film named in the prompt. The Ukrainian follows the reviewed Polish character options (Ingrid Magnussen is correct) and is fine; the English record needs an edit or quarantine. Translator's flag confirmed."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-437acae7e844399644c2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-43be8936a5664a54d87a",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: «з якою в нього то сходиться, то розходиться» lacks a subject (colloquial, ungrammatical in standard Ukrainian); use «з якою він то сходиться, то розходиться»."
+      ]
+    },
+    {
+      "id": "OPEN-43c810684269d0e10ec8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-43c9cba911a5c765f627",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-43d18020546f2aab33ea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-43d70f9c57b85a66d596",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-43df15cfae1a76eeab24",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-440b1618bd6a2c48a2c0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-44cebcfa9fe5bda30879",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-44f5b46ee2c4819830e1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-44fa670054de36f020c0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-45641e201c985e42f077",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-45f539ec91bdf4256aff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4633b57048d0caacd2eb",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt mixes forms: «премію Drama Desk і Theatre World Award» keeps the English word 'Award' for one prize only; generic word 'award' is translated."
+      ]
+    },
+    {
+      "id": "OPEN-464a8d56c34c8be3459c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-46648356827870149b14",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-466dd2daad6f604d6484",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4685d7cd02659b9fb1f3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-46a8817719f6486ee1fe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-46fbf34c037b762ede4a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4704505800c5aac2eb6e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-472b915efb4092b1b4fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4792e08277f2696feb1c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-47edacfe80ba02b65139",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-47f8e69b068fad1f2aaa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-48b233a95fc8f808b033",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-48bc546ae8ce2bea3ae8",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: «рід військ» is a military term for arms within a service (infantry, artillery…); Navy/Air Force/Marines/Army are services. Neutral wording: «У яких військах…»."
+      ]
+    },
+    {
+      "id": "OPEN-48d57860405879862a23",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4930187dd2d30cb920f8",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Name: Jean Hersholt (Danish actor, Hers-holt) is rendered «Гершолт» as if 'sh' were «ш»; it should be «Герсгольт» (check Ukrainian Wikipedia's spelling)."
+      ]
+    },
+    {
+      "id": "OPEN-493d6081c1d429234069",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-49504b69995203ec0f53",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4959a5bf0643a47c9b39",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4967f0be68b597b05a04",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-498bbf390954266c15ed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-49980014be8f667a7bee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-49d85adf5301a885bed5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4a2e2af65c7554a5c744",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4a612a09ede196135f17",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4a8d828495b92ee1ef2f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4a968591daa51f3eac16",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4a97d43765de1535160b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4ab2121798a1bb22f038",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4abe5eb939da95e8a8a5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4ac721ca3cdc47407e00",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4afefbbaa9b23df0960f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4b5f8ff697b773489bb9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4b772d97cbf5a6af0d17",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4bce5d5c56ab1954722f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4be1d23f65d3e7fe0edf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4bfb1fd137bc3dfef10c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4c58988a0133165bd63c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4cffc59f4e21cbf3d218",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4d0874c9e310ec2404f6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4d2daa2e60cc736fec50",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4d2e2bd4e7312d72150f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4d414bd92ac9a556cfff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4df9ef596f4e308f5b04",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4e06aed4af2ec778ad45",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4e28082c6a231b0e5d5e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4e60862b83f45b693bbe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4f77cef22d0189403b12",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the 1924 Theatre Guild production of They Knew What They Wanted (where the young Meisner was an extra) was staged by Philip Moeller (IBDB), not Lee Strasberg; no option is right. Translator's flag confirmed."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-4f7bdeccefa270779b79",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4f84c3695f72769b5405",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4fb8af3434791ae96b5d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-505c7062bf2193580d96",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-50f1557d2d58a50cd36b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-51e1ecdd423f6e182f08",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-51f4f7c87bbd4c8445dd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-524171d13be2668a708c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-52939d440aa484b139e3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5306d48f401afe2a3611",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-53158d76b85b73e4cca5",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: in December 1988 James Brown was sentenced to six years; he was paroled in February 1991 after about 26 months, so 'prison sentence' does not fit the key.",
+        "The Ukrainian silently changes the question to time served («Скільки часу … провів у в’язниці»), which differs from the English and Polish; acceptable only if the English record is corrected the same way, otherwise quarantine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-5392102f406b2b3c8e3c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-53f4791cfd33a4b352a3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5436a0420a9b7d0bec9f",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt spells the same surname two ways: «Батисти» (stage name) vs «Баутісти» (real name); keep the vowel consistent (Ukrainian sources write «Дейв Батиста»)."
+      ]
+    },
+    {
+      "id": "OPEN-54487e965b7fd74441fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5491124b4364c92cc058",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-54c9d2b15fcd69fa8efe",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: o4 'He had two adopted children' is also untrue (Peck had five biological children and no adopted ones), so two options (o1 and o4) are untrue and the question is ambiguous. Translator's flag confirmed."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-551a9e9fecf917f29eb7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5565b0daad8cf38821d6",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: «назвала свою дитину Пума» — standard Ukrainian uses the instrumental: «назвала … Пумою».",
+        "Note: o3 «Lauryn Hill» stays Latin by the rappers rule while the other singers are Cyrillic; it is a wrong option, so it does not reveal the answer, but the script difference makes it stand out (owner may prefer «Лорін Гілл» here, since the question treats her as an R&B singer)."
+      ]
+    },
+    {
+      "id": "OPEN-55697ee62b2950c22484",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56a1420971825a6ba6a8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56a608d641f5edf38e6a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56ab8608b4d6c1bab980",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56f61dfcbe668926d3b0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-572e9f01f330fc446a1b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-573030b0c9204d20985f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-57d553bea05b342ae702",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-57e9ae487f0b8fa47e3a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-57f62e6403a78ed1ff5c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-581ef8f1a85e08c01730",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-583b8052f3b5993ae687",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5854f26b7c42f3051320",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-58f4d333c40ea3786c7a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-59750556713997fa098d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5978079555c2b30c48f8",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt word order is awkward («брала участь і в якому ще популярному реаліті-шоу?»); put the question word first."
+      ]
+    },
+    {
+      "id": "OPEN-59afca07d488e3ddd406",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-59b501fbca97c4957024",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5a5cc480bbc93639f20c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5a6274e72bc59c937afb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5a779a4c1839ceb32ef9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5a8a169d7d295e86e10a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5abacb59a26040806181",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5acc249b0e96132ec90c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5b0577dc47cde89d3a36",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5c1f082da3058c732c61",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5c3026009b64c90aeeeb",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o2: «ступінь бакалавра мистецтв (B.F.A.)» — «бакалавр мистецтв» is the usual Ukrainian for B.A., and the Latin abbreviation appears only in this option, making it longer and different from the others (o1 has no 'B.A.'). Drop it."
+      ]
+    },
+    {
+      "id": "OPEN-5c95a1855289fcf1f624",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5cc16a89760fe3ad5258",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5cfd168ba388e6991553",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5d041a129c53c8ac4ba8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5d15d5015c8e2bc8e55c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5d452ba5f619fe00265f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5d86a12f4557c3e619ec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5de6aee30b829388c444",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5e00a5c3baf9634f716a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5e101a50e5100ed0a910",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5e62f364cbc5abc56780",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5e9b4113ceb4037fa0e6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5ec7c6416ab39843c8c8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5ef61e82b18c13eb0e36",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5f27c2188fc5d8aab1ee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5f505afaefe81a72031a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5f9717a3454abd8ae34d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5fab33148c6cefbb1a9e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5ff5677d6190d3206859",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-61c1a4604ab187f41817",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-62253c2042853d8de831",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-625fd1ff3d6f83e53d99",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-62da99f047865faf10fb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6315ae1535be84f89edb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-63852fa68395c91d785c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-63eaedcc186bf493f73b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-64124281bcf281f72044",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6470a3880cd87b32cf62",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Bureaucratic, unnatural wording «була об’єктом гострої критики»; 'outspoken critic' is more naturally «відкрито критикувала»."
+      ]
+    },
+    {
+      "id": "OPEN-6482954079a74aeadf63",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-64b00b48cec0cdb0d0fe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-655279ffff40fcc1edd5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-65673cb7aca14a892201",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-65ba404aa105e734a64e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-66dbd27611e365b9c22f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-66dfbfcf2f8bdb796dfd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-67181e91f0ed5cc1b5f1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-677247ddb6ffb5d91c51",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-67a47882590cf83c957a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-68461ef7764c09cd4774",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«пізнє вечірнє ток-шоу» is a clumsy calque of 'late-night talk show'; Ukrainian media say «нічне ток-шоу»."
+      ]
+    },
+    {
+      "id": "OPEN-684f3d9f9499cc9b70a9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-688dcc4e56499f3ba8da",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-68a57de9c0ea315ab517",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-68c03864eaf98cbdbe04",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6903220364ece8815939",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-690bc17352244bc4a91e",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Pacino's mentor at HB Studio was the acting teacher Charlie Laughton, not the famous English actor Charles Laughton, so the key 'Charles Laughton and Lee Strasberg' does not match 'two famous actors'; the Ukrainian «Чарлз Лоутон» also reads as the famous actor. Translator's note is right."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-69494faccfadea1a7580",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-697cb471e59be95b0d66",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-69a019196af55238be7e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-69b78743b831ace56d30",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-69cdf40d4e08aa388058",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6a0b9b090e327aa739f8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6b55041dcfe0e9cc8409",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6b5b33a06d5fbe937036",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6b5f6e7147fc76665a6a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6bc76f64ee18eb7fe434",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6c5eb2916707dabf8960",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Robert Mitchum's two sons are James and Christopher, not Michael; the prompt states a false fact (the key Chisum / Rio Lobo / In Harm's Way still holds through Christopher and James). Translator's note is right."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-6c849ce61ababf6cb3da",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6cfa046a77ab3242b363",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6d58216341ced7da0691",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6d71129988c5ae3907d4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6d86dcab31a0c2712e3e",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o1 «Комедія образ» is ambiguous («образ» reads as 'image' as well as the genitive plural of «образа»); a clearer rendering of 'insult comedy' is «Образливий гумор»."
+      ]
+    },
+    {
+      "id": "OPEN-6e29b09e3c8b70a7d839",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6e2f624fc1a6233cab82",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6efbaafe10aa71624bad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6f91b0de7ccbe975f401",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6fb2554da820a25374ee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6ff9fee6fe76876e807a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-701c575f3f225d72828e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-702cebfe179973b4bae5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-70361725bdc4caa97dec",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Clumsy word order: «деякі з учасників The Grateful Dead, які залишилися, після смерті…» stacks the relative clause before the time phrase and reads awkwardly."
+      ]
+    },
+    {
+      "id": "OPEN-705d11fc3705e91b5a5a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-70c733226681071377e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-70fd9c217e5fba66759b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-715580b05f6cefc02ea3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-718cce50db6f383000e0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7228ade4cc97eecf3f1c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-725f7f03cc5a99c6ad91",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-72d5982e4ccab7c1560b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7347a5d8f488ec5d6b69",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7437b226053da593e529",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: key False is doubtful. In calendar year 2007 Gosling got a SAG nomination (Jan 2007, Half Nelson) and both a Golden Globe nomination (Dec 2007) and a SAG nomination (Dec 2007) for Lars and the Real Girl, so the statement reads as true. Translator's note is right."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-745b593d8ddcc31d4748",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-74a620c652581aef1075",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-74d7614cedca39ecd3dc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-750b3df011c483b50ac8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7514b981f4f9939657ea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-75271856e2333fc27952",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7542d07db6982eef9b05",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-75b2d693cf3103ac069b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-76a0fa90f3347bc34d8b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-77bc684e994f4d9ffeb2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-78469a07a775786c4988",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-785174276d4a1d342442",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7879163288716f8ffcc9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-78ac207d84f5338b249d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-791df73ec72b9b61dfb5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-79586f78962e9318af49",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7965c75bc8c12f914ac1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-79a893cf844bf557ba40",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-79dade067082d649769c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7a3a008b4e9600b0bf1a",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Jeff and Matt Hardy are The Hardy Boyz, a long-running WWE tag team (multiple-time tag team champions), so the statement is true and the key False is wrong. Translator's note is right."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-7a3f7774103c73f98bd2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7b3bfb6c388d1f1bedbc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7b8f4aac80e692d64a82",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7b9334a424c60d96fb65",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7b974afd1ed81514f1ce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7bb232129aeae5fef249",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7c1dfcfb58c6142c139b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7ceb542fe97afd2b6c0f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7cf0537286ebfb25d999",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7cf110a250e485d51b69",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7d4bf5a59723a6f1c084",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7dd97e7911152866834f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7def54766c4827d513af",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7e215f9c4b1a5744db37",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7e4bad96c6a6a26433aa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7ec58a0a77baee2e3cc3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7ed2c56998e0e6d8b051",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7ee613806d2e8d71a207",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7ef98ffd6d1d80d0557b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7f1b81a9570b349b6ef9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7f3e966ff36d66346f2b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7f449a7c8d9ac3486afc",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Possible source error, not verified (so not marked as a source-fact error): in the Age of Apocalypse, Weapon X (Wolverine) is known as Jean Grey's partner, not Storm's husband; please check the key before serving. The Ukrainian itself is fine."
+      ]
+    },
+    {
+      "id": "OPEN-7fb0b31a251671c07928",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Justin Timberlake has no twin sister (the source probably means his half-sister Laura Katherine, who died shortly after birth); the prompt's premise is false. Translator's note is right."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-7fb16b00ea9651dece42",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8003ecad9bf6d2c74d84",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-80221bba71556f1959c8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-80cbbd16d1a63c2a28ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8185ab5773561c07052c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-81e7a2ad0ba17308f3b3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8201b6ac3960124b8b91",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-822e1ee5c3f2787131d0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8262ae2a3c333ef765c0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-826fd47f9517077153c1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8284a04aa0be531fb66f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-828a2b97cff05c3573c7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-831361f9fee9db4cd863",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8337b2403aa7ad28c6ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-835b5a04ef710c97c7ec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-83702a7377a0b1582a74",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-83f9cb6fa948e81031ed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-84095db7a32d90a549a6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-84945167bb31a7e7b37a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-84f057cd1eb2481288a6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-84f79e79c0c0468c8513",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8528b2fd99361ae28083",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-85892f7e2fa5422e23fb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-858a8ad6ca2a9719af57",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-85d5683cfe97ed8d377a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-85e49c7d2fad9d23d974",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-861657c24fc92823bd1b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-86266aba9f441126899b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8638982439efebdfb363",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-866f08a73c4f7579d8e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8678ed4968fd8514b367",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-86b018e286a4ef78d75d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-86b4322fa19d5ad62080",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-86c2e71256164b650ed8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-86c44eca00f0c947a5c8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-875e54f629507aebc738",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-87a71f9c20b1129a1f37",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-881a52dbb90c98c0a998",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-88cb00b11deb8b72b10f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-88d0fc739a63092f892a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-890886deeb789d6cef6d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-89d00c293ace4efc3891",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-89d07e125f5449fa652a",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«робив антисемітські висловлювання» is a calque of 'made remarks'; more natural: «допускав антисемітські висловлювання»."
+      ]
+    },
+    {
+      "id": "OPEN-8abeeb0bd0937548446c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8acd8f4a1972c5bca001",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8ad17ee474bc9787adc3",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Awkward question with the interrogative at the very end («…відмовившись від чого?»); rephrase so the question word comes first."
+      ]
+    },
+    {
+      "id": "OPEN-8af8c5efa6f2b3c4211b",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: ambiguous key. Swee'Pea is the baby left on Popeye's doorstep and raised by Popeye as his ward/adopted son, so o2 'Popeye's ward' is defensible as an answer to 'Who was Sweet Pea?'; the key o1 'It is never revealed' only fits a question about his biological parents."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-8b06ac33daa8e0411a79",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8b96f9d33a0459f6eb42",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8bab01181e4b25b42443",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4 «Вона залишається Міс Америка довічно» is grammatically shaky (predicate after «залишається» wants the instrumental) and inconsistent with the prompt's «Міс Америка» in quotes."
+      ]
+    },
+    {
+      "id": "OPEN-8beb6b1feefb3d52bdb2",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«пізнє вечірнє ток-шоу» is a clumsy calque of 'late-night talk show'; use «нічне ток-шоу»."
+      ]
+    },
+    {
+      "id": "OPEN-8c6ffaf0753edcc0a981",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«що вийшли 1997 і 2001 року»: with two years the noun should be plural («у 1997 і 2001 роках»)."
+      ]
+    },
+    {
+      "id": "OPEN-8c8ca959c42e7d719000",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8d7564c4795fb72bf70e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8d8bc76d0fb6d9b484f7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8d900d27750aaa1ad139",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8da4dd0f2f6a6c68a382",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8decadbbae2a048d3c38",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8e6e1b4d3a046e5b12d5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8e91dcda5da878dc7b8f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8f2cf4213e4c94b32bb4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8f5447bbbce8eedceca2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8fbc33157b3b01302bf5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9016633978345fe94ed5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-903cd6437ea97fdbe781",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-908fd2c1877ee2ac46de",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the prompt (EN and PL) names no person ('he'), so the question cannot be answered on its own in the game; the record needs the subject restored from the source (probably Tom Cruise, not verified) or quarantine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-9123b01dd3e380efaec7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-91ad33ddc5475d7999b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-91fdffaec664fa244fef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9200a810b6438799c2b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-92137d241a32dc994bbb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9216bfd801c3793c7218",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9229b6f8e32293e8268a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-925646c882e0a3211b67",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: more than one right answer: Tom Hanks's younger brother Jim Hanks is an actor, and Michael Douglas's younger half-brother Eric Douglas was an actor; only Nicolas Cage (older brothers) is clearly wrong. Translator's note is right."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-927b7b216c489a01f948",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-931840db3750b5c5efad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-936a0e623dccf3fe83b4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-940a0cd8351c08e45a96",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9427da8b50cdc2a2df5d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4 «яка виглядала як нещасний випадок» is a calque («виглядати як»); natural Ukrainian: «що скидалася на нещасний випадок»."
+      ]
+    },
+    {
+      "id": "OPEN-94529c3714756c79afee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-948e81e036084a35a549",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-95149e9d36115e28da5c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9516cd19cf43e39f181f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-96180fc3c11b20519474",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Al Shean's partner in 'Gallagher and Shean' was Ed Gallagher, not 'Al Gallagher'; the prompt states a false name (the key Al Shean is right)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-9645983173dc51b6ed47",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-965159f41568f17b401d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4 «при денному світлі» is a calque; normative Ukrainian is «за денного світла»."
+      ]
+    },
+    {
+      "id": "OPEN-965af2942555a3447938",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-96fb445cd62adea9c34b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9701d233c56799b50be5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-981a8eed0bb345d9c1d6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9820309226c794a3db24",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o3 «у класах спеціальної освіти» is a literal calque of 'special education classes'; more natural: «у спеціальних класах»."
+      ]
+    },
+    {
+      "id": "OPEN-984d9efac99c74f72537",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-984eeaed79cb0237be24",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-989cc95ffe4c72c99ed1",
+      "verdict": "ok"
+    }
+  ]
+}

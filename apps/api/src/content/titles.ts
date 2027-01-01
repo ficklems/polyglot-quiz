@@ -133,8 +133,16 @@ export function titleCandidates(records: readonly QuestionRecord[]): TitleCandid
       const before = prompt.slice(Math.max(0, m.index - 45), m.index);
       if (NOT_A_TITLE.test(before.slice(-20))) continue;
       const kinds = kindsIn(before);
-      // Without a word like "film" or "novel" only literature and screen categories count.
-      if (kinds.length === 0 && record.category === 'pop_culture') continue;
+      // Without a word like "film" or "novel" only literature and screen categories count, and
+      // pop culture when the Polish keeps the same quoted name (a title; catchphrases get
+      // translated).
+      if (
+        kinds.length === 0 &&
+        record.category === 'pop_culture' &&
+        !quotedInPolish(record, m[1]!)
+      ) {
+        continue;
+      }
       const years = [...before.matchAll(/\b(1[89]\d\d|20\d\d)\b/g)].map((y) => Number(y[1]));
       add(m[1]!, kinds, years, record.id);
     }
@@ -146,6 +154,11 @@ export function titleCandidates(records: readonly QuestionRecord[]): TitleCandid
     }
   }
   return [...byTitle.values()].sort((a, b) => a.title.localeCompare(b.title));
+}
+
+function quotedInPolish(record: QuestionRecord, span: string): boolean {
+  const pl = record.localizations.pl?.prompt ?? '';
+  return [...pl.matchAll(/["“„«]([^"“”»]{2,80})["”»]/g)].some((m) => m[1]!.trim() === span.trim());
 }
 
 /** Wikidata classes a work of each kind is an instance of. */

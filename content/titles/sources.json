@@ -1,11 +1,11 @@
 {
   "imdb": {
     "dataset": "https://datasets.imdbws.com/title.akas.tsv.gz",
-    "works": 1752,
-    "withLocalTitles": 1513
+    "works": 1794,
+    "withLocalTitles": 1541
   },
   "kinoteatr": {
-    "pages": 79,
+    "pages": 80,
     "errors": 0
   },
   "filmwebFormat": "https://www.filmweb.pl/film?Id=$1"

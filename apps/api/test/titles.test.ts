@@ -133,6 +133,17 @@ describe('titleCandidates', () => {
     expect(books).toEqual([]);
   });
 
+  it('takes a pop-culture quote with no word like "film" only when the Polish keeps it', () => {
+    const show = question('Q1', 'Who hosted "The Red Skelton Show"?', ['A', 'B'], 'pop_culture');
+    const phrase = question('Q2', 'Who said "You talkin\' to me?"', ['A', 'B'], 'pop_culture');
+    phrase.localizations.pl = {
+      ...phrase.localizations.pl,
+      prompt: 'Kto powiedział „Do mnie mówisz?”',
+    };
+
+    expect(titleCandidates([show, phrase]).map((c) => c.title)).toEqual(['The Red Skelton Show']);
+  });
+
   it('only reads film, literature and pop culture categories', () => {
     expect(titleCandidates([question('Q1', 'The film "Up"?', ['A'], 'science')])).toEqual([]);
   });

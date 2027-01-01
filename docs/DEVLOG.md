@@ -4,6 +4,35 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2026-12-31 · Pop Culture in Ukrainian (branch `feat/pop-001`)
+
+### Done
+
+- **593 Pop Culture questions translated** (`content/translations/uk/pop-001.jsonl`, `checked`).
+  Ukrainian had only 4 playable questions in this category. 7 were skipped: lyric puzzles and
+  options that differ only in English spelling.
+- **Independent review** (three agents, owner's rules): 527 ok, 39 fixed (names, calques,
+  titles), 27 source defects quarantined (BUG-002). 25 of them were confirmed by an independent
+  fact check, for example the Joker first appeared in Batman #1. The other 2 were found by the
+  reviewer and confirmed by the coordinator (Ric Flair wrestled after 2008; «Shot in the Heart»
+  is from 1994).
+- **Titles:** a pop-culture quote with no word like "film" counts as a title when the Polish
+  keeps the same quote; catchphrases get translated. That added 84 entries. An agent decided
+  them: 42 works got Ukrainian titles, 42 are not works (nicknames, awards, bands, games). Comic
+  periodicals stay in the original, as their issues already do.
+- **content-full:**
+  - a declined Ukrainian title counts («фанатом «Зоряного шляху»»);
+  - quarantined records are not checked for titles;
+  - 15 names and works the title list does not hold yet are listed as exceptions.
+- Sample **S-009** (25 rows) waits for the owner. Translator notes:
+  `docs/content-review/pop-001-notes.md`.
+
+### Next
+
+- The rest of Pop Culture (~400 questions), then more film questions (film-002).
+
+---
+
 ## 2026-12-31 · Film, series and book titles in Ukrainian (branch `feat/titles-ukrainian`)
 
 ### Done
