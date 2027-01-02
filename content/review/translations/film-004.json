@@ -1,0 +1,860 @@
+{
+  "file": "content/translations/uk/film-004.jsonl",
+  "reviewer": "Independent Claude agents (fresh context), three parts, plus an independent fact check of the SOURCE FACT rows",
+  "checklist": "docs/content-review/TRANSLATION_REVIEW_CHECKLIST.md + owner's rules of 2026-12-31 (titles in Ukrainian, rappers and DJs in Latin)",
+  "reviewedAt": "2027-01-02",
+  "rows": [
+    {
+      "id": "OPEN-deacc4aeda1bab763c1e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dec29efa0c2640fe6de4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dfbe45c74619d4fd56f6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dfc238d4acdab2d80378",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dfcd119b26a00d064b48",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dfe02dc73d84731c65e3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dfe704d9bb7613c1fb53",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e007d21002e9004d3a1c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e01ce840333c3fdf158d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e021e87d9ea8711a4d5c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o2: «Армійський полковник» is a calque of \"Army Col.\"; natural Ukrainian puts the service after the rank: «Полковник армії США Джеймс Мосс»."
+      ]
+    },
+    {
+      "id": "OPEN-e02f65cd2412fe62ccde",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e0326cd967695a0a8ddc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e0aa3179ff353d6bd364",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e0d16f25ab5fdf2c70fe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e11b8a30da8f30a991be",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o2: euphony, between consonants the preposition is «із»: «художник із костюмів» (also the established term)."
+      ]
+    },
+    {
+      "id": "OPEN-e124a36c26d0e475d291",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e12c85a817789d3ae1f7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e12ed281fa199ee9a3ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e185d4b6396050ec6d5d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e1b08f432f2c48d3bdde",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e1cdfb3b0f0923d0e48b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e1e7a5b76bb5872b0838",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e1e8e4c0c5e8782a317b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e24702938af09bf36424",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e2e8465af5cd851544e4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e2ebabbef4377db5dc79",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e2f165c2a7c63c5da0e3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e30f906af3776e40496c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Place name: Ukrainian Wikipedia writes Chisholm (Minnesota) as «Чисголм», not «Чізголм».",
+        "\"Late night walk\" is «пізно вночі»; «пізно ввечері» means late in the evening."
+      ]
+    },
+    {
+      "id": "OPEN-e366a9ff1b845ba62573",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e3682d92a833852844b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e3ea266f9270bac95104",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the keyed answer o1 (\"They are all in The Bronx\", i.e. buried at Woodlawn Cemetery) is false for Ira Gershwin, who is interred in the Gershwin family mausoleum at Westchester Hills Cemetery, Hastings-on-Hudson (Westchester County), not in the Bronx. No wording can fix it; quarantine. (Side notes: only Oscar Hammerstein I is at Woodlawn, Oscar Hammerstein II is at Ferncliff; \"Harold Nichols\" is Harold Nicholas.) The Ukrainian translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-e3ebb9c3eda26005b5f3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e43c10504a4dac010aef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e43f5ed69bbcb95842b6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e45460a5afd23e08d715",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e4903972fd4ea7e80030",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e4a21d13ad35544af32f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e53b437171a88f4f3e15",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e58b0c29fe5c074bf2bc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e58cd7193c1529744ba4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e597d798bd3a743236ab",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e5c1e1c10dd90778f45c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e5d75ee802f99b236acc",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o2: «Даррил» is a Russian-style rendering of Darryl; Ukrainian transcription gives English [æ] as «е» and «і» in people's names (Правопис 2019 § 129): «Дерріл Строберрі» (no Ukrainian Wikipedia article to follow)."
+      ]
+    },
+    {
+      "id": "OPEN-e5fd960e2aa240cfe05f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e61ad39e82f2b171260d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e635126dd6c7b8b20b10",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e66bcfd814eb1e82a8d3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e68f42d5b756b8ed92f3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e69fa1d3ee6eeef298ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e6ca14cac817565301b3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e6eda4f84b99e5d740a9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e6f0a6c33c7acdfd5ee1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e70c971e10f32d755452",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e71925399e65c184efbd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e71fc112eb54831acdb8",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Archive misspelling «Cibo Mato» corrected to the band's name «Cibo Matto» (translator; the reviewer agreed)."
+      ]
+    },
+    {
+      "id": "OPEN-e724786a0c6b81d74fa8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e74b67b0f1d7b7b97794",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e77c5261fc8c78e5ed6d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e7df8f6e457b1c75f61c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e7e2a3630957350d7100",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e7e68ac8479edfd69c9f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e7f99e7284aaa5ce5ab6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e7ffd8c6ba3431fce58d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e8263cf0857f32420b77",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o2: Ukrainian Wikipedia writes Madero's first name «Франсіско» (article «Франсіско Ігнасіо Мадеро»), not «Франсиско». The middle name «Індалесіо» follows the English variant and can stay."
+      ]
+    },
+    {
+      "id": "OPEN-e8cc6126e88c53925188",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e922d3b88f8629ca94ec",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "o1: spelling. Ukrainian writes «Абісинія» (dictionary form and Ukrainian Wikipedia article title); «Абіссінія» follows the Russian spelling."
+      ]
+    },
+    {
+      "id": "OPEN-e938f0829f6343438de1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e93c1bd45cd38e81eb9b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e9602cc825371548d20b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-e967cb2eefc13f9252c0",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o1: Pat Sajak has no Ukrainian Wikipedia article, so his name is transcribed by pronunciation: /ˈseɪdʒæk/ (SAY-jak) gives «Сейджак», not «Саджак»."
+      ]
+    },
+    {
+      "id": "OPEN-e99a5da53c9d297891df",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ea24f0e526397f2a1d21",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eb16b5e74972236eba3f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eb64c5e109064dd57dd3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eb882a5db57d71a792c7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eb8c4e96c5bf7755db8a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eb975080da41342fbaa2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eba2dead601f102f06bb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ebad0efc21965da98f94",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ebae861b2deb9bd8fd4f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ebd112f94a33ca9acaff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ebd8856ceecaaa70dbd9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ec25615352b45bc2d88d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ec44bfa0613696bd9c88",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ec581933fd54eb8a1c76",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ec5fa257949a6dd9c2b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ec9d66e6c698f9270083",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ec9da468d469fb489c42",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Children of the Corn III: Urban Harvest (1995) is not based on a Stephen King novel. The series comes from his short story \"Children of the Corn\" (collection Night Shift), and the third film only reuses its premise. The key (o1) is unaffected, and the translator's SOURCE FACT note is confirmed. The Ukrainian «за романом» repeats the error. If the owner keeps the record, «за мотивами оповідання Стівена Кінга» would be accurate. The rest of the translation is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-ecf9ae91761fb0559f5e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ed20f2e3b809b7bae1e3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ed3ea45bac210a9ef240",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ed45a81618303b0c7881",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ed567a02e111c0f66694",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-edcccf0d6de8290bd5b2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ee0ad96e7b0da6313168",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ee30ed891e8ab28a18ec",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the film (Fathers' Day, Ivan Reitman, with Robin Williams and Billy Crystal) was released in May 1997, not 1996. Julia Louis-Dreyfus as Carrie Lawrence (key o1) is correct. The translation itself is fine («День батька» matches the checked title and the Ukrainian Wikipedia article)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-ee36250c94af8f131ad0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ee3c2eec16098b0d53b3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ee655df4dd3dcbd4857f",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Roman Holiday was shot in Rome in 1952 and released in August 1953, so \"filmed in 1953\" is wrong. It is also Peck and Hepburn's only film together, so \"first movie\" implies others. The key (o1) is unaffected, and the translator's note is confirmed. The translation itself is fine: «Римські канікули» and «Три монети у фонтані» are the Ukrainian Wikipedia titles, and «Понте Веккйо» matches the Ukrainian Wikipedia spelling of the bridge."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-eeac70654799f9acef17",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eec8ee12dd7688944788",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eed03014c39fd9be9fa6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-eef7350f3b53e67e9675",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f04cf23ac582f160dfd8",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Vada is pronounced /ˈveɪdə/ (VAY-da), so the Ukrainian is «Вейда» (genitive «Вейди»), not «Веда»/«Веди». «Веди» also reads like the imperative of «вести»."
+      ]
+    },
+    {
+      "id": "OPEN-f058763d60878e1f4dd0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f059551cc8c0377555de",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f06a82975b744bec3525",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f0c9fb9ef2fc73011671",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f0ec4218cef5f0973fc0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f105ae1dfd53583c4741",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Character name: Ukrainian Wikipedia has the article «Фібі Галлівел». «Голлівелл» also misrenders the [hæ] of Halliwell. The checked row OPEN-86dc56ec21768275343b (film-002) uses «Фібі Голлівелл» too: align both."
+      ]
+    },
+    {
+      "id": "OPEN-f107251a917d54abf53b",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["o3: euphony. Between two consonants (-ший + Л-) Ukrainian uses «із», not «з»."]
+    },
+    {
+      "id": "OPEN-f1131fdf6cb44ef81f08",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f12f87d6b42a21186965",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f18a02b6371eb6f18bf1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f194e2302626cbba9fc9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f1cb218c4121df412771",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f2047cd593bf1bdd3e30",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The film title is \"Support Your Local Sheriff!\" with an exclamation mark, as in the English prompt. Row OPEN-e8263cf0857f32420b77 keeps it in «Віва Сапата!», so keep it here too: «Підтримай свого місцевого шерифа!».",
+        "\"Character actor\" is usually «характерний актор» in Ukrainian (the Ukrainian Wikipedia term). «Актор-характерник» is tautological and «характерник» also means a Cossack sorcerer."
+      ]
+    },
+    {
+      "id": "OPEN-f22ccee7b2696ae61de2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f269618499aa849df858",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f27588623cb185256f88",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f2ac2bb2bc975fc041e3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f2b67cb3cfeb0c5cd5f0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f2c4570474527fe63771",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f2d14874774c998b7da7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f335187c17850673593c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "The bracket «(як у дрібних правопорушеннях)» is clumsy and reads oddly («як у» = 'as in'). Better to name the charges as misdemeanours directly. «напав із ключкою … на автомобіль» also sounds forced; «накинувся з ключкою для гольфу на автомобіль» reads more naturally."
+      ]
+    },
+    {
+      "id": "OPEN-f339bd93c5627e6eb4af",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name: Ukrainian Wikipedia titles the article «Ута Гаґен» (with ґ). Under the owner's rule, ґ is used in people's names where Ukrainian Wikipedia uses it."
+      ]
+    },
+    {
+      "id": "OPEN-f33be630f66f42ccc538",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f346c1b6e271dccbabdc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f359b0396bbedf74b72f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f368a18450e14ba56420",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f37ad490a8f7fe332fe5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f37b0225b0c898abe37d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f3815b3ccbb6baf1f6ed",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o2: the note says the characters follow Ukrainian Wikipedia, which titles the Oz character «Лиха Відьма Заходу», not «Зла Відьма Заходу». Use the same source as for the two queens."
+      ]
+    },
+    {
+      "id": "OPEN-f3a7530fb497fc495724",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f3fa322d10954a2932b9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f4011365336e6717a36f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f4287c22942c0da311ce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f42db56d64d1c43a7883",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f42f955877bb90846be8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f43d0d956ad97d52be81",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f4794f24db6d1e38d114",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f494c85c4afc38115dae",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f4a3353dcaf5f64b49c1",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«заснований на історії» is a calque of 'based on' («заснований» means 'founded'). «створений на основі» is the natural phrase, as in the earlier «знятому за мотивами» fix."
+      ]
+    },
+    {
+      "id": "OPEN-f4c0e6e75b9fd3b63b72",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f4d434b75309b3d055b6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f4f80b78cfa1a1556a7a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f5280b7675e956a3fa5c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f53f71c1c82988ccd8b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f5788fb1b623b60880a2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f60a893defd01cea5976",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f6464149b27b78e11208",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f66855d02cc97720fd64",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f6afda1de9fd5de12842",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f6b91fced78afe489e29",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f6c3530eecbbd481c7d8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f7076b259833d57ee285",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f70a420fe332b3a76974",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f7247999d563ede4316f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f7347109ad2dca12b1e4",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«студента … за обміном»: Michael Carrington is a high-school exchange pupil at Rydell High (Polish «ucznia»). In Ukrainian «студент» means a university student, so «школяра» is more accurate.",
+        "«бо їй потрібен» changes 'by saying she needs' into a plain cause. «заявивши, що їй потрібен» keeps the meaning."
+      ]
+    },
+    {
+      "id": "OPEN-f74dca53c50797480d07",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Яку найбільшу кількість персонажів …» is heavy and bureaucratic. «Скільки найбільше персонажів …» is the natural quiz wording."
+      ]
+    },
+    {
+      "id": "OPEN-f77adbfeea302522f467",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f7dc8c2a1499aac549fd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f7ddf7f25eacb00a10af",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f7eac0152ee594ed63ff",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "Euphony: «Фонда і Джон» has «і» between a vowel and a consonant, so it should be «й».",
+        "Note: the translator's doubt (that Holbrook toured in a one-man show about Lincoln, as opposed to Mark Twain) could not be confirmed or refuted here. Lincoln is the only option that fits the other clues, so it is not marked SOURCE FACT."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-f83e5a26bb86744259d3",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Giveaway: the approved title «Польовий шпиталь» says 'hospital' outright, so «Лікарі» becomes obvious. The English 'MASH' is only an acronym, so the Ukrainian reveals more than the source does (checklist item 6). The guide allows the original title where the Ukrainian would break the question, and Ukrainian Wikipedia titles the film «M*A*S*H». Owner or coordinator call: keep «M*A*S*H» here with a note, or accept the easier question."
+      ]
+    },
+    {
+      "id": "OPEN-f842590e65851e2b12d7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f845bd8be37fdffd1005",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f8533fbdf1222bc09695",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f8556a5e6736a0f6427b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f85f5dc84afd2446aa1e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f86e2870bf6eda983076",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«голосом маленької дівчинки зазначено Джун Форей» uses the instrumental case clumsily, a calque of 'credited as the voice'. «озвучення … приписано Джун Форей» says 'is credited with voicing' naturally; «виконала» avoids repeating «озвучила»."
+      ]
+    },
+    {
+      "id": "OPEN-f89810a371fada34ae0e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f8c4e27e5c93f3c89913",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f8f5e55bb86820dac7ee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f903350c40e438e2ed3b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f946ab4ce4e1c21e0639",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f97705fda2262416b2f9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f978e9029ca6dd40cc4b",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Euphony: «Фінеаса і Ферба» has «і» between a vowel and a consonant, so it should be «й». The title form «Фінеас і Ферб» is fine as it is."
+      ]
+    },
+    {
+      "id": "OPEN-f98bfb455f98ad3a95cb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f9f520223777444fb17d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-f9f87d6d132b5c4b6b4c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fa03185417f4059c07f3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fa698181bd92d5777062",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-fa87aa8e5d5ddf2fb13d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o1: «носить … макіяж» is an anglicism ('wear makeup'). «У неї кричущий макіяж і одяг» is natural and matches o2/o4 («У неї …»).",
+        "Name: Ukrainian Wikipedia titles the article on Drew Carey «Дру Кері». The prompt («Дрю», «Шоу Дрю Кері») follows the checked titles.json entry «Шоу Дрю Кері», so the two rules conflict. The suggestion uses «Дру», but it needs a matching titles decision (decisions.json); otherwise keep «Дрю» in both places."
+      ]
+    }
+  ]
+}

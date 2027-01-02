@@ -211,6 +211,18 @@ Flagged by translators and confirmed by an independent fact check or the indepen
 | `OPEN-ddcdbce62e371da6cae4` | False fact in the prompt: Super Smash Bros. Melee has no '10-Minute Melee' (its Multi-Man Melee modes are 10-Man, 100-Man, 3-Minute, 15-Minute, Endles |
 | `OPEN-de61c4e5c9d271efa1e4` | Wrong answer key: In season 4, episode 1 'Walk, Man' (2001), Carrie and Doug hire the professional dog walker Holly Shumpert (Nicole Sullivan) to take |
 
+### Found in the film-004 batch (2027-01-02)
+
+Flagged by translators and confirmed by an independent fact check (one found by the reviewer and confirmed by the coordinator):
+
+| Record                      | Problem                                                                                                                                                |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `OPEN-e3ea266f9270bac95104` | Options do not answer the question: No option is true of everyone listed. The list is notable burials at Woodlawn Cemetery in the Bronx (Ellington, th |
+| `OPEN-ec9da468d469fb489c42` | False fact in the prompt: Children of the Corn III: Urban Harvest (1995) is a sequel in the series drawn from Stephen King's short story 'Children of  |
+| `OPEN-ee30ed891e8ab28a18ec` | False fact in the prompt: the film (Fathers' Day, Ivan Reitman, with Robin Williams and Billy Crystal) was released in May 1997, not 1996. Julia Louis |
+| `OPEN-ee655df4dd3dcbd4857f` | False fact in the prompt: Roman Holiday was shot on location in Rome (and Cinecitta) in summer 1952 and released in August 1953, so 'filmed in 1953' i |
+| `OPEN-f7eac0152ee594ed63ff` | False fact in the prompt: Holbrook's touring one-man show was Mark Twain Tonight! (from 1954, about Mark Twain); no touring one-man Lincoln show is re |
+
 ## Evidence
 
 Reviewer findings with the reasoning: `content/review/translations/music-001.json`

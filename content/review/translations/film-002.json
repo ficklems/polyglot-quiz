@@ -2414,7 +2414,11 @@
     },
     {
       "id": "OPEN-86dc56ec21768275343b",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-004 review (2027-01-02): «Фібі Голлівелл» → «Фібі Галлівел»."
+      ]
     },
     {
       "id": "OPEN-86dfebe64b6c881d0c28",
