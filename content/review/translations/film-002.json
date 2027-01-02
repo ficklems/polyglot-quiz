@@ -1,0 +1,2548 @@
+{
+  "file": "content/translations/uk/film-002.jsonl",
+  "reviewer": "Independent Claude agents (fresh context), three parts, plus an independent fact check of the SOURCE FACT rows",
+  "checklist": "docs/content-review/TRANSLATION_REVIEW_CHECKLIST.md + owner's rules of 2026-12-31 (titles in Ukrainian, rappers and DJs in Latin)",
+  "reviewedAt": "2027-01-01",
+  "rows": [
+    {
+      "id": "OPEN-1068b7b8f04097a1a277",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o1: 'Pauley' has a single l and no Ukrainian Wikipedia article: «Полі Перретт» («Поллі» reads as Polly).",
+        "o3: Ukrainian Wikipedia writes «Коте де Пабло»."
+      ]
+    },
+    {
+      "id": "OPEN-39b670fadf1474932da5",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Seth Rogen: Ukrainian Wikipedia writes «Сет Роґен» (ґ in a person's name where uk.wiki uses it)."
+      ]
+    },
+    {
+      "id": "OPEN-4275a3e36ea11d362d38",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-42eb2c661d56866595df",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-42f69188a77d5812f1f4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-42fbfe8eb3a47082cad6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-43076b138b061143aca8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-431a1e3f9c76d96954ce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-435c9ad6012ba6fb610e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-437a847f66e707314e4e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-438c87cdaa9d02b39752",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4397bcc8043a2603dc96",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["o4: Ukrainian Wikipedia writes «Гізер Грем», not «Гезер Грем»."]
+    },
+    {
+      "id": "OPEN-43a5b1cbdabcba6d1248",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4423461d77663f7a0c13",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-444bb5db6aaa94ad0f61",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4470fc9cc21917be1c5b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4493aefd26770a39c4ca",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«в одне певне свято» is clumsy; the English says the film follows the lives of the characters on one holiday (PL «podczas jednego ze świąt»)."
+      ]
+    },
+    {
+      "id": "OPEN-451ea8e46e72e38ffbea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4524cb03118f4e43cde3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-45556999058bd726496b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-45683e5684f00a8de469",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-458d7d050b324599ac0a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-459165faa951ca726af9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-45bc4a644502603cd802",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-45c0a19947deec764b43",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["Ukrainian Wikipedia writes «Роберт Альтман», not «Роберт Олтмен»."]
+    },
+    {
+      "id": "OPEN-45db5463b84dae41681c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-45dfab1652e0b600e803",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-469aa560b1a2d855eb09",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-469d96dc4c3ad89d5c16",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-46a79c4bc38d7ac8b340",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-46d05036348dfe2b4efa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-46f968be73c89d267190",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-46fce92b4163a4f8104c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-470874d8abaf21c52ba1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-471b3dadff2abf9c1365",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-47241e2c7fc1723017a0",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o3: Ukrainian Wikipedia names the actor «Джеймс Стюарт» (article «Джеймс Стюарт (актор)»); «Джиммі» is only his nickname."
+      ]
+    },
+    {
+      "id": "OPEN-47302a6cfd5d54e8369c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-476249ed1e3f39aa4a6e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4784f956699cb8a631e2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-478a385d501cfe2bcf1b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-47bea44e4c9cf1729744",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["o1: Ukrainian Wikipedia writes «Чарльз Фляйшер»."]
+    },
+    {
+      "id": "OPEN-47c005323d2d91f25664",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4803c9acd1c572cb80d6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4815c7b5755a3577688d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-485c4f86bd517b8a64d3",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["Michael Palin: Ukrainian Wikipedia writes «Майкл Пелін», not «Пейлін»."]
+    },
+    {
+      "id": "OPEN-486913148b317149ec1e",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4: «заявах до коледжу» is a calque of 'college applications'; Ukrainian says «заява на вступ»."
+      ]
+    },
+    {
+      "id": "OPEN-48bcd048dccc85922954",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-492d525e01d2fb73f668",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4940c6ea267f87cc2bdc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-49aac6a31819faf3ad6c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["o3: Ukrainian Wikipedia writes «Клаудія Кардінале», not «Кардинале»."]
+    },
+    {
+      "id": "OPEN-49b75bd3726b817fcffa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-49b82b34756155cc665f",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Title: the reviewed title's note says the question keeps the '!' («Аероплан!»), as in the English 'Airplane!'.",
+        "McCroskey: Mc + C gives double к, «Маккроскі» (cf. «Маккартні»).",
+        "«не був залежний» → normative instrumental «не був залежним»."
+      ]
+    },
+    {
+      "id": "OPEN-49c95aa5f39d5e081d20",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-49e78ac61340c10e3794",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4a84be159f40def56483",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4a872e55a134459133ca",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4b5a0b017eea1cc1518b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4b6739a93a8a703096c4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4b85cde4f24f68c924e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4b9eb14b821c59d7aa1f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4beb708c26132aff109a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4bfb674f37041764a063",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4c3c8c046ac2b3caac08",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4c5299d630fb41bc3e6c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4c5b01b62a8e87887bd9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4c735302a161e6678700",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4c81c3647a5dbdd359c5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4c927a6c359829d583a9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4caaddabb54b669155b4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4ccb45e384cd7b6ac3a7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4ccd61d622f562d74f3c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["o4: Ukrainian Wikipedia writes «Браян Де Пальма» (capital Д)."]
+    },
+    {
+      "id": "OPEN-4ceb31349dd36a4ad4d6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4d2a8304120c3137de12",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4d724b0dd85e645a4410",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4d8760b4e165fdaaa908",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4d97e24395ce39517c8d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4db809841ef39f98ce9c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["o1: Ukrainian Wikipedia writes «Міт Лоф», not «Міт Лоуф»."]
+    },
+    {
+      "id": "OPEN-4df2fe5da55d869e13f3",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o3: Ukrainian Wikipedia writes «Марвін Ґей» (ґ allowed in a person's name where uk.wiki uses it; it also avoids reading «Гей» as a common word)."
+      ]
+    },
+    {
+      "id": "OPEN-4dfb95db0c8fad9a1820",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4e031d6d120a3ac43656",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4e4c1338f6ffd2dc8d3e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4e4db106d1e05690331c",
+      "verdict": "ok",
+      "problems": [
+        "Will Smith is also a rapper (The Fresh Prince; Grammy rap awards), so under the owner's rule of 2026-12-31 (rappers' names stay as in English) he would be «Will Smith». The translator kept «Вілл Сміт» for consistency with earlier batches: needs one decision for the whole dataset."
+      ],
+      "note": "Finding dismissed: Kept «Вілл Сміт»: in film and TV questions Will Smith appears as an actor, and the owner's rule writes actors in Cyrillic; the rappers rule (original names) covers rap stage names. Same form as the earlier batches."
+    },
+    {
+      "id": "OPEN-4e579122ae15954526dd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4e777c52010183213c2e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4e9761e19b83ab6eb205",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4eaf389e6ad8cdc6226e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4f2202da057ea6c3f213",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4f64ab539292561e06a4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4f7728eb501d7f6039f6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4f8e582ada068842ea5d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4fa5c2a74275955fe984",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4fba241f5bbcb6252e7a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4fbc6e1d3ab317e2932b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4fdc1b8accae5056628f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-507e381b349de03e2674",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5088c544ade5caa3a2c3",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Title «…Священний Ґрааль»: the owner's rule allows ґ only in people's names; «Грааль» (as in uk.wiki «Святий Грааль»). The approved entry in content/titles/titles.json has the same ґ and should be corrected there too."
+      ]
+    },
+    {
+      "id": "OPEN-509203927f9ec174435a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-50e570e874607d378ac1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-50f504bc69dd86733475",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["Ukrainian Wikipedia writes «Майкл Джей Фокс», not «Майкл Дж. Фокс»."]
+    },
+    {
+      "id": "OPEN-512bed82d64adabe4a29",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o3/o4 are in the accusative («Обох», «Жодного з них») while o1/o2 are nominative; options stand alone in the nominative (PL «Obaj», «Żaden z nich»)."
+      ]
+    },
+    {
+      "id": "OPEN-51477e38c14b5b671be6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-51895ddfcac4c88f1fdf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5193c42f35232663a0d3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-51a2212ac25a223a2040",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the key 'True' is outdated. The West Wing won 26 Emmys (a drama record shared with Hill Street Blues), but Game of Thrones later won more Emmys and nominations than any other drama (59 wins), so the statement is false today. Quarantine; the Ukrainian wording itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-51ab1021b3d476811f51",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-51c48ebaf065475572dc",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["Ukrainian Wikipedia writes «Ровен Аткінсон», not «Роуен»."]
+    },
+    {
+      "id": "OPEN-51cf33436cbccfc1590b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-51e010a755e638ef60ea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5254ce30b101fabfd6af",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-52cfd5c6ec8e5f526374",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-532de6de10a8d8648f14",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-53368c57bd41dc76aaa2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-53630ccab95cd9c60cb8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-537bcf9a16a338438b35",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-53821d21adb0fa155426",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-539d9c3a3b3b5aa14ec1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-53a0ae72e618daa95841",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Charlton Heston was born on 4 October 1923, not 1924 (died 5 April 2008 aged 84); the prompt states a false date. The answer and the NRA presidency (1998–2003) are right. Quarantine or correct the English year."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-53abe2be5e89edd35e5b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-53c62d8ffc4a676109cc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-53dd20a0dca984ab3946",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-54031135961ac4bbb711",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5407ec71855da346238b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-543647c287e1796eb81e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-54458711ff4e100069ec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5460ecb62b17fb8bd94d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-547ba1a0fb559b3bec60",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-547beda356d34233297d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-54a1b199d47efdd1a026",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["o4: Ukrainian Wikipedia writes «Сюзанн Плешетт», not «Сюзанна»."]
+    },
+    {
+      "id": "OPEN-54be7920338126b9ae06",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-54bf2b297db5bcc05038",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-555a8793f50a6bf475ae",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-55c5d9681d0a1cb773aa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-55c6d7eedeb3ffd42e4c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-55fa7aec3cf269827d2d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-55fdf54df6303c436f48",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-561f8013b5b93b15de2a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5626343cbe0ab4783c7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56493b794b9bf7a1d5f1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56544a1bb5401578a7be",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["«закрити угоду» is a calque of 'close a deal'; Ukrainian «укласти угоду»."]
+    },
+    {
+      "id": "OPEN-5670cc9c41e863463b83",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5672f3f0cf8e4b8d4361",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56794f469cfe415383e0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-568753df80ffaa187e7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56ae8e7723be1e7c1fa7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56b7c580b4578d47339f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56d2e57277f1b4326f6b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56e12a054396c427db35",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56ff0638e22fcc641c0c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Ukrainian Wikipedia spells the place «Літтл-Біггорн» (article «Битва при Літтл-Біггорн»), not «Літл-»."
+      ]
+    },
+    {
+      "id": "OPEN-5719ec369ccfc711d5f9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-574edd1a054b9882a36a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-574fb7f85b7bd896a8f5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5778eeead950630dd724",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Title «…Священний Ґрааль»: the owner's rule allows ґ only in people's names; «Грааль». The approved entry in content/titles/titles.json should be corrected too."
+      ]
+    },
+    {
+      "id": "OPEN-5789003ebaa64822e345",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5789bf0f01c294d3847e",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«з 1969 по 1972 рік»: normative Ukrainian is «з 1969 до 1972 року» or «у 1969–1972 роках»."
+      ]
+    },
+    {
+      "id": "OPEN-57a17e3d3755a8142091",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-57ccc9d987ac79b4258b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-57e578618019dfa43836",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-58085e25a84f828f64ee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-58106cc260f0b6fa38d9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5833af4f6a5f5cb6f9fa",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4: «Темплському університеті» is an unusual adjective form; the usual Ukrainian name is «Університет Темпл»."
+      ]
+    },
+    {
+      "id": "OPEN-5851079e850330a16859",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-585dea71dd3f68ba1029",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-585e689bc7de6fcda51a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-587e3a81cd7accc4db2a",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«у фільмі … грає в трейлері» reads as the film's trailer; the translator's note says it is the trailer home, so make it explicit («будинок-трейлер»).",
+        "Euphony: «із неї й читають»; «читають на неї реп» → «читають на її мелодію власний реп»."
+      ]
+    },
+    {
+      "id": "OPEN-58a546890574e09446c2",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«як найгірший актор 1994 року» suggests the films of 1994 (that Razzie, given in 1995, went to Kevin Costner); the English means the award given in 1994 (for 1993 films)."
+      ]
+    },
+    {
+      "id": "OPEN-58d3e2fc0cec46185d19",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5931cfb797788d521bb1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-595c09117cb00aaaf6da",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-595dff94d73767d17028",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-59694776518bd3e04c48",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-596c57c726e1ce33170c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-59c6627e23d55f03154e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-59cb4748b271a2e2eb85",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-59dc3c201b23d4e28352",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-59e4d00841aa481d0676",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-59ed3eee0703e650d018",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5a308e3f5f8afe434958",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5a3aff2630c0099ba3e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5a56e9908434a1ed0a86",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Names aligned with the Ukrainian Wikipedia article titles (Аль Пачино, Меттью Перрі, Марвін Ґей …)."
+      ]
+    },
+    {
+      "id": "OPEN-5a8f60d15e72d720be6f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5a936a0c1275fbdb825d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«писав надприродні оповідання» says the stories themselves are supernatural; 'supernatural tales' are «оповідання про надприродне».",
+        "«прогресив-рок-гурту» is an awkward compound; natural: «гурту прогресивного року»."
+      ]
+    },
+    {
+      "id": "OPEN-5a992317941a8df6ea1d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5aae1b822e21c16acf44",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o1 «Від природних причин» is a calque of 'died of natural causes'; the Ukrainian answer to «Як помер…?» is «Природною смертю»."
+      ]
+    },
+    {
+      "id": "OPEN-5af283cec3f9fad8e7c0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5b44af780a6966dff21f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5b5a47eef523f73e7ba6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5b6f3dc662f0e74dcec9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5b83d4e8f1c8a335af0f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5b883ea11df6cd772433",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5bbce929d6593425dfab",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5bbd1ce1ac9e3310077a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5bc6516c7b9b7e512d9a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5bc7154fa0a34fd66503",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5bcc9cf170564d7290a4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5c56d114bec28b54f992",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5c66223dc2eb5f70d4da",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5c6fc65367b418d954b7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5ce2a0f91001ec73b383",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5d09979e15e5147dee50",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5d17ba5c7c78e538e514",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5d1b4117050e96dfc5c1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5d1c1e6b7fac19cda963",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5d3507e82274de07799b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5d7a9d94200507c1f20d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5db9b1f79fb136be8cc8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5e4755f176bcbd88a2ef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5e4d3b4bef00bdb90fd3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5e578f8ec4ab927c2c4f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5e846e2ef0b24b010904",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5e90f7fe56b8325c9f74",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5ebf7f7bf8c52ef58479",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5f065516f4e01b4343c8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5f09e3b5df575f858eed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5f0e98c3681c6c53e4b8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5f436eb51e16fd6bb2e8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5f577a5f8089bd8b651d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5f65e37df4953b6f6716",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5f6ac239694c6d19e415",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5f763992954a47f4bdaf",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«1997 року … отримав» states he received both awards in 1997; the '1997 Razzie/Oscar' are the awards for films of 1997 (The Postman, L.A. Confidential), presented in March 1998. Tie the year to the films instead."
+      ]
+    },
+    {
+      "id": "OPEN-60109bf97d7182353d91",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o1 «Містер Пінат» is a meaningless transliteration of the Planters mascot, a trademark; brands stay in the original, like Paramount and Coca-Cola in o3/o4."
+      ]
+    },
+    {
+      "id": "OPEN-6030e79b4a4f70feb7c2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-605c0148292a9f8adb38",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-606dcf79cb0988faa707",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6090fc460ac6162048e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-60997f9b54c1c0b35f31",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Names aligned with the Ukrainian Wikipedia article titles (Аль Пачино, Меттью Перрі, Марвін Ґей …)."
+      ]
+    },
+    {
+      "id": "OPEN-609d24b82ccd714a8d5e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-60c38421af67eba7da57",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6100c2550b6b9c27514b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-611fa339ed0783339a21",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-612ed4f4b76252b1ec1d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6138b82decda050d77a8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-613c33d705d5f5b35138",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-614e071b1d0d3f33ebf7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-61681d6e974348126fcc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-616f33bbdf305a1ad4d8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-61b67bc6d2f62d7828fd",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the question has no verifiable answer: which 'characters' count is undefined, and many Family Guy characters wear glasses (Peter, Meg, Mort and Neil Goldman, Carl, Principal Shepherd …), so the key 5 cannot be confirmed and 6 (o3) is at least as defensible. The Ukrainian itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-61ddc4ad9c0178fcb85d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["«Бак Расселл»: Russell is «Рассел» in Ukrainian (Бертран Рассел, Рассел Кроу)."]
+    },
+    {
+      "id": "OPEN-61de3e2bd49b945cc784",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-62172dc706320e6ce3d7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6250cafa878c9d4bfa92",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6264423de30d4af19a68",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-627937e83ae92d499f5d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-62f410244e09a7ae13bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-62f9e560ccb5bf9a40e1",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Names aligned with the Ukrainian Wikipedia article titles (Аль Пачино, Меттью Перрі, Марвін Ґей …)."
+      ]
+    },
+    {
+      "id": "OPEN-632e9c343074fef96319",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-633e13838d940550a4a0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-634635d9b0a5bb6db765",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-635c7525a977a8fe2884",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6378ca4da9e822f8bfea",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: two right answers. MTV launched with music videos («Video Killed the Radio Star»), and music videos are promotional clips, so o3 «Music videos» is as right as the key o1 «Promotional or concert clips» (agree with the translator's note)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-638a9027c25107b705d9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-639356ebc0ee3d343d25",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-63bc30db23e5ba8b37bb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-63eecf7651d46ebe0272",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-642fb9dcac531a82415e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-644f32b109143bd8bf64",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-64ae3c64fc87b21b99c0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-64b97db1359fffc27f67",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-64cb24e4ec39895a3bd5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-64f18533c9f295f96704",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6500a55c9d18c8a82bd4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6501dfd27586c8aefd75",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-654265287b2f7e30cb5e",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«панахида» is an Orthodox requiem; a memorial service in the (Episcopal) Cathedral of St. John the Divine is «поминальна служба».",
+        "«поставив пісню» / «Чия епітафія говорить» are colloquial; more natural: «увімкнув … пісню», «Чия епітафія звучить так»."
+      ]
+    },
+    {
+      "id": "OPEN-654f4e3d5d694fbc0664",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-656ec40b5b730cf2fd0d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6582163f899c95bd6262",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-65a5eb478ac90afeac1b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-65d69ef2f6535b06f56a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-662713599c9c2cf7989d",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: wrong key. The Guano Islands Act was passed and signed on 18 August 1856 under President Franklin Pierce, not Millard Fillmore (in office 1850–1853). Also, no option answers the second half of the question (who played him), and Alexander Hamilton was never President (agree with the translator's note)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-6645bed16db3fe6d2249",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-668683ff569c6cbcd2e8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-66a4c59451bcc2fa1965",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: false statement in the prompt. Phoebe marries Mike Hannigan in season 10 («The One with Phoebe's Wedding», 10x12), not season 9; the key Mike is right, but the prompt states a wrong fact (agree with the translator's note)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-66b9595d75c735e314e8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-66bb9db1958dc55ae08f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-66bc41e76efb0f3debf7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-66e7cd69d38561cc5b82",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«перевдягаються на яку пару»: the standard government is «перевдягатися в кого» (or «ким»); «на кого» is not normative."
+      ]
+    },
+    {
+      "id": "OPEN-67223a5f44bafb6d8e86",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6783b703587f208e9698",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6786add54b75529af439",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-67897655a9a653cb0bca",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-679cebd6cbb07b04706e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-67c5ce4562deda34173b",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: ambiguous count. Obi-Wan is alive in Episodes I–IV (4, the key), but also in the theatrical animated film Star Wars: The Clone Wars (2008), which gives 5 (o4), so two options are defensible (agree with the translator's note). The Ukrainian, with the approved title «Зоряні війни» declined, is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-67dc668cfb68b78c8303",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-67e69cb544deb5ee3be1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6809f844c02314c1e800",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-681d2a4e7eb70f8f4411",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-687cb833271e5013fd57",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6883b7a06dbda6a3aa80",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«ревнощі» is romantic/possessive jealousy; Richard III is driven by envy, which is «заздрість» in Ukrainian (the English 'jealousy' covers both)."
+      ]
+    },
+    {
+      "id": "OPEN-6884f31271754bfa3d5f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-68b7a7cfb7a808d1c0e6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-68e6ca2dacc339d481a5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-68f295c7b7df900525c6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-68ffe3c2bc4139b61190",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-692d44b81249b5e256e0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-69943e8be53beb7b3fb2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-69a97cb8c7d4abc28618",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-69ab8d0981310760238f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-69b45aac97ab71a9eb71",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-69e94db427a0fbf26061",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-69f65d6189716e6f5a76",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4 «Расселл Бренд»: Ukrainian Wikipedia and Ukrainian media write «Рассел Бренд»."
+      ]
+    },
+    {
+      "id": "OPEN-6a290a736ae46669cb6b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6a37c6e17874c9a308fb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6a3cdd5621c66501df16",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6a40ad7f18fd5b4235e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6a676884c3b64fd00908",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6a7b1695794fa2f5d287",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4 «Генетично сконструйована людина» is a calque of 'genetically engineered'; the usual Ukrainian is «генетично модифікована»."
+      ]
+    },
+    {
+      "id": "OPEN-6ac0b4bb4c2258625075",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6acf7d695040296d9181",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6ad75c163aeaebd79be1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6addaae45d4d855b0ab3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6b1ba060e7a72e6c4981",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6b2c4ffacb9b56c13c2f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6b6285a194d60b0e459c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6b6e7109dc9fd772a2e9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6b7764d791263ef76648",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6ba4e2d1c6b9d8509890",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6bb3542194ae382abbb7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6c1a2c08e3decf497407",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6c2b60455640d692bfb5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6c39f6e305a5a3988670",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6c3f6c51f3b2a0395bdc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6c4cec73909ed7103610",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6c5fe55977b052686f7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6c60db518790e35e0104",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6c8331a08b1ee30e6ede",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6ca482370e584b2f66c9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6cc79202b7df9e1956f6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6d48815c894be3a47d8a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6d50a3a9dd6267a73cf6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6d7ef14c3d8e405c65b4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6d885c2a66fb410dcef6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6d8e229d6a73747fb2ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6dd185573e7bb27eda68",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6ddd84591056008b91a4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6e255a307db818fec7c1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6e3cf54ca37b28d14e9f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6e43fc0337cb44f798de",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6e46da1dbf954be9afa6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6eaca7f7b34f18a9d8b9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6eb21ba8b21c1cac7872",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6eb3645470e76144340c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6edcd972a3362c51c3aa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6ef7009a2dbae8496124",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6f3bf19032552a603ed5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6f435f371bd29ff008ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6f600229db1594f8f4b9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6f74e51aa1fe56cf7860",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6fb0ff91ff488137bb8a",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«перевдягається. На кого?» / «На старого…», «На стареньку…»: the standard government is «перевдягатися в кого» (or «ким»); «на кого» is not normative."
+      ]
+    },
+    {
+      "id": "OPEN-6fbb2af812280a7f85d7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6fc07c2f8a695b50108a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6fcf7df75872b43269dd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-6fd63d73affed001b7e2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7004b4ed60dacafa57ce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-702cef7c15efb396f9d4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-70676b4aa81dfbc572a9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-70924ade25ef02a9f571",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-70f477f78908cfbc9727",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-716551446c2fc272a70e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7187fcfe4828765f7573",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7189336ac8c8d6287a79",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-718c4ceef17a261b100d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7193fcade9c4d8f12239",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-71a05ef63f500e04ccdc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-71c964192c1d18d91b7e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-71cbbed3acb31bdab8f9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-71ec36267b06ba2f6330",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-71efce6df3c40690050d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7221d1ab4d34bff3eb07",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-72634dbc23447cc1e9e3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-726eba7bebab7b452d91",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-727e48c5c133bf55f532",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-72907604634fd753c0e1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-72976b8e040351fdeb39",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-72a4359e45b8a437cd91",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-72cfe7f222ec273e540c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-72ef49da4034c6083a47",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-734190ccc61c24aeb32b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-73452136cd4ef8b50ca4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7371b36015c85ab21677",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-73bb6a558e31306cb27e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-73c3ba3b3f329fb106cb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-73d64b0db54819307077",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o2: Ukrainian Wikipedia writes Gary Oldman as «Ґері Олдмен» (with Ґ), which the owner's rule allows in people's names.",
+        "Prompt: «народилася в Джейн Етти Гіллгаус» reads awkwardly; 'born to' is better rendered «в сім’ї …»."
+      ]
+    },
+    {
+      "id": "OPEN-73df6b849ec9617bf26e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7401b407707af14e6729",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-740fd62b22fa375cc782",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-741ba4a86b33250ab66e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7432bd8fe1fa41d9e59d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7438d9b52993c84a381d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: Ukrainian Wikipedia writes Johnny Galecki as «Джонні Галекі», not «Галецкі»."
+      ]
+    },
+    {
+      "id": "OPEN-743bf6d76f951ae78f27",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-744fba22f1db77dcd136",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-745117f6dd2b1172e956",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-74561076970ad8818edc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-745919ed34c2b635bde3",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: DiCaprio's film debut was «Critters 3» (1991), then «Poison Ivy» (1992); «This Boy's Life» (1993) was his first leading role, so the key is wrong for 'film debut' (the translator's note is right). The Ukrainian itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-747315f7c6037a021440",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-74848a03d08a23380b04",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-74b8f9de7d8e3318db86",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-74ca000e74a378531689",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["o1: Ukrainian Wikipedia writes Corey Haim as «Корі Хаїм», not «Корі Гейм»."]
+    },
+    {
+      "id": "OPEN-74f6fef7f2dfbabda331",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-753a6473792b4e49aa10",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-75636044308af325581e",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: Ukrainian Wikipedia writes Al Pacino as «Аль Пачино», not «Пачіно».",
+        "o1: «Ґленґаррі Ґлен Росс» uses ґ in a film title; the owner's rule is foreign g → г, ґ only in people's names. The checked entry in content/titles/titles.json is a plain transliteration (its note says so), so it should read «Гленгаррі Глен Росс» there too."
+      ]
+    },
+    {
+      "id": "OPEN-7565f0772760daba6709",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-759172dd8e522aba791b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7594135c1e9abd735046",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-75b975ed7e797a95cba7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-75c4874933ff8dfc9cce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7606d47196f27f4c50e8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7649f5dcdbd479677881",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-766857ed4c7e97699239",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-767a920f4b8d8641e795",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-76958abc8a824cae308d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-76b6d5d29ea118ca25d5",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Ambiguity: «знятих поза США чи Англією» can be read as 'shot outside the US or England'; then «Міст через річку Квай» (shot in Ceylon, Oscar 1958) or «З Африки» (shot in Kenya) would also fit. The English and Polish mean 'produced' (wyprodukowany); «та» is also clearer than «чи» for 'outside both'."
+      ]
+    },
+    {
+      "id": "OPEN-76d453401c7fd573b91c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-76e069913316a4b0ae71",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-77049dd72d381de1dd2c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-771b729cb4596a5845ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-777774c6e3a3e48137df",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-778b7bf3ef387126a2cf",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: Ukrainian Wikipedia writes Matthew Perry as «Меттью Перрі», not «Метью»."
+      ]
+    },
+    {
+      "id": "OPEN-77a47a54a3c36a352ae0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-77a7db4ba776a81f995d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-77b40c461924419f9f41",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-77e06e13f55041488bbc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-77ebc93d9ee28b4e773b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-77f8ff11053d99c18026",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7809caa9abb504ca41b3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-783a34e811c1511e0b70",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-786d8abd156438017c80",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-78738a69fef0d8ac6449",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7897314e299df8fe14a1",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4: Matthew is «Меттью» in Ukrainian Wikipedia (Меттью Перрі) and in the other rows of this batch; use the same form for Matthew Glave."
+      ]
+    },
+    {
+      "id": "OPEN-789c30819d9b27a8b124",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o1: Ukrainian Wikipedia writes Nancy Marchand as «Ненсі Маршанд», not «Маршан»."
+      ]
+    },
+    {
+      "id": "OPEN-789ff556825e1df4f1c3",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: «воєнне угруповання» is unidiomatic for a rebel force; the usual term is «збройне угруповання»."
+      ]
+    },
+    {
+      "id": "OPEN-790babec73ae0d90f643",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-79362d1cd8e6e214fbbe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7976e8e863a66719c73e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-797e41e3d19fe6e8dca4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-798a4b512929b992a0c7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-798f9f3e2c668c5da26f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-79aad6d71b006e607631",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-79c3aa2a727c03352bc2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7a0be08521a0822ecab5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7a0f2616a0f906a71846",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7a6973c656c3e73a63a0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7a797f210d0828350cc2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7a86395b41d76b18d3a1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7a973d321d49231b8c81",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7ae302cdebd37ba0a9c7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7b052df65892a52396e1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7b09aa5ce3cd1ae75780",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7b65378d09a8e8874add",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7b6c735da3ba9b1dd847",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7b80da5d4d8af0aa3efe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7b9dd734476f31560957",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: «титульна роль» is a calque of 'title role'; Ukrainian uses «заголовна роль».",
+        "o2: Ukrainian Wikipedia writes Al Pacino as «Аль Пачино», not «Пачіно»."
+      ]
+    },
+    {
+      "id": "OPEN-7b9ecac3c23e3718f96b",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: «Яке хобі й справа життя Джоба» is clumsy (one adjective for a neuter and a feminine noun, no verb); rephrase."
+      ]
+    },
+    {
+      "id": "OPEN-7bbd706f9922d7ae4610",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7be862b7300118bf860b",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o2: «спорядження з кажанами» literally means equipment with (live) bats in it; 'bat-equipment' is equipment with a bat design."
+      ]
+    },
+    {
+      "id": "OPEN-7beb7dc2167a2b7e4141",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7bf38a83a3a525bc224d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7bf9f61813ce2bb4f85a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7c88faf46980dae92636",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7ca13b2aeb212f92f565",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7cba10022bbf97b802fe",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4: Ukrainian Wikipedia writes Marilu Henner as «Марілу Геннер», not «Мерилу Геннер»."
+      ]
+    },
+    {
+      "id": "OPEN-7cd7de4b52bb212a34ac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7cf6dc1afe1f7f2ff55b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7d1d5206d40d86aacdc5",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: 'writer' here means songwriter; «письменник» means an author of literary works. Use «автор пісень».",
+        "Unverified claim in the English (worth a fact check, the key is unaffected): no song co-written by Kristofferson and Janis Joplin is widely documented; «Me and Bobby McGee», which she recorded, is by Kristofferson and Fred Foster."
+      ]
+    },
+    {
+      "id": "OPEN-7d24caca9197ace968e6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7d645424c0edb69b32a8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7d66801752afbfd4a712",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7d770d388076a72c23b3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7d8f160eea1f319cd293",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7de42b1ddbe73a84dc84",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7df2c8faa1075817d196",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7df6e3be44d0906c395c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7e080785d224fbbea4b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7e226609e7451099ade6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7e2a689a0ced8cadac1a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7e44ab90b9c31920c698",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7e57b84c5c554e70277a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7e692b6fc20dbcd1fcc1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7e826f50128422c06d22",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7e8739d3322660e5ab9e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7e87bee1b1b509f3cb2c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7e8f3b7b70107700683a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7eb0817b787526a28d97",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: Ukrainian Wikipedia writes Sanaa Lathan as «Санаа Латан», not «Сана Лейтан»."
+      ]
+    },
+    {
+      "id": "OPEN-7eb1027240bc8c789652",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7edd0f84dd48cae12390",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7ef3c2835e74467fe662",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7f0e4a56460f842cc5d7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7f200536bb3b6a135d72",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7f3c5ee9ea3adcd3afce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7f6895bc6e6994642b89",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7f7efa3301e50a464c75",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7f87479905200798a3d1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7f9acef245e0f16ccf75",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7faaea7cf6fceb6ab704",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7fd0a3ff36136ec11f42",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-7fd8357b81036a0f7568",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8000edff98c2c169dc5d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-806fa02d55d269bfbe0f",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: the quote «на ще один строк як ваш президент» is a word-for-word calque with unnatural word order; «своєї партії» is also preferred after «я»."
+      ]
+    },
+    {
+      "id": "OPEN-80747b0f13673774299c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: Ukrainian Wikipedia writes Salma Hayek as «Сальма Хаєк», not «Гаєк» (people's names follow Ukrainian Wikipedia)."
+      ]
+    },
+    {
+      "id": "OPEN-809eb5849774fbedcc65",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-809f167e084f7f70b5cf",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: «Навколо вечора якого свята розгортаються події» is a literal rendering of 'revolves around the evening of'; say «Увечері якого свята…»."
+      ]
+    },
+    {
+      "id": "OPEN-80e8adc3199961b583ae",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: in «A New Hope» (1977) 'May the Force be with you' is first said by General Dodonna at the rebel briefing, then by Han Solo; Obi-Wan only says 'The Force will be with you, always'. The key (Obi-Wan) is wrong and no option is right (the translator's note is right)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-80f6c30c62e387a9b21b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-812ee827880e17956b25",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-814b172450f848b6fd01",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8154d51bffea06f18515",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-81ed5a6920a1ab5c1c7f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-81f38aeea9255acda211",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-822e618c143d1f6694f6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-827166b0d4e1d6a58f8f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8276823ca252ee85095e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-82a244192345ce0462d2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-82d9119000fd37fcd06d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-82edf26fdd822a6ec12a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8395f187f4bb27c2aec8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-83b3f5b4c570717aeb2b",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the song won three Grammys in 1985, but Song of the Year went to its writers (Terry Britten, Graham Lyle); Tina Turner herself won two for it (Record of the Year, Best Female Pop Vocal Performance), so o2 (2) is also defensible (the translator's note is right)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-83b74087e789b35a9d6f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-83eb380ed08f8fbc2bc6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-84196e88666b4017ff0e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-848ff1198fb7b8b76111",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-84c9536abcde8e41eaf7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-84da4198c8d0e2c132ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-84e39f9216c65248aa71",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-84ebca91767d1f0fd765",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-850428dba4eb31dc5f4a",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4: Ukrainian Wikipedia writes Chazz Palminteri as «Чез Палмінтері», not «Чезз Пальмінтері»."
+      ]
+    },
+    {
+      "id": "OPEN-857485dc129fd7a52c70",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8579a90942ecc7eefeea",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: dated key. «The Office» ran 2005–2013 and Jim stays at Dunder Mifflin to the finale (about eight years), so '7' is no longer right and no option is (the translator's note is right)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-85905ca697976c0b0dd6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8599e879a82d4b1019c8",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Johnny, not Ponyboy, kills Bob (he stabs him to save Ponyboy from drowning); the prompt's premise is false (the translator's note is right)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-85e3c7a4704fa03b2050",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8612bf7d984fd54d1907",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-86192e765de9d634bc9b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8695b773a73c9041c6f6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-86dc56ec21768275343b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-86dfebe64b6c881d0c28",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Prompt: Ukrainian Wikipedia writes Matthew Perry as «Меттью Перрі», not «Метью»."
+      ]
+    },
+    {
+      "id": "OPEN-86f89f0217be82489c84",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-873cbe12ced1a03492ed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-875535fb08fcc0ee2155",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-87828999187daf1c2075",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-878df52c97129e7bd485",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-87cff3b773f6191dc335",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-87d059d73c23cc8f94d3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-880353834836899764bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-882f04790b691d8221ec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-883b934cacc81035af96",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-889f94ac9ec9b65f1c43",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-88c5e8c39aeaea2968d8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-88c936ee16cf1335089c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-88da78499519d955592d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8901ac3c561203e34e8d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-890d8993686bbdf0be51",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-893e907d35975c4e4580",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-89a4215c968d5f3ad13d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8a10e057ea06b6c09620",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8a56e77bd8a9489c9ba9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8a6a7236c7de4c8702de",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8a81bc860f16dd091612",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8aaf208b76d8345adbe3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8abecd4458ac00b4b664",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8ae44509cbffe6f14845",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8aefc23b763faa661a97",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8b12bc9bffe0a17941d9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8b191ebf15d99503ca55",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8b290a4a296d95f83b01",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8b49288651e842dab74a",
+      "verdict": "ok"
+    }
+  ]
+}

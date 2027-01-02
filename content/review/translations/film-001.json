@@ -803,7 +803,11 @@
     },
     {
       "id": "OPEN-189dc08e309946e85aae",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Роберт Олтмен» → «Роберт Альтман»."
+      ]
     },
     {
       "id": "OPEN-18a5b791fa9e051c57fc",
@@ -1036,7 +1040,11 @@
     },
     {
       "id": "OPEN-1f9499a178535ad582fc",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Пачіно» → «Пачино»."
+      ]
     },
     {
       "id": "OPEN-1fcce08d44d14362a47d",
@@ -1302,7 +1310,11 @@
     },
     {
       "id": "OPEN-26e9435bf9935fcda506",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Пачіно» → «Пачино»."
+      ]
     },
     {
       "id": "OPEN-27d2a8c4ec8aaad56561",
@@ -1592,7 +1604,11 @@
     },
     {
       "id": "OPEN-2ec194e70fc41711d86a",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Марвін Гей» → «Марвін Ґей»."
+      ]
     },
     {
       "id": "OPEN-2ed5dcdc253c44687d1d",
@@ -2273,8 +2289,12 @@
     },
     {
       "id": "OPEN-4220379fb5e17ec1101d",
-      "verdict": "ok",
-      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok."
+      "verdict": "fixed",
+      "note": "Titles put into Ukrainian (owner's rule of 2026-12-31); the change checked by an independent reviewer: ok.",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Роберта Олтмена» → «Роберта Альтмана»."
+      ]
     },
     {
       "id": "OPEN-424b797f197a8f92c597",

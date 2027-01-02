@@ -164,6 +164,25 @@ Flagged by translators and confirmed by an independent fact check or the indepen
 | `OPEN-f7aabce113732a8df121` | Options do not answer the question: Checked the prompt text itself: 'she' has no antecedent and no person is named in the prompt or options, so the qu |
 | `OPEN-f8765ffb93ed4fca5b7d` | missing subject: the English and the Polish say only 'Tom', so the question can't be answered in a mixed round. The Ukrainian adds «Том Круз», which i |
 
+### Found in the film-002 batch (2027-01-01)
+
+Flagged by translators and confirmed by an independent fact check or the independent reviewer:
+
+| Record                      | Problem                                                                                                                                                |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `OPEN-51a2212ac25a223a2040` | Wrong answer key: Statement is false, so key True is wrong. The West Wing won 26 Emmys (95 nominations). Game of Thrones holds the drama record with 5 |
+| `OPEN-53a0ae72e618daa95841` | False fact in the prompt: Charlton Heston was born 4 October 1923, not 1924 (died 5 April 2008 aged 84; en.wikipedia.org/wiki/Charlton_Heston, encyclo |
+| `OPEN-61b67bc6d2f62d7828fd` | Two right answers: the question has no verifiable answer: which 'characters' count is undefined, and many Family Guy characters wear glasses (Peter, M |
+| `OPEN-6378ca4da9e822f8bfea` | Two right answers: MTV launched on 1 Aug 1981 to play music videos, the first being The Buggles' 'Video Killed the Radio Star' (en.wikipedia.org/wiki/ |
+| `OPEN-662713599c9c2cf7989d` | Wrong answer key: The Guano Islands Act (11 Stat. 119) was enacted 18 August 1856 and signed by President Franklin Pierce; Millard Fillmore left offic |
+| `OPEN-66a4c59451bcc2fa1965` | False fact in the prompt: Phoebe marries Mike Hannigan in season 10, episode 12 'The One with Phoebe's Wedding' (aired Feb 2004), not season 9 (en.wik |
+| `OPEN-67c5ce4562deda34173b` | Two right answers: ambiguous count. Obi-Wan is alive in Episodes I–IV (4, the key), but also in the theatrical animated film Star Wars: The Clone Wars |
+| `OPEN-745919ed34c2b635bde3` | Wrong answer key: DiCaprio's feature film debut was Critters 3 (1991), then a small part in Poison Ivy (1992); This Boy's Life (1993) was his first ma |
+| `OPEN-80e8adc3199961b583ae` | Wrong answer key: In A New Hope (1977) the exact phrase is first said by General Dodonna at the end of the Yavin briefing ('...and may the Force be wi |
+| `OPEN-83b3f5b4c570717aeb2b` | Two right answers: At the 27th Grammys (1985) the song won 3 awards: Record of the Year (Tina Turner, producer Terry Britten), Song of the Year (songw |
+| `OPEN-8579a90942ecc7eefeea` | Wrong answer key: The Office (US) aired 24 March 2005 to 16 May 2013 (9 seasons); Jim stays at Dunder Mifflin until the Finale, when he leaves for Ath |
+| `OPEN-8599e879a82d4b1019c8` | False fact in the prompt: Johnny, not Ponyboy, kills Bob: he stabs him while the Socs are drowning Ponyboy in the fountain (en.wikipedia.org/wiki/The_ |
+
 ## Evidence
 
 Reviewer findings with the reasoning: `content/review/translations/music-001.json`

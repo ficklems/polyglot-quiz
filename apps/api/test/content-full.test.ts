@@ -518,6 +518,21 @@ const LOCALIZED_TITLES: Record<string, string> = {
   Astaire: 'Астер',
   'Best Friends': 'Найкращі друзі',
   Shaternian: 'Shatnerian',
+  // film-002: quotes and nicknames (not works), a title the list writes with two dots, and titles
+  // the list lacks, translated faithfully (no Ukrainian release found).
+  "All television is children's television": 'Усе телебачення — дитяче телебачення',
+  "When things are perfect, that's when you need to worry most":
+    'Коли все ідеально, саме тоді й варто хвилюватися найбільше',
+  Gopher: 'Гофер',
+  Bear: 'Ведмедя',
+  'Married... with Children': 'Одружені... та з дітьми',
+  'Dog the Bounty Hunter': 'Дог — мисливець за головами',
+  'L.I.E': 'Лонг-Айлендська автострада',
+  'L.A. Story': 'Лос-Анджелеська історія',
+  'Nurses on the Line: The Crash of Flight 7': 'Медсестри на передовій: катастрофа рейсу 7',
+  'Schoolhouse Rock': 'Шкільний рок',
+  'American Bandstand': 'Американська естрада',
+  'Press Your Luck': 'Випробуй удачу',
 };
 
 /**

@@ -770,7 +770,11 @@
     },
     {
       "id": "OPEN-2b580a6721dd306a6398",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Марвін Гей» → «Марвін Ґей»."
+      ]
     },
     {
       "id": "OPEN-2b58277b821177ffb52f",
@@ -807,7 +811,11 @@
     },
     {
       "id": "OPEN-2bddffd690184eaba012",
-      "verdict": "ok"
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Міт Лоуф» → «Міт Лоф»."
+      ]
     },
     {
       "id": "OPEN-2bea09b4e909c18c43ec",
@@ -926,8 +934,12 @@
     },
     {
       "id": "OPEN-2e1b239fc6a8a7bb5295",
-      "verdict": "ok",
-      "note": "Dismissed: «Ґреммі» kept for consistency with the approved music-001 batch."
+      "verdict": "fixed",
+      "note": "Dismissed: «Ґреммі» kept for consistency with the approved music-001 batch.",
+      "severity": "minor",
+      "problems": [
+        "Name aligned with the Ukrainian Wikipedia article title after the film-002 review (2027-01-01): «Марвін Гей» → «Марвін Ґей»."
+      ]
     },
     {
       "id": "OPEN-2e1c52fc107c180d9713",
