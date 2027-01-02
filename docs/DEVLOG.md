@@ -4,6 +4,28 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2027-01-02 · The rest of film and TV in Ukrainian (branch `feat/film-004`)
+
+### Done
+
+- **184 more film and TV questions translated** (`content/translations/uk/film-004.jsonl`,
+  `checked`). Every film and TV question whose titles are settled now has a reviewed Ukrainian
+  translation: 1,814 wait for the owner's samples. 8 were skipped (film quotes and a catchphrase).
+- **Independent review** (three agents, owner's rules): 157 ok, 22 fixed, 5 source defects
+  quarantined (BUG-002). 4 were confirmed by an independent fact check. 1 was found by the
+  reviewer and confirmed by me: «Fathers' Day» came out in 1997, not 1996.
+- **«M*A*S\*H» stays in the original** in one question. The approved title «Польовий шпиталь» would
+  give the answer away, and Ukrainian Wikipedia names the film that way. «CHiPs» is kept the same
+  way.
+- **«Фібі Галлівел»** (Ukrainian Wikipedia) is used here and in one film-002 row.
+- Sample **S-013** waits for the owner. Notes: `docs/content-review/film-004-notes.md`.
+
+### Next
+
+- History in Ukrainian (history-001 is being translated).
+
+---
+
 ## 2027-01-02 · Film and TV in Ukrainian, part 3 (branch `feat/film-003`)
 
 ### Done
