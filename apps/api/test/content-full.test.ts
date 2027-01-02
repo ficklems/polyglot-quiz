@@ -555,6 +555,23 @@ const LOCALIZED_TITLES: Record<string, string> = {
   'The Sarge': 'Сержант',
   'Wheel of Fortune': 'Колесо фортуни',
   MASH: 'M*A*S*H',
+  // history-001: nicknames, slogans, a programme, a ship and a poster (not works), and books, films
+  // and shows the list lacks (Ukrainian Wikipedia titles or faithful translations).
+  'Crazy Bet': 'Божевільна Бет',
+  Longshanks: 'Довгоногим',
+  Beauclerc: 'Боклерк',
+  'His Accidency': 'Його Випадковість',
+  'He kept us out of war': 'Він уберіг нас від війни',
+  "America's Most Patriotic Town": 'Найпатріотичніше місто Америки',
+  'The Great Society': 'Велике суспільство',
+  Mayflower: 'Мейфлавер',
+  'Rosie the Riveter': 'Клепальниця Розі',
+  'Love Boat': 'Корабля кохання',
+  "America's Most Wanted": 'Найбільш розшукувані в Америці',
+  'Too Funny to Be President': 'Занадто смішний, щоб бути президентом',
+  'The Looming Tower': 'Вежа, що нависає',
+  Waterworld: 'Водний світ',
+  'The Postman': 'Листоноша',
 };
 
 /**
