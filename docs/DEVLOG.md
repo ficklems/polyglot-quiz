@@ -4,6 +4,29 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2027-01-02 · Film and TV in Ukrainian, part 3 (branch `feat/film-003`)
+
+### Done
+
+- **585 more film and TV questions translated** (`content/translations/uk/film-003.jsonl`,
+  `checked`). 1,630 film and TV questions now wait for the owner's samples. 15 were skipped:
+  film quotes, lyrics and audio.
+- **Independent review** (three agents, owner's rules): 527 ok, 37 fixed (names as Ukrainian
+  Wikipedia writes them, Russian spellings such as «Бифф», calques), 21 source defects
+  quarantined (BUG-002). 18 were confirmed by an independent fact check, for example Josh Brolin,
+  not James, played Bush in «W.». 2 were flagged by both the translator and the reviewer. 1 was
+  found by the reviewer and confirmed by me: «Ragtime» had eight nominations without a Best
+  Picture nod, later than 1973.
+- **Six rows the translator reworded after assembly** were reviewed again by a separate reviewer.
+- **«Годзілла» uses г**, as «Годзілла проти Руйнівника» already does.
+- Sample **S-012** waits for the owner. Notes: `docs/content-review/film-003-notes.md`.
+
+### Next
+
+- About 200 film and TV questions remain; then the next category.
+
+---
+
 ## 2027-01-01 · More film and TV in Ukrainian (branch `feat/film-002`)
 
 ### Done
