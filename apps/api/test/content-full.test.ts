@@ -533,6 +533,22 @@ const LOCALIZED_TITLES: Record<string, string> = {
   'Schoolhouse Rock': 'Шкільний рок',
   'American Bandstand': 'Американська естрада',
   'Press Your Luck': 'Випробуй удачу',
+  // film-003: characters, nicknames and words in quotes (not works), the full title of a film the
+  // list has only in short, and a foreign release title.
+  'Bunny Rabbit': 'Кролика Банні',
+  'Mr. Moose': 'Містера Лося',
+  'Mr. Green Jeans': 'Містера Грін Джинса',
+  Sylar: 'Сайлара',
+  Woody: 'Вуді',
+  Trapper: 'Траппера',
+  'Pepe Le Pew': 'Пепе Ле П’ю',
+  'Man with No Name': 'Людину без імені',
+  'Church Lady': 'Церковна леді',
+  'White Bread': 'Білий хліб',
+  Nautilus: 'Наутілус',
+  'bottle caps': 'кришечками від пляшок',
+  'Star Wars: Episode VI - Return of the Jedi': 'Зоряні війни: Епізод VI — Повернення джедая',
+  '17-Year Old Girl’s Medical Chart': 'Медична карта 17-річної дівчини',
 };
 
 /**
