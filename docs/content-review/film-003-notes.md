@@ -1,0 +1,250 @@
+# film-003: translator notes (Film & TV, part 3)
+
+585 questions translated by three translator agents on 2027-01-02 and reviewed by three independent reviewers; 15 skipped, 21 quarantined (BUG-002).
+
+## Decisions in this batch
+
+- **Film quotes:** rows built on a film or TV line are skipped (TRANSLATION_GUIDE rule 9); the translators applied the rule themselves this time.
+- **«Годзілла»** with г (Правопис 2019 §122: ґ only in people's names), as «Годзілла проти Руйнівника» already had; `content/titles/decisions.json` updated.
+- **Rappers in Latin:** in `OPEN-b5c49fb6006dd5e48cbf` and `OPEN-ccbebd5165d1d2a37cb4` every option is a rapper, so all names stay in Latin, Will Smith included; elsewhere he is «Вілл Сміт» (an actor).
+- **English options that do not answer the question** (film titles where characters are asked): the translators used the Polish options; the three records are quarantined, because the English is broken.
+- **Six rows reworded after assembly** (words the spellchecker lacks) were reviewed again by a separate reviewer.
+- `OPEN-b793d140d776c2193371`: «інженер з опалення» instead of «опалювальник», which no dictionary has (coordinator, after the spellcheck).
+
+## Facts worth a fact check (keys left as they are)
+
+- `OPEN-98a2b4ddcf7e3681241b`: the link between William Shatner and «Fly Away Home» (perhaps his effects company).
+- `OPEN-c9dc4c225317f64e80ca`: «The Magnificent Seven» series: 22 or 23 episodes (the pilot may count as two).
+- `OPEN-c95b056add7c88616b3a`: Sylvester as Pepe Le Pew's "main rival".
+- `OPEN-bd9e2e983da6a7144808` (Karl Swenson's 40 episodes), `OPEN-b0fc52f1de4d0ac41401` (the church in «Sleepers»), `OPEN-b6d4fd09a030ce2f0ccb` (Phoebe's first proposal), `OPEN-ab6628842165adc474d4` (Costa Luna as an island).
+
+## Skipped
+
+- `OPEN-8bc95c46511a978333b4`: Built on a film quote: asks whether Carley says a given line in Talladega Nights (translation guide rule 9; owner's decision: no film quotes).
+- `OPEN-90fdd39c8bb5179cff5e`: Built on a film quote: asks which 1987 horror film has a given line (Hellraiser) (translation guide rule 9; owner's decision: no film quotes).
+- `OPEN-9158ad88e191691676e2`: Built on a film quote: the line "Stick that in your trophy case" (The Longest Yard) (translation guide rule 9; owner's decision: no film quotes).
+- `OPEN-9cd0eb783438c466c2f2`: Built on a film quote: asks which film has a given line (The Cable Guy) (translation guide rule 9; owner's decision: no film quotes).
+- `OPEN-a04b5b7aaccaefaa08dd`: Built on a film quote: the options are lines of dialogue (Troy Bolton's first question in High School Musical) (translation guide rule 9; owner's decision: no film quotes).
+- `OPEN-a6b89f24be8061086a9b`: Needs audio: refers to "the following song", which the question does not contain; the options also differ only in English wording (Kotter/Carter) (translation guide rule 9).
+- `OPEN-aa2e900c76e093d794b2`: Built on a film quote: the clue is Carl Denham's line "It was Beauty killed the Beast" (translation guide rule 9; owner's decision: no film quotes).
+- `OPEN-ab3584b31cea626d1822`: Built on song lyrics: the clue is a line of the theme song of a 1980s sitcom (Mr. Belvedere) (translation guide rule 9; CLAUDE.md: no lyrics).
+- `OPEN-b7d6c842e0f027742422`: Built on a film quote: asks whether Andi says the line "Oh, I stubbed my toe" in The Goonies (translation guide rule 9; owner's decision: no film quotes).
+- `OPEN-bac6820c608db083f1dc`: Built on song lyrics: the clue is a line of a 1980s TV theme song ("He sleeps downstairs...", Charles in Charge) (translation guide rule 9; CLAUDE.md: no lyrics).
+- `OPEN-bb592a57dbbe6182c52e`: Built on a film quote: who says a given line ("Childhood's over the moment you know you're gonna die") in The Crow (translation guide rule 9; owner's decision: no film quotes).
+- `OPEN-bbb457836a00723f53cf`: Built on song lyrics: the clue is the opening line of a 1978 hit (Werewolves of London) (translation guide rule 9; CLAUDE.md: no lyrics).
+- `OPEN-c16b5eb14df35fbe3cd1`: Built on a film quote: the clue is the entomologist's line about the cocoon ("Somebody grew this guy...") (translation guide rule 9; owner's decision: no film quotes).
+- `OPEN-cf12b1aa101e8f24877a`: Built on a film line: the options are the traffic reporter's on-air words (English freeway directions from the radio report), and the English names no film (the Polish adds «La La Land», whose opening has no car chase) (translation guide rule 9; owner's decision: no film quotes).
+- `OPEN-da537f8674a1c263fb65`: Built on a film quote: asks which film has the line "You have another question. Sure, I got one question for you..." (translation guide rule 9; owner's decision: no film quotes).
+
+## Translator notes
+
+- `OPEN-8b4b373549cc9bcdf8cb`: Dungeons & Dragons class and style names in the usual Ukrainian rendering (Ranger = Слідопит, Cleric = Жрець, Fighter = Воїн).
+- `OPEN-8c38b1d9efecf36a0004`: The English is a question with True/False options; rephrased as a statement.
+- `OPEN-8c51a982c4af50c38a53`: The names given by the chief are translated, all four in the same style.
+- `OPEN-8c5df970886038838183`: Names of the fictional hotel and store kept in the original, like brand names.
+- `OPEN-8d68311de44bd8843f11`: o4: the archive's "Tenari" (also in the Polish) is a misspelling of the Naruto character Temari; written «Темарі». Neutral wording: all options are female characters anyway.
+- `OPEN-8da2f200c38bc54da709`: Names as Ukrainian Wikipedia writes them («Джессіка Ленґ», «Сьюзен Серендон»); the English typo "Phiffer" disappears in Cyrillic.
+- `OPEN-8eaa0e714a83447b8d46`: SOURCE FACT: two right answers. The Dukes of Hazzard (key) ran 7 seasons (1979–1985), but the original The Twilight Zone (1959–1964) ran only 5 seasons, so it did not last eight seasons either; Full House and Laverne & Shirley each ran 8.
+- `OPEN-8eac41d5bbe43e60fb30`: SOURCE FACT: the English options are film titles (Thank You for Smoking, Prime, The 30 Year Old Virgin, Syrianna), not characters, so the English question does not work. The Ukrainian follows the Polish options, which are the film's characters; Macy plays Senator Ortolan Finistirre (key o1). The English options need an edit.
+- `OPEN-90755c88ac23f8b472db`: A real comedian's public joke, not a film line, so translated. Jacob Cohen is Rodney Dangerfield's birth name, kept as the archive gives it.
+- `OPEN-9166eaef31c435bfa74f`: Team names transcribed as Ukrainian sources write them; o4 typo "Steamrolles" fixed as in the Polish.
+- `OPEN-916dbb64f3c8aa6b8e18`: Not a quoted line: the prompt paraphrases the scene in plain words and the options are place names.
+- `OPEN-918a203079c1968f0a16`: The English names no show; translated as it is.
+- `OPEN-91c0074f4d00fb62f21e`: Joke names translated; the answer matches the film title, as in the English.
+- `OPEN-91c5a18b426987f5b7b5`: Nathan E. Douglas is the pseudonym of the blacklisted Nedrick Young; o2 pairs Young with Billy Rose, so it stays wrong and the key is unaffected.
+- `OPEN-924d47cbb36bae978e6e`: o1: "sister-in-law" rendered as the brother's wife (Jenna Fischer was married to James Gunn, brother of Sean Gunn), which is unambiguous in Ukrainian.
+- `OPEN-928670ed545266b7bc34`: Faithful to the English; strictly, Tom Conti led the Broadway production first and Mary Tyler Moore took over in 1980 in a version rewritten for a woman. The key is unaffected.
+- `OPEN-92a957f9f2f2c77f939a`: SOURCE FACT: wrong key, none of the options fits. In the Dragon Ball timeline Gohan was born in Age 757 and first turned Super Saiyan in the Hyperbolic Time Chamber in Age 767, just before the Cell Games: about 10 years old (11 physically after the year in the Chamber), not 12.
+- `OPEN-9391701ede53184162d5`: The English is a question with True/False options; rephrased as a statement.
+- `OPEN-949aa25bc9babda4b54c`: SOURCE FACT: the English options are film titles (Passed Away, For the Boys, …), not actors; the Ukrainian follows the Polish options. The key is also wrong: in Passed Away Frank Scanlan is played by William Petersen, while Bob Hoskins plays Johnny Scanlan; Jack Lemmon and Peter Falk are not in the cast.
+- `OPEN-94d868f6e178414c3b4d`: Song titles stay in the original; o2 missing apostrophe ("Dont") fixed.
+- `OPEN-952887173215c6eeeb20`: «Леа Реміні» as Ukrainian Wikipedia writes her name.
+- `OPEN-972685309cd7293de989`: Not a quoted line: the options are the things Spike names, in plain words. The club name transcribed as Ukrainian sources write it.
+- `OPEN-97a6dccab2295b7315f0`: o2 and o3 follow the Polish (the English "U.S. National Security" and "U.S. Minister of State" are garbled); "profession" rendered as position, as the options are posts.
+- `OPEN-97a7c51e79b296b51278`: Butterbur transcribed (no Ukrainian rendering confirmed); Bard's epithet translated.
+- `OPEN-97a8b5931ca01dbe7e7b`: American Bandstand is not in the row's titles and has no known Ukrainian title: translated faithfully («Американська естрада»). o3: the archive's "Video Killed the Rock Star" corrected to the real song title, as in the Polish.
+- `OPEN-97cb358a26dfb3839129`: Club names kept in the original, like brand names.
+- `OPEN-98a2b4ddcf7e3681241b`: Worth a fact check: Shatner is not in the film's cast, and his link to its effects company could not be confirmed here; the key is left as it is.
+- `OPEN-98ef8dc422adc0127ed4`: The English is a question with True/False options; rephrased as a statement. Heather B. is a rapper, so her names stay in Latin; "Mr. Sunshine" here is a record, so it stays in the original (the row's title «Містер Саншайн» is for the TV series).
+- `OPEN-99ae4b6f1839ea124811`: Faithful to the English; strictly, Yogi Berra had three sons (Larry, Tim, Dale), and only Dale played in MLB. The key (False) is unaffected.
+- `OPEN-9a0039757b330ded25dd`: SOURCE FACT: doubtful key (False). Dirty Dancing: Havana Nights (2004) is widely billed as the follow-up ("Dirty Dancing 2"); the key holds only if one insists it is a prequel or re-imagining rather than a sequel. In Ukrainian the approved title «Брудні танці 2: Гаванські ночі» makes "True" look right.
+- `OPEN-9afe0e4c306f851b1211`: SOURCE FACT: wrong key. Jareth was played by David Bowie, whose birth name is David Robert Jones; the key gives his stage name, which does not answer a question about his birth name (the Polish asks the same).
+- `OPEN-9b127aab862481cd280b`: The English typo "Jan leeves" (Jane Leeves) disappears in Cyrillic.
+- `OPEN-9b66619db62f605cb3d5`: The English initials (FDR, LBJ, HST, JFK) are not used in Ukrainian: all four written as names with initials.
+- `OPEN-9b9fdc09b0a8c7d2d119`: All four surnames transcribed, as the answer (Castle) is.
+- `OPEN-9c68fdf7bf646f1e97a6`: «Денні Девіто» as Ukrainian Wikipedia writes it.
+- `OPEN-9c998f5e113d4ab40b92`: Feminine wording gives nothing away: all four options are women.
+- `OPEN-9d194ef3438887855024`: The key is the first official night game; the game of 8 August 1988 was rained out after 3½ innings (o3 is the usual trap).
+- `OPEN-9f09727f0984abddb4ad`: o2 "Writter" transcribed letter by letter («Врітер») so that it does not coincide with the answer «Ріттер».
+- `OPEN-9f1e43e1d930067dd8ce`: Faithful to the English; Hanks is often credited with six roles (also the Father, the Hobo and Scrooge). The key is unaffected.
+- `OPEN-9f24242caa46e0b4d15b`: The EP title stays in the original (album rule; the row's title «Кохання по-американськи» is for the TV series). Bands stay in Latin; the solo singer Jello Biafra is in Cyrillic, a distractor, so the mix does not single out the answer.
+- `OPEN-9f5eb4542bf9cdcf9414`: The English is a question with True/False options; rephrased as a statement. Ice Cube is a rapper: his stage name stays in Latin.
+- `OPEN-9fa02b578d1b4ba5966f`: SOURCE FACT: false statement in the prompt. Allan Carr (misspelled "Alan") produced Can't Stop the Music (and Grease); he did not star in it (the stars were the Village People, Valerie Perrine, Bruce Jenner and Steve Guttenberg). The key itself, the first Razzie for Worst Picture, is right.
+- `OPEN-9fed1a251254797e39e2`: Fat Joe is a rapper, so he stays in Latin; he is a distractor, so the mix does not single out the answer. Gollum written «Голум» (ґ only in real people's names).
+- `OPEN-a0c64dc00ec52dafbc03`: Duchess as «Герцогиня», the name the mother cat has in Ukrainian; the kittens' names are transcribed.
+- `OPEN-a19923bc7f9c4b1a9e37`: The option series are not in the row's titles: their Ukrainian release titles are used («CSI: Маямі», «Анатомія Грей», «Закон і порядок», «CSI: Місце злочину», «CSI: Нью-Йорк», «Доктор Хаус»); Shark translated faithfully («Акула»), Joey transcribed («Джоуї»). Two titles per option, so each is in quotes.
+- `OPEN-a2122339e91410d772ba`: The option titles are not in the row's titles: The Music Box as «Музична скринька» and The Bohemian Girl as «Богемна дівчина» (the usual Ukrainian renderings); The Tie Twiddler and Two Jerks at Sea (no Ukrainian release known) translated faithfully.
+- `OPEN-a2b323e7aecd2dc77b1c`: The option titles are not in the row's titles and have no known Ukrainian release: translated faithfully (American Stag, Comedy Central's Punk'd, Marginal Victory, At the Improv); the channel name stays in the original.
+- `OPEN-a364894bb6215a88a9b2`: All four names transcribed, as the answer (Goodnight) is, so the invented punning names read the same way.
+- `OPEN-a38e2e89bf528f633b81`: The English is a question with True/False options; rephrased as a statement. «Патриція Аркетт» as Ukrainian Wikipedia writes it.
+- `OPEN-a4893554a227326d3d17`: The English names no show (Bill Horton is from Days of Our Lives); translated as it is.
+- `OPEN-a5e2c57dff2012b218a9`: "The year" rendered as the ceremony year, as in the Polish (The Poseidon Adventure, 1972 film, 1973 ceremony).
+- `OPEN-a62b674e83e80b749b34`: «Ліа Томпсон» as Ukrainian Wikipedia writes it.
+- `OPEN-a726b7b6ee7536019619`: Nicknames transcribed, all four the same way.
+- `OPEN-a73aea65a24a9e26d989`: Transformer names transliterated (Soundwave as in the Ukrainian dubbing), so no option stands out.
+- `OPEN-a8026aafaa64d3c2311e`: School names given as in the English (named after people and a place), in Cyrillic.
+- `OPEN-a80dbe35ce530b7aba14`: English typo "Dennis Quade" (Quaid) disappears in Cyrillic.
+- `OPEN-a8d345d69591715170b4`: The archive lost the quotes around the nicknames (Chuck, Bob, Friz); restored in all four options.
+- `OPEN-a9fb2c53f95745cf47a5`: A Walk in the Clouds and The Gift (2000) are not in the row list: titles of their Ukrainian Wikipedia articles («Прогулянка в хмарах», «Дар (фільм, 2000)»); Bram Stoker's Dracula and Even Cowgirls Get the Blues from content/titles.
+- `OPEN-aa5fc1bb6f0a96a1fc37`: The Doctors (soap opera) is not in the row list and has no Ukrainian title found: translated faithfully («Лікарі»); the other three from content/titles.
+- `OPEN-aab376bfdac83c882112`: Names as the Ukrainian Wikipedia article titles («Деніел Де Кім», «Метью Фокс»).
+- `OPEN-ab4159ed04cf6452e25c`: SOURCE FACT: George W. Bush was played in Oliver Stone's "W." (2008) by Josh Brolin, James Brolin's son; James Brolin played Ronald Reagan ("The Reagans", 2003). The Timothy Bottoms clue still points to the key. Translated as is.
+- `OPEN-ab6628842165adc474d4`: The English is a question with True/False options; rephrased as a statement.
+- `OPEN-ab6b4a3c48c6958e0e6c`: Names in natural order (the English writes "Surname, Name"), as the Polish does.
+- `OPEN-abbc884c842227f44f2b`: Title not in the row list: «Повернення джедая» (content/titles, approved) in the full form film-001 uses for Episode IV («Зоряні війни: Епізод IV — Нова надія»). Fighter classes in Latin, as Ukrainian Wikipedia writes them.
+- `OPEN-acd26e1c896b36d1e064`: The name Seven is transliterated as a name («Севен»); the episode title is «Сім» (content/titles).
+- `OPEN-ad1adf598f50d1eed1fd`: The English mixes "it" and "they"; the Ukrainian uses the plural throughout. The Moist Maker rendered as «зволожувач» without the Polish explanation, so the right option is not longer than the others.
+- `OPEN-ad2848a3b2f8c48dca25`: «Пол Гоґан» and «Лінда Козловські» as the Ukrainian Wikipedia article titles write them.
+- `OPEN-ad6e5d48166938e74f25`: NBA team names transcribed as Ukrainian sources write them.
+- `OPEN-ae2a53dbc8582003fa34`: Bette Davis written «Бетті Девіс», the Ukrainian Wikipedia article title.
+- `OPEN-ae8d495941e2cc56d111`: English typo "Frank Debrin" corrected to Drebin, as in the Polish.
+- `OPEN-ae9f8943647771aa096a`: Dana Clarke and Dana Clark would be identical in Cyrillic; one is written «Дейна» so the two distractors stay distinct.
+- `OPEN-aed066b3531defd60809`: The character's name follows the Ukrainian series title «Ангел».
+- `OPEN-aff9b3b4a6989bdf527a`: The Gang That Couldn't Shoot Straight and The Seven-Ups are not in the row list and no Ukrainian title was found: translated faithfully; the other two from content/titles.
+- `OPEN-b0df71dc770d031289fb`: English typo "Vinatierri" disappears in Cyrillic.
+- `OPEN-b111140329a527e93878`: Taglines are marketing slogans, not dialogue: translated (no Ukrainian version exists), as the slogans in pop-002; repeated dots normalized to an ellipsis.
+- `OPEN-b15c206c5f1d5a8e8ad2`: SOURCE FACT (to verify): «The Brady Bunch» ran 117 episodes (1969–1974) and Mike Lookinland was a main cast member as Bobby in all five seasons (credited in about 117 episodes), so "69 episodes" with the key True looks wrong. Translated as is.
+- `OPEN-b198cc3b72478ffbfa77`: The Wiggles is both the group and the show: kept in the original (content/titles); members' first names in Cyrillic.
+- `OPEN-b1aaafa71335f541c86b`: «Прибулець» instead of «іншопланетянин», so the prompt does not share a root with the answer's Ukrainian title. Return of the Jedi as in OPEN-abbc884c842227f44f2b.
+- `OPEN-b2610013979220ef2cd3`: SOURCE FACT: the English options are Batman film titles (Batman Returns, Batman Forever, Batman and Robin, Batman), which do not answer the question. The Ukrainian follows the Polish options (Catwoman, Joker, Penguin, Poison Ivy; o1 Catwoman is right: Michelle Pfeiffer played Selina Kyle / Catwoman). The English needs an edit.
+- `OPEN-b2e80cc62cda358d6d21`: None of the four is in the row list: titles of their Ukrainian Wikipedia articles.
+- `OPEN-b308e42ecacdaec123dc`: The festival name stays in the original (a brand; no Ukrainian Wikipedia article).
+- `OPEN-b367bca6188e85892a42`: «Хто з коміків» is neutral: one distractor (Wanda Sykes) is a woman. «Дейв Шапел» as the Ukrainian Wikipedia article title.
+- `OPEN-b3b84f5c6b91f3b88ac0`: English typo "Gielguld" disappears in Cyrillic.
+- `OPEN-b40617d7bb0034f95f28`: SOURCE FACT: Cary Grant was nominated for Best Actor for "Penny Serenade" (1941) and "None but the Lonely Heart" (1944); in 1970 he received an honorary Oscar, not his first nomination. The key is still the intended answer. English typo "Clark Cable" (Gable) disappears in Cyrillic.
+- `OPEN-b43a194d9e9586f3227c`: English option "German" rendered as the country (Germany), as in the Polish.
+- `OPEN-b5422ce0e7438c9cbfce`: Congo and The Mummy Returns are not in the row list: titles of their Ukrainian Wikipedia articles; the other two from content/titles. Actor's name as the Ukrainian Wikipedia article title.
+- `OPEN-b5c49fb6006dd5e48cbf`: SOURCE FACT: "I Am Legend" was released in December 2007, not 2008; the key is unaffected. Will Smith in Latin here: the question presents all four as rappers, the rappers rule keeps their names in the original, and a single Cyrillic name would single out the answer. Ice T written Ice-T (the archive drops punctuation).
+- `OPEN-b5cfc28793337be202e2`: Restaurant names stay in the original (brands), apostrophes restored. Nested quotes in the title as the prompt needs them.
+- `OPEN-b651f809018ce7d8ee37`: The question asks to complete the English title and the options differ only in English wording, so the title and the options stay in the original (guide rule 4); the row's «Моє життя» is only the partial title. English "Schaffer" is Eric Schaeffer.
+- `OPEN-b66590a49248008fd011`: Duo names stay in the original (guide rule 3: duos named after people).
+- `OPEN-b67af1e4e4a9d019c26e`: "King of Thieves" rendered as in the Ukrainian title «Аладдін і король розбійників» (content/titles).
+- `OPEN-b6a74244ab58589229ea`: Pirate nicknames translated (One-Eyed → «Одноокий», Boot-strapped → «Шнурок») so the real name and the invented ones read alike.
+- `OPEN-b6e092c2eb72657e050c`: The character Joe Dirt is «Джо Замазура», as in the Ukrainian title.
+- `OPEN-b714a4708444583012dc`: SOURCE FACT: Brooklyn is a borough of New York City, so o4 (New York, New York) is arguably also right. Translated as is.
+- `OPEN-b72764f6fef0a7f4e967`: Taglines are marketing slogans, not dialogue: translated (no Ukrainian version exists).
+- `OPEN-b774a1d2c32d41256930`: Krasinski spelled «Кразінські» as the Ukrainian Wikipedia article on John Krasinski.
+- `OPEN-b793d140d776c2193371`: «Майкл Пелін» and «Террі Ґілліам» as the Ukrainian Wikipedia article titles write them.
+- `OPEN-b7bdd5304d7ff8abd78a`: The English is a question with True/False options; rephrased as a statement.
+- `OPEN-b899c10c9512dbaf13be`: Taglines are marketing slogans, not dialogue: translated (no Ukrainian version exists).
+- `OPEN-b8ff541779838e917cfa`: Kerri and Carrie would be identical in Cyrillic; written «Кері» and «Керрі» so the two distractors stay distinct.
+- `OPEN-b92bb1108d0c727ed210`: Jersey inscriptions kept as printed, in English (He Hate Me is deliberately ungrammatical); all four in the original.
+- `OPEN-b992d52de85686e1aaad`: SOURCE FACT: Anthony Quinn (o2, born in Mexico) won Best Supporting Actor for "Viva Zapata!" at the 1953 ceremony, before Rita Moreno (1962, the first Latina winner); José Ferrer won Best Actor in 1951 (not an option). The key o1 is right only for actresses. Wording kept gender-neutral so it does not hint. English typo "Guilliermo" disappears in Cyrillic.
+- `OPEN-b994271df7e5ac5f3eb8`: Bon Jovi (the band) stays in the original; it is a distractor.
+- `OPEN-b9f7763af2c95bbb6d84`: Shakespeare's characters as Ukrainian translations name them (Taurus from Antony and Cleopatra, Arviragus from Cymbeline).
+- `OPEN-ba209a0b2dcb048d4de8`: «Джон Кразінські» as the Ukrainian Wikipedia article title.
+- `OPEN-ba40e2d094352d485128`: Ellen Page (now Elliot Page) kept as the source names the distractor.
+- `OPEN-ba4def45c19ac76a54b6`: SOURCE FACT (possible second answer): Vince Vaughn (o4) stars in "Wedding Crashers" and has an uncredited cameo as Luke Zoolander in "Zoolander"; Owen Wilson remains the intended and best answer.
+- `OPEN-ba7b3e7c045496d32759`: Joe Greene's nickname "Mean" left out, as in film-002 (OPEN-49c95aa5f39d5e081d20).
+- `OPEN-ba9b313b531ab4870f97`: "Etan Coen" (as in the English and Polish) transliterated «Ітан Коен».
+- `OPEN-bacf6edba25889222e3c`: The League of Extraordinary Gentlemen and First Knight are not in the row list: titles of their Ukrainian Wikipedia articles; the other two from content/titles.
+- `OPEN-bbd9bf79b00aeab4bab4`: «Ребекка де Морней» as the Ukrainian Wikipedia article title; English typo "Mullaly" disappears in Cyrillic.
+- `OPEN-bc9a4ffcb16ab4128faf`: The nickname School Boy translated («Школяр»).
+- `OPEN-bca6dd5e278168977bf4`: Character names transliterated, so the one ordinary name (Sebastian) does not stand out among translated nicknames.
+- `OPEN-bd10c16a080bdf657f52`: Nemo's last words come from Jules Verne's novel «Таємничий острів» (public domain), not from a film, so the row is translated.
+- `OPEN-bd1d6683b76f65c0d02e`: o3: apostrophe restored and stray comma removed, as in the Polish.
+- `OPEN-bdf9942c6dcc68b0e13e`: «Сальма Хаєк» as the Ukrainian Wikipedia article title; English typo "Hayak" disappears in Cyrillic.
+- `OPEN-c0ae32931cd3863bda13`: All options are women, so «акторка» does not hint. «Хізер О’Рурк» as the Ukrainian Wikipedia article title.
+- `OPEN-c0cb3e9245b71a158c35`: SOURCE FACT: the 1998 AFI list includes several 1990s films (e.g. Dances with Wolves, The Silence of the Lambs, Forrest Gump, Pulp Fiction, Fargo, Titanic, Saving Private Ryan); Schindler's List (Spielberg, no. 9) is only the one 1990s film in its top 10. The key still fits. Translated as is.
+- `OPEN-c15aec78e2e7bf633a57`: Company names stay in the original (brands), all four alike.
+- `OPEN-c2983eb73098babb2fe3`: English typo "Rippa" disappears in Cyrillic.
+- `OPEN-c2b0dc4be38f7fbe1864`: Team names transcribed like real team names (film-002: «Нью-Йорк Джаєнтс»).
+- `OPEN-c2bcdcfe6b9e1a3b1090`: English typo "Charleton" disappears in Cyrillic.
+- `OPEN-c2bff24613d5a28ec2fc`: Company names stay in the original (brands), all four alike.
+- `OPEN-c2f83a9bfee5e5d0eb65`: Bands in the original, people in Cyrillic; the answer is not the only Latin option (The Who).
+- `OPEN-c2fcd7af479551b35878`: English typo "Karma Polcie" fixed, as in the Polish.
+- `OPEN-c307a7e95cee3f012db9`: Nicknames translated (The Chin → «Підборіддя») so players understand them; no Ukrainian form exists.
+- `OPEN-c3d343681fd246d000a6`: Low/high latent inhibition rendered with the psychology term «латентне гальмування».
+- `OPEN-c47d2a53257210a962f4`: MLB team names as earlier batches write them («Нью-Йорк Янкіз», «Лос-Анджелес Доджерс», «Нью-Йорк Метс»).
+- `OPEN-c486c5077f96b77cbc15`: In-story names of the dances translated, keeping the English pattern (Enchantment/Enchanted, Under the Sea in two options); Sadie Hawkins Day is a US custom, transcribed.
+- `OPEN-c4af7cc7ba04c5c6bdb2`: Present tense keeps the wording neutral (Karen is a woman).
+- `OPEN-c4d1c9589a680641ed39`: Ring names in Cyrillic, as Ukrainian Wikipedia writes them (Едж, Крістіан, Кріс Джеріко).
+- `OPEN-c4d970dbf84bc362e79a`: The archive's 'Larry Gelbert' is Larry Gelbart, the show's developer; the misspelling disappears in Cyrillic.
+- `OPEN-c4ea4f9b265626648b23`: The names of the evil translated (the Polish keeps the English), all four the same way; 'The Evil One' is the devil, «Лукавий».
+- `OPEN-c501dca948ce4939ad91`: School names written as named after people («Старша школа Куліджа»), all four alike.
+- `OPEN-c57d0cebcdcfdc3bc6c3`: The episode title contains the answer, as in the English.
+- `OPEN-c5a4113adeba2fd0eca3`: The English is a question with True/False options; rephrased as a statement.
+- `OPEN-c5d6a095f9596c417f78`: The title contains the answer, as in the English. Options not in the row list: «Прийдешнє» (Things to Come) and «Це дивовижне життя» (It's a Wonderful Life) are the Ukrainian Wikipedia titles; The Adventure translated faithfully («Пригода»).
+- `OPEN-c5f5c2c3e390155cb36e`: Hans is «Ганс», as in the Ukrainian translations of the tale.
+- `OPEN-c7ac92b513d660edb2ce`: Lumbergh's verbal tic in a distractor translated; the question is not built on it.
+- `OPEN-c827084a3931fb2fcb49`: 'Kelso ate it' rendered «проковтнув», as in the Polish.
+- `OPEN-c86070e09508a21e8230`: The nickname «Вуді» is quoted in the English and Polish: content-full's quoted-title check needs a LOCALIZED_TITLES entry ('Woody': 'Вуді').
+- `OPEN-c8714e957d6cf41ce843`: The title contains the character's first name, as in the English.
+- `OPEN-c8d63e1913b61109cfd8`: The English is a question with True/False options; rephrased as a statement.
+- `OPEN-c90893e3f4f411d261a7`: Title not in the row list: approved «Повернення джедая» from content/titles, with the series name and episode number the English gives (Ukrainian Wikipedia: «Зоряні війни: Повернення джедая»). content-full's quoted-title check needs a LOCALIZED_TITLES entry for the full English title, as the title list holds only «Return of the Jedi». «Хто режисер» avoids a masculine verb (Leigh Brackett is a woman).
+- `OPEN-c95b056add7c88616b3a`: Pepe Le Pew is a character, not a work: content-full's quoted-title check needs a LOCALIZED_TITLES entry ('Pepe Le Pew': 'Пепе Ле П’ю'). Tedd Pierce (a Warner Bros. writer) is a real person, in Cyrillic like the characters. Worth a fact check: Pepe's usual foil is Penélope Pussycat; Sylvester is not commonly called his rival.
+- `OPEN-c9dc4c225317f64e80ca`: Worth a fact check: the CBS series (1998–2000) is usually listed with 22 episodes; 23 holds if the two-hour pilot counts as two.
+- `OPEN-ca03b515928bec9c2ef9`: The options are descriptions, not quoted lines: translated (Karloff = Boris Karloff, «Борис Карлофф»).
+- `OPEN-ca0f1fa0eb1286aa4424`: Hawkeye is «Гокай», as in the earlier batches. The nickname «Траппер» is quoted in the English and Polish: content-full's quoted-title check needs a LOCALIZED_TITLES entry ('Trapper': 'Траппера').
+- `OPEN-ca34f3825be7f3d04fc4`: Henry Clay was never President; he is a distractor, as in the English.
+- `OPEN-ca531cf674efcfdd33e8`: Cindy Brady and Helen Crump are characters, not actresses: distractors, as in the English.
+- `OPEN-cb560e750f66814834ff`: Philadelphia is a city, not a state: a distractor, as in the English.
+- `OPEN-cb83bc59b9a821dcd4a6`: Approved title with nested quotes written «Клуб „Сніданок“».
+- `OPEN-cb918b0493d728d49f7f`: The English is a question with True/False options; rephrased as a statement.
+- `OPEN-cc0bf8a4ab294e8172db`: Ship names in Cyrillic, as Ukrainian writes «Лузитанія» and «Титанік»; the other two transcribed the same way.
+- `OPEN-cc9be1c63d913e10b594`: Band names kept in the original. Joan Jett's band is the Blackhearts; the distractor 'the Blackhawks' is kept as in the English and Polish.
+- `OPEN-ccbebd5165d1d2a37cb4`: All four are rappers: names kept in Latin (owner's rule). No gendered noun for the fortune teller: two options are women.
+- `OPEN-cce651c9c0d2b7479e1d`: The duck (Gertrude) belongs to the guide in the 1959 film, so «у фільмі» (the English names no medium; the Polish says the novel, where Hans has no pet).
+- `OPEN-cd9aaafa4ea387bae7fe`: SOURCE FACT: the series ran on ABC from 1980 to 1983 and in first-run syndication from 1984 to 1987; it was retitled «The Ted Knight Show» only for its final season, 1986–87, not after the 1983 season (en.wikipedia.org/wiki/Too_Close_for_Comfort). The key True does not hold as worded.
+- `OPEN-cdd1704c6c22afa96fd5`: Brands kept in the original. '86s right shoe' is Agent 86's (Maxwell Smart's) right shoe, as in the Polish.
+- `OPEN-cdd192f4eda9145a8ce3`: Song titles kept in the original.
+- `OPEN-ceeffd7af41094b38bec`: The joke distractors (Caroline in the City, quiz editor) transcribed like the real names.
+- `OPEN-cf09dd95da2210d87a77`: The archive's typo 'Monoco' (Kelly Monaco) disappears in Cyrillic.
+- `OPEN-cf10206e80191c871e7c`: The award went to the monster (the character), not to a film, so no quotes. Written with г, like the row title «Годзілла проти Хедори» (Правопис 2019 §122); the row list's «Ґодзілла» is the 2014 film. content-full's quoted-title check will list this row unless that title is changed to г in content/titles/decisions.json (as was done for «Гленгаррі Глен Росс») or the row gets an exception.
+- `OPEN-cf4095e4352111f37687`: La Dolce Vita (archive 'le Dolce Vita') is not in the row list: «Солодке життя» from content/titles (checked).
+- `OPEN-cf8b6fe97ec1de7d80c6`: Song titles kept in the original.
+- `OPEN-cfb18ca578064acf1890`: Santo Domingo is a city; kept as in the English (the Polish gives the Dominican Republic).
+- `OPEN-cfcd283d3967f99d13ac`: No titles in the row list and no Ukrainian titles found: The Clock, Till the Clouds Roll By, The Harvey Girls and I Could Go On Singing translated faithfully.
+- `OPEN-d039f5e69abc4fc362ec`: Thundercats: «Громові коти» as in content/titles (approved).
+- `OPEN-d0421957b14ff40229c1`: The options keep the English pattern (Barris/Barry); «Чак Беррі» is spelled like the rock and roll musician, as the English joke distractor 'Chuck Barry' sounds.
+- `OPEN-d073fcd3afc51cf1ea9c`: The near-spellings of the English stay distinct in Cyrillic.
+- `OPEN-d158c3d628019b5cee26`: 'Jamie Spears' (Jamie Lynn Spears) kept as in the English.
+- `OPEN-d17ddff6c070940732d2`: Kids Incorporated is not in the row list: «Дитяча корпорація» from content/titles (checked).
+- `OPEN-d1912c15096c398e50cc`: Judith is Dench's full first name; she is known as Judi, as in the Polish. Редґрейв with ґ as Ukrainian Wikipedia writes it. Weight Watchers is a brand, kept.
+- `OPEN-d20add0a00174a00e7e1`: The English is a question with True/False options; rephrased as a statement.
+- `OPEN-d254d1029320df99377a`: «Ель Гальо» as in LOCALIZED_TITLES of content-full.
+- `OPEN-d2fd3db075e13dc8c11a`: «Гетті Мак-Денієл» as Ukrainian Wikipedia writes it; the invented distractor Dorothy McDaniel written the same way. McQueen as in «Стів Мак-Квін» (no uk.wikipedia article for Butterfly McQueen found).
+- `OPEN-d33e8131e5a3a45679b1`: The archive's 'Mr. Dewy' (Dewey) becomes «Містер Дьюї».
+- `OPEN-d37980348cb68123b138`: Options given as nouns, all four alike (the English mixes nouns and 'makes quizzes').
+- `OPEN-d38a0d14b20389d34ee9`: «брав участь» rather than «знімався»: the series is stop-motion animation, the actors voice it.
+- `OPEN-d398eafdc1c7f0f522ac`: The trilogy name translated with the English in brackets (the Polish does the same), so content-full's quoted-title check finds it. The archive's 'Victor Borga' is Victor Borge.
+- `OPEN-d3fd35112cafca7e4a47`: The café's name kept in the original. The archive's 'Pytor' is the Russian name Pyotr («Пьотр»).
+- `OPEN-d4570c4c115d89da076e`: The English is a question with True/False options; rephrased as a statement.
+- `OPEN-d4ad0bc635b12baf6e2e`: Character name translated with the original in brackets (the English and Polish quote it).
+- `OPEN-d52479a83b22bc5d8ca5`: 'Nationality' rendered as citizenship («громадянство»): «національність» in Ukrainian means ethnicity.
+- `OPEN-d575d2f3d0d77ef47b0c`: Kovacs written «Ковач», as the Hungarian name is pronounced (Ukrainian sources write «Волтер Ковач»).
+- `OPEN-d665bfcd4d9fddff0b90`: The archive's typo 'Houston' (Anjelica Huston) disappears in Cyrillic.
+- `OPEN-d7379c9471b298e8e36a`: The archive's misspellings (Legros, Russel) disappear in Cyrillic; «Рассел» as in «Рассел Кроу».
+- `OPEN-d7869b73b2d37ab657d9`: The title of the answer names Beverly Hills, as the English (Hillbillies) does.
+- `OPEN-d7d4089d1bce19299b21`: The English is a question with True/False options; rephrased as a statement.
+- `OPEN-d89e350b6ef57fb75712`: The archive's typo 'Nicholas' disappears in Cyrillic.
+- `OPEN-d8d7c39a832284ecdc8c`: The Chinese title translated from the English. Options not in the row list: «Бейб» from content/titles (checked); Donkeys, Jaguar and Elephant translated, each one word as in the English.
+- `OPEN-d8dd66e41ad0bb524717`: 32 is the group stage; with the qualifying rounds more clubs took part, but 32 is the only fitting option.
+- `OPEN-d8e69e963fdc7552e2fe`: Brother-in-law = the director's sister's husband, «зять» in Ukrainian (Shire was married to Talia Shire, Coppola's sister).
+- `OPEN-d9c76b7fb2e1d04611eb`: The Maestro is a character of the series, «Маестро».
+- `OPEN-da4ab069d3cd9fb5756a`: All four schools written out in Ukrainian (no UCLA abbreviation). McQueen as in «Стів Мак-Квін».
+- `OPEN-da70c8ded609895fc577`: «Хто з персонажів» and «що» keep the wording neutral (Addison is a woman).
+- `OPEN-da9a2d9e7776eb0e5d41`: SOURCE FACT: three right answers. «Lou Grant» was created by James L. Brooks, Allan Burns and Gene Reynolds (en.wikipedia.org/wiki/Lou_Grant_(TV_series)); 'James Burns' (a blend of Brooks and Burns) and 'James Burroughs' (James Burrows, a director) were not creators either, so only Gene Reynolds is wrong.
+- `OPEN-dae5ff44b8596c0c235c`: Nickname translated with the original in brackets (white bread: a bland white person).
+- `OPEN-db6e7746f0cf089f2166`: The archive's 'George W.H. Bush' written as George H. W. Bush; Charles Addams (the cartoonist) is a joke distractor, as in the English.
+- `OPEN-dbebfcb1e1fdeeecbafe`: Titles not in the row list: «Сюрреалістичне життя» and «Фітнес-клуб знаменитостей» from content/titles (checked); My Fair Brady, I Love Money, Glam God, Hogan Knows Best and I Love New York have no Ukrainian titles found: translated faithfully (My Fair Brady plays on «Моя чарівна леді»; New York is Tiffany Pollard's nickname). Quotes kept because each option names two shows. The block name Celebreality kept in the original.
+- `OPEN-dc0574b47f195a65a7a7`: The archive's typo 'Katherine' (Katharine Hepburn) disappears in Cyrillic.
+- `OPEN-dc1c5ee3ae067fed971e`: Band name kept in the original. Worth a fact check: in the film Sol chooses euthanasia after learning the truth; terminal cancer was Edward G. Robinson's own illness, not Sol's, so o3 may be untrue as well.
+- `OPEN-dc1cbdbd84264e55e415`: The nerdy names transcribed, all four the same way (the Polish keeps the English).
+- `OPEN-dc1d9b1269d1eff1d7df`: The archive's typo 'Seven Tyler' is Steven Tyler, as in the Polish.
+- `OPEN-dc3067e2d4400d3f92f9`: «Дивний Ел» Янковик as Ukrainian Wikipedia titles his article. «виконавців» keeps the wording neutral (three options are women).
+- `OPEN-dd9c6062d6e5a7877207`: No titles in the row list: «Безглузда робота» (Monkey Business, 1931) and «Кінне пір’я» (Horse Feathers) are the Ukrainian Wikipedia titles; «Качиний суп» from content/titles (checked); The House That Shadows Built (a 1931 Paramount promotional film) translated faithfully.
+- `OPEN-ddcdbce62e371da6cae4`: Game and mode names kept in the original; characters in Cyrillic, as pop-001 and film-001 did («Фалько», «Рой»). SOURCE FACT: Super Smash Bros. Melee has no '10-Minute Melee'; its Multi-Man modes are 10-Man, 100-Man, 3-Minute, 15-Minute, Endless and Cruel Melee, and Falco is unlocked by clearing 100-Man Melee (or after 300 VS matches) (ssbwiki.com/List_of_unlockables_(SSBM)). The mode in the question does not exist.
+- `OPEN-dddfe40939a5b9f57d34`: Ship names transcribed; the descriptive invented name Shark Catcher translated. Pacific Princess (The Love Boat) and the SS Minnow (Gilligan's Island) are ships of other shows.
+- `OPEN-de46f271a394cb5ff47f`: The English is a question with True/False options; rephrased as a statement. The American football call 'hot route' kept in English, as in the Polish.
+- `OPEN-de61c4e5c9d271efa1e4`: SOURCE FACT: in the series Doug and Carrie do hire a professional dog walker, Holly Shumpert (Nicole Sullivan), to take Carrie's father Arthur out for walks; she first appears in season 4, episode 1 'Walk, Man' (kingofqueens.fandom.com/wiki/Holly_Shumpert). The key False looks wrong.
