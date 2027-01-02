@@ -4,6 +4,30 @@ Newest entry first. Each entry: what was done, decisions and why, how it was ver
 
 ---
 
+## 2027-01-02 · History in Ukrainian, part 1 (branch `feat/history-001`)
+
+### Done
+
+- **596 history questions translated** (`content/translations/uk/history-001.jsonl`, `checked`).
+  4 were skipped: an English pun, a verse to finish, a film quote, and options that differ only in
+  English spelling.
+- **Independent review** (three agents, owner's rules plus neutral history wording): 512 ok,
+  42 fixed, 42 source defects quarantined (BUG-002).
+  - 37 were confirmed by two independent fact checkers. Examples: the Declaration "signed on
+    4 July" is a myth, the Dogger Bank incident was in 1904, and Cnut was also called "the Great".
+  - 2 were flagged by both the translator and the reviewer.
+  - 3 were found by the reviewer and confirmed by me.
+- Place names, states and rulers follow Ukrainian Wikipedia: «Александр Македонський», «Російська
+  імперія», «Річ Посполита». One film-002 row was aligned too.
+- Nicknames, slogans and titles the list lacks are listed in content-full.
+- Sample **S-014** waits for the owner. Notes: `docs/content-review/history-001-notes.md`.
+
+### Next
+
+- About 1,100 history questions remain (history-002, -003).
+
+---
+
 ## 2027-01-02 · The rest of film and TV in Ukrainian (branch `feat/film-004`)
 
 ### Done

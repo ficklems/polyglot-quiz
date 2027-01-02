@@ -1,0 +1,2769 @@
+{
+  "file": "content/translations/uk/history-001.jsonl",
+  "reviewer": "Independent Claude agents (fresh context), three parts, plus an independent fact check of the SOURCE FACT rows",
+  "checklist": "docs/content-review/TRANSLATION_REVIEW_CHECKLIST.md + owner's rules of 2026-12-31 (titles in Ukrainian, rappers and DJs in Latin)",
+  "reviewedAt": "2027-01-02",
+  "rows": [
+    {
+      "id": "OPEN-00034a1a0202a3bbf516",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Battle names: Ukrainian Wikipedia titles are «Битва при Кустоці» and «Битва під Калатафімі»; «битва під Кустоцою» does not match."
+      ]
+    },
+    {
+      "id": "OPEN-001799fd8856a544ec92",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-005f0c7bed251cfa10eb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0096fd57cc5e212a8025",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00bf9c23e3a109cf5157",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00cc5dd8d5d68c7678bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00e204c51f04b711dae2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-00f784f85db1a9482164",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0110119b6c7de77f32a5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01761aecaf3001d3d732",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: ambiguous key. Poland also revolted against the Soviet-imposed regime in 1956 (Poznań uprising of June 1956, put down by the army, followed by the Polish October), so o3 is defensible besides Hungary (o1). The Ukrainian wording itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-01a3c1074cf9a1946206",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01a43319a30c8febd65c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01ad1c444eec71e58caa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01b710512f9d4d528d6f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01c869d28b833c1f1db5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01ceafa4da7ec1c795ac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-01dceb58b77e0fc9d177",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0230b68efe7adef07521",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Ukrainian Wikipedia writes Sharpsburg as «Шарпсбург (Меріленд)», not «Шарпсберг»."
+      ]
+    },
+    {
+      "id": "OPEN-0233eaf22555c7c35876",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-024cf6de1007c27757ee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02a5513f1eb2193a3798",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02a76b08e1ed57e17ea6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-02ad830ed8ea2ad4d4e4",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o1 «перш ніж хтось гине»: after «перш ніж» a future event takes the perfective verb; «перш ніж хтось загине» is the natural form."
+      ]
+    },
+    {
+      "id": "OPEN-02fc6dc4c490562b4e1c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-03049b62e1e8638ba348",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0336df0ae538efb69e82",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the English says Nebuchadnezzar I, but the king of the Bible is Nebuchadnezzar II (reigned 605–562 BC); Nebuchadnezzar I (12th century BC) does not appear in the Bible. The Ukrainian, like the Polish, already says «Навуходоносор II» and so departs from the English; the English record has to be corrected or quarantined."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-0401508de470ed50ef39",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0434bd28edfaf29b1cdc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04563af9458fb79f0124",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0465c26a708fee6eac2a",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«з 1899 по 1902 рік» copies the Russian «с … по …» pattern; standard Ukrainian is «з 1899 до 1902 року» or «у 1899–1902 роках»."
+      ]
+    },
+    {
+      "id": "OPEN-0489e15d7b9b93a4aa15",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04bff9e4a0178caac607",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04cf4b4285b1bd09f425",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-04e4fd0c84670bad47b9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-051b944237f0d8aa9388",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-056e350558d327903a4c",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the Second World War officially ended on 2 September 1945, when Japan signed the Instrument of Surrender; 15 August is only the announcement of Japan's surrender, and May (o4) is the end of the war in Europe. The key (August) rests on a false premise and May can be argued."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-0577c60f48b3f5dcd201",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-05a0dbdb1f08c4ea51eb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-05fbebd60a84ea9ee1cb",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: disputed key. Congress adopted the Declaration on 4 July 1776; most historians hold that the engrossed copy was signed from 2 August 1776, and no copy signed on 4 July survives (the Dunlap broadside only printed the names of Hancock and Thomson). So o3 (0) is as defensible as the key o1 (2)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-05fdde43d421d1976647",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-064c0204489fa38120d1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-06517df2cd81438c9c73",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-06708cc05cf632b3880b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-069e45863d34622b89bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-06dddc27233750aaea5f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-07022b32f8c2f4243714",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0719d849a8e323676176",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-073f326f19bbfa41c4ad",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Title: content/titles/titles.json has the checked Ukrainian title «Молоді й неспокійні» for The Young and the Restless; the row uses «Молоді та неспокійні»."
+      ]
+    },
+    {
+      "id": "OPEN-074ac8946b7690fb31ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0755bcc4d42e0bec733d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-07af0679822feafd1536",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-07b66a29bafb11277b83",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-07c91e73c95dd0b17a3e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-07cd42c359c2bd1cf760",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-07e9182d1b9688375a08",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-08208c117a2ca6f37fc7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0836f2fdb123f10dfd30",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the Slavic migrations began in the 5th–6th centuries (Procopius and Jordanes describe the Sclaveni crossing the Danube in the early 6th century; the Balkans were settled in the 6th–7th centuries). The key (7th century) is wrong and no option is right."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-084510e0f18dafae348a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-084b2e383271b2e4a4c4",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Title: To Sail Beyond the Sunset has a Ukrainian Wikipedia article, «Відплисти за захід сонця»; the note says no official title exists and uses «Плисти за захід сонця»."
+      ]
+    },
+    {
+      "id": "OPEN-0860f63bdf9d5b3b112f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-086db4f46d010116c76e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-08703b669c1aa978e09b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-08acde97978dcd4ca17f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-08bd4a159981d4c277e1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-08cd42668a89fafe7a30",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the English key o1 says 'The rule of the Legislative Assembly - 1793 - 1794', but the Legislative Assembly sat in 1791–1792 (as o2 says); the Terror of 1793–1794 was the rule of the National Convention, led by the Jacobins and the Committee of Public Safety. The Ukrainian (after the Polish) makes o1 «Правління якобінців», which is historically right but no longer translates the English; the English record has to be fixed or quarantined."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-08ef6f4a9cd9c84fc189",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-08f5beac95670b1739b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09044f7203a91f8068aa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-091706f8cb2cad572721",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-092572a0299241f480b2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-095dd7ff0bdfc3c8f0a4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09704918354a8e663ed1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09a5f38f02fc7bfecfc2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09b9af112ec03a1857e0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09bbbbd3980cabaa09d2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09bd7e50c24ff30bc7dd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09c3634b118c128d4afe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09e897b59d81c5e21ee6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-09fdd02485638be58d78",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a114256a2be6e41b795",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a44e798def62cb8edf2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0a7614adb410993c27ed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0aa181e0a02eec57a77f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0aab7ebe26ad9a965fbc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0afe92dea6e0e78829ef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b11af82ec05ecbf9f5a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b2195dddc94ad804513",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Names aligned with the Ukrainian Wikipedia article titles (Аль Пачино, Меттью Перрі, Марвін Ґей …)."
+      ]
+    },
+    {
+      "id": "OPEN-0b59b1e38642ce1c01dd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0b749b1eba594b4a10b5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c2b77e428b4b0355927",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Alexander the Great died aged 32 (born July 356 BC, died June 323 BC), not 33 as the prompt says. The key is unaffected, but the number in the prompt is false in all three languages."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-0c302e18294c5260b53e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c525bfd40b73cb9c61c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c575550531326d727cd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c60a4770bb0f9cab1d3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c6bfdbd474c3b4c1cdd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0c755f0fbf27e624c684",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Ukrainian Wikipedia names her «Маргарита Валуа» (article «Маргарита Валуа (королева Франції і Наварри)»), without «де»."
+      ]
+    },
+    {
+      "id": "OPEN-0ce7c566a39981abf091",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Word order: «попросила написати Вільяма Шекспіра» can be misread as 'asked (someone) to write William Shakespeare'; put the addressee right after the verb: «попросила Вільяма Шекспіра написати»."
+      ]
+    },
+    {
+      "id": "OPEN-0d17064584628a5e5587",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0d23374a6e281b1cc7b7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0d67b3c08dce5956c86e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0d7bf5d8bede97d83524",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0d8b9b99f2331e49244d",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Title: content/titles/titles.json has the approved Ukrainian title «Король Квінсу» for The King of Queens; the row uses «Король Квінса» (the note says no official title was found)."
+      ]
+    },
+    {
+      "id": "OPEN-0dba1e87d885c81839e1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e15900dd5279a04bacc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e5d892715b47192edd6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0e6dfbcb9fb45d43f916",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f36c4acd53b6f0e95a4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f45c767a2ca51237eb4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f598f80a64e334aa59f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0f97274fe4fc65f414d6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0fbd3ea5f40f9ec1fefa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0fc6c1975c13499db905",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0fd8ad0007f883805ad8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-0febaefac4469cb19d08",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-104d5f21225f3387d70c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«королева-мати» is a title, not a proper name, and is written in lower case in Ukrainian; «Королева-мати» mid-sentence follows English capitalization."
+      ]
+    },
+    {
+      "id": "OPEN-10606ed2fd58714ef1b6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1071a1c7e3ece917a69f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-10760abafffe1d9adea9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1076fa9f5d75044cbe81",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-10e9c1c65cb99bba478a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-10eefd85c4af775b9d6a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-10febc9e79f752c10c85",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the Dogger Bank incident took place on the night of 21–22 October 1904, not in 1905. As written the statement is false, yet the key is True."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-11778e262108af7e99f8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-119152fa7873e5919e80",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-11d0e4ad0c8c562183b4",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the key states a popular myth. On 4 July 1776 Congress adopted the Declaration; most delegates signed it on 2 August 1776, and no option says 'adopted'. Same issue as OPEN-05fbebd60a84ea9ee1cb."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-11f652f8078df1b5cc30",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12017651c4832c22eb8e",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«що й решта три» is colloquial («решта» normally takes a genitive: «решта подій»); «що й три інші» is the natural form."
+      ]
+    },
+    {
+      "id": "OPEN-1213b5a56485b1a64f09",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1229e92b9273190cbe4a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1233ac6a111ed34e83f1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1272365a84331f393f31",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Catherine the Great and Peter III were second cousins (her mother was a first cousin of his father), so the English o2 'She was his cousin' is also true: two right answers in English and Polish. The Ukrainian «двоюрідна сестра» (first cousin) is false, so only o1 is right in Ukrainian, but the record itself is ambiguous."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-127ac802a5f691d9e7c7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12cd6356fd2ab171bfff",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["Ukrainian Wikipedia title is «Битва при Антітемі», not «Битва при Ентітемі»."]
+    },
+    {
+      "id": "OPEN-12ce6e3d752f8c1e8031",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12f282029da8d23cfb24",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12f69e03a833e07a8b73",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-12ff5135775a16911677",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1309e4388aa82e0943cc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-132c902da3c69f43fabe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-132d8b939646f9eae7ca",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-133643c95f53720f82dd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13625328a9a2603fdddd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13987ed9d5d3525895d4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13ca3abb16044a44a382",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13ce4e546ea870edd44a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-13fa45de19a9bf567d2e",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Ukrainian Wikipedia writes Queen Christina of Sweden as «Христина» (article «Христина I»), not «Кристина»."
+      ]
+    },
+    {
+      "id": "OPEN-1418d2e10376707400e8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-14c05856fbf30aafbd1c",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: anachronism. In the 16th–17th centuries Gibraltar was part of Spain (taken in 1704, ceded to Britain in 1713), so Spain could not border it then; the list describes Spain's present-day neighbours. The key (Spain) is still the only plausible option."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-14c4ae1091edf357837a",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Names aligned with the Ukrainian Wikipedia article titles (Аль Пачино, Меттью Перрі, Марвін Ґей …)."
+      ]
+    },
+    {
+      "id": "OPEN-14da8e36c418f323be7a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-14f3a0d6fdee6763cb05",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-152f6612519e841ec6d8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-154bb9929ece9848584f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1574a66f21fe67807015",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-15ae20ce9dde5f80ec70",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-15b6a197048b93f82830",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-169de6b59c40c4e18fc3",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["Ukrainian Wikipedia writes Phrynichus as «Фрініх», not «Фриніх»."]
+    },
+    {
+      "id": "OPEN-16b799787d40480d6cf5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-16f0d3ce2852e5619ec9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1709a3fbd9acb4ed19d5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-171035385574dcf795a3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17244ae353e3f831de71",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17447e397f67588d863d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-178592ca2d9b3abf06b4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17beb01da1893b39f605",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17e258e0fde103c8c58a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-17f259167394aab49043",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18129305c071dcef7a11",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1814140a2c7578d8dcd8",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the English options are defective: 'Poland and Lithuania' (key), 'Poland and Estonia', 'Poland and Switzerland', 'Poland and Turkey' do not answer 'which defeat', and the key repeats the prompt (a giveaway). The Ukrainian follows the Polish battles (Grunwald is right), so it no longer translates the English; the English record has to be fixed or quarantined."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-181700cc5e6771599789",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18410d7d0dbe88844d41",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-187ac9a2fe2487d79f64",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-18865f72c2f95eb6fe56",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-193b554983f2c5ec1853",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-194f47d1c8ca60fca3c5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-196b99033c7f4bdf14a7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-19790d70cd877efd8150",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-19c3d8eef93ab1a922db",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-19e134984872db2184c6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a2e1a8d6f6f96d26329",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a49afb97a86bc821b9c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a62ca7eb4db48e2ff4a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1a848a89f41ee0e9f449",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1af02b628ee2e73d9c9c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1b0c210ab7c729aa98ce",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o2 «Кисень із камери раптово викачався»: the reflexive «викачатися» is unnatural for 'was sucked out'; an impersonal form reads naturally."
+      ]
+    },
+    {
+      "id": "OPEN-1b5740c70c139004abd7",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: William I was not the only conqueror to cross the Channel and invade Britain: the Romans under Claudius (AD 43) and William of Orange (1688) did so too, and Prince Louis of France held London in 1216. Among the four options William I is the only right one, but the prompt's claim is false."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-1b5e68100a431cb9f822",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1b6170c7a29e6d1bbedd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1b8fc49e9e1f7ccb7b04",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1b938d39c39dedd2d406",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1b9cffd9d47019b86db3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1baf3dbcdbe9306408d4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c3547c402d1fc19d4cb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c5252014617fc40d255",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c87aea54455d40b5425",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1c975ff0d1952a656437",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1cb371b239cc4afe1fac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1cdbc0ccd35c740bdf89",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1cdc5ac758ec88d61be1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d5a71503c34fc4689ff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d5cc35331f05cba42ab",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d75b5130f56c11652e4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1d9784b197cf340b677b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1db25cb853efa6636aca",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1db6e26cd8a96d145964",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1dce732d8bd1d77bc3a2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1df36f8300c5ce74909f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e4e0eb4ea8b1636607f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e52d5d794e19e176f78",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e7ba37ab6dac220699e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1e824f331e1337768f98",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1efad821aab559a44845",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1f164f11c6361f0c7388",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«федеральних службовців» narrows 'federal employees' to office staff; the 1868 act covered federal laborers, workmen and mechanics: «федеральних працівників»."
+      ]
+    },
+    {
+      "id": "OPEN-1f7e1cedee764cd61814",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1f85ff10c7773125391d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1fa7e13b1fd2675be048",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Ukrainian Wikipedia names the Genpei War «Війна Мінамото і Тайра» and the battle «Битва при Данноура»; «Війна Гемпей» and «Дан-но-ура» do not match the uk.wikipedia forms (also «при Дан-но-ура» is left undeclined next to declined «при Муроямі»)."
+      ]
+    },
+    {
+      "id": "OPEN-1fbc98a57c2911d98dae",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-1ffd0fbf2d13665c9882",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-205f39329263c8349403",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20932a0d32ce14b596f1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20c3829dd5f2907c1cd1",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o1: the Ukrainian Wikipedia article is «Марія Спарталі Стіллман», not «Марі Спарталі Стілман» (first name and double л)."
+      ]
+    },
+    {
+      "id": "OPEN-20c6068bb2714d716426",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-20c722ef00894a6487e0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2173818d2d6e47c9afff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2177af56e68db2e52e1a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2202c30e140424f30b3b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22254cfe91cdc596e054",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2274610bd948d0f9ec86",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22a193eec3568e9b035d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22a936702ddfec925981",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22b3bb4bbc64bc9e72b9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22de8a197e023bd2a352",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the premise 'three of these events occurred in the 1980s' is false: only the Velvet Revolution (Nov–Dec 1989) and the US invasion of Panama (Dec 1989) fall in the 1980s; the Winter of Discontent was 1978–79 and the Soviet Union dissolved in 1991. The Ukrainian itself is faithful (translator's note agrees)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-22ebf3660861ade1e5d0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-22ffd2029466447f51e6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2305cb968b35167cd226",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-232dcf792cc14ceb0711",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2374882f36afc6be79ea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-23802c69c38bd8145e2b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-238325006d8bac078a7f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-23adff656d1296fb151a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-23ba0c83a43248c8c98d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-23eedfc68c19993c2be4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-24529daf7841f6408fd6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2471d67e73e2bdc5b3f1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-248097c7ff74b0086aba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-24dd6857d2dabce236ed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-25548c0a9cd5ad9aa952",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2561189113c345f19d05",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-25902ed2c19e578d1992",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-25c5d86e999edb87ea67",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2606fddc567a2578b570",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["o4: the Ukrainian Wikipedia article title is «Дік Пауелл», not «Дік Павелл»."]
+    },
+    {
+      "id": "OPEN-2622482f4efe8e4a1aa0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-270dd277563036d0acff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-272d0d86375fe324ba3e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-27774f5c8d71efb636c2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-27d296624eb999b40eb9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-27f04a6fb22da0445dc8",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Ohio's eight presidents span 1841–1923 (W. H. Harrison took office in 1841; cf. the book 'The Ohio Presidents: Eight Men … 1841–1923'); between 1847 and 1923 there were seven (Grant to Harding), so the prompt's date range is false. The key (Ohio) is unaffected.",
+        "Style: «був домом для восьми президентів» is a calque of 'was the home of'; the Polish says 'mieszkało'."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-27f72222dca14f9e19b8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-28258af1ae2d12578940",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-28332974e1c4dc7537e6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-284dfb7ec8646a2c502b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-28a8a7f8da7ad5c6eca9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-28c0220439afa776ee84",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-28dfbb02ed0d6b82a8c2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-290e91175941ebae9d9e",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«стала третьою, що створила атомну бомбу» lacks the noun («третьою країною») and reads awkwardly."
+      ]
+    },
+    {
+      "id": "OPEN-2957de3c849055de34f8",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the key 'Both' is wrong: Alexander the Great fought no battle in Africa (Egypt surrendered to him without a fight in 332 BC), whereas Julius Caesar won in Greece (Pharsalus), Africa (the Nile, Thapsus) and Asia Minor (Zela); the right answer would be Julius Caesar. The Ukrainian is fine («Александр Македонський» as on Ukrainian Wikipedia)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-295b3425734f3c4dad21",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-29834bfdf97eca2ec7ed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a08be972bbae751e929",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2a767bd6483d0f473a8e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2ac40f53d1c8f677fcd0",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: two right answers: besides Kyoto (794–1868), Osaka as Naniwa-kyō was the imperial capital in 645–655 (Emperor Kōtoku) and briefly in 744 (Emperor Shōmu)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-2af1a5204948eff28c6c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2af677de7b944e73fe3c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2afdd659bdd0f319dba2",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the key contradicts the prompt: 225 million years ago is in the Late Triassic (Norian), while the Middle Triassic is c. 247–237 million years ago, so a player who knows the period would pick 248. The Ukrainian is fine («251 мільйон» is correct)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-2b5b1cb4bdcf6654a7e0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b78160cb7dad1f6cad4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b796c5fe2c935f4462c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2b80418068364b592700",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2bb31f7fe9f56f91ef8a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2bdb80ae0a14d01706b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2bdb84d4846bb6843547",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2bde74abef0d2a421679",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2c5f87afba85872b9c3c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2cab7ae454ec62b534ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2cae2e3bf986c1a2e467",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2cdb201d3fe805eb107f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2cdf3b0dcc34965ac12d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d00e837995bc1182477",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d1f792463b6deaec0b0",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the al-Qaeda meeting in Kuala Lumpur took place on 5–8 January 2000, not in January 2001 (9/11 Commission Report); the prompt states a false date. The key (August 2001) is unaffected."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-2d2f94ee0eaf663bc74a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d346975e4218858245a",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Oscar Hammerstein I built his first New York venue, the Harlem Opera House, in 1889; 1899 is the opening of the Victoria Theatre. The name form «Гаммерштайн» matches Ukrainian Wikipedia («Гаммерштайн (рід)»)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-2d40b5127adbb2c267bc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d4592b0c6986952f034",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2d6aff25d4b512677dd5",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: two right answers: plesiosaurs (o3) also first appeared in the latest Triassic (c. 203 million years ago) and thrived through the Jurassic and Cretaceous to the end of the Mesozoic."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-2d9a26129a34b385ff3d",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: wrong key: Osama bin Laden was 6 ft 4 in – 6 ft 6 in (193–198 cm) according to the FBI's Most Wanted notice, so the statement is true. The added «(183 см)» for six feet is correct."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-2dac7c199234845ee88d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e00cffd97ba81ba3aba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e5033e644107e3b07e9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e6ad8159194653716c4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2e810f58e46e6e873b0a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2eb38199c684bde01066",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-2efb716b2ccefbb3946c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Inconsistent terms: the first sentence has «дві ділянки нормандського узбережжя», the second «Три інші пляжі», while the English says 'beaches' in both; the question clause at the end («штурмували війська, що походили переважно з яких двох країн?») is also clumsy."
+      ]
+    },
+    {
+      "id": "OPEN-2f2b85dd01ef818c0111",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: two right answers: General Friedrich Fromm was executed on 12 March 1945, not on 19 March, so o4 did not happen on 19 March either (the key, Indira Gandhi, became prime minister on 24 January 1966)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-3040a3f2ca1fa7d06e00",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-305b20a18ce128b336e4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-307e372550f3d82daec3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-30d1ff3abe3a2e4266bc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-310070db53a13390c292",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31171a021e9b879f4763",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-311b4942cfd16ee42162",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3128ebcf78985aaa19c8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31541063309b28def725",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3163fd46e0faa73645ea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3175bc4b736ced8d5e6a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-318bf6d8ef302d77076f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31909dfa6517a2b2d0aa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-319abde04eb7d999212c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31a4e260bbe4dd958a0d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31c3a661c6413a8384ef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31de39ba15c22e33c825",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-31fbee31d0742624a93e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-322046e0248fddf67594",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-323ba896e8bed69ed196",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: wrong key: dinosaur fossils have been found on every continent, Antarctica included (e.g. Cryolophosaurus ellioti, Antarctopelta), so the statement is true."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-3243762bb0e183d9d990",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-325816d49a5c73a32e96",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3294a31f0ba44415f64c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-329c4451434bf6d6d361",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32b0476e1648ac459cc7",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the key (False) is contested: a 2017 genomic study showed that the high-status warrior in grave Bj 581 at Birka (Sweden) was a woman, and women took part in Viking voyages and settlement; the statement cannot be marked false with confidence."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-32b3a7c076b4d83dd24b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-32e21c6b92be7b260b95",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-336ab4b431f13bfcec67",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-336da7a17783f13b2510",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-33fb4d2d2b34b4e31d9b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3408ff042ee7cd738a08",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-347fb74107b1f108aa3a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34b81956e091bf7a78dd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34cb0df0e07f41d0732d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34cd8ffeb8b7f0051fd6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-34f65bde5ec646a53efe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-357b33208d9635daf4b9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35852b3aba27ac65d87e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35c25d658ccc61024456",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35dd02d9a7e28073246c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35de1b4641c26681229f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-35f908bf6544290822d3",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Verb aspect mismatch: imperfective present «приїздить» / «відправляють» next to perfective future «потоваришує» (reads as 'will befriend'); use a present form."
+      ]
+    },
+    {
+      "id": "OPEN-3612edef4ceb3ce6bbe9",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the key's year is wrong: Harvey Gantt, Clemson's first Black student, was admitted by court order and enrolled on 28 January 1963, not in 1962; no option is fully right."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-36564a40cc9f558e5948",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-366b76b3da19167b4f61",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-367a6066c2473db50b33",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-36a745612118f8ea2ce0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-36f53d19d9b5853ef0f5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-370d45b1952143447a76",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-370f52faf2556d62e7e9",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Яке означення використовує» — «означення» is chiefly the grammar term (attribute); for 'what term does he use' natural Ukrainian is «Яким словом … описує»."
+      ]
+    },
+    {
+      "id": "OPEN-373993cea13f46cf1239",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37499579b30fe2faa4ca",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-374ee2b0a42500400738",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37521bb334d9dcfc2444",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37763eef22ad01c9ba00",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«коронований як римський імператор» is a calque of 'crowned as'; Ukrainian uses the instrumental («коронували імператором»)."
+      ]
+    },
+    {
+      "id": "OPEN-37aa6da3e101c4bc820c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37ab52cd2890aa79342e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37e0f15b541f02f3b7f1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37f1d461e11b48357333",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-37fce3f6b52038da4399",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38541d9e55afa0a54278",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-386093c19ad9c6875869",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-386498976d4c864d88a3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38807308332fca72e848",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38b68e05ba2de7ddf388",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38bc60dd4cce88edf874",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38cedd4dcf45dde18e37",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38ee722d37bd1a684d66",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38f68bcebd890e86ac7e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-38fb7b0f5ed722bdf02e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-391a46f15569896ab109",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3920851985e48c069470",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3928085ae63caccd4842",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: outdated, now false: since its 2021 re-release Avatar has been the highest-grossing film of all time (about $2.92 billion), not the second with about $2.78 billion. The key is unaffected; the Ukrainian titles match Ukrainian Wikipedia / content/titles."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-39327e45299ce2e60cb9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-394c288166e48ef98d31",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-396e2d3342212eb42aed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-397951d941ac5c68d649",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-398c531b2a438c92b72f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-39c70b71c2d3c6c9ebce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3a18715e48626ce6109a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3a5399fe22b01822c4ca",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3a998333711be93a5ede",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3ad6bed49567542dd101",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3af877fe3f52f65de241",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b4bf2dd21b36ee5b816",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b6ea016895ed7b5acd0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3b9633e0df360cb51116",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bb1e1af60f36e467e1f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bcb7e29e265f2caaf56",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bd6432ece77f4c49f53",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bd8300e6c6d7e0824ca",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bdadbc8270a6613132f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3bf69feda643fec78d03",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c127d95279ab0ee5459",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c2a3891d28c88e88c9f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c5987b14faeb0719037",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: debatable key. The main German thrust (Army Group A, Manstein plan) crossed Luxembourg and the Belgian Ardennes to break through at Sedan in France; Luxembourg was overrun in a day, so Belgium or France are at least as defensible as the country that 'bore the main thrust' (Wikipedia 'Battle of France'). The Ukrainian translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-3c60946fd4c08e0f9a58",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3c981bc0d4dd4ce154e3",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o1: Ukrainian Wikipedia's article on the people is «Вісая» (indeclinable ethnonym, listed among the peoples of the Philippines next to «Тагали»); «Вісаї» is the form used in region names (Центральні Вісаї)."
+      ]
+    },
+    {
+      "id": "OPEN-3cbf45b3a0c6c436c29b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d1adea4255c1442ce7b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d62553c0d924d305735",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3d6c7f60bb81e7528edd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3e08168bd36918259b39",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3e565ab6df34ace72581",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3e88fb53a58f6084707e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3e9e87e022bcdba55980",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3eda7ecbd2206f7222ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3efca4819a4e79fd3a4a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3f5fb819cdd28aba8498",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3f67cc16df07a4e2dc43",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3f882ccf925494ebe3e0",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Elizabeth I's Golden Speech was delivered on 30 November 1601, not 30 October 1602 (Wikipedia 'Golden Speech'). The answer is unaffected, but the prompt states a wrong date; the translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-3f9b702c0f9697546769",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o3: «транслювати … по телебаченню» is a Russian-style calque; Ukrainian says «на телебаченні» or uses «телетрансляція»."
+      ]
+    },
+    {
+      "id": "OPEN-3fe15b8f4042a5c517e7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3fe64416bb0a023b10a2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3ff0b9e1f8af5c97818c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-3fffc13bb0a30ca145b9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-403941358754847c4eea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4057bd37ef5567c6d8c0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-40607445db75e13bf2d8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-40df96c23e44f10eb454",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-40e0a7ce222c92d2842f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-40ef154540c23cc0b4d3",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: disputed key. Reagan is commonly listed among left-handed US presidents (naturally left-handed, taught to write with his right hand; Wikipedia 'List of left-handed presidents of the United States', ABC News 'Four Out of Five Recent Presidents Are Southpaws'), so the key 'False' is contestable. The translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-40f53948da27a27f9d8e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-41035b44429df7c382b0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-410d3d60c391cddc926d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-41101b20879d8dbe1a31",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-413298faf1e85864fa7d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4190b7b4ddd4e1182b14",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-41987c8eaf54a6310193",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-41c68df29031547ae06f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-42461b3dbea9ac466e5c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Який ще історичний документ підписували з нею?» reads as 'signed together with it'; the inkstand was the tool used for signing."
+      ]
+    },
+    {
+      "id": "OPEN-428fecdf2ccc88d2ede2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4293d8439dd3122ff550",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-42a3e8b5ae6efdb01dda",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o1: Ukrainian Wikipedia titles the battle «Битва при Сан-Хасінто» (Сан-Хакінто is only a redirect)."
+      ]
+    },
+    {
+      "id": "OPEN-42e1985a257e3c234a01",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-431589f24f77709b83bc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-433692a4f297df52309e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-433e6fbfdaacd339d487",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-433fefc29e793e230e49",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-43460d2c723887b928f9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4387b538cb7bdc9e1b81",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Every option is a pair (Polish: «Która z wymienionych par»); «Хто з цих персонажів — головні герої» suggests choosing single characters."
+      ]
+    },
+    {
+      "id": "OPEN-438dd1dd57192851ffc5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-43a69828324f4956a9fd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-43cf7a236868ec277a4a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4450090b48317234774d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-449d931cb56ef0a5e6a5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-44aeda92f5e11484f189",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4553c0c84fb61091b995",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4562d5835b2a25dc14cd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-45905081b9684c716c3d",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the southernmost tip of Africa is Cape Agulhas; the Cape of Good Hope is its south-western tip (Wikipedia 'Cape of Good Hope', 'Cape Agulhas'). The answer is unaffected, but the prompt states a false fact.",
+        "«На яку назву її змінив король Португалії?» is awkward (the king renamed the cape; «змінити на яку назву» does not fit «її», which refers to «точку»)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-45a0e739a564a21757b9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-45e86f07b0ee6274cea6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-45f3498dbaa0390ac2e6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-45f3b8989534507c511c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-462e502eda3df8beb9c2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-469200c89ba5f0ab8b60",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-469849c882614a910da6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-469f098138e9ea0b87e2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-471f635607a489a0f73a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-47257b197bf1f2b7ad55",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4731197a3e99024b4440",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-475cc70c5a16fa0b0cab",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-47602c8d38aa1cbd2db4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-477f58ec71b92c75babe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4796776c1654294e9157",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-47a31db4f9174b858e76",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-47b2d26d903373c503b2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-47e8f0f05bd49de0d7e3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-48068e0c7b2128bfe400",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-48349b88d9802a528c11",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4847bbfddfefc156a656",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4871b09bef944324cb97",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-48800fbc1b8016850a29",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-48a05ef847416c457dcb",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Book titles inside options that also name the author should be in «…» (Ukrainian typography).",
+        "«надприродної прози» is a calque of 'supernatural fiction' (it reads as 'prose that is itself supernatural'); «прози про надприродне» is natural."
+      ]
+    },
+    {
+      "id": "OPEN-48ba67cc9b826d09bc51",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-48fe96b7cc76b8bbe3ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4924b477901f464f5e16",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-49256f9c873fd1247727",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the story that Andorra stayed at war with Germany until a 1958 treaty is a myth: no Andorran declaration of war in 1914 and no 1958 peace treaty are on record (Wikipedia 'History of Andorra', 'List of wars extended by diplomatic irregularity'). The translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-4948801cd2b44410d357",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-494fc63be067897b1b9b",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "o3: Ukrainian Wikipedia writes the pharaoh Ay as «Ай» (article «Ай (фараон)»), not «Ей»."
+      ]
+    },
+    {
+      "id": "OPEN-496b8f85298f8c77421e",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: wrong key. The Merovingians ruled c. 457–751, but the chivalric Grail romances were written in the late 12th–13th centuries (Chrétien de Troyes' Perceval c. 1190; Wikipedia 'Holy Grail', 'Merovingian dynasty'), so the statement is false in its second half and 'True' is wrong. Turning the yes/no question into a statement for «Правда»/«Неправда» is right."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-497529c4003e312e35fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-497cc16eced488d30c2d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-49ce6670aa97155e7198",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-49d09d8fdd1b1ac1a9b8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-49e160a439d279a8fdb9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4a1a8199b2d149661b63",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4a5ee9a65861dc09f7d3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4a68b3afee7084fc989c",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Berry Gordy started Motown (Tamla, 1959) with an $800 family loan, not $700 (Wikipedia 'Motown'); the answer (1959 vs 1956) is unaffected, but the key option states a wrong figure.",
+        "Titles inside the sentences must be in «…»: роман «Пейтон-Плейс», книжку «Крик та інші вірші», пісню «Hound Dog» (song titles always in «…»).",
+        "o1: «уклав 700 доларів» is ambiguous («укласти» also means 'conclude'); «вклав» or «інвестував» is clearer."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-4a6d502606bc3ee1fe27",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4a714d99c6af8ccf0b8a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4ab9f5633bf3563e5488",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4ac36efa97e1ca2d99c9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4b172330c07a3d46d060",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o3: the archive's 'Chester B. Arthur' has a wrong middle initial (Chester Alan Arthur); write «Честер А. Артур» so the distractor names a real president."
+      ]
+    },
+    {
+      "id": "OPEN-4b3a4dcc4aae45b1bb62",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4b44fa4d5a97603dd9d7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4bb8465e4b43bedafeaf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4c067d2aa1e8157c9ca4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4c2b09ea7dcff7c4ee37",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4c3f05d33e711d30cd99",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4c432df4f6785bbd8f65",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4c8f9013fb21081ddea4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4ca4f3632ae4b6c1bf1e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4cb032c6c48b8a428275",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4cb9e03141ecba34edc8",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Ukrainian Wikipedia names the war «Іспансько-американська війна», not «Іспано-американська»."
+      ]
+    },
+    {
+      "id": "OPEN-4cca990f8ef00bee6ba8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4cd8194cdd2d3d085b80",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4d0dfa315b82a8ae7380",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4d5c8636c4ee85b0dd4e",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the Nedelin catastrophe's official death toll is 78 (estimates go up to about 120–150), and the USSR disclosed it in 1989, not in the 1990s (Wikipedia 'Nedelin catastrophe'; UPI, 28 September 1989), so the key 'True' does not hold as stated. The translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-4d675da8b286667aee7f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4d824517c60e6a891c84",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4dc6a72db4f142de4af6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4dd727daeeb231f12fc3",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«а згодом сам утягнув країну» adds a judgement ('dragged', 'himself') that the neutral English 'led the nation into' does not have; history wording should stay neutral."
+      ]
+    },
+    {
+      "id": "OPEN-4dd9b8f516918f4c0b28",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4de7a92157cc6a9c560d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4e46dedfb8dc47acad15",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4e6e93e8e92c82e0fb33",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4e9f4fe525ef3859c429",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4eb5288a4ff5b22643c0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4eb6941cb445083ba152",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4ee7224018fc91f2f517",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4f3ef675568379b79324",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4f623d65de05f671ae15",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4f8d69d3702fa5ba03d8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-4ffc3f482fe7fc6bf8ce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-502cfa958c7de8205431",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5038ebc21fd313a5abd8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-50c668444ea46d6fb670",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-50ca7f0eff1398a9beae",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-50cc38e4113b2b6f0f8e",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Spelling: the adjective from Камарг is «камарзький» (г + -ськ- → -зьк-, as Гамбург → гамбурзький, Прага → празький), not «камаргський»; in the prompt and in o2."
+      ]
+    },
+    {
+      "id": "OPEN-50d67cd71b229e8f4933",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-50fc43addf6157f78e1e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5146fe91d2ec35ce5d62",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Cnut the Great was King of England (1016–1035) and is also called 'the Great' (Wikipedia 'Cnut'), so Alfred is not the only English monarch known as 'the Great'; among these options Alfred is still the only right answer. The translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-518f874394ebb589fd4e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-51a803f7c98dce18b4b1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-51d20e88f8b7b1c29994",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: current estimates of World War II deaths are 70–85 million (Wikipedia 'World War II casualties'), so the distractor '72 million' fits the sources better than the key '62 million'. The translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-51e496210f68889c8580",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5219661e9fd7f23c0241",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-521e0604f94cee133280",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-52471bf8ca80515a4d4e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5257a8372b044d44eec4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-52654e9ee2feb15200f8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-52878a1f741f8b4adea5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-52996d9ce172ff30d662",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Hitler was not elected Chancellor; President Hindenburg appointed him on 30 January 1933 (Wikipedia 'Adolf Hitler's rise to power'). The answer (1930s) is unaffected, but the prompt states a false fact. The translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-52b125f54caa27015f96",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-52f7f4d2df9b161b9bf5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-52fa7a4e57ab61511918",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5319f06bf9b2e8af7b1b",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Names: Ukrainian Wikipedia writes the surname «Жиро» (article «Анрі Жиро», surname page «Жиро»; и after ж before a consonant), not «Жіро». Change all four options so that none stands out."
+      ]
+    },
+    {
+      "id": "OPEN-53215ad55bde70b09514",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-532ee3b1dabbbca9cfce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-53449d18f62862e86aeb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-53915586cd602122fdfc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-543186abd2e226c16673",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the Battle of Grunwald (1410) belongs to the Polish–Lithuanian–Teutonic War of 1409–1411, not to the Thirteen Years' War (1454–1466); only Chojnice (1454) and Świecino (1462) were fought in the Thirteen Years' War (Wikipedia 'Battle of Grunwald', 'Thirteen Years' War (1454–1466)'). Among the options the key is still the only plausible one."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-5440eb6e37665f32ef9f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-544d9b058a5df6a3c964",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-54512c82dc35b580c562",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-54904100dbc602189a85",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-549d2da4fe40725a9ae5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-54a1555c1d665f4c823e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-54bace98bd68bc4e672a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-54d1c3c6f8f0ce314477",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Meaning: «До кінця XIII століття» means 'until the end of the 13th century' (implying the duty then stopped), not 'by the end of the 13th century'; the Polish has «Pod koniec XIII wieku». This changes a True/False statement."
+      ]
+    },
+    {
+      "id": "OPEN-54d805208e95335aa89c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-55078abf8d7a5e482f75",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-553bc05456e504bf0a81",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-553bde80e0b64ec75704",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-554c7300419ddf7a8a63",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4: Ukrainian Wikipedia names the war «Іспансько-американська війна», not «Іспано-американська»."
+      ]
+    },
+    {
+      "id": "OPEN-5559bbc8717d477ef48a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-556a38ac7873aec1231f",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«У Середньовіччя» is an unusual case form; the natural time expression is «У Середньовіччі» (or «За Середньовіччя»)."
+      ]
+    },
+    {
+      "id": "OPEN-5571e54b9ecc9ed829e6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-557976d2f0ad5a5ee219",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-55a5fd8b7af96d4d8b51",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-55b58578118b9fb16589",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-55bcf2d7f0be124f7ca1",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: debatable key. Patton is famous above all for his volatile temper and profanity (e.g. the 1943 slapping incidents; Wikipedia 'George S. Patton', 'George S. Patton slapping incidents'), so o3 'peevish temper' is at least as defensible as the key o1 'reckless sense of humour'. The translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-5604fe6c1add1242d469",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5604fee757c82c9aaeb9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-560a2b1394b8de083cc3",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: as asked in the English ('the word \"pink\" used for the first time') the key is wrong: 'pink' is attested from the 16th century (1560s–1570s, the flower Dianthus; Online Etymology Dictionary); only the colour sense dates from the late 17th century. The Ukrainian, like the Polish, asks about the colour sense, which keeps o1 right and is fine as a translation; the English prompt needs the same qualifier."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-56198f2c41fed366be81",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5622d80f0b63a4b2fba2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5627b60ac472d93cd128",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«фільм … натхненний життям» is a calque of 'inspired by'; Ukrainian says «життя … надихнуло творців фільму» or «за мотивами життя»."
+      ]
+    },
+    {
+      "id": "OPEN-5633bd9dee95af7dfdea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-564978ccb71f50e73d49",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5649f885e2472d4022e3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-568ee0f20ddac3a0f112",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the 1969 'Football War' between El Salvador and Honduras lasted about 100 hours (14–18 July), not six days (Wikipedia 'Football War'); the answer is unaffected, but the prompt states a false fact. The translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-56a262aeeeb85db84b98",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56b3f6e065585bda7555",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56cbc14c59ac9a1b85c3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-56f46027705255236abc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-572a0a0c56be29779741",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-574b89f55d00a04287d7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5768271a8a68024e20cb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-577abce34319092a5d68",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5780c5f56ea857713f11",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-5781bc8eaad6097fb374",
+      "verdict": "ok"
+    }
+  ]
+}

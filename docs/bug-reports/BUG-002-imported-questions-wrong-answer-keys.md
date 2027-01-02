@@ -223,6 +223,55 @@ Flagged by translators and confirmed by an independent fact check (one found by 
 | `OPEN-ee655df4dd3dcbd4857f` | False fact in the prompt: Roman Holiday was shot on location in Rome (and Cinecitta) in summer 1952 and released in August 1953, so 'filmed in 1953' i |
 | `OPEN-f7eac0152ee594ed63ff` | False fact in the prompt: Holbrook's touring one-man show was Mark Twain Tonight! (from 1954, about Mark Twain); no touring one-man Lincoln show is re |
 
+### Found in the history-001 batch (2027-01-02)
+
+Flagged by translators and confirmed by independent fact checks or the independent reviewer (three found by the reviewer and confirmed by the coordinator):
+
+| Record                      | Problem                                                                                                                                                |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `OPEN-01761aecaf3001d3d732` | Two right answers: Hungary is the classic answer, but Poland also revolted in 1956: the Poznan uprising of 28-30 June 1956 (workers' revolt with anti- |
+| `OPEN-0336df0ae538efb69e82` | False fact in the prompt: The biblical Nebuchadnezzar (2 Kings 24-25, Daniel, Jeremiah) is Nebuchadnezzar II (r. 605-562 BC); Nebuchadnezzar I (12th c |
+| `OPEN-056e350558d327903a4c` | False fact in the prompt: Napoleon was born 15 Aug 1769 (key fits), but WWII officially ended on 2 Sep 1945 with Japan's signed Instrument of Surrende |
+| `OPEN-05fbebd60a84ea9ee1cb` | Two right answers: Key 2 (Hancock and Thomson) rests on a disputed tradition: the fair copy they supposedly signed on 4 July is lost, and most histori |
+| `OPEN-0836f2fdb123f10dfd30` | Wrong answer key: Slavic expansion began in the 5th-6th centuries (Sclaveni crossing the Danube from the early 6th c., per Procopius and Jordanes); Ba |
+| `OPEN-08cd42668a89fafe7a30` | Wrong answer key: Keyed option says 'rule of the Legislative Assembly 1793-1794', but the Legislative Assembly sat Oct 1791-Sep 1792; the Terror (Sep  |
+| `OPEN-0c2b77e428b4b0355927` | False fact in the prompt: Minor: Alexander (born July 356 BC, died June 323 BC) died aged 32, not 33 (Plutarch: lived 32 years 8 months). Key unaffect |
+| `OPEN-10febc9e79f752c10c85` | Wrong answer key: The Dogger Bank incident (Russian Baltic Fleet fired on Hull trawlers, mistaking them for Japanese torpedo boats) happened on the ni |
+| `OPEN-11d0e4ad0c8c562183b4` | Wrong answer key: 4 July 1776 is the birthday because Congress adopted the Declaration (the text is dated 4 July); the signing of the engrossed copy b |
+| `OPEN-1272365a84331f393f31` | Two right answers: Besides being his wife, Catherine was Peter III's second cousin: her mother Johanna Elisabeth of Holstein-Gottorp was a first cousi |
+| `OPEN-14c05856fbf30aafbd1c` | False fact in the prompt: Minor anachronism: in the 16th-17th c. Gibraltar was Spanish (captured 1704, ceded to Britain by the Treaty of Utrecht 1713) |
+| `OPEN-1814140a2c7578d8dcd8` | Options do not answer the question: English asks 'after which defeat' but the options are country pairs ('Poland and Lithuania', 'Poland and Estonia', |
+| `OPEN-1b5740c70c139004abd7` | False fact in the prompt: William I was not the only one: Claudius's Roman invasion (AD 43) conquered Britain across the Channel, William of Orange la |
+| `OPEN-22de8a197e023bd2a352` | False fact in the prompt: Only two events are in the 1980s: Velvet Revolution (17 Nov-29 Dec 1989) and US invasion of Panama (20 Dec 1989). Winter of  |
+| `OPEN-27f04a6fb22da0445dc8` | False fact in the prompt: Ohio's eight presidents span 1841–1923 (W. H. Harrison took office in 1841; cf. the book 'The Ohio Presidents: Eight Men … 1 |
+| `OPEN-2957de3c849055de34f8` | Wrong answer key: Alexander won battles in Greece (Chaeronea, Thebes) and the Middle East (Issus, Tyre, Gaza, Gaugamela) but none in Africa: Egypt's s |
+| `OPEN-2ac40f53d1c8f677fcd0` | Two right answers: Osaka (Naniwa-kyo, Naniwa Nagara-Toyosaki Palace) was the imperial capital 645-655 under Emperor Kotoku and again briefly in 744 un |
+| `OPEN-2afdd659bdd0f319dba2` | Wrong answer key: 225 Ma is Late Triassic (Norian); the Middle Triassic is c. 247-237 Ma (ICS chart). Oldest accepted dinosaurs are c. 233-231 Ma (Eor |
+| `OPEN-2d1f792463b6deaec0b0` | False fact in the prompt: The al-Qaeda Kuala Lumpur summit was 5-8 Jan 2000, not Jan 2001; the CIA told the FBI about al-Mihdhar/al-Hazmi in Aug 2001  |
+| `OPEN-2d346975e4218858245a` | False fact in the prompt: Minor: Oscar Hammerstein I built his first New York theatre, the Harlem Opera House, in 1889; 1899 is the Victoria Theatre.  |
+| `OPEN-2d6aff25d4b512677dd5` | Two right answers: Plesiosaurs also fit: they first appeared in the latest Triassic (Rhaetian, c. 203-201 Ma; Rhaeticosaurus) and thrived through the  |
+| `OPEN-2d9a26129a34b385ff3d` | Wrong answer key: FBI Ten Most Wanted poster gave bin Laden's height as 6'4" to 6'6" (193-198 cm), so 'over six feet tall' is True; key False is wrong |
+| `OPEN-2f2b85dd01ef818c0111` | Two right answers: General Friedrich Fromm was executed on 12 March 1945 (History.com 'This Day in History', March 12: 'General Fromm executed for plo |
+| `OPEN-323ba896e8bed69ed196` | Wrong answer key: Dinosaur fossils are known from all seven continents, Antarctica included (Cryolophosaurus ellioti, Glacialisaurus, Antarctopelta; W |
+| `OPEN-32b0476e1648ac459cc7` | Wrong answer key: Key 'False' contradicts current scholarship: genomic study of warrior grave Bj 581 at Birka found a woman (Hedenstierna-Jonson et al |
+| `OPEN-3612edef4ceb3ce6bbe9` | Wrong answer key: Clemson is the right school but the year is wrong: Harvey Gantt was admitted under a January 1963 appeals-court order and enrolled 2 |
+| `OPEN-3928085ae63caccd4842` | False fact in the prompt: Outdated: after the March 2021 China re-release Avatar regained 1st place among highest-grossing films (about $2.92 bn now;  |
+| `OPEN-3c5987b14faeb0719037` | Two right answers: The Schwerpunkt (Army Group A, Panzer Group Kleist) crossed Luxembourg AND the Belgian Ardennes to break through at Sedan/Dinant on |
+| `OPEN-3f882ccf925494ebe3e0` | False fact in the prompt: The Golden Speech was given on 30 November 1601, not 30 October 1602 (Wikipedia 'Golden Speech'; UK National Archives 'The G |
+| `OPEN-40ef154540c23cc0b4d3` | Two right answers: disputed key. Reagan is commonly listed among left-handed US presidents (naturally left-handed, taught to write with his right hand |
+| `OPEN-45905081b9684c716c3d` | False fact in the prompt: The southernmost tip of Africa is Cape Agulhas, not the Cape of Good Hope (Wikipedia 'Cape Agulhas', 'Cape of Good Hope'); a |
+| `OPEN-49256f9c873fd1247727` | False fact in the prompt: The premise is a legend: no Andorran declaration of war on Germany in 1914 and no 1958 peace treaty are on record (Wikipedia |
+| `OPEN-496b8f85298f8c77421e` | Wrong answer key: Merovingians c. 457-751 overlap the legendary Arthurian period, but the chivalric Grail romances were written from c. 1180-1190 (Chr |
+| `OPEN-4a68b3afee7084fc989c` | False fact in the prompt: Berry Gordy started Motown (Tamla, 1959) with an $800 family loan, not $700 (Wikipedia 'Motown'); the answer (1959 vs 1956)  |
+| `OPEN-4d5c8636c4ee85b0dd4e` | Wrong answer key: Statement is inaccurate in both details: official Nedelin death toll is 78 (estimates 92-126+ are disputed), and the USSR first ackn |
+| `OPEN-5146fe91d2ec35ce5d62` | False fact in the prompt: Cnut the Great, King of England 1016-1035, is also called 'the Great' (Wikipedia 'Cnut'; Ancient Origins 'Why was Alfred the |
+| `OPEN-51d20e88f8b7b1c29994` | Wrong answer key: current estimates of World War II deaths are 70–85 million (Wikipedia 'World War II casualties'), so the distractor '72 million' fit |
+| `OPEN-52996d9ce172ff30d662` | False fact in the prompt: Hitler was not elected Chancellor; President Hindenburg appointed him on 30 January 1933 (Wikipedia 'Adolf Hitler's rise to  |
+| `OPEN-543186abd2e226c16673` | False fact in the prompt: Battle of Grunwald (1410) belongs to the Polish-Lithuanian-Teutonic War 1409-1411, not the Thirteen Years' War 1454-1466; on |
+| `OPEN-55bcf2d7f0be124f7ca1` | Two right answers: Patton is best known for his volatile temper (1943 slapping incidents; Wikipedia 'George S. Patton', 'George S. Patton slapping inc |
+| `OPEN-560a2b1394b8de083cc3` | Wrong answer key: As written (no 'colour' sense) the keyed 17th c. is wrong: 'pink' the flower (Dianthus) is attested from the 1560s (o3, 16th c.) and |
+| `OPEN-568ee0f20ddac3a0f112` | False fact in the prompt: the 1969 'Football War' between El Salvador and Honduras lasted about 100 hours (14–18 July), not six days (Wikipedia 'Footb |
+
 ## Evidence
 
 Reviewer findings with the reasoning: `content/review/translations/music-001.json`
