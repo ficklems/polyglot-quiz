@@ -32062,9 +32062,11 @@
    "OPEN-cf10206e80191c871e7c",
    "OPEN-2a050b4521782e233093"
   ],
-  "review": "approved",
+  "review": "checked",
   "status": "found",
-  "notes": [],
+  "notes": [
+   "Ukrainian Wikipedia writes «Ґодзілла»; «Годзілла» by Правопис 2019 §122 (ґ only in people's names), as in «Годзілла проти Руйнівника»: the film-003 review"
+  ],
   "wikidata": "Q7731172",
   "year": 2014,
   "ids": {
@@ -32080,7 +32082,7 @@
    ],
    "agreeing": [],
    "kinoteatr": "Ґодзілла",
-   "title": "Ґодзілла"
+   "title": "Годзілла"
   },
   "pl": {
    "label": "Godzilla",
@@ -32110,7 +32112,7 @@
   "kinoteatrPage": {
    "h1": "Ґодзілла (2014)"
   },
-  "decidedBy": "sources"
+  "decidedBy": "reviewer"
  },
  {
   "title": "Godzilla Dies",

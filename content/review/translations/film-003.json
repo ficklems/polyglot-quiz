@@ -1,0 +1,2611 @@
+{
+  "file": "content/translations/uk/film-003.jsonl",
+  "reviewer": "Independent Claude agents (fresh context), three parts, plus an independent fact check of the SOURCE FACT rows",
+  "checklist": "docs/content-review/TRANSLATION_REVIEW_CHECKLIST.md + owner's rules of 2026-12-31 (titles in Ukrainian, rappers and DJs in Latin)",
+  "reviewedAt": "2027-01-02",
+  "rows": [
+    {
+      "id": "OPEN-8b4b373549cc9bcdf8cb",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Бій двома видами зброї» means fighting with two kinds of weapons; Two-Weapon Fighting is fighting with a weapon in each hand."
+      ]
+    },
+    {
+      "id": "OPEN-8b4ca7d7d01cc643758f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8b7d0914528f7eed96bb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8b85e4986455ef5e7060",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8b8f55fec471827bb81c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8b9885cb287d24680e67",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8b9a1ba94aac92a4d5c7",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Euphony: «і» between a vowel and a consonant should be «й» (most audible in «Емілі і Дік»); the prompt already uses «Моніки й Чендлера»."
+      ]
+    },
+    {
+      "id": "OPEN-8ba810f938bcb2b9c172",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8be127f00812110dd63f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8c25c05aeca16f2e36ef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8c2b796f2da4f0f80d07",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8c38b1d9efecf36a0004",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8c45a3e7a19e1e919ca3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8c51a982c4af50c38a53",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8c5df970886038838183",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8c9a7a78b9996213a848",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8d68311de44bd8843f11",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8d94f235769550657bde",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8da2f200c38bc54da709",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8dc186834a9ecac18701",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«вільно заснованому на інциденті» is a calque of 'loosely based on'; «знятому за мотивами» is the natural Ukrainian phrase."
+      ]
+    },
+    {
+      "id": "OPEN-8de5d1af0dc535a25f91",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8df6f620e98ba43a1bec",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4: Ukrainian Wikipedia writes «Куба Гудінг (молодший)»; «молодший» is written as a separate word, not hyphenated."
+      ]
+    },
+    {
+      "id": "OPEN-8e1bacc870c1a01f2c8e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8e224a01cee03993b973",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8e307d3a211c35927a44",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8e3ecfe8ee49338fc94a",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4: the Spanish surname Pedrique keeps its final vowel in transcription: «Педріке», not «Педрік»."
+      ]
+    },
+    {
+      "id": "OPEN-8e47d72e21571d743e85",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8e7f7fb69904b5c060c0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8e80dd89ee26fb9f6239",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8e895bc675a747f47f6f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8eaa0e714a83447b8d46",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: two correct answers. The Dukes of Hazzard (key) ran 7 seasons, but the original The Twilight Zone (1959–1964) ran only 5, so it did not last eight seasons either. The translator flagged this in a note but translated the row anyway; the Ukrainian wording itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-8eac41d5bbe43e60fb30",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the English options are film titles (Thank You for Smoking, Prime, The 30 Year Old Virgin, Syrianna), not characters, so the English question is broken. The Ukrainian follows the Polish character options, so uk.oN are not translations of en.oN. The English options need repair before this row can be served."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-8eb642bf0c6d7f238dd9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8f84d45750a23a27894a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8fbd536f0d9c8323ebac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-8fdc2076066497b8c094",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-901eac2415df15805d9b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-902a2b9504c0475a7abc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-90755c88ac23f8b472db",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-90ba18900f3706224930",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-90bd3b33c7898424b593",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-90d52251c97621e95621",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-90d554c9b7a9f83955c2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-90e0ede0d9f6b398ac8d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9105f893efa471f7bda9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-914d3037d2d3c8c96721",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-915dfdd4cb05c7b59946",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9166eaef31c435bfa74f",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o1/o3: Ukrainian Wikipedia writes the team as «Чикаго Берс», not «Чикаго Беарз» (the translator note says team names follow Ukrainian sources)."
+      ]
+    },
+    {
+      "id": "OPEN-916dbb64f3c8aa6b8e18",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-918a203079c1968f0a16",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-91bebcb136f6c3afce90",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-91c0074f4d00fb62f21e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-91c5a18b426987f5b7b5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-91e9105b24d1462f7ea3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-920393949ffd2cca52bd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9220fa5f67b4ed8225f1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-924d47cbb36bae978e6e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-927fbacbc35da4e16261",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-928670ed545266b7bc34",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9290ae74dc60232b73ef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-92a957f9f2f2c77f939a",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: wrong key, and no option is right. Gohan was born in Age 757 and first became a Super Saiyan in the Hyperbolic Time Chamber shortly before the Cell Games (Age 767): he was about 10 (11 physically after the year in the Chamber), not 12. The Ukrainian wording itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-92ad83910f24c9f25ea2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-92affab5738821238f73",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-92dedac7c100cac304a5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-92ee57d382e73cd01f48",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-932f77a450a7dd3fa11f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-935f1d4caf303db29e5b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-93698eaa34150b8b3bed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9391701ede53184162d5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-93adbbdeb24c0dae09a9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-93c6cbc69fd03a3fcb53",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-94593c6ad4605535db4d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-949653b91b18a03a3887",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-949aa25bc9babda4b54c",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the English options are film titles, not actors, and the Ukrainian follows the Polish actor options (uk.oN are not translations of en.oN). The key is also wrong: in Passed Away (1992) Frank Scanlan is played by William Petersen; Bob Hoskins plays Johnny Scanlan."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-94d868f6e178414c3b4d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-94fa6897de5873d76c71",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9501201957c82989ff8c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«зрадила свого коханця Джеймсові Бонду» is a calque of 'betray someone to someone'; in Ukrainian «видала свого коханця Джеймсові Бонду» is the natural phrase."
+      ]
+    },
+    {
+      "id": "OPEN-952887173215c6eeeb20",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9590cca6e5e6042ee387",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-95ecc85777e5367bdc9e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-960f7d37bd396af43219",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-96187136778208b83710",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-964e590f235c509aab58",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-96a1632f50d0a86d1e2c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-96af323b9a48b042289b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9701046804ac12e2ff17",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-972685309cd7293de989",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-975d35a0aff7c4461687",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-977804b9ae29e7e0dd42",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-97837cee4dcd026a8eb5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-979dcf17bbd2d03db8fb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-979dd07c90abf5f205b6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-97a6dccab2295b7315f0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-97a7c51e79b296b51278",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-97a8b5931ca01dbe7e7b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-97cb358a26dfb3839129",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9843c179289128c994ae",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-98a2b4ddcf7e3681241b",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o3: Ukrainian Wikipedia writes Dana Delany as «Дейна Делані», not «Дана Ділейні»."
+      ]
+    },
+    {
+      "id": "OPEN-98ef8dc422adc0127ed4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-98faddd4a741e81a74ff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9900e31ec5d3a31b8433",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-999b03878fe69d66d24d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-99a3e7b74ce86cb4c41e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-99ae4b6f1839ea124811",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-99b01c17e7c40f6c5df8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-99e6f62d902f7f2cf2a4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9a0039757b330ded25dd",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the key (False) is doubtful. Dirty Dancing: Havana Nights (2004) is widely billed as the follow-up to Dirty Dancing (released as 'Dirty Dancing 2' in many countries); the key holds only if you insist that it is a prequel or re-imagining rather than a sequel. The approved Ukrainian title «Брудні танці 2: Гаванські ночі» also makes 'True' look right."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-9a051f6495a82b4d878d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9a4338bea89ad6206276",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9a4739bbd36be1eab79d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9a63664f3d7bc01294ea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9a6e5666b9e12b36ebb3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9aa903b514269fa7287f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9ab927984e9d82de8f1a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9ac3abac55eba9fa5fd4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9acf5c79bfff070b3576",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9ae17c57cceaedee9590",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9afe0e4c306f851b1211",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: wrong key. Jareth was played by David Bowie, whose birth name is David Robert Jones; the key gives his stage name, so it does not answer a question about his birth name (the Polish asks the same)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-9b127aab862481cd280b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9b24ede5e222c7614454",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9b58dcbaf4e2312583cc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9b5be54548ef1dc03d41",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9b66619db62f605cb3d5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9b9fdc09b0a8c7d2d119",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9bc9028a25f7b7149420",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9bf5fb3c75811b340f82",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9c5cc9d6c6d1b6205ecc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9c68fdf7bf646f1e97a6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9c881e7f2970df36fee1",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o4: the city is «Сіетл» (Ukrainian Wikipedia, Правопис), so the genitive is «із Сіетла», not «із Сієтла»."
+      ]
+    },
+    {
+      "id": "OPEN-9c998f5e113d4ab40b92",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9d194ef3438887855024",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9d1ff69a488f7a162ddd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9d346c6be00334330076",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9de34eb932453baa44bd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9e07b02214f7a8d9a863",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9e15920997ae7fd2a1f6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9e5dee2b24b9e35fbe3f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9e5e71f061295b0b12ee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9e63a6fe7c54903b2940",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9eb720fb3a7ecd104066",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9ec0c9e7de019d973fb9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9ede78f3bc32c5a685a2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9f085bbf0d9f75df70c0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9f09727f0984abddb4ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9f09b8876183c2ee9ac6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9f1e43e1d930067dd8ce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9f24242caa46e0b4d15b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9f5aeebe92c23691d0ca",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9f5eb4542bf9cdcf9414",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9f8ac05f096e8e095b83",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9f90a27a5e9ae1e2f979",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-9fa02b578d1b4ba5966f",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: false statement in the prompt. Allan Carr (misspelled 'Alan', which is the name of a different, British comedian) produced Can't Stop the Music; he did not star in it (the stars were the Village People, Valerie Perrine, Bruce Jenner and Steve Guttenberg). The key itself, the first Razzie for Worst Picture, is right."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-9fed1a251254797e39e2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a047fd7b5a2e2b16f989",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a092f83082b7c94525ef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a0bd71ce0e1a1f8c89e5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a0c64dc00ec52dafbc03",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a0fdbad5744b78d36aad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a1620775c6e12f9f33dd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a166a7a124ab78f80c04",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a19923bc7f9c4b1a9e37",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a1c10c7de9371be9c3b2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a1d7b0fc6b620e052ede",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a1fbefc8d38c1f76e0ea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a2122339e91410d772ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a22f6dc128b20ca1923e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a279d5a460f132229f0a",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "o3: Juan Samuel is Dominican; the Spanish name is transcribed «Самуель», not the English reading «Семюел»."
+      ]
+    },
+    {
+      "id": "OPEN-a2b323e7aecd2dc77b1c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a2dc1164609139e88ce1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a3309a44235dd6d05edb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a364894bb6215a88a9b2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a3668e479701c39a81f6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a38e2e89bf528f633b81",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a4893554a227326d3d17",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a49c399d8e72efe6ccb6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a4c1f76195f15f892040",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a4e9f54ca1406ae785d1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a5236d46efe79a442ae0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a5388768bf8582257b8f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a54f293df08b0e0995d3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a5e2c57dff2012b218a9",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the key (1973, The Poseidon Adventure) appears wrong. Ragtime (1981 film, 1982 ceremony) received eight nominations (supporting actor, supporting actress, adapted screenplay, art direction, cinematography, costume design, score, song) without a Best Picture nomination, so it is a later film than The Poseidon Adventure that fits the condition; none of the options is 1981/1982. Verify before quarantining.",
+        "Wording (if the row is kept): «Фільм «Дівчата мрії» 2007 року» reads as 'the 2007 film' (the film is from 2006; 2007 is the year of the nominations). Suggested prompt: «2007 року фільм «Дівчата мрії» отримав вісім номінацій на «Оскар», але не потрапив до номінантів у категорії «Найкращий фільм». Якого року відбулася церемонія, на якій перед цим востаннє фільм зі щонайменше вісьмома номінаціями не отримав номінації за найкращий фільм?»"
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-a6114c90d3a484c398d7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a6133f0e69d93b3fb8fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a61b6c94c5bfa0a1415e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a62b674e83e80b749b34",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a6526b812b9b27a6c371",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a65732216e62a19f38e7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a6574ce470a046125277",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a688fc45be7a87c15650",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Ukrainian Wikipedia writes the surname as «Веянс» (Марлон Веянс), not «Вейанс»."
+      ]
+    },
+    {
+      "id": "OPEN-a693e9943a7ea4c78c9e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a6a650a7cddca44c056d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a6ec8dc195d66e019e26",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a6f600a3b7195b62a568",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a726b7b6ee7536019619",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a73aea65a24a9e26d989",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a7920ad2dea66f55c355",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a8026aafaa64d3c2311e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a80dbe35ce530b7aba14",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a82911054d88d9a19c68",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a8d012f982b510e702b6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a8d345d69591715170b4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a90a989f3c3b249921e7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a946b3a9ec7d1e783561",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a96efc14f928c020f2a2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a986c5abca684e2fa480",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-a9fb2c53f95745cf47a5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aa5fc1bb6f0a96a1fc37",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«вона 1981-го зіграла в першому фільмі» reads unnaturally and loses 'her first film': use «знялася у своєму першому фільмі»."
+      ]
+    },
+    {
+      "id": "OPEN-aa7b3fb96c3033c309ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aab376bfdac83c882112",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aabab173d8db6f9fbe36",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ab4159ed04cf6452e25c",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: George W. Bush was played in Oliver Stone's \"W.\" (2008) by Josh Brolin, not James Brolin (James Brolin, his father, played Ronald Reagan in \"The Reagans\", 2003). The prompt states a false fact; the Timothy Bottoms clue still points to the key. The Ukrainian faithfully repeats the error."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-ab6628842165adc474d4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ab6b4a3c48c6958e0e6c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-abb017b2b23e5dc11871",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-abb725ad8a048638bcab",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-abbc884c842227f44f2b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-abe32ce05fd3ced16eb8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ac131da5ea75845434a3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ac3576d141175550d360",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ac4eb71c0e75f4fd3088",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ac51ad5898cd28f8a5c1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ac51ef551b229b82ad50",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-acd02e0c3ee7b2ee722d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-acd26e1c896b36d1e064",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ad1adf598f50d1eed1fd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ad2848a3b2f8c48dca25",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ad339d1e3dfaa2ad9dd8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ad6e5d48166938e74f25",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-adae8ca377a7456447f2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-adef9be0adb0d13ad609",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ae2a53dbc8582003fa34",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ae443ee5142aeaaec043",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ae6100a70245421a7259",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ae8d495941e2cc56d111",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ae9ac3369be03efe4f5a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ae9f8943647771aa096a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aec39fbf9f57b8aea117",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aed066b3531defd60809",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-af1192e557f5dff68f0d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-af6c35d835e8a86dc036",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-af6dcf8e957cfbc8aec5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-af715cac9796fd784bc7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-af8f16f7c70f3fc8109d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-aff9b3b4a6989bdf527a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b0ad315c90c2cb24eb8e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b0b144c0761570ea5cf0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b0b8fb9017aac815b38d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b0df71dc770d031289fb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b0fc52f1de4d0ac41401",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b111140329a527e93878",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b132c6f20ccda19bad59",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b1533a2cdc7faffafe28",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b15c206c5f1d5a8e8ad2",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: \"The Brady Bunch\" ran 117 episodes (1969–1974) and Mike Lookinland was a main cast member as Bobby Brady in all five seasons, appearing in virtually every episode, so \"69 episodes\" with the key True is false. The Ukrainian translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-b16ec1093ac780702624",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b198cc3b72478ffbfa77",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b1aaafa71335f541c86b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b1b0b27db9ec61573463",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b1ece0dd51257daaa690",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b2610013979220ef2cd3",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the English options are four Batman film titles (Batman Returns, Batman Forever, Batman and Robin, Batman), which do not answer the question about a character; the English record must be corrected before it is served. The Ukrainian options follow the Polish ones (Catwoman, Joker, Penguin, Poison Ivy; o1 correct), so uk.options no longer match en.options by id."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-b29e94c0febabee42d3d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b2e80cc62cda358d6d21",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b308e42ecacdaec123dc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b319d8b391af355bf0cd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b331424d5c70e1d903fd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b367bca6188e85892a42",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b3b84f5c6b91f3b88ac0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b40617d7bb0034f95f28",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Cary Grant was nominated for the Best Actor Oscar for \"Penny Serenade\" (1941) and \"None but the Lonely Heart\" (1944); in 1970 he received an honorary Oscar, not his first nomination. The prompt's claim is false. The Ukrainian is otherwise fine (\"Clark Cable\" typo correctly becomes «Кларк Гейбл»)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-b417ef6f19903a2a1015",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Name form: Ukrainian Wikipedia writes B. J. Thomas as «Бі Джей Томас», not «Б. Дж. Томас»; decline it: «у виконанні Бі Джея Томаса»."
+      ]
+    },
+    {
+      "id": "OPEN-b43a194d9e9586f3227c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b4504161bae6dfde1465",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b53f49e6c4150061e85f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b5422ce0e7438c9cbfce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b583e6e5dabc1c8efd32",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b5a841d39f597e88954f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b5c49fb6006dd5e48cbf",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: \"I Am Legend\" was released in December 2007, not 2008; the prompt states a wrong year (the key is unaffected). Will Smith in Latin is acceptable here: he is presented as a rapper among three rappers, and a single Cyrillic name would single out the answer."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-b5cfc28793337be202e2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b6379d8090e6fe453f03",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b6416471733e1e0bedea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b651f809018ce7d8ee37",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b66590a49248008fd011",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b666f9762658eabaf908",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b66aebd076245c19e6ba",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b6765e7e58060a5821bd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b67af1e4e4a9d019c26e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b6a5f0e31e0e5aa3c977",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Character name: the established Ukrainian form is «Венздей» (Ukrainian Wikipedia «Венздей Аддамс», the Ukrainian title of the Netflix series «Венздей»), not «Венсдей»."
+      ]
+    },
+    {
+      "id": "OPEN-b6a74244ab58589229ea",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b6d4fd09a030ce2f0ccb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b6e092c2eb72657e050c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b714a4708444583012dc",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: ambiguous key. Brooklyn is a borough of New York City, so o4 \"New York, New York\" (New York City, New York State) is also true of Adam Sandler's birthplace; the Ukrainian «Нью-Йорк, штат Нью-Йорк» makes the overlap explicit. The question has two defensible answers."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-b717f8a8a117ed16ebc0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b72764f6fef0a7f4e967",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b774a1d2c32d41256930",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b7769886b01b01515e6a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b793d140d776c2193371",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«опалювальник» is not in the dictionaries: «інженер з опалення» (coordinator, after the spellcheck)."
+      ]
+    },
+    {
+      "id": "OPEN-b7a3f3057fc575827d89",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b7bdd5304d7ff8abd78a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b7d1b84ece96f5a3d30a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b8002dd8078b21fa3c7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b855bce9fea8afbc85fb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b899c10c9512dbaf13be",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b8c47ce0ef71ea4f4c08",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b8ff541779838e917cfa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b90b30c9de8dba5d5ab6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b9168f9cc4e2e357f9af",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b92bb1108d0c727ed210",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b975a764c4f4c1546416",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b98b338df6b3ba8e65fa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b992d52de85686e1aaad",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: wrong key. Anthony Quinn (o2, born in Mexico) won Best Supporting Actor for \"Viva Zapata!\" at the 1953 ceremony, nine years before Rita Moreno's win (1962); José Ferrer (Puerto Rico) won Best Actor in 1951. Rita Moreno is only the first Latina/Hispanic actress to win. The gender-neutral Ukrainian wording is fine in itself."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-b994271df7e5ac5f3eb8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b9b7d76fcf1fcd1737fd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b9ee5e768ebe50ea3473",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-b9f7763af2c95bbb6d84",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ba209a0b2dcb048d4de8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ba40e2d094352d485128",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ba4def45c19ac76a54b6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ba5d501d72cb237b5bfb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ba60e5262891185ca759",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ba7b3e7c045496d32759",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ba7ca787c09d3e4018e7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ba8437915843fd4729a9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ba895a0137206c134ede",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ba9b313b531ab4870f97",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bacf6edba25889222e3c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bae1de5a08c8efdd3128",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bb142b40e0a009a384fb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bb4dd47050a71ff92bfd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bb59a6c31afd80404dbd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bb739ee1e0e968391b2d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bbae8660c859e57af7d6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bbce6b8e16e54f6a8349",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bbd9bf79b00aeab4bab4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bbfe4a82b7c2e637b7ac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bc1ad2278c7d3f3a9a32",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bc31e1595efa73b0d653",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bc9a4ffcb16ab4128faf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bca6dd5e278168977bf4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bcd2871f3da5dc8c7994",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bd01345d95d5f0fb336f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bd10c16a080bdf657f52",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«бороздив» is a Russian-influenced form (рос. «бороздить»); the Ukrainian verb is «борознити» (or rephrase: «мандрував морськими глибинами»)."
+      ]
+    },
+    {
+      "id": "OPEN-bd1d6683b76f65c0d02e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bd7f9f567e8fcab8635a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bd91b7e494926e9f1a5e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bd98269d8b0441f62c46",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bd9e2e983da6a7144808",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bd9e793bac6ae75e9ddb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bdcdd25220a57e1dc272",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bde7b195bb5e37c8b588",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bdf4ae111e4a05f7a916",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Two years with one noun take the plural: «2005 і 2007 років», not «2005 і 2007 року».",
+        "Name form: Ukrainian Wikipedia writes Eric Braeden as «Ерік Браден» (o3), not «Ерік Бреден»."
+      ]
+    },
+    {
+      "id": "OPEN-bdf9942c6dcc68b0e13e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-be5d9372e65370887f97",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bee8eaa73f2a5f403da4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bee9b19aaf6613a51f6e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-beec790b94d524a84128",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bef369e1b82b84047130",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bf245db71921a8b3ede0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bf498ac2006976b5c398",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bf598fde1a832ceeba19",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bf88469633708c060129",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bfad40368a52b606f293",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-bfc2301202d356f3d77a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c03bd5f6e91f8dfe9d93",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c0ae32931cd3863bda13",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c0cb3e9245b71a158c35",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: false premise. Both AFI \"100 Years...100 Movies\" lists contain several 1990s films (1998: Schindler's List, The Silence of the Lambs, Forrest Gump, Dances with Wolves, Fargo, Pulp Fiction, Unforgiven; 2007: also Titanic, Saving Private Ryan, The Sixth Sense). Spielberg is still the only option who directed a listed 1990s film, but the prompt's \"only 1990s film\" is wrong."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-c0d21246b2269127f8e8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c1346d1aee49652d2547",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c14d150206ff02b8f565",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c15aec78e2e7bf633a57",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c184752e03b9af0fe208",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c268fcae9fa45fb6e80d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c26a44eb1a3f244aa4c2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c277cccdd30948126484",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c280040bbc5cee2c5a27",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c2983eb73098babb2fe3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c2a076a7451327c52b55",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c2a244c3b8b58b86c1e1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c2b0dc4be38f7fbe1864",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c2bcdcfe6b9e1a3b1090",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c2bff24613d5a28ec2fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c2f83a9bfee5e5d0eb65",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c2fcd7af479551b35878",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c307a7e95cee3f012db9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c34416a92d6b4c9ed6cd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c38d162f0511f86c6384",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c3b465d2a77f6e200465",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c3d343681fd246d000a6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c44ce1ac15d9adb73c0f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c47d2a53257210a962f4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c486c5077f96b77cbc15",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c492961524a9dbf0f2ec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c4af7cc7ba04c5c6bdb2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c4d1c9589a680641ed39",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c4d970dbf84bc362e79a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c4ea4f9b265626648b23",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c501dca948ce4939ad91",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c51e469c440d2958ddeb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c549576c608d148c8a7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c54f574b7c21571d7b2d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c5518943655eb3248d11",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": ["Pleonasm: «вигаданого хлопця, якого Джен придумала» says 'invented' twice."]
+    },
+    {
+      "id": "OPEN-c57a494ef6c42c197b93",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c57d0cebcdcfdc3bc6c3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c5814136fdbeda38c32f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c5a4113adeba2fd0eca3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c5b67f212f280eae80e7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c5d6a095f9596c417f78",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«засновано на казці» is a calque of Russian «основан на»; natural Ukrainian is «знято за казкою»."
+      ]
+    },
+    {
+      "id": "OPEN-c5e9acb64012b8ab7cdd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c5f5c2c3e390155cb36e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c671943a049a83a3afff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c6ec969e2ab855d09b5a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c6ef1eb650c376102bb5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c7709b88a15b6afcee61",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c77b8c0faaaeacb0c9c6",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Name (correct answer): Ukrainian Wikipedia titles the article «Мейделін Зіма», not «Меделін Зіма».",
+        "Gretchen Wilson has no uk.wikipedia article; «Гретхен» is the German reading, while Ukrainian Wikipedia writes the English name «Гретчен» (article «Гретчен»), which matches her pronunciation."
+      ]
+    },
+    {
+      "id": "OPEN-c7ac92b513d660edb2ce",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c827084a3931fb2fcb49",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c858efdfbea230615862",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c86070e09508a21e8230",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c86a372f17c746df0180",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c8714e957d6cf41ce843",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c871c358e1ff216ef4c4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c892340e3f6b4a9916a2",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Name: Ukrainian Wikipedia writes «Денієл Редкліфф» (article title), not «Деніел Редкліфф»."
+      ]
+    },
+    {
+      "id": "OPEN-c8d63e1913b61109cfd8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c90893e3f4f411d261a7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c90c84912529ba18343a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c91017d966923d868d17",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c91ccb6f38c5cd589d8f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c950785d4d4bb03c9f66",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c955dff2e6d35d94b28a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c95b056add7c88616b3a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c9afb1b498e2de33abe3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c9dc4c225317f64e80ca",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c9dee786ad563996f5f8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-c9fcc079218b6c6a828c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ca03b515928bec9c2ef9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ca0f1fa0eb1286aa4424",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ca34f3825be7f3d04fc4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ca531cf674efcfdd33e8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ca5828af81bcb824f547",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ca5d407b6278f006e8ef",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ca837cb3e09c32ac86b8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ca90cfdafc95be60992c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ca990dc34650c16c015c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-caa40035d0300b1fd41f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-caa818b6d92d1f73ced8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cade32b2c2e6df828e81",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-caf34e5a08638832daee",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cafa0fc2b64ad19cd999",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cb560e750f66814834ff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cb83bc59b9a821dcd4a6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cb918b0493d728d49f7f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cba4f4e7be406d41ab2f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cc0bf8a4ab294e8172db",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«Затоплення» means flooding or deliberate scuttling; for a liner sunk by a torpedo (and the Titanic distractor, sunk by an iceberg) the neutral word is «загибель» (or «потоплення»)."
+      ]
+    },
+    {
+      "id": "OPEN-cc1655d5293bbaa6fb94",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«соціально заангажованої» follows the Polish; in Ukrainian «заангажований» suggests bias. 'Socially conscious' reads better as «з виразним соціальним підтекстом»."
+      ]
+    },
+    {
+      "id": "OPEN-cc3b2452d1d0276f38f5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cc6577d1b1cff1012521",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cc7d62c2e80799038347",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cc9be1c63d913e10b594",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cca1f3e4cee5590778d6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ccbebd5165d1d2a37cb4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cce651c9c0d2b7479e1d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cd08d32d9ac1f0f5f7bf",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cd2a545e395ed90f270c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cd9aaafa4ea387bae7fe",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: the series kept the title «Too Close for Comfort» after its ABC run ended in 1983 (first-run syndication 1984–86) and was retitled «The Ted Knight Show» only for its final 1986–87 season, so 'after the 1983 season' is false and the key True does not hold as worded (agrees with the translator's note). The translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-cdb49dacfc48d41958fc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cdd1704c6c22afa96fd5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cdd192f4eda9145a8ce3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ce38714fa231c676601c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ce6054156c42f3d81515",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cea07992e3791937c286",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ceb5a71c8f21b9ae82c9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-ceeffd7af41094b38bec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cf09dd95da2210d87a77",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cf10206e80191c871e7c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cf34aac7a49bf9e00ec9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cf4095e4352111f37687",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cf5b4302f472a0f9e29e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cf89678bcb4a42b24635",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cf8b6fe97ec1de7d80c6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cf8f15bb59e8c57fa1b8",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cf9531aa1146363bad62",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cfb18ca578064acf1890",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cfb67c28a873d52ca759",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cfcd283d3967f99d13ac",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-cfef016e3f5f98fbfd23",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d039f5e69abc4fc362ec",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d0421957b14ff40229c1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d05ffd1a9f44a4aee2d0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d073fcd3afc51cf1ea9c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d08042c0822cf6552f85",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d0da50b636d118b5a36a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d0da70ef3428218cfd75",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d0dc507838f3f288dd56",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d1299b3a8166a976fc0f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d1535bf0491731a8cd08",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Aspect: perfective «занедбавши» describes a finished earlier act; 'while neglecting' is ongoing: «й нехтує донькою-підлітком»."
+      ]
+    },
+    {
+      "id": "OPEN-d158c3d628019b5cee26",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d17ddff6c070940732d2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d1912c15096c398e50cc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d1c7a2f8933fb7e5e102",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d1e4a8fb86bb26b76ab3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d1eda1c602938f6add28",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d20add0a00174a00e7e1",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d22430fe2a3cd26b3de7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d254d1029320df99377a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d2d462e2c44bd51758ad",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d2fd3db075e13dc8c11a",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Name: Ukrainian Wikipedia writes «Дороті Дандрідж» (article title), not «Дороті Дендрідж».",
+        "McQueen: the note's model «Стів Мак-Квін» is not how Ukrainian Wikipedia writes him (article «Стів Макквін», surname page «Макквін»); with no article for Butterfly McQueen, «Баттерфляй Макквін» follows Ukrainian Wikipedia (same in OPEN-da4ab069d3cd9fb5756a)."
+      ]
+    },
+    {
+      "id": "OPEN-d31d6cff9f3ac400aa9e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d33e8131e5a3a45679b1",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Forms of address are mixed: «пані Сімпсон» in the prompt but «Містер Алонзо», «Містер Дьюї» in the options; use one style («міс Сімпсон», matching the options)."
+      ]
+    },
+    {
+      "id": "OPEN-d37890336165d8fcedae",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d37980348cb68123b138",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d38a0d14b20389d34ee9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d398eafdc1c7f0f522ac",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«(Man with No Name)»: The English name in brackets is unnecessary in the Ukrainian text (Latin in the middle of a Ukrainian sentence); a LOCALIZED_TITLES entry, as done for 'Woody' and 'Trapper' in this batch, satisfies content-full's quoted-title check."
+      ]
+    },
+    {
+      "id": "OPEN-d3a5c1d63215351bf481",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d3a6d7272d936474e596",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d3d71b96e41a77faa6bc",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d3df12ae4da999911af2",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d3e89d9617b222b43e9a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d3fd35112cafca7e4a47",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d400169cf21e008794c4",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d409427be34d6bd55eb7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d4570c4c115d89da076e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d45cb815fc0b379c31dd",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d4ad0bc635b12baf6e2e",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«(Church Lady)»: The English name in brackets is unnecessary in the Ukrainian text (Latin in the middle of a Ukrainian sentence); a LOCALIZED_TITLES entry, as done for 'Woody' and 'Trapper' in this batch, satisfies content-full's quoted-title check."
+      ]
+    },
+    {
+      "id": "OPEN-d4b5ca9e4e8840b7e847",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d4d31b23dd716330986e",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d5054e65a01bdf0cdafb",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d52479a83b22bc5d8ca5",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d53d1b52ff4843384aaf",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«що першим в історії отримав посмертну номінацію на «Оскар»» makes the claim absolute (first person ever), which is false: Sidney Howard was nominated for and won an Oscar posthumously in 1940 (Gone with the Wind screenplay), and Jeanne Eagels had a posthumous acting nomination at the 2nd Academy Awards. The English ('which actor, who was the first to receive…') is true only in its usual reading, 'the first actor posthumously nominated for acting'; the key (James Dean) is right, so this is not a SOURCE FACT, but the Ukrainian should not amplify it with «в історії». Say 'first actor' and 'for acting'.",
+        "Names checked against Ukrainian Wikipedia: Джеймс Дін, Фредді Принц (uk.wiki: «Фредді Принц-молодший»), Брендон Лі, Нік Адамс; title «Гігант» matches titles.json (approved). «підсобного робітника» for 'handyman' is acceptable."
+      ]
+    },
+    {
+      "id": "OPEN-d57295f6d9039a1f682b",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d575d2f3d0d77ef47b0c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d5b861086877d5e64690",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d65579388c0dfcd048c9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d665bfcd4d9fddff0b90",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d67bb09e9359d62feb44",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d6aa666a8e4584c2a7b9",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "Clumsy repetition «знятий режисером … знімали»; «режисера Джеймса Круза» avoids it."
+      ]
+    },
+    {
+      "id": "OPEN-d7379c9471b298e8e36a",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d74d7627685b64a6d150",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d7869b73b2d37ab657d9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d7bb02af47e6d04f87c3",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d7d4089d1bce19299b21",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d85685d4c547a002d697",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Spelling: Ukrainian is «священик» (genitive «священика»); «священника» is the Russian spelling.",
+        "The minister of a Protestant Western town is better «пастор» (the Polish has «pastora»).",
+        "Word order: «у фільмі …» tacked on at the end reads awkwardly; put it after the verb."
+      ]
+    },
+    {
+      "id": "OPEN-d85b8708c2ae6cc7dbff",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d86ca8ee34e309e1df96",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d89e350b6ef57fb75712",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d8ac6a813f0cf655b379",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d8bd9ed247abb0f13cce",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "'Steven Dorf' is the archive's typo for Stephen Dorff (the batch corrects the same kind of typo elsewhere: Monaco, Huston, LeGros); Ukrainian Wikipedia writes «Стівен Дорфф», «Стівен Дорф» reproduces the typo."
+      ]
+    },
+    {
+      "id": "OPEN-d8d7c39a832284ecdc8c",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d8dd66e41ad0bb524717",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d8e69e963fdc7552e2fe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d8ec6103f69fefe5c209",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d8feaf49dc8541afe3e9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d928b349ce14d5d35780",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d9433999b95e092194f0",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Spelling: Biff is «Біфф» in Ukrainian (foreign [i] after б is written «і»); «Бифф» is the Russian spelling."
+      ]
+    },
+    {
+      "id": "OPEN-d944eddff482413cfb69",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d94b965fc5e53c08d97d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d9939bc138cce3c8e184",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d9c76b7fb2e1d04611eb",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Name: Ukrainian Wikipedia titles the article «Мікі Ментл» (surname «Ментл», not «Мантл»); fix in o1 and o4."
+      ]
+    },
+    {
+      "id": "OPEN-d9d4082827f3053b05ab",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d9d85e855f4c820f09d0",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-d9f89d8e0e9351a4ab25",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-da4ab069d3cd9fb5756a",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "McQueen: Ukrainian Wikipedia writes the surname «Макквін» (article «Стів Макквін», surname page «Макквін»); the note's «Стів Мак-Квін» is not its article title. Keep in step with OPEN-d2fd3db075e13dc8c11a."
+      ]
+    },
+    {
+      "id": "OPEN-da70c8ded609895fc577",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-da939d388a3790cf0572",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-da9a2d9e7776eb0e5d41",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: «Lou Grant» was created by James L. Brooks, Allan Burns and Gene Reynolds; Norman Lear, 'James Burns' and 'James Burroughs' (James Burrows) were not creators, so three options answer 'who was not one of the creators' (agrees with the translator's note). The translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-da9fdd93f40ee9ec2765",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dae5ff44b8596c0c235c",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«(White Bread)»: The English name in brackets is unnecessary in the Ukrainian text (Latin in the middle of a Ukrainian sentence); a LOCALIZED_TITLES entry, as done for 'Woody' and 'Trapper' in this batch, satisfies content-full's quoted-title check."
+      ]
+    },
+    {
+      "id": "OPEN-db08a163b760bb2d8c66",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-db6e7746f0cf089f2166",
+      "verdict": "fixed",
+      "severity": "error",
+      "problems": [
+        "Name: Ukrainian Wikipedia writes «Джефф Денієлс» (article title), not «Джефф Деніелс»."
+      ]
+    },
+    {
+      "id": "OPEN-dbebfcb1e1fdeeecbafe",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dc0574b47f195a65a7a7",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dc1c5ee3ae067fed971e",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: o3 is untrue as well: in the film Sol chooses euthanasia after learning what soylent green is; terminal cancer was Edward G. Robinson's own illness during filming, not Sol's. With o1 (Orson Welles is not in the film) the question has two answers to 'which is not true' (the translator's note raised this as a fact check). The translation itself is fine."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-dc1cbdbd84264e55e415",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dc1d9b1269d1eff1d7df",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dc3067e2d4400d3f92f9",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dcc275a5360640f7cea6",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dcc7439795527bbd74aa",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dcd44b3ece78a225e5ed",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dd05df5c78b23d810161",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dd4da2e0a65b022f809d",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dd66f731d22eb37d2256",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dd9c6062d6e5a7877207",
+      "verdict": "fixed",
+      "severity": "minor",
+      "problems": [
+        "«не був заснований на виставі» is a calque of Russian «основан на»; natural Ukrainian is «знято не за бродвейською виставою»."
+      ]
+    },
+    {
+      "id": "OPEN-ddcdbce62e371da6cae4",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: Super Smash Bros. Melee has no '10-Minute Melee' (its Multi-Man Melee modes are 10-Man, 100-Man, 3-Minute, 15-Minute, Endless and Cruel Melee); Falco is unlocked by clearing 100-Man Melee or after 300 VS matches (agrees with the translator's note). If the record is ever reworked: Jigglypuff is «Джигліпаф» (foreign [i] after л is «і»)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-ddd4effa21ea641e0f66",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-dddfe40939a5b9f57d34",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-de081e6e87ce577d3017",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-de46f271a394cb5ff47f",
+      "verdict": "ok"
+    },
+    {
+      "id": "OPEN-de61c4e5c9d271efa1e4",
+      "verdict": "source_defect",
+      "severity": "error",
+      "problems": [
+        "SOURCE FACT: in The King of Queens Doug and Carrie hire Holly Shumpert (Nicole Sullivan), a professional dog walker, to take Carrie's father Arthur out for walks (first in season 4, episode 1 'Walk, Man'). The statement 'Carrie hired a dog walker for her father' is therefore true, yet the key is o2 (False). Even if the archive meant 'it was Doug, not Carrie', the hire was the couple's, so the item has no defensible single answer. Agree with the translator's note: quarantine the record.",
+        "The Ukrainian text itself is fine («людину, що вигулює собак»; title «Король Квінсу» matches titles.json, approved)."
+      ],
+      "note": "Quarantined (BUG-002)."
+    },
+    {
+      "id": "OPEN-de824be048506f3add7f",
+      "verdict": "ok"
+    }
+  ]
+}

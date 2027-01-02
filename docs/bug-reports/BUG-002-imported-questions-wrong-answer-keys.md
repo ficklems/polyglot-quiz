@@ -183,6 +183,34 @@ Flagged by translators and confirmed by an independent fact check or the indepen
 | `OPEN-8579a90942ecc7eefeea` | Wrong answer key: The Office (US) aired 24 March 2005 to 16 May 2013 (9 seasons); Jim stays at Dunder Mifflin until the Finale, when he leaves for Ath |
 | `OPEN-8599e879a82d4b1019c8` | False fact in the prompt: Johnny, not Ponyboy, kills Bob: he stabs him while the Socs are drowning Ponyboy in the fountain (en.wikipedia.org/wiki/The_ |
 
+### Found in the film-003 batch (2027-01-02)
+
+Flagged by translators and confirmed by an independent fact check or the independent reviewer (one found by the reviewer and confirmed by the coordinator):
+
+| Record                      | Problem                                                                                                                                                |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `OPEN-8eaa0e714a83447b8d46` | Two right answers: The Dukes of Hazzard ran 7 seasons (CBS 1979-1985), but the original The Twilight Zone ran only 5 (CBS 1959-1964), and no revival r |
+| `OPEN-8eac41d5bbe43e60fb30` | Options do not answer the question: The English options are film titles (Thank You for Smoking, Prime, The 30 Year Old Virgin, Syrianna), not characte |
+| `OPEN-92a957f9f2f2c77f939a` | Wrong answer key: Gohan was born in Age 757 and first turned Super Saiyan in the Room of Spirit and Time in Age 767, just before the Cell Games: 10 ye |
+| `OPEN-949aa25bc9babda4b54c` | Options do not answer the question: The English options are film titles (Passed Away, For the Boys, ...), not actors. The key in the Polish options is |
+| `OPEN-9a0039757b330ded25dd` | Wrong answer key: Dirty Dancing: Havana Nights (2004) is the franchise's follow-up and is also released as 'Dirty Dancing 2' (Wikipedia redirects Dirt |
+| `OPEN-9afe0e4c306f851b1211` | Wrong answer key: David Bowie played Jareth in Labyrinth (1986). His birth name is David Robert Jones, and 'David Bowie' is his stage name. The key an |
+| `OPEN-9fa02b578d1b4ba5966f` | False fact in the prompt: Allan Carr (misspelled 'Alan') produced Can't Stop the Music (1980) and Grease. He did not star in them. The stars were the  |
+| `OPEN-a5e2c57dff2012b218a9` | Wrong answer key: the key (1973, The Poseidon Adventure) appears wrong. Ragtime (1981 film, 1982 ceremony) received eight nominations (supporting acto |
+| `OPEN-ab4159ed04cf6452e25c` | False fact in the prompt: George W. Bush was played in Oliver Stone's W. (2008) by Josh Brolin, not James Brolin (his father). James Brolin played Ron |
+| `OPEN-b15c206c5f1d5a8e8ad2` | Wrong answer key: The Brady Bunch ran 117 episodes over 5 seasons (ABC 1969-1974). Mike Lookinland was a regular as Bobby throughout and is credited i |
+| `OPEN-b2610013979220ef2cd3` | Options do not answer the question: The English options are Batman film titles (Batman Returns, Batman Forever, Batman and Robin, Batman), not charact |
+| `OPEN-b40617d7bb0034f95f28` | False fact in the prompt: Cary Grant was nominated for Best Actor for Penny Serenade (14th Academy Awards, 1942) and None but the Lonely Heart (17th,  |
+| `OPEN-b5c49fb6006dd5e48cbf` | False fact in the prompt: I Am Legend opened in the US on 14 December 2007, not 2008. The Pursuit of Happyness (2006) is right, and the key Will Smith |
+| `OPEN-b714a4708444583012dc` | Two right answers: Adam Sandler was born in Brooklyn, New York City (9 Sept 1966). Brooklyn is a borough of New York City, so 'New York, New York' (o4 |
+| `OPEN-b992d52de85686e1aaad` | Wrong answer key: Anthony Quinn (o2, born in Mexico) won Best Supporting Actor for Viva Zapata! at the 25th Academy Awards (March 1953), nine years be |
+| `OPEN-c0cb3e9245b71a158c35` | False fact in the prompt: The 1998 AFI list has several 1990s films: Schindler's List (no. 9), The Silence of the Lambs, Forrest Gump, Dances with Wol |
+| `OPEN-cd9aaafa4ea387bae7fe` | Wrong answer key: After ABC cancelled Too Close for Comfort in 1983, it kept its title in first-run syndication (1984-1986). It was retitled The Ted K |
+| `OPEN-da9a2d9e7776eb0e5d41` | Two right answers: Lou Grant was created by James L. Brooks, Allan Burns and Gene Reynolds. 'James Burns' (a mix of the two names) and 'James Burrough |
+| `OPEN-dc1c5ee3ae067fed971e` | Two right answers: o3 is untrue as well: in the film Sol chooses euthanasia after learning what soylent green is; terminal cancer was Edward G. Robins |
+| `OPEN-ddcdbce62e371da6cae4` | False fact in the prompt: Super Smash Bros. Melee has no '10-Minute Melee' (its Multi-Man Melee modes are 10-Man, 100-Man, 3-Minute, 15-Minute, Endles |
+| `OPEN-de61c4e5c9d271efa1e4` | Wrong answer key: In season 4, episode 1 'Walk, Man' (2001), Carrie and Doug hire the professional dog walker Holly Shumpert (Nicole Sullivan) to take |
+
 ## Evidence
 
 Reviewer findings with the reasoning: `content/review/translations/music-001.json`
