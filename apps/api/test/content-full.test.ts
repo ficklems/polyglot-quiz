@@ -549,6 +549,12 @@ const LOCALIZED_TITLES: Record<string, string> = {
   'bottle caps': 'кришечками від пляшок',
   'Star Wars: Episode VI - Return of the Jedi': 'Зоряні війни: Епізод VI — Повернення джедая',
   '17-Year Old Girl’s Medical Chart': 'Медична карта 17-річної дівчини',
+  // film-004: a tagline and a nickname (not works), a show known by its Ukrainian name, and MASH kept
+  // as «M*A*S*H» (as Ukrainian Wikipedia names the film) because «Польовий шпиталь» gives the answer away.
+  'Godzilla Dies': 'Годзілла помирає',
+  'The Sarge': 'Сержант',
+  'Wheel of Fortune': 'Колесо фортуни',
+  MASH: 'M*A*S*H',
 };
 
 /**
