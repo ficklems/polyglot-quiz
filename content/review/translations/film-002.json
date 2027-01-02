@@ -460,7 +460,8 @@
       "verdict": "fixed",
       "severity": "minor",
       "problems": [
-        "o3/o4 are in the accusative («Обох», «Жодного з них») while o1/o2 are nominative; options stand alone in the nominative (PL «Obaj», «Żaden z nich»)."
+        "o3/o4 are in the accusative («Обох», «Жодного з них») while o1/o2 are nominative; options stand alone in the nominative (PL «Obaj», «Żaden z nich»).",
+        "Name aligned with the Ukrainian Wikipedia article title after the history-001 (2027-01-02) review: «Олександр Македонськ» → «Александр Македонськ»."
       ]
     },
     {

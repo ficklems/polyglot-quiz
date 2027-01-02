@@ -1,0 +1,161 @@
+# history-001: translator notes (History & Events, part 1)
+
+596 questions translated by three translator agents on 2027-01-02 and reviewed by three independent reviewers; 4 skipped, 42 quarantined (BUG-002).
+
+## Decisions in this batch
+
+- **Place names, states and rulers** follow Ukrainian Wikipedia (Російська імперія, Річ Посполита, Александр Македонський). «Александр Македонський» also replaced «Олександр Македонський» in one film-002 row.
+- **«Гоґвортс»** keeps ґ: it is the name in the official Ukrainian translation of the books (and on Ukrainian Wikipedia), like the approved film titles «Форрест Ґамп» and «Як Ґрінч украв Різдво».
+- **Many source defects:** the imported history questions carry wrong dates, myths told as facts (the Declaration "signed on 4 July", the Andorra peace treaty) and outdated records. 42 records are quarantined; 37 were confirmed by two independent fact checkers, 2 by the translator and the reviewer, 3 found by the reviewer and confirmed by the coordinator (Ohio's presidents, Reagan's handedness, World War II deaths).
+- Where the English options are broken and the Polish fixed them, the translators followed the Polish; those records are quarantined too.
+
+## Facts worth a fact check (keys left as they are)
+
+- `OPEN-4b172330c07a3d46d060` (Washington "wrote" the Rules of Civility: he copied them) and `OPEN-4cd8194cdd2d3d085b80` (Trenton): the translator doubted them; the fact checker and the reviewer found them defensible.
+- `OPEN-396e2d3342212eb42aed` (Phuket's first European settlers), `OPEN-38fb7b0f5ed722bdf02e` (the Highlanders' last charge), `OPEN-095dd7ff0bdfc3c8f0a4` (54 deaths in the Battle of Hogwarts).
+
+## Skipped
+
+- `OPEN-0f257021011cd8ff4e61`: English wordplay: Sir Cumference / circumference and pi / pie; cannot work in Ukrainian.
+- `OPEN-13683a15dab61711f4f2`: Asks to finish an English verse line from Coleridge's "The Rime of the Ancient Mariner" (rhymes drink/sink/stink/brink); cannot work in Ukrainian, and the English prompt already quotes the answer.
+- `OPEN-15786cb8b399a8198d5d`: Built on a film line: the answer is King Arthur's catchphrase from "Monty Python and the Holy Grail" ("It is a silly place"), and the options are variants of that line (owner's rule: no film quotes).
+- `OPEN-2bb43010f8d093deb6f6`: Built on English spelling: options o1 Holyrood and o4 Hollyrood differ only in spelling, and in Cyrillic both read as valid transliterations, so the Ukrainian would have two right answers (task rule: skip English wordplay/spelling).
+
+## Translator notes
+
+- `OPEN-001799fd8856a544ec92`: Rappers keep their Latin names; Chris Brown (an R&B singer who also raps) is kept in Latin too, so the script does not mark the one non-rapper. «реп-зірка» (a feminine noun used generically) avoids a masculine verb that would point away from Lil Mama.
+- `OPEN-0110119b6c7de77f32a5`: The English is a yes/no question with True/False options; the Ukrainian is a statement so that «Правда» / «Неправда» fit.
+- `OPEN-01761aecaf3001d3d732`: SOURCE FACT: Poland (o3) can also be defended: the Poznań uprising of June 1956 was a workers' revolt against the Soviet-backed communist regime, put down by the army with dozens killed (en.wikipedia "1956 Poznań protests"; pl.wikipedia "Poznański Czerwiec"), followed by the Polish October. Hungary (o1) is the intended answer.
+- `OPEN-01a3c1074cf9a1946206`: Hsuan Tung is the reign name of Puyi; Ukrainian «Сюаньтун» (Palladius-based transcription used by uk.wikipedia).
+- `OPEN-01ad1c444eec71e58caa`: Nickname "Crazy Bet" translated. All options are women, so the feminine «шпигунка» gives nothing away.
+- `OPEN-01dceb58b77e0fc9d177`: Japanese terms transcribed by the Kovalenko system that uk.wikipedia uses (Бусідо, Ронін): kenin → Кенін, uruwashii → Урувасії, musha → Муся.
+- `OPEN-02a76b08e1ed57e17ea6`: Options kept in English, as in the Polish: they are near-synonymous English unit names that Ukrainian would blur (Auxiliary Units vs Auxiliary Detachments both → «допоміжні підрозділи/загони»).
+- `OPEN-02ad830ed8ea2ad4d4e4`: Book title not in the row: official Ukrainian title «Принц Каспіан» (uk.wikipedia article of the book; film «Хроніки Нарнії: Принц Каспіан»). Names Міраз, Пітер, Аслан as in Ukrainian editions.
+- `OPEN-03049b62e1e8638ba348`: Character name «Геллбой» as in the uk.wikipedia article on the character.
+- `OPEN-0336df0ae538efb69e82`: SOURCE FACT: the English says Nebuchadnezzar I, but the king of the Bible is Nebuchadnezzar II (reigned 605–562 BC; en.wikipedia "Nebuchadnezzar II"); Nebuchadnezzar I (12th century BC) does not appear in the Bible. The Polish already says II and the Ukrainian follows it; the key (Babylon) is right either way.
+- `OPEN-056e350558d327903a4c`: SOURCE FACT: the Second World War officially ended on 2 September 1945, when Japan signed the Instrument of Surrender (en.wikipedia "Surrender of Japan", "End of World War II in Asia"); August (15 August) is only when Japan announced its surrender, and May is the end of the war in Europe. The key (August, Napoleon born 15 August 1769) rests on a false premise, and a player can argue for May.
+- `OPEN-05fbebd60a84ea9ee1cb`: SOURCE FACT: the key (2, i.e. Hancock and Thomson) is a disputed tradition. Most historians hold that the Declaration was adopted on 4 July and that the engrossed copy was signed on 2 August 1776 (en.wikipedia "Signing of the United States Declaration of Independence"; history.com "Delegates sign Declaration of Independence", 2 August; National Constitution Center). No signed copy from 4 July survives; the Dunlap broadside only printed the names of Hancock and Thomson. So o3 (0) is also defensible.
+- `OPEN-064c0204489fa38120d1`: "surrendering to the Russians" rendered as «здався радянським військам» (he surrendered to the Red Army).
+- `OPEN-073f326f19bbfa41c4ad`: Series titles not in the row: «Дороговказне світло» (Guiding Light), «Головний госпіталь» (General Hospital) and «Дні нашого життя» (Days of Our Lives) are uk.wikipedia article titles; «Молоді та неспокійні» (The Young and the Restless) is a faithful translation, no official Ukrainian title found.
+- `OPEN-07cd42c359c2bd1cf760`: Book title not in the row: official Ukrainian title «Принц Каспіан» (uk.wikipedia).
+- `OPEN-0836f2fdb123f10dfd30`: SOURCE FACT: the Slavic migrations began in the 5th–6th centuries, not in the 7th: Procopius and Jordanes describe Sclaveni crossing the Danube and settling in the early 6th century, and the settlement of the Balkans took place in the 6th–7th centuries (en.wikipedia "Early Slavs", "Slavic migrations to the Balkans"). None of the options is right; the key (7th century) is only the closest.
+- `OPEN-084b2e383271b2e4a4c4`: Book titles not in the row: «Чужинець на чужій землі» (Stranger in a Strange Land) and «Кіт, що проходив крізь стіни» (The Cat Who Walks Through Walls) are uk.wikipedia article titles; «Вкради цю книжку» (Steal This Book) and «Плисти за захід сонця» (To Sail Beyond the Sunset) are faithful translations, no official Ukrainian title found.
+- `OPEN-08cd42668a89fafe7a30`: SOURCE FACT: the English key o1 says "The rule of the Legislative Assembly - 1793 - 1794", but the Legislative Assembly sat in 1791–1792 (o2 names it too); the Terror of 1793–1794 was the rule of the National Convention, led by the Jacobins and the Committee of Public Safety (en.wikipedia "Reign of Terror", "Legislative Assembly (France)"). The Polish already fixes o1 to «Rządy Jakobinów» and the Ukrainian follows it («Правління якобінців»); the English record is wrong.
+- `OPEN-095dd7ff0bdfc3c8f0a4`: «Гоґвортс» is the name in the official Ukrainian translation of Harry Potter and the uk.wikipedia article title (kept despite the г rule, as the established Ukrainian name of the fictional place). The death toll (54) is not stated in the books and could not be verified here; no evidence against it was found either.
+- `OPEN-0c2b77e428b4b0355927`: SOURCE FACT: Alexander the Great died aged 32, not 33 (born July 356 BC, died June 323 BC; en.wikipedia "Alexander the Great": "until his death at the age of 32"). The key is unaffected.
+- `OPEN-0c525bfd40b73cb9c61c`: The English is a yes/no question with True/False options; the Ukrainian is a statement so that «Правда» / «Неправда» fit.
+- `OPEN-0ce7c566a39981abf091`: Titles not in the row: «Віндзорські насмішниці» (The Merry Wives of Windsor) is the uk.wikipedia title; the others are faithful translations: the joke title "Love Now, Labor in Nine Months", the morality play "Everyman" («Кожна людина») and "Faustus" («Фаустус»). The English term «go-between» is kept with a gloss, since the question is about an English word.
+- `OPEN-0d8b9b99f2331e49244d`: Series title not in the row: «Король Квінса» is a faithful translation of "The King of Queens"; no official Ukrainian title found.
+- `OPEN-0f45c767a2ca51237eb4`: Names as in uk.wikipedia: Йоган Торбеке, Антон Муссерт, Генрі Вінкельман; Troelstra has no uk.wikipedia article: «Трулстра» (Dutch oe = у).
+- `OPEN-0f598f80a64e334aa59f`: Book title not in the row: official Ukrainian title «Три мушкетери».
+- `OPEN-0fd8ad0007f883805ad8`: Names as in Ohiienko's Ukrainian Bible (Шадрах, Мешах, Авед-Неґо), with г per the project rule.
+- `OPEN-0febaefac4469cb19d08`: Band name spelled with its apostrophe (The Lovin' Spoonful), as in the Polish.
+- `OPEN-10febc9e79f752c10c85`: SOURCE FACT: the Dogger Bank incident took place on the night of 21–22 October 1904, not in 1905 (en.wikipedia "Dogger Bank incident"). The statement is false as written, but the key says True.
+- `OPEN-11778e262108af7e99f8`: TV programme title not in the row: «Найбільш розшукувані в Америці» is a faithful translation of "America's Most Wanted"; no official Ukrainian title found.
+- `OPEN-11d0e4ad0c8c562183b4`: SOURCE FACT: 4 July 1776 is the day Congress adopted the text of the Declaration; most delegates signed it on 2 August 1776 (en.wikipedia "Signing of the United States Declaration of Independence"; history.com "Delegates sign Declaration of Independence"). The key ("the signing began on that day") states a popular myth; no option says "adopted".
+- `OPEN-12017651c4832c22eb8e`: Book title not in the row: «Кіт у капелюсі» is the uk.wikipedia title (Dr. Seuss).
+- `OPEN-1272365a84331f393f31`: SOURCE FACT: Catherine and Peter III were also second cousins (her mother Johanna Elisabeth of Holstein-Gottorp was a first cousin of his father; en.wikipedia "Catherine the Great": she married her second cousin), so the English o2 "She was his cousin" is also true: two right answers in English and Polish. The Ukrainian renders "cousin" as «двоюрідна сестра» (first cousin), which is false, so only o1 is right in Ukrainian.
+- `OPEN-12cd6356fd2ab171bfff`: English "Bezzeca" is a misspelling of Bezzecca (the Polish has it right): «Беццекка».
+- `OPEN-1309e4388aa82e0943cc`: Film title not in the row: official Ukrainian title «Взвод» (uk.wikipedia "Взвод (фільм)").
+- `OPEN-132c902da3c69f43fabe`: English asks a question but has True/False options (the Polish uses Tak/Nie); the Ukrainian makes the second sentence a statement so that «Правда» / «Неправда» fit.
+- `OPEN-13ca3abb16044a44a382`: Slogans translated (the poster reads "We Can Do It!"); «Клепальниця Розі» is the uk.wikipedia title.
+- `OPEN-13ce4e546ea870edd44a`: Options stay in English, as in the Polish: the question is about English idioms ("pipe dream"); «англійський» added to the prompt.
+- `OPEN-14c05856fbf30aafbd1c`: SOURCE FACT: anachronism: in the 16th–17th centuries Gibraltar was part of Spain (taken by an Anglo-Dutch force in 1704 and ceded to Britain by the Treaty of Utrecht in 1713; en.wikipedia "Gibraltar", "Capture of Gibraltar"), so Spain could not border it then; the list describes Spain's present-day neighbours. The key (Spain) is still the only plausible option.
+- `OPEN-14da8e36c418f323be7a`: English "Mount Vermont" is a misspelling of Mount Vernon (the Polish has it right): «Маунт-Вернон».
+- `OPEN-16f0d3ce2852e5619ec9`: "while unmarried" rendered as «не перебуваючи в шлюбі», which covers Jefferson as a widower (Buchanan was the only never-married president, but not the first unmarried one).
+- `OPEN-17beb01da1893b39f605`: English "Millard Filmore" is a misspelling of Millard Fillmore: «Міллард Філлмор».
+- `OPEN-1814140a2c7578d8dcd8`: SOURCE FACT: the English options are defective: they read "Poland and Lithuania" (key), "Poland and Estonia", "Poland and Switzerland", "Poland and Turkey", which do not answer "which defeat", and the key simply repeats the prompt (a giveaway). The Polish replaces them with battles (Grunwald, Płowce, Koronowo, Vorskla) and the Ukrainian follows the Polish; the key, the Battle of Grunwald (1410), is right (en.wikipedia "Battle of Grunwald").
+- `OPEN-1a2e1a8d6f6f96d26329`: Play titles as in Ukrainian translations of Shakespeare («Річард III», «Король Джон», «Юлій Цезар», «Генріх V»).
+- `OPEN-1b5740c70c139004abd7`: SOURCE FACT: William I was not the only conqueror to cross the Channel and invade Britain: the Romans under Claudius (AD 43) and William of Orange (1688, Glorious Revolution) did so too, and Prince Louis of France held London in 1216 (en.wikipedia "Roman conquest of Britain", "Glorious Revolution", "First Barons' War"). Among the four options William I is the only right one.
+- `OPEN-1b5e68100a431cb9f822`: Options stay in English: the question asks what the English acronym stands for. (The prompt names the project, as the English does.)
+- `OPEN-1d9784b197cf340b677b`: o3: the English typo "Flanklin" disappears in Cyrillic.
+- `OPEN-1e52d5d794e19e176f78`: The title "Rev." (reverend), shared by all four options, is left out, as in the Polish.
+- `OPEN-1e824f331e1337768f98`: Titles: «Solus Rex» is Nabokov's own Latin title, the same in every language; «Блідий вогонь» (Pale Fire) is a faithful translation, no Ukrainian edition found.
+- `OPEN-1f85ff10c7773125391d`: "Royal library" rendered as the imperial library (the Forbidden City was the emperors' palace).
+- `OPEN-205f39329263c8349403`: The early name is given in English: in Ukrainian the organization has always been «Організація Об’єднаних Націй».
+- `OPEN-2202c30e140424f30b3b`: "Unmarried" rendered as a bachelor (never married), as in the Polish: widowers such as Jefferson, Jackson and Van Buren were also unmarried when elected.
+- `OPEN-22de8a197e023bd2a352`: SOURCE FACT: the premise is false: only two of the events happened in the 1980s (the Velvet Revolution, November–December 1989; the US invasion of Panama, December 1989). The Winter of Discontent was 1978–79 and the Soviet Union collapsed in 1991. The key (the earliest event) is unaffected.
+- `OPEN-22ebf3660861ade1e5d0`: The English is a question with True/False options; rephrased as a statement.
+- `OPEN-248097c7ff74b0086aba`: Series titles translated faithfully, no official Ukrainian titles known: Super Train (Supertrain) → «Суперпоїзд», The Century Express → Експрес «Століття», The Big Train → «Великий поїзд», Cross Country Express → «Трансконтинентальний експрес». «Корабель кохання» (The Love Boat) as approved in content/titles.
+- `OPEN-2561189113c345f19d05`: The options stay in English, because the letters abbreviate English words; a Ukrainian gloss is added to each.
+- `OPEN-290e91175941ebae9d9e`: o1: "England" rendered as Great Britain, as in the Polish (the 1952 test was British).
+- `OPEN-2957de3c849055de34f8`: SOURCE FACT: the key (Both) is doubtful: Alexander the Great took Egypt in 332 BC without a battle (the Persian satrap surrendered) and fought no battle elsewhere in Africa, whereas Julius Caesar won in Greece (Pharsalus), Africa (the Nile, Thapsus) and Asia Minor (Zela). Alexander as Ukrainian Wikipedia names him («Александр Македонський»).
+- `OPEN-29834bfdf97eca2ec7ed`: Title «Амістад» as approved in content/titles.
+- `OPEN-2ac40f53d1c8f677fcd0`: SOURCE FACT: two right answers: besides Kyoto, Osaka (as Naniwa-kyō) was the imperial capital in 645–655 under Emperor Kōtoku and again briefly in 744 under Emperor Shōmu.
+- `OPEN-2af677de7b944e73fe3c`: Honkaniemi: no Ukrainian source found; Finnish h written «г» as in «Гельсінкі» (Правопис 2019).
+- `OPEN-2afdd659bdd0f319dba2`: SOURCE FACT: the key contradicts the prompt: 225 million years ago is in the Late Triassic (Norian), while the Middle Triassic is c. 247–237 million years ago. The oldest known dinosaurs (Eoraptor, Herrerasaurus) are c. 231–233 million years old, possible Middle Triassic forms (Nyasasaurus) c. 243; 225 is an old textbook figure.
+- `OPEN-2c5f87afba85872b9c3c`: "Brest-Litovsk and Warsaw uprisings" rendered as the fighting for Brest-Litovsk and the Warsaw Uprising, as in the Polish (there was no uprising at Brest-Litovsk).
+- `OPEN-2d1f792463b6deaec0b0`: SOURCE FACT: the date in the prompt is wrong: the al-Qaeda meeting in Kuala Lumpur took place on 5–8 January 2000, not in January 2001 (9/11 Commission Report). The key (August 2001, when the CIA told the FBI and al-Mihdhar and al-Hazmi were watchlisted) is unaffected.
+- `OPEN-2d346975e4218858245a`: SOURCE FACT: the year is wrong: Oscar Hammerstein I built his first New York theatre, the Harlem Opera House, in 1889; 1899 is when he opened the Victoria Theatre. The key is unaffected. Name as Ukrainian Wikipedia writes the family («Гаммерштайн»).
+- `OPEN-2d6aff25d4b512677dd5`: SOURCE FACT: two right answers: plesiosaurs (o3) also first appeared in the Triassic (latest Triassic, c. 203 million years ago) and thrived through the Jurassic and Cretaceous until the end of the Mesozoic.
+- `OPEN-2d9a26129a34b385ff3d`: SOURCE FACT: wrong key: bin Laden was well over six feet tall; the FBI's Most Wanted poster gave his height as 6'4" to 6'6" (193–198 cm), so the statement is true. The metric value of six feet is added for Ukrainian players.
+- `OPEN-2e6ad8159194653716c4`: Title «Кандід» as in the Ukrainian translations (full title «Кандід, або Оптимізм»); not in content/titles. Called a повість, the usual Ukrainian genre name for it.
+- `OPEN-2e810f58e46e6e873b0a`: The English word stays in Latin letters, with a Ukrainian gloss.
+- `OPEN-2f2b85dd01ef818c0111`: SOURCE FACT: two right answers: General Friedrich Fromm was executed on 12 March 1945, not on 19 March (History.com "This Day in History", March 12; Wikipedia), so o4 did not happen on 19 March either. Indira Gandhi (key) became prime minister on 24 January 1966.
+- `OPEN-305b20a18ce128b336e4`: Fictional distractors Mary Cox and Anne Cox written «Марія Кокс» and «Анна Кокс», the same forms as «Марія Магдалина» and «Анна Болейн», so the answer's first name does not stand out; o2 typo "Magdeline" fixed as in the Polish.
+- `OPEN-318bf6d8ef302d77076f`: Product names kept in the original, like brand names.
+- `OPEN-319abde04eb7d999212c`: Worded without a masculine pronoun, because o3 is a woman.
+- `OPEN-323ba896e8bed69ed196`: SOURCE FACT: wrong key: dinosaur fossils have been found on every continent, Antarctica included (e.g. Cryolophosaurus ellioti, Glacialisaurus, Antarctopelta), so the statement is true.
+- `OPEN-32b0476e1648ac459cc7`: SOURCE FACT: the key (False) is doubtful: a 2017 genomic study of the high-status warrior grave Bj 581 at Birka, Sweden, showed the warrior was a woman (Hedenstierna-Jonson et al., American Journal of Physical Anthropology), and women took part in Viking voyages and settlement, so many historians would answer True.
+- `OPEN-34b81956e091bf7a78dd`: o1: "Anne" given as «Енн (Анна)», because Ukrainian writes Henry VIII's wives as Анна; o3: "a sibling named Jane" as a sister, Jane being a woman's name.
+- `OPEN-34cd8ffeb8b7f0051fd6`: Title «Взвод» (Platoon) as approved in content/titles.
+- `OPEN-34f65bde5ec646a53efe`: Titles: «Слава» (Glory) and «Брати по зброї» (Band of Brothers) as Ukrainian Wikipedia names them; The Blue and the Gray → «Сині й сірі» and The Regiment → «Полк» translated faithfully, no official Ukrainian titles found.
+- `OPEN-35f908bf6544290822d3`: Titles: «Волосся» (Hair), the Ukrainian title of the musical on Ukrainian Wikipedia; «Неприкаяні» (The Misfits) as Ukrainian Wikipedia names it; «Жовтий підводний човен» (Yellow Submarine) as approved in content/titles; The Strawberry Statement → «Полунична заява» translated faithfully, no official Ukrainian title found.
+- `OPEN-3612edef4ceb3ce6bbe9`: SOURCE FACT: the year of the key is wrong: Harvey Gantt, the first Black student at Clemson, was admitted by court order and enrolled on 28 January 1963, not in 1962 (the University of South Carolina followed in September 1963). No option is fully right.
+- `OPEN-366b76b3da19167b4f61`: The English prefix "True or False:" is left out; the options already say it.
+- `OPEN-36a745612118f8ea2ce0`: Phrased as the last such president in office, the usual sense of the English: Millard Fillmore was born on 7 January 1800, strictly still the 18th century, but served before Buchanan (born 1791).
+- `OPEN-370d45b1952143447a76`: Book title translated faithfully (Too Funny to Be President), no Ukrainian edition. Udall spelled as Ukrainian Wikipedia spells Mark Udall («Юдалл»).
+- `OPEN-370f52faf2556d62e7e9`: Book title The Looming Tower translated faithfully («Вежа, що нависає»), no Ukrainian edition found.
+- `OPEN-374ee2b0a42500400738`: A real person's public statement, not a film line, so translated. The English is a question with True/False options; rephrased as a statement. "The first Bush administration" made explicit as George H. W. Bush's, as in the Polish.
+- `OPEN-37521bb334d9dcfc2444`: Titles as in the Ukrainian translations of Sophocles (Борис Тен); not in content/titles. o2 "Terrance" is Terence.
+- `OPEN-38b68e05ba2de7ddf388`: The English options run the names together ("William Hillary Clinton"); written as couples, as in the Polish.
+- `OPEN-38fb7b0f5ed722bdf02e`: o3: the English typo "Motnrose" disappears in Cyrillic.
+- `OPEN-3928085ae63caccd4842`: SOURCE FACT: outdated: since its 2021 re-release Avatar has been the highest-grossing film of all time (about $2.92 billion), not the second; $2.78 billion was its total before that. The key is unaffected. Titles: «Аватар» as approved in content/titles; the other three as Ukrainian Wikipedia names them («Трансформери: Темний бік Місяця» also in content/titles/decisions.json).
+- `OPEN-394c288166e48ef98d31`: Alexander as Ukrainian Wikipedia names him («Александр Македонський»).
+- `OPEN-3a998333711be93a5ede`: «Шерлок Холмс» as Ukrainian Wikipedia writes the character; «Василь Ліванов» and «Безіл Ретбоун» as Ukrainian Wikipedia writes them.
+- `OPEN-3bd6432ece77f4c49f53`: Hotel names kept in the original, like brand names.
+- `OPEN-3bdadbc8270a6613132f`: Title «Падіння «Чорного яструба»» as checked in content/titles.
+- `OPEN-3c127d95279ab0ee5459`: o3: the English misspells Buchanan ('Buchannan'); the Ukrainian uses the correct name.
+- `OPEN-3c2a3891d28c88e88c9f`: Options stay adjectives as in the English (the original name, Saxe-Coburg and Gotha, was German).
+- `OPEN-3c5987b14faeb0719037`: SOURCE FACT: debatable key. The main German thrust (Army Group A, Manstein plan) crossed Luxembourg and the Belgian Ardennes to break through at Sedan in France (Wikipedia 'Battle of France'), so Belgium or France can also be argued.
+- `OPEN-3f5fb819cdd28aba8498`: Literary quote from a public-domain novel (Anna Karenina), not a film line. Prompt avoids the masculine «письменника», since two options are women.
+- `OPEN-3f882ccf925494ebe3e0`: SOURCE FACT: the Golden Speech was delivered on 30 November 1601, not 30 October 1602 (Wikipedia 'Golden Speech'; UK National Archives 'The Golden Speech'). The answer is unaffected.
+- `OPEN-41035b44429df7c382b0`: Quote is a real president's public statement (radio address), not a film line.
+- `OPEN-41101b20879d8dbe1a31`: Quote attributed to a real person (Bach), not a film line.
+- `OPEN-413298faf1e85864fa7d`: o3 is «Гірчичний газ» rather than «Іприт», so that option does not share a root with «Іпр» in the prompt.
+- `OPEN-42a3e8b5ae6efdb01dda`: o2 keeps the archive's misspelling (Galiad) of o4 (Goliad), as in the English; neither is the key.
+- `OPEN-45905081b9684c716c3d`: SOURCE FACT: the southernmost tip of Africa is Cape Agulhas; the Cape of Good Hope is its south-western tip (Wikipedia 'Cape of Good Hope', 'Cape Agulhas'). The answer is unaffected. o3 'Cape of Breakers' is rendered «Мис Прибою» so it does not echo «мис Бур».
+- `OPEN-45e86f07b0ee6274cea6`: The English asks a yes/no question with True/False options; the Ukrainian turns it into a statement so «Правда»/«Неправда» fit.
+- `OPEN-4731197a3e99024b4440`: Book title not in the row's titles: «Принц Каспіан» is the Ukrainian title (Ukrainian Wikipedia article of the novel).
+- `OPEN-48a05ef847416c457dcb`: Book titles not in the row's titles: «Поворот гвинта», «Кентервільський привид», «Різдвяна пісня в прозі» are the Ukrainian titles (Ukrainian Wikipedia); 'The Luck of Barry Lyndon' has no Ukrainian title I could confirm, translated faithfully as «Щастя Баррі Ліндона».
+- `OPEN-48ba67cc9b826d09bc51`: The question is about English words: options stay in English (as in the Polish) and the prompt says «англійським словом».
+- `OPEN-48fe96b7cc76b8bbe3ba`: o4 'Terrance' is Terence (Roman playwright), written «Теренцій».
+- `OPEN-49256f9c873fd1247727`: SOURCE FACT: the Andorra story is widely described as a myth: no Andorran declaration of war on Germany in 1914 and no 1958 peace treaty are on record (see Wikipedia 'List of wars extended by diplomatic irregularity', 'History of Andorra'). Translated as in the English; the intended answer is Andorra.
+- `OPEN-496b8f85298f8c77421e`: SOURCE FACT: the Merovingians ruled c. 457–751 and overlap the legendary Arthurian period (late 5th–early 6th c.), but the chivalric Grail romances were written in the late 12th–13th centuries (Chrétien de Troyes' Perceval c. 1190; Wikipedia 'Holy Grail', 'Merovingian dynasty'), so the key 'True' is wrong for that part. The English asks a yes/no question with True/False options; the Ukrainian is a statement.
+- `OPEN-4a68b3afee7084fc989c`: SOURCE FACT: Gordy founded Motown (Tamla, 1959) with an $800 loan from his family, not $700 (Wikipedia 'Motown'); the answer (1959 vs 1956) is unaffected. o1: the English misspells Berry Gordy ('Barry'). Titles: 'Howl' is «Крик» in Ukrainian (Ukrainian Wikipedia 'Крик (поема)'), so the book is «Крик та інші вірші»; 'Peyton Place' has no Ukrainian title I could confirm, rendered as the place name «Пейтон-Плейс».
+- `OPEN-4a714d99c6af8ccf0b8a`: o1: the English misspells Pleasonton ('Pleasanton').
+- `OPEN-4b172330c07a3d46d060`: SOURCE FACT: Washington did not author the Rules of Civility; as a teenager he copied them from an English translation of a 16th-century French Jesuit set of precepts (Wikipedia 'Rules of Civility and Decent Behaviour in Company and Conversation'). The intended answer is unaffected. The title has no Ukrainian edition I could confirm; translated faithfully.
+- `OPEN-4c067d2aa1e8157c9ca4`: Film titles not in the row's titles: «Водний світ» and «Листоноша» are the Ukrainian titles (Ukrainian Wikipedia articles).
+- `OPEN-4c8f9013fb21081ddea4`: Film title not in the row's titles: «Хоробре серце» is the Ukrainian title.
+- `OPEN-4cb032c6c48b8a428275`: o4: the English expands Truman's middle initial as 'Shippe', but the S stands for no name; written «Гаррі С. Трумен» as in the Polish.
+- `OPEN-4cd8194cdd2d3d085b80`: SOURCE FACT: debatable key. Accounts of Trenton credit surprise after the Christmas-night crossing in a severe winter storm; the Hessians did not expect an attack in that weather and the storm led them to skip the usual dawn patrol (Wikipedia 'Battle of Trenton'), so o2 and o4 are also partly defensible.
+- `OPEN-4d5c8636c4ee85b0dd4e`: SOURCE FACT: the Nedelin catastrophe's official death toll is 78 (estimates go up to about 150), and the USSR first acknowledged it officially in 1989, not in the 1990s (Wikipedia 'Nedelin catastrophe'). The key 'True' holds only loosely.
+- `OPEN-4dd9b8f516918f4c0b28`: A real president's public remark, not a film line; «в інтернетах» keeps the 'Internets' slip.
+- `OPEN-4de7a92157cc6a9c560d`: 'Bloom County' has no Ukrainian title I could confirm; translated faithfully as «Округ Блум».
+- `OPEN-5038ebc21fd313a5abd8`: Book title not in the row's titles: «Три мушкетери» is the official Ukrainian title.
+- `OPEN-5146fe91d2ec35ce5d62`: SOURCE FACT: Cnut the Great was also King of England (1016–1035) and is called 'the Great' (Wikipedia 'Cnut'); Alfred is the only native English king so called. Among the options Alfred is still the only right answer.
+- `OPEN-5219661e9fd7f23c0241`: Quote is a real FBI agent's statement, not a film line.
+- `OPEN-521e0604f94cee133280`: Options kept in English (as in the Polish): they differ only in English wording, and o1 and o4 would become the same in Ukrainian.
+- `OPEN-52996d9ce172ff30d662`: SOURCE FACT: Hitler was not elected Chancellor; President Hindenburg appointed him on 30 January 1933 (Wikipedia 'Adolf Hitler's rise to power'). Translated as in the English; the answer (1930s) is unaffected.
+- `OPEN-53915586cd602122fdfc`: The English asks a yes/no question with True/False options; the Ukrainian is a statement so «Правда»/«Неправда» fit.
+- `OPEN-543186abd2e226c16673`: SOURCE FACT: the Battle of Grunwald (1410) belongs to the Polish–Lithuanian–Teutonic War of 1409–1411, not to the Thirteen Years' War (1454–1466); only Chojnice (1454) and Świecino (1462) were fought in the Thirteen Years' War (Wikipedia 'Battle of Grunwald', 'Thirteen Years' War (1454–1466)'). Among the options the key is still the only plausible one.
+- `OPEN-54d805208e95335aa89c`: Play titles: «Отелло» and «Макбет» are the Ukrainian titles; 'Our American Cousin' and the made-up 'Our Fair Lady' have no official Ukrainian titles I could confirm, translated faithfully.
+- `OPEN-557976d2f0ad5a5ee219`: 'maze' is rendered «заплутані переходи» so the prompt does not repeat «лабіринт» from the key.
+- `OPEN-55bcf2d7f0be124f7ca1`: SOURCE FACT: debatable key. Patton is widely described as famous for his volatile temper (e.g. the 1943 slapping incidents; Wikipedia 'George S. Patton slapping incidents'), so o3 can also be argued.
+- `OPEN-560a2b1394b8de083cc3`: SOURCE FACT: 'pink' is attested from the 1560s (16th century) as the name of the flower (Dianthus); the colour sense dates from the late 17th century (Online Etymology Dictionary 'pink'). As asked in the English the key would be wrong, so the Ukrainian follows the Polish and asks about the colour sense, which keeps o1 right.
+- `OPEN-56198f2c41fed366be81`: Quote attributed to a real person (Beethoven's last words), not a film line.
+- `OPEN-5627b60ac472d93cd128`: Film title not in the row's titles: «Основні кольори» is the Ukrainian title (Ukrainian Wikipedia article).
+- `OPEN-5633bd9dee95af7dfdea`: o2: the English misspells Pietro Gasparri ('Gaspari'); the Ukrainian uses the correct name.
+- `OPEN-568ee0f20ddac3a0f112`: SOURCE FACT: the 1969 'Football War' lasted about 100 hours (14–18 July), not six days (Wikipedia 'Football War'); the football matches were the trigger, not the root cause. The answer is unaffected.
+- `OPEN-56b3f6e065585bda7555`: Film titles not in the row's titles: «Доктор Живаго», «Червоні», «Жовтень», «Анастасія» are the usual Ukrainian titles; the subtitle of Eisenstein's 'October' is translated faithfully.
+- `OPEN-574b89f55d00a04287d7`: o4: the English misspells Seminole ('Seminal'); the Ukrainian uses the correct name.
