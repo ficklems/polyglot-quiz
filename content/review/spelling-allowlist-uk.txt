@@ -153,6 +153,7 @@
 прострелює
 слістаків
 суперсаянином
-# film-004: a fiction term and part of «Фокус-покус»
+# film-004: a fiction term, part of «Фокус-покус», and «торговельний» (a dictionary gap in CI)
 десептиконів
 покус
+торговельному
